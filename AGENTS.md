@@ -27,11 +27,16 @@ islands and deferred server-rendered components.
 └── vitest.config.mjs    # Test configuration
 ```
 
+## Docs
+
+Always sync the requirements, code changes and documentation.
+Written in Vietnamese.
+
 ## Common commands
 
-Use pnpm: `pnpm install`, `pnpm dev`, `pnpm test`, `pnpm check`, and
-`pnpm build`. The build also generates the Pagefind search index. Run
-`pnpm crawl` to refresh news data.
+Use pnpm: `pnpm dev`, `pnpm test`, `pnpm check`, `pnpm build`.
+The build also generates the Pagefind search index.
+Run `pnpm crawl` to refresh news data.
 
 ## Rules
 
