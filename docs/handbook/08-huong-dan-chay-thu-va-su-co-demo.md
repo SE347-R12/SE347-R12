@@ -29,13 +29,30 @@ pnpm run dev
 Nếu muốn kiểm tra giống hệt bản đang chạy ngoài Internet (kể cả thanh tìm kiếm Pagefind):
 
 ```bash
-pnpm test          # Chạy bộ test tự động kiểm tra logic crawler
-pnpm run check     # Kiểm tra xem code TypeScript & Astro có lỗi nào không
+pnpm test          # Chạy bộ test crawler và các ví dụ đa framework
+pnpm run check     # Kiểm tra kiểu ứng dụng Astro và các spec TypeScript
 pnpm run build     # Đóng gói toàn bộ web + tạo chỉ mục Pagefind
 pnpm run preview   # Mở bản đã đóng gói hoàn chỉnh
 ```
 
 *(Lưu ý: Máy cần cài **Node.js phiên bản 22 trở lên** vì Astro 7 yêu cầu Node 22+.)*
+
+## Kiểm thử với Vitest
+
+Chạy toàn bộ suite bằng `pnpm test`, hoặc chỉ một spec bằng:
+
+```bash
+pnpm test src/lib/formatDateVi.spec.ts
+```
+
+Đặt file `*.spec.ts`, `*.spec.tsx` hoặc `*.spec.mjs` cạnh source trong `src/` hoặc `scripts/`. Suite crawler giữ các kiểm thử xử lý tin hiện có. Bốn ví dụ còn lại minh họa:
+
+- TypeScript: `formatDateVi` định dạng timestamp gần ranh giới ngày theo UTC.
+- Astro: `NewsCard` render ảnh dự phòng khi bài viết không có ảnh.
+- React: `NewsExplorer` chỉ hiện bài thuộc chuyên mục được chọn.
+- Svelte: `ReadingToolbar` tăng cỡ chữ từ 18px lên 19px khi bấm `A+`.
+
+`pnpm test` chạy kiểm thử hành vi; `pnpm check` kiểm tra kiểu ứng dụng và spec riêng; `pnpm build` tạo bản production và chỉ mục tìm kiếm Pagefind.
 
 ---
 

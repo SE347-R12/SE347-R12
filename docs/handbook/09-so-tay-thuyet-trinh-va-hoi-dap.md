@@ -75,7 +75,7 @@ audience: "Người mới hoàn toàn (0 nền tảng code)"
 16. **Astro 7 trong đồ án có điểm gì mới đáng chú ý?**  
     → *"Trình biên dịch nhanh hơn, Content Layer API thống nhất ở `src/content.config.ts` (dùng `astro/zod`), Built-in Fonts API tự tải font về self-host chống giật layout (CLS), và Server Islands ổn định."*
 17. **Đồ án có dùng công cụ kiểm thử tự động nào không?**  
-    → *"Có ạ: **Vitest** kiểm thử logic crawler/sanitize/merge (`pnpm test`), `astro check` kiểm tra kiểu dữ liệu TypeScript toàn bộ file `.astro`/`.tsx`/`.svelte`, và **GitHub Actions CI** tự chạy cả hai kèm build kiểm chứng mỗi lần push code."*
+    → *"Có ạ: **Vitest** kiểm thử crawler và các ví dụ TypeScript, Astro, React, Svelte (`pnpm test`); `pnpm check` kiểm tra kiểu ứng dụng Astro và spec TypeScript riêng; **GitHub Actions CI** chạy cả hai cùng build kiểm chứng."*
 18. **Tại sao deploy lên Netlify mà không dùng GitHub Pages?**  
     → *"GitHub Pages chỉ phục vụ file tĩnh thuần nên không chạy được **Server Island (`server:defer`)**. Netlify vừa phát static siêu nhanh qua CDN, vừa cấp sẵn Netlify Functions cho phần Server Island mà vẫn miễn phí."*
 19. **Nếu bàn giao web này cho một biên tập viên không biết code thì họ đăng bài mới kiểu gì?**  

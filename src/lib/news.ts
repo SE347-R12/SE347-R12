@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+export { formatDateVi } from './formatDateVi';
 
 export type CategorySlug = 'technology' | 'world' | 'science' | 'vietnam' | 'culture';
 
@@ -119,13 +120,4 @@ export async function getAllUnifiedArticles(): Promise<UnifiedArticle[]> {
   const combined = [...editorialMapped, ...crawledMapped];
   combined.sort((a, b) => b.publishedAt.getTime() - a.publishedAt.getTime());
   return combined;
-}
-
-export function formatDateVi(date: Date): string {
-  return new Intl.DateTimeFormat('en-US', {
-    month: 'short',
-    day: '2-digit',
-    year: 'numeric',
-    timeZone: 'UTC',
-  }).format(date);
 }

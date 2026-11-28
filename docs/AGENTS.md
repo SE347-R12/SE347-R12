@@ -5,6 +5,8 @@ thay đổi mã nguồn. Mục lục và lộ trình đọc nằm trong `README.
 cũng được hiển thị trên website tại `/docs`.
 Khi cấu trúc thư mục thay đổi, hãy cập nhật sơ đồ tương ứng tại đây và trong
 `AGENTS.md` ở thư mục gốc.
+Các spec Vitest `*.spec.*` nằm cạnh mã nguồn trong `src/` và `scripts/`;
+cấu hình TypeScript ứng dụng và spec được tách tại thư mục gốc.
 
 ```text
 docs/

@@ -11,7 +11,7 @@ import {
   stripHtml,
   toAsciiSlug,
   upgradeImageUrl,
-} from '../scripts/crawl-utils.mjs';
+} from './crawl-utils.mjs';
 
 describe('crawl-utils', () => {
   it('transliterates Vietnamese diacritics and special characters into clean ASCII slugs', () => {
