@@ -18,19 +18,22 @@
 - **Công cụ Thuyết trình trên Header**: Nút **X-Ray Islands** (tô viền ranh giới từng đảo) và **Perf HUD** (đo số file JS & dung lượng KB thực tế của trang hiện tại).
 - **Tự động hóa GitHub Actions**:
   - `.github/workflows/crawl-news.yml`: Cào tin định kỳ 6 giờ/lần (và hỗ trợ chạy tay `workflow_dispatch`) từ VnExpress RSS, BBC News RSS, DEV Community API, The Guardian API (và NYTimes API nếu cấu hình `NYTIMES_API_KEY`).
-  - `.github/workflows/ci.yml`: Chạy Vitest (`pnpm test`), kiểm tra kiểu (`astro check`) và build cùng chỉ mục Pagefind.
+  - `.github/workflows/ci.yml`: Chạy Vitest (`pnpm test`), kiểm tra kiểu ứng dụng và spec (`pnpm check`) và build cùng chỉ mục Pagefind.
 
 ## Lệnh chạy local
 
 ```bash
 pnpm install
 pnpm run crawl     # (Tùy chọn) Cập nhật tin mới từ RSS/API
-pnpm test          # Chạy unit tests Vitest cho crawler/sanitize/merge
+pnpm test          # Chạy Vitest cho crawler và ví dụ TypeScript/Astro/React/Svelte
 pnpm run dev       # Chạy môi trường phát triển Astro 7
-pnpm run check     # Kiểm tra TypeScript & Astro templates
+pnpm run check     # Kiểm tra kiểu ứng dụng Astro và spec TypeScript riêng
 pnpm run build     # Build bản production + tạo static search index Pagefind
 pnpm run preview   # Xem trước bản build
 ```
+
+Spec `*.spec.*` nằm cạnh source; chạy riêng một file bằng
+`pnpm test src/lib/formatDateVi.spec.ts`. Xem [hướng dẫn kiểm thử](docs/handbook/08-huong-dan-chay-thu-va-su-co-demo.md#kiểm-thử-với-vitest).
 
 ## Chạy bản production bằng Node.js hoặc Docker
 

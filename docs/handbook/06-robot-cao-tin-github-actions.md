@@ -31,7 +31,7 @@ Mỗi **6 giờ một lần** (hoặc bất cứ lúc nào bạn bấm nút ch�
 | File Workflow | Tên trên GitHub | Khi nào chạy? | Việc nó làm |
 |---|---|---|---|
 | `crawl-news.yml` | **Crawl News Data** | Cứ 6 tiếng/lần **HOẶC** khi bạn bấm nút *Run workflow* | Chạy `pnpm run crawl`, nếu có tin mới thì tự commit lên `main` và gọi Build Hook Netlify (nếu có). |
-| `ci.yml` | **CI Check & Astro Build** | Mỗi lần có người `push` code mới lên nhánh `main` | Chạy `pnpm test` (Vitest) → `pnpm run check` (kiểm tra lỗi TypeScript/Astro) → `pnpm run build` (test đóng gói). |
+| `ci.yml` | **CI Check & Astro Build** | Mỗi lần có người `push` code mới lên nhánh `main` | Chạy `pnpm test` (Vitest) → `pnpm run check` (kiểm tra kiểu ứng dụng và spec) → `pnpm run build` (kiểm tra đóng gói). |
 
 ---
 

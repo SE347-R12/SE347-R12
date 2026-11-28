@@ -1,0 +1,8 @@
+{
+  "extends": "./tsconfig.base.json",
+  "include": [".astro/types.d.ts", "src/**/*.spec.ts", "src/**/*.spec.tsx", "scripts/**/*.spec.ts", "scripts/**/*.spec.tsx", "scripts/vitest-astro.d.ts"],
+  "compilerOptions": {
+    "types": ["astro/client", "vitest/importMeta"],
+    "noEmit": true
+  }
+}
