@@ -23,8 +23,6 @@ jobs:
 
       - name: Setup pnpm
         uses: pnpm/action-setup@v4
-        with:
-          version: 10
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -54,5 +52,11 @@ jobs:
           fi
 
       - name: Trigger Netlify Build Hook (optional)
-        if: ${{ secrets.NETLIFY_BUILD_HOOK != '' }}
-        run: curl -s -X POST -d {} "${{ secrets.NETLIFY_BUILD_HOOK }}"
+        env:
+          NETLIFY_BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          if [ -n "$NETLIFY_BUILD_HOOK" ]; then
+            curl -s -X POST -d {} "$NETLIFY_BUILD_HOOK"
+          else
+            echo "NETLIFY_BUILD_HOOK not configured; skipping webhook."
+          fi
