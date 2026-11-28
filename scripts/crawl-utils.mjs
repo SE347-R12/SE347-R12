@@ -23,15 +23,61 @@ export const ArticleSchema = z.object({
   featured: z.boolean(),
 });
 
+const NAMED_HTML_ENTITIES = {
+  amp: '&',
+  lt: '<',
+  gt: '>',
+  quot: '"',
+  apos: "'",
+  nbsp: ' ',
+  ndash: '–',
+  mdash: '—',
+  lsquo: '‘',
+  rsquo: '’',
+  ldquo: '“',
+  rdquo: '”',
+  hellip: '…',
+  Agrave: 'À',
+  Aacute: 'Á',
+  Acirc: 'Â',
+  Atilde: 'Ã',
+  Egrave: 'È',
+  Eacute: 'É',
+  Ecirc: 'Ê',
+  Igrave: 'Ì',
+  Iacute: 'Í',
+  Ograve: 'Ò',
+  Oacute: 'Ó',
+  Ocirc: 'Ô',
+  Otilde: 'Õ',
+  Ugrave: 'Ù',
+  Uacute: 'Ú',
+  Yacute: 'Ý',
+  agrave: 'à',
+  aacute: 'á',
+  acirc: 'â',
+  atilde: 'ã',
+  egrave: 'è',
+  eacute: 'é',
+  ecirc: 'ê',
+  igrave: 'ì',
+  iacute: 'í',
+  ograve: 'ò',
+  oacute: 'ó',
+  ocirc: 'ô',
+  otilde: 'õ',
+  ugrave: 'ù',
+  uacute: 'ú',
+  yacute: 'ý',
+  ETH: 'Ð',
+  eth: 'ð',
+};
+
 export function decodeHtmlEntities(input = '') {
   return input
-    .replace(/&amp;/g, '&')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>')
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
-    .replace(/&nbsp;/g, ' ')
-    .replace(/&#(\d+);/g, (_, code) => String.fromCharCode(Number(code)));
+    .replace(/&([a-zA-Z]+);/g, (full, name) => NAMED_HTML_ENTITIES[name] ?? full)
+    .replace(/&#x([0-9a-fA-F]+);/g, (_, hex) => String.fromCodePoint(parseInt(hex, 16)))
+    .replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number(code)));
 }
 
 export function stripHtml(html = '') {
@@ -330,11 +376,13 @@ export async function mapWithConcurrency(items, concurrency, worker) {
   return results;
 }
 
+const CATEGORY_LIST = ['technology', 'world', 'science', 'vietnam', 'culture'];
+
 export function mergeAndBalanceArticles(
   freshValidated,
   previousList = [],
-  cap = 48,
-  maxVi = 22
+  cap = 180,
+  maxVi = 108
 ) {
   const seenUrls = new Set();
   const seenSlugs = new Set();
@@ -370,10 +418,44 @@ export function mergeAndBalanceArticles(
     return new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime();
   });
 
-  const viPool = merged.filter((a) => a.sourceLang === 'vi').slice(0, maxVi);
-  const viIds = new Set(viPool.map((a) => a.id));
-  const enPool = merged.filter((a) => !viIds.has(a.id)).slice(0, Math.max(0, cap - viPool.length));
-  const balanced = [...viPool, ...enPool].sort(
+  // 1. Round-robin balanced quota across all 5 categories while honoring maxVi
+  const picked = [];
+  const pickedIds = new Set();
+  let viCount = 0;
+  const perCatTarget = Math.max(1, Math.floor(cap / CATEGORY_LIST.length));
+
+  const byCat = Object.fromEntries(
+    CATEGORY_LIST.map((cat) => [cat, merged.filter((a) => a.category === cat)])
+  );
+  const catCursor = Object.fromEntries(CATEGORY_LIST.map((cat) => [cat, 0]));
+
+  for (let round = 0; round < perCatTarget && picked.length < cap; round++) {
+    for (const cat of CATEGORY_LIST) {
+      if (picked.length >= cap) break;
+      const pool = byCat[cat];
+      while (catCursor[cat] < pool.length) {
+        const candidate = pool[catCursor[cat]++];
+        if (pickedIds.has(candidate.id)) continue;
+        if (candidate.sourceLang === 'vi' && viCount >= maxVi) continue;
+        pickedIds.add(candidate.id);
+        if (candidate.sourceLang === 'vi') viCount++;
+        picked.push(candidate);
+        break;
+      }
+    }
+  }
+
+  // 2. Fill remaining capacity up to cap in priority order while honoring maxVi
+  for (const candidate of merged) {
+    if (picked.length >= cap) break;
+    if (pickedIds.has(candidate.id)) continue;
+    if (candidate.sourceLang === 'vi' && viCount >= maxVi) continue;
+    pickedIds.add(candidate.id);
+    if (candidate.sourceLang === 'vi') viCount++;
+    picked.push(candidate);
+  }
+
+  const balanced = [...picked].sort(
     (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
   );
 

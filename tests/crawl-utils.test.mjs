@@ -8,6 +8,7 @@ import {
   pickLargestSrcsetUrl,
   safeHttpUrl,
   sanitizeHtml,
+  stripHtml,
   toAsciiSlug,
   upgradeImageUrl,
 } from '../scripts/crawl-utils.mjs';
@@ -19,6 +20,9 @@ describe('crawl-utils', () => {
     );
     expect(toAsciiSlug('   ')).toBe('news-article');
     expect(makeUniqueSlug('Astro 7', 'https://example.com/a')).toMatch(/^astro-7-[0-9a-f]{6}$/);
+    expect(toAsciiSlug(stripHtml('iPhone 18 v&agrave; 18e c&oacute; th&#x1EC3;'))).toBe(
+      'iphone-18-va-18e-co-the'
+    );
   });
 
   it('sanitizes dangerous tags, event attributes, and javascript URIs', () => {
@@ -199,5 +203,58 @@ describe('crawl-utils', () => {
     expect(extracted.bodyHtml).not.toContain('zoom/100_100');
     expect(extracted.bodyHtml).not.toContain('banner_gg_news');
     expect(extracted.bodyHtml).toContain('thumb_w/1200');
+  });
+
+  it('balances all 5 categories equitably so science and culture are never starved', () => {
+    const categories = ['technology', 'world', 'science', 'vietnam', 'culture'];
+    const skewed = [];
+    for (let i = 0; i < 30; i++) {
+      skewed.push({
+        id: `tech-${i}`,
+        slug: `tech-${i}`,
+        title: `Heavy Tech Story ${i}`,
+        excerpt: 'Summary',
+        bodyHtml: '<p>Full body</p>',
+        hasFullContent: true,
+        category: 'technology',
+        source: 'DEV',
+        sourceLang: 'en',
+        author: 'A',
+        publishedAt: `2026-11-28T0${i % 9}:10:00.000Z`,
+        image: null,
+        originalUrl: `https://example.com/tech/${i}`,
+        readingTime: 2,
+        featured: false,
+      });
+    }
+    for (const cat of categories) {
+      if (cat === 'technology') continue;
+      for (let i = 0; i < 4; i++) {
+        skewed.push({
+          id: `${cat}-${i}`,
+          slug: `${cat}-${i}`,
+          title: `Story for ${cat} ${i}`,
+          excerpt: 'Summary',
+          bodyHtml: '<p>Full body</p>',
+          hasFullContent: true,
+          category: cat,
+          source: 'Source',
+          sourceLang: cat === 'vietnam' ? 'vi' : 'en',
+          author: 'A',
+          publishedAt: `2026-11-28T0${i}:00:00.000Z`,
+          image: null,
+          originalUrl: `https://example.com/${cat}/${i}`,
+          readingTime: 2,
+          featured: false,
+        });
+      }
+    }
+
+    const balanced = mergeAndBalanceArticles(skewed, [], 15, 6);
+    expect(balanced).toHaveLength(15);
+    expect(balanced.filter((a) => a.category === 'science')).toHaveLength(3);
+    expect(balanced.filter((a) => a.category === 'culture')).toHaveLength(3);
+    expect(balanced.filter((a) => a.category === 'world')).toHaveLength(3);
+    expect(balanced.filter((a) => a.category === 'vietnam')).toHaveLength(3);
   });
 });

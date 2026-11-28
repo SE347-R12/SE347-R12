@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { mapWithConcurrency } from './crawl-utils.mjs';
+import { httpGetBuffer } from './http-client.mjs';
 
 const CATEGORY_ORDER = ['technology', 'world', 'science', 'vietnam', 'culture'];
 const BROWSER_UA =
@@ -17,7 +18,7 @@ function extFromContentType(contentType = '', imageUrl = '') {
   return 'jpg';
 }
 
-export function selectBalancedCoverStories(articles = [], limit = 8) {
+export function selectBalancedCoverStories(articles = [], limit = 12) {
   const selected = [];
   const seen = new Set();
 
@@ -61,7 +62,7 @@ export async function cache3DCovers(articles, rootDir = process.cwd()) {
       .map((name) => fs.unlink(path.join(coversDir, name)).catch(() => {}))
   );
 
-  const selected = selectBalancedCoverStories(articles, 8);
+  const selected = selectBalancedCoverStories(articles, 12);
   const manifest = {};
 
   await mapWithConcurrency(selected, 4, async (article, idx) => {
@@ -74,19 +75,20 @@ export async function cache3DCovers(articles, rootDir = process.cwd()) {
     }
 
     try {
-      const res = await fetch(imgUrl, {
-        signal: AbortSignal.timeout(6000),
+      const res = await httpGetBuffer(imgUrl, {
+        timeoutMs: 6000,
+        maxBytes: 2_500_000,
         headers: {
           'User-Agent': BROWSER_UA,
           Accept: 'image/avif,image/webp,image/png,image/jpeg,*/*;q=0.8',
         },
       });
-      if (!res.ok) return;
+      if (res.status < 200 || res.status >= 300) return;
 
-      const contentType = res.headers.get('content-type') || '';
+      const contentType = String(res.headers['content-type'] || '');
       if (!contentType.toLowerCase().startsWith('image/')) return;
 
-      const buf = Buffer.from(await res.arrayBuffer());
+      const buf = res.buffer;
       if (buf.byteLength < 1024 || buf.byteLength > 2_500_000) return;
 
       const ext = extFromContentType(contentType, imgUrl);

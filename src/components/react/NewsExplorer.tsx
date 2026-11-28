@@ -27,7 +27,7 @@ interface Props {
 }
 
 const BOOKMARK_STORAGE_KEY = 'astrapress_bookmarks';
-const PAGE_SIZE = 12;
+const PAGE_SIZE = 18;
 
 const CATEGORY_TABS = [
   { value: 'all', label: 'Tất cả' },
@@ -47,6 +47,23 @@ export default function NewsExplorer({ articles }: Props) {
   const [visibleCount, setVisibleCount] = useState<number>(PAGE_SIZE);
   const [bookmarks, setBookmarks] = useState<BookmarkEntry[]>([]);
   const [showBookmarks, setShowBookmarks] = useState<boolean>(false);
+
+  const categoryCounts = useMemo(() => {
+    const counts: Record<string, number> = {
+      all: articles.length,
+      editorial: 0,
+      technology: 0,
+      world: 0,
+      science: 0,
+      vietnam: 0,
+      culture: 0,
+    };
+    for (const a of articles) {
+      if (a.kind === 'editorial') counts.editorial++;
+      if (counts[a.category] !== undefined) counts[a.category]++;
+    }
+    return counts;
+  }, [articles]);
 
   const sourceOptions = useMemo(() => {
     return Array.from(new Set(articles.map((a) => a.source))).sort((a, b) =>
@@ -195,7 +212,7 @@ export default function NewsExplorer({ articles }: Props) {
                     : 'border-[#121212]/15 bg-[#F3F0E8] text-[#52504A] hover:border-[#121212] hover:text-[#121212]'
                 }`}
               >
-                {tab.label}
+                {tab.label} ({categoryCounts[tab.value] ?? 0})
               </button>
             ))}
           </div>
