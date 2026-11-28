@@ -7,6 +7,9 @@ islands and deferred server-rendered components.
 
 ## Repository structure
 
+When the repository structure changes, keep the relevant structures in both
+this file and `docs/AGENTS.md` in sync.
+
 ```text
 .
 ├── src/
