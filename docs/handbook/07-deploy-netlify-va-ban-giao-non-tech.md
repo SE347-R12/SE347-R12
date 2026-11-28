@@ -2,7 +2,7 @@
 title: "Chương 07 · Deploy lên Netlify là gì & Bàn giao cho người không rành kỹ thuật"
 order: 7
 section: "Deploy & Bảo vệ"
-summary: "Đáp ứng góp ý của Bình về chiến lược deploy (Netlify vs Vercel/Cloudflare/GH Pages), cách nối Git CD 15 giây và phương án bàn giao Headless CMS."
+summary: "Triển khai bằng Netlify hoặc container Node.js, kết nối Git CD và phương án bàn giao Headless CMS."
 readTime: 6
 audience: "Người mới hoàn toàn (0 nền tảng code)"
 ---
@@ -56,3 +56,26 @@ Nếu khách hàng là tòa soạn hoặc chủ doanh nghiệp không biết Git
    - Dùng cho tòa soạn nhiều phóng viên; kết nối thẳng vào **Astro Content Layer Loader** kèm **Netlify Build Hook** để xuất bản tự động.
 3. **Tự động hóa 100% qua nguồn có sẵn (như Robot `crawl.mjs` hiện tại)**:
    - Khách hàng chỉ cần đăng bài trên hệ thống sẵn có hoặc RSS, GitHub Actions định kỳ kéo về trình diễn mà không tốn thêm bất kỳ thao tác nào.
+
+## 5. Chạy bằng Node.js và Docker
+
+`astro.config.mjs` chọn adapter lúc build: mặc định là Netlify; `DEPLOY_TARGET=node` chọn `@astrojs/node` chế độ standalone. Cả hai giữ `output: 'static'`: trang được tạo trước, còn Live Wire chạy trên server khi được yêu cầu. Với Node, server là tiến trình trong container, không phải Netlify Function.
+
+```bash
+docker build -t astrapress .
+docker run --rm -p 4321:4321 astrapress
+```
+
+Mở `http://localhost:4321`, kiểm tra `/news` và `/search`. Container lắng nghe cổng 4321; có thể đổi cổng phía máy bằng `-p 8080:4321`. Dockerfile dùng Node 24 và tự chọn adapter Node lúc build.
+
+Dockerfile tắt kiểm tra tuổi tối thiểu của package khi cài dependency (`minimum-release-age=0`), nhưng vẫn yêu cầu lockfile khớp và giữ kiểm tra integrity. Điều này cho phép cài package mới phát hành nhưng giảm thời gian phát hiện rủi ro supply chain.
+
+Không cần Docker nếu đã có Node và pnpm:
+
+```bash
+pnpm install
+DEPLOY_TARGET=node pnpm build
+HOST=0.0.0.0 PORT=4321 node ./dist/server/entry.mjs
+```
+
+Build Node tạo trang tĩnh và chỉ mục Pagefind trong `dist/client`, server trong `dist/server`. Build Netlify mặc định dùng `dist` cho trang và chỉ mục. Cần build lại khi đổi adapter, không đổi adapter cho một bản build đã tạo. Khi deploy lên domain khác, cập nhật `site` trong `astro.config.mjs` để URL chuẩn và sitemap chính xác.

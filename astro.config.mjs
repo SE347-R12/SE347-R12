@@ -1,5 +1,6 @@
 import { defineConfig, fontProviders } from 'astro/config';
 import netlify from '@astrojs/netlify';
+import node from '@astrojs/node';
 import react from '@astrojs/react';
 import svelte from '@astrojs/svelte';
 import mdx from '@astrojs/mdx';
@@ -9,7 +10,7 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
   site: 'https://astrapress-se347.netlify.app',
   output: 'static',
-  adapter: netlify(),
+  adapter: process.env.DEPLOY_TARGET === 'node' ? node({ mode: 'standalone' }) : netlify(),
   integrations: [react(), svelte(), mdx(), sitemap()],
   vite: {
     plugins: [tailwindcss()],
