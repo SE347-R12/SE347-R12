@@ -15,10 +15,9 @@ audience: "Người mới hoàn toàn (0 nền tảng code)"
 
 Mỗi **6 giờ một lần** (hoặc bất cứ lúc nào bạn bấm nút chạy tay trên GitHub), **GitHub Actions** mở một máy tính ảo miễn phí và thực hiện đúng 5 bước sau:
 
-1. **Gọi song song nhiều nguồn tin công khai**:
-   - **VnExpress RSS** (Số hóa, Khoa học, Thế giới, Tin mới nhất).
-   - **BBC News RSS** (Technology, World, Science, Culture).
-   - **DEV Community Public API** (bài viết công nghệ kèm ảnh bìa & nội dung đầy đủ).
+1. **Gọi song song nhiều nguồn tin công khai & bóc tách toàn văn (Readability)**:
+   - **VnExpress, Tuổi Trẻ & Dân Trí RSS**: Không chỉ lấy vài dòng tóm tắt từ RSS, robot tự tải trang gốc và dùng bộ lọc **`@mozilla/readability`** + `linkedom` bóc tách sạch toàn bộ nội dung bài báo + ảnh minh họa để người dùng đọc full ngay trên AstraPress.
+   - **Ars Technica, BBC News RSS & DEV Community API**: Tin quốc tế & công nghệ kèm nội dung đầy đủ.
    - *(Tùy chọn mở rộng)* Nếu nhóm gắn thêm khóa API miễn phí của **The Guardian** hoặc **New York Times** vào GitHub Secrets, robot tự động lấy thêm tin từ hai tờ báo này.
 2. **Dọn sạch mã độc (Sanitize HTML)**: Tự động tước bỏ các thẻ nguy hiểm (`<script>`, `<iframe>`, thuộc tính click lén) trước khi lưu.
 3. **Kiểm tra chất lượng bằng Zod**: Bài nào thiếu tiêu đề, sai định dạng ngày hoặc link hỏng đều bị loại bỏ ngay.

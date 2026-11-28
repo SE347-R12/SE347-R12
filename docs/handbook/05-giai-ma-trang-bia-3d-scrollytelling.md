@@ -7,7 +7,7 @@ readTime: 6
 audience: "Người mới hoàn toàn (0 nền tảng code)"
 ---
 
-Khi mới mở `https://astrapress-se347.netlify.app/`, bạn sẽ thấy một khối địa cầu đa giác phát sáng bay giữa biển sóng 3D và tự xoay chuyển theo từng vòng cuộn chuột. Kiểu thiết kế này được gọi là **3D Scrollytelling** (kể chuyện bằng đồ họa 3D theo thao tác cuộn).
+Khi mới mở `https://astrapress-se347.netlify.app/`, bạn sẽ bước vào một quần đảo băng tuyết sáng sủa (Light Editorial phong cách *Cula*) với khối **Meridian Astrolabe** ba vòng quay ngược chiều, mặt nước ngọc lam lấp lánh, 12 trang báo 3D xoay vòng và những vòm tia sáng nối từ các ngọn núi về trung tâm. Kiểu thiết kế này được gọi là **3D Scrollytelling** (kể chuyện bằng đồ họa 3D theo thao tác cuộn).
 
 ---
 
@@ -24,8 +24,8 @@ Thực tế, các tòa soạn hàng đầu thế giới (*NYTimes Interactive*, 
 
 | Công nghệ | Vai trò giống như đoàn làm phim | Nó đang vẽ cái gì ở Trang chủ? |
 |---|---|---|
-| **Three.js (WebGL)** | **Đạo diễn trường quay 3D** | Dựng quả địa cầu đa giác (`IcosahedronGeometry`), 2 vòng quỹ đạo, 5 viên tinh thể đại diện 5 chuyên mục, và 850 hạt bụi ánh sáng. |
-| **GLSL Shaders** | **Chuyên gia hiệu ứng ánh sáng chạy thẳng trên Card đồ họa (GPU)** | Vẽ **mặt sóng địa hình phát sáng** uốn lượn phía dưới và lớp **hào quang Fresnel** viền quanh quả cầu mà không cần tải file 3D nặng hàng chục MB. |
+| **Three.js (WebGL)** | **Đạo diễn trường quay 3D** | Dựng địa hình quần đảo Low-Poly, cụm thông & mây bay (`InstancedMesh`), **Meridian Astrolabe** bằng kính mờ & đồng thau, cùng 12 phiến báo 3D lơ lửng. |
+| **GLSL Shaders** | **Chuyên gia hiệu ứng ánh sáng chạy thẳng trên Card đồ họa (GPU)** | Vẽ **mặt biển ngọc lam** gợn sóng lấp lánh dưới chân núi và **5 đường cung phát sáng** truyền tín hiệu về trung tâm mà không cần tải file 3D nặng hàng chục MB. |
 | **Lenis** | **Hệ thống chống rung tay cầm** | Biến từng nấc lăn chuột máy tính khô khốc thành chuyển động trôi mượt có quán tính. |
 | **GSAP + ScrollTrigger** | **Người điều khiển ray máy quay (Camera)** | Theo dõi bạn đang cuộn tới Chương 1, 2, 3 hay 4 để di chuyển camera, phóng to, xoay góc và đổi độ sáng nhịp nhàng. |
 

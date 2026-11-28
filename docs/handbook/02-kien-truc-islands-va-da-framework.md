@@ -62,17 +62,18 @@ Vì mỗi hòn đảo bị cô lập hoàn toàn trong một hộp riêng, bạn
 
 ---
 
-## 4. Tuyệt chiêu Demo lúc Thuyết trình: Nút "X-Ray Islands"
+## 4. Tuyệt chiêu Demo lúc Thuyết trình: `/demo` & Nút "X-Ray Islands"
 
-Để thầy và cả lớp **nhìn thấy ngay** các hòn đảo thay vì phải nghe lý thuyết suông, nhóm đã gắn sẵn nút **`X-Ray Islands`** ngay góc phải trên của thanh menu!
+Để giao diện bạn đọc luôn sạch sẽ và giống một tờ báo thật nhất, mọi nút kỹ thuật đều được tách riêng sang khu vực **`/demo`** (hoặc bấm link nhỏ `Dev & Demo Studio →` ở góc phải chân trang).
 
-Khi bạn bấm nút **`X-Ray Islands`**:
-1. Toàn bộ trang web lập tức hiện ra **viền nét đứt phân màu** kèm nhãn chú thích ở góc mỗi khối:
+Khi bật **Demo Overlay** từ `/demo` (hoặc truy cập trực tiếp với `?demo=1`, ví dụ `/news/?demo=1`), một thanh nổi nhỏ xuất hiện ở góc dưới bên trái giúp bạn bật nhanh:
+
+1. **Nút `X-Ray Islands`**: Toàn bộ trang web lập tức hiện ra **viền nét đứt phân màu** kèm nhãn chú thích ở góc mỗi khối:
    - **Viền xám**: Vùng HTML tĩnh 0 KB JS (`Static Astro`).
-   - **Viền tím**: Hòn đảo 3D WebGL (`Three.js + GSAP + Lenis`).
+   - **Viền tím**: Hòn đảo 3D WebGL (`Three.js + GLSL + GSAP`).
    - **Viền xanh dương**: Hòn đảo React 19 (`client:idle`).
    - **Viền cam**: Hòn đảo Svelte 5 (`client:visible`).
    - **Viền xanh lá**: Hòn đảo Server (`server:defer`).
-2. Thêm nữa, ngay bên cạnh có nút **`Perf HUD`** bật bảng đo trực tiếp số file JS và tổng KB JS mà trang hiện tại vừa tải!
+2. **Nút `Perf HUD`**: Bật bảng đo trực tiếp số file JS và tổng KB JS mà trang hiện tại vừa tải!
 
-Chỉ cần mở `/`, bật `X-Ray Islands`, rồi bấm sang `/news` và `/article/astro-7-islands-architecture`, người xem sẽ hiểu kiến trúc Astro trong vòng chưa tới 1 phút.
+Chỉ cần mở `/demo`, bấm qua `/?demo=1`, `/news/?demo=1` và `/article/astro-7-islands-architecture/?demo=1`, người xem sẽ hiểu kiến trúc Astro trong vòng chưa tới 1 phút mà người đọc bình thường không bị rối mắt.

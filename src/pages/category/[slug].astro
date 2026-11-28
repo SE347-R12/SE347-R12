@@ -27,8 +27,8 @@ const filtered = allArticles.filter((a) => a.category === category.slug);
     >
       <div class="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <p class="font-mono-code text-xs font-semibold uppercase tracking-wider text-amber-700">
-            Chuyên mục tĩnh (getStaticPaths · 0 Client Islands)
+          <p class="text-xs font-semibold uppercase tracking-wider text-amber-700">
+            Chuyên mục
           </p>
           <h1 class="mt-2 font-editorial text-4xl font-semibold text-zinc-950 sm:text-5xl">
             {category.label}
@@ -36,7 +36,7 @@ const filtered = allArticles.filter((a) => a.category === category.slug);
           <p class="mt-2 max-w-2xl text-sm text-zinc-600 sm:text-base">{category.description}</p>
         </div>
 
-        <span class="rounded-full bg-zinc-900 px-4 py-2 font-mono-code text-xs font-semibold text-amber-300">
+        <span class="rounded-full bg-zinc-900 px-4 py-2 text-xs font-semibold text-amber-300">
           {filtered.length} bài viết
         </span>
       </div>
@@ -62,7 +62,7 @@ const filtered = allArticles.filter((a) => a.category === category.slug);
 
     <section
       data-island="static"
-      data-island-label="Pure Static Article Grid · 0KB JS"
+      data-island-label="Static Article Grid · 0KB JS"
       class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
     >
       {filtered.map((article) => <NewsCard article={article} />)}

@@ -12,74 +12,87 @@ interface SceneCleanupHandle {
 let activeHandle: SceneCleanupHandle | null = null;
 let lifecycleListenersBound = false;
 
-const WAVE_VERTEX_SHADER = `
+const WATER_VERTEX_SHADER = `
   uniform float uTime;
-  varying float vElevation;
   varying vec2 vUv;
+  varying float vWave;
 
   void main() {
     vUv = uv;
     vec3 pos = position;
-    float wave1 = sin(pos.x * 0.48 + uTime * 0.85) * 0.34;
-    float wave2 = cos(pos.y * 0.55 - uTime * 0.65) * 0.28;
-    float ripple = sin(length(pos.xy) * 0.65 - uTime * 1.1) * 0.16;
-    pos.z += wave1 + wave2 + ripple;
-    vElevation = pos.z;
+    float w1 = sin(pos.x * 0.75 + uTime * 0.9) * 0.07;
+    float w2 = cos(pos.y * 0.85 - uTime * 0.7) * 0.06;
+    pos.z += w1 + w2;
+    vWave = pos.z;
     gl_Position = projectionMatrix * modelViewMatrix * vec4(pos, 1.0);
   }
 `;
 
-const WAVE_FRAGMENT_SHADER = `
+const WATER_FRAGMENT_SHADER = `
   uniform float uTime;
-  varying float vElevation;
+  varying vec2 vUv;
+  varying float vWave;
+
+  void main() {
+    vec2 centered = vUv - vec2(0.5);
+    float dist = length(centered);
+
+    vec3 deepTeal = vec3(0.11, 0.56, 0.68);
+    vec3 skyCyan = vec3(0.62, 0.90, 0.96);
+    float shimmer = smoothstep(-0.08, 0.11, vWave);
+    float caustic = sin(vUv.x * 48.0 + uTime * 1.1) * cos(vUv.y * 48.0 - uTime * 0.9);
+    vec3 col = mix(deepTeal, skyCyan, shimmer * 0.72 + max(0.0, caustic) * 0.14);
+
+    float alpha = smoothstep(0.50, 0.16, dist) * 0.78;
+    gl_FragColor = vec4(col, alpha);
+  }
+`;
+
+const ARC_VERTEX_SHADER = `
+  varying vec2 vUv;
+  void main() {
+    vUv = uv;
+    gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+  }
+`;
+
+const ARC_FRAGMENT_SHADER = `
+  uniform float uTime;
+  uniform float uOffset;
+  uniform vec3 uBaseColor;
+  uniform vec3 uPulseColor;
   varying vec2 vUv;
 
   void main() {
-    float gridX = abs(fract(vUv.x * 36.0 - 0.5) - 0.5) / fwidth(vUv.x * 36.0);
-    float gridY = abs(fract(vUv.y * 36.0 - 0.5) - 0.5) / fwidth(vUv.y * 36.0);
-    float line = 1.0 - min(min(gridX, gridY), 1.0);
-
-    vec3 deep = vec3(0.03, 0.05, 0.09);
-    vec3 cyan = vec3(0.22, 0.74, 0.97);
-    vec3 amber = vec3(0.96, 0.62, 0.04);
-
-    float mixFactor = smoothstep(-0.55, 0.65, vElevation);
-    vec3 glowColor = mix(cyan, amber, mixFactor);
-    vec3 color = mix(deep, glowColor, line * 0.72);
-
-    float dist = distance(vUv, vec2(0.5));
-    float alpha = smoothstep(0.55, 0.14, dist) * (0.28 + line * 0.42);
-    gl_FragColor = vec4(color, alpha);
+    float head = fract(uTime * 0.26 + uOffset);
+    float dist = abs(vUv.x - head);
+    float wrapDist = min(dist, 1.0 - dist);
+    float pulse = smoothstep(0.14, 0.0, wrapDist);
+    vec3 col = mix(uBaseColor, uPulseColor, pulse);
+    float alpha = 0.25 + pulse * 0.75;
+    gl_FragColor = vec4(col, alpha);
   }
 `;
 
-const FRESNEL_VERTEX_SHADER = `
-  varying vec3 vNormal;
-  varying vec3 vViewDir;
-
-  void main() {
-    vec4 mvPos = modelViewMatrix * vec4(position, 1.0);
-    vNormal = normalize(normalMatrix * normal);
-    vViewDir = normalize(-mvPos.xyz);
-    gl_Position = projectionMatrix * mvPos;
-  }
-`;
-
-const FRESNEL_FRAGMENT_SHADER = `
-  uniform vec3 uColor;
-  uniform float uIntensity;
-  varying vec3 vNormal;
-  varying vec3 vViewDir;
-
-  void main() {
-    float fresnel = pow(1.0 - max(dot(normalize(vNormal), normalize(vViewDir)), 0.0), 2.8);
-    gl_FragColor = vec4(uColor, fresnel * uIntensity);
-  }
-`;
+function terrainElevation(x: number, z: number): number {
+  const r = Math.hypot(x, z);
+  const basinMask = THREE.MathUtils.smoothstep(r, 3.6, 9.2);
+  const ridge1 = Math.sin(x * 0.36 + 0.5) * Math.cos(z * 0.34 - 0.3) * 1.45;
+  const ridge2 = Math.sin((x + z) * 0.52) * 0.65;
+  const ridge3 = Math.cos(x * 0.92 - z * 0.78) * 0.32;
+  const peak = (ridge1 + ridge2 + ridge3 + 0.55) * basinMask;
+  const outerFade = 1.0 - THREE.MathUtils.smoothstep(r, 14.5, 19.0);
+  return (peak - 1.35 * (1.0 - basinMask)) * outerFade - 0.5;
+}
 
 function disposeSceneResources(scene: THREE.Scene, renderer: THREE.WebGLRenderer) {
   scene.traverse((obj) => {
-    if (obj instanceof THREE.Mesh || obj instanceof THREE.Points || obj instanceof THREE.Line) {
+    if (
+      obj instanceof THREE.Mesh ||
+      obj instanceof THREE.InstancedMesh ||
+      obj instanceof THREE.Points ||
+      obj instanceof THREE.Line
+    ) {
       obj.geometry?.dispose();
       const materials = Array.isArray(obj.material) ? obj.material : [obj.material];
       for (const mat of materials) {
@@ -90,19 +103,19 @@ function disposeSceneResources(scene: THREE.Scene, renderer: THREE.WebGLRenderer
   renderer.dispose();
 }
 
-function updateRailAndTelemetry(activeIndex: number) {
+function updateRail(activeIndex: number) {
   const dots = document.querySelectorAll<HTMLElement>('[data-chapter-dot]');
   dots.forEach((dot, idx) => {
-    const isCurrent = idx === activeIndex;
-    dot.setAttribute('aria-current', isCurrent ? 'true' : 'false');
-    dot.classList.toggle('bg-amber-400', isCurrent);
-    dot.classList.toggle('scale-125', isCurrent);
-    dot.classList.toggle('bg-white/25', !isCurrent);
+    const current = idx === activeIndex;
+    dot.setAttribute('aria-current', current ? 'true' : 'false');
+    dot.classList.toggle('bg-amber-600', current);
+    dot.classList.toggle('scale-125', current);
+    dot.classList.toggle('bg-zinc-900/25', !current);
   });
 
-  const chapterLabel = document.getElementById('webgl-chapter-label');
-  if (chapterLabel) {
-    chapterLabel.textContent = `0${activeIndex + 1}/04`;
+  const label = document.getElementById('webgl-chapter-label');
+  if (label) {
+    label.textContent = `0${activeIndex + 1} / 04`;
   }
 }
 
@@ -127,128 +140,77 @@ function mountLandingScene(): SceneCleanupHandle | null {
   }
 
   const scene = new THREE.Scene();
-  scene.fog = new THREE.FogExp2(0x07090e, 0.06);
+  scene.fog = new THREE.FogExp2(0xeaf1f8, 0.025);
 
   const camera = new THREE.PerspectiveCamera(
-    45,
+    44,
     window.innerWidth / Math.max(1, window.innerHeight),
     0.1,
-    100
+    120
   );
-  camera.position.set(0, 0.25, 6.4);
+  camera.position.set(0, 2.2, 8.6);
 
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.setSize(window.innerWidth, window.innerHeight);
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.15;
+  renderer.toneMappingExposure = 1.08;
 
-  // Lighting
-  scene.add(new THREE.AmbientLight(0xdbeafe, 0.4));
+  // Bright Editorial Daylight Lighting
+  const hemiLight = new THREE.HemisphereLight(0xffffff, 0xcbd5e1, 1.45);
+  scene.add(hemiLight);
 
-  const keyLight = new THREE.DirectionalLight(0xfbbf24, 2.7);
-  keyLight.position.set(5, 6, 4);
-  scene.add(keyLight);
+  const sunLight = new THREE.DirectionalLight(0xfff7ed, 2.1);
+  sunLight.position.set(8, 12, 7);
+  scene.add(sunLight);
 
-  const rimLight = new THREE.PointLight(0x38bdf8, 4.6, 18);
-  rimLight.position.set(-4.5, -2.5, 3);
-  scene.add(rimLight);
+  const skyFill = new THREE.DirectionalLight(0x93c5fd, 1.3);
+  skyFill.position.set(-9, 6, -5);
+  scene.add(skyFill);
 
-  const emberLight = new THREE.PointLight(0xf97316, 3.2, 16);
-  emberLight.position.set(3.5, -3.2, -2.5);
-  scene.add(emberLight);
+  const brassRim = new THREE.PointLight(0xf59e0b, 2.2, 22);
+  brassRim.position.set(2.5, 2.6, 2.5);
+  scene.add(brassRim);
 
-  // Main sculpture group
-  const sculptureGroup = new THREE.Group();
-  scene.add(sculptureGroup);
+  // World root for gentle global tilt/drift
+  const worldGroup = new THREE.Group();
+  scene.add(worldGroup);
 
-  // 1. Low-poly faceted globe
-  const globeGeo = new THREE.IcosahedronGeometry(1.72, 2);
-  const globeMat = new THREE.MeshStandardMaterial({
-    color: 0x111827,
-    roughness: 0.34,
-    metalness: 0.68,
+  // 1. Sculpted Low-Poly Glacial Archipelago Terrain
+  const terrainGeo = new THREE.PlaneGeometry(38, 38, 72, 72);
+  terrainGeo.rotateX(-Math.PI / 2);
+  const posAttr = terrainGeo.attributes.position;
+  for (let i = 0; i < posAttr.count; i++) {
+    const x = posAttr.getX(i);
+    const z = posAttr.getZ(i);
+    posAttr.setY(i, terrainElevation(x, z));
+  }
+  terrainGeo.computeVertexNormals();
+
+  const terrainMat = new THREE.MeshStandardMaterial({
+    color: 0xf8fafc,
+    roughness: 0.58,
+    metalness: 0.05,
     flatShading: true,
   });
-  const globeMesh = new THREE.Mesh(globeGeo, globeMat);
-  sculptureGroup.add(globeMesh);
+  const terrainMesh = new THREE.Mesh(terrainGeo, terrainMat);
+  worldGroup.add(terrainMesh);
 
-  // 2. GLSL Fresnel atmospheric rim halo
-  const fresnelGeo = new THREE.SphereGeometry(2.04, 36, 36);
-  const fresnelMat = new THREE.ShaderMaterial({
-    vertexShader: FRESNEL_VERTEX_SHADER,
-    fragmentShader: FRESNEL_FRAGMENT_SHADER,
-    uniforms: {
-      uColor: { value: new THREE.Color(0xf59e0b) },
-      uIntensity: { value: 0.72 },
-    },
-    transparent: true,
-    blending: THREE.AdditiveBlending,
-    depthWrite: false,
-    side: THREE.FrontSide,
-  });
-  const fresnelMesh = new THREE.Mesh(fresnelGeo, fresnelMat);
-  sculptureGroup.add(fresnelMesh);
-
-  // 3. Wireframe meridian shell
-  const wireGeo = new THREE.IcosahedronGeometry(1.88, 2);
-  const wireMat = new THREE.MeshBasicMaterial({
-    color: 0xf59e0b,
+  const contourMat = new THREE.MeshBasicMaterial({
+    color: 0x64748b,
     wireframe: true,
     transparent: true,
-    opacity: 0.24,
+    opacity: 0.11,
   });
-  const wireMesh = new THREE.Mesh(wireGeo, wireMat);
-  sculptureGroup.add(wireMesh);
+  const contourMesh = new THREE.Mesh(terrainGeo, contourMat);
+  contourMesh.position.y = 0.015;
+  worldGroup.add(contourMesh);
 
-  // 4. Orbital rings
-  const ringGeo = new THREE.TorusGeometry(2.65, 0.014, 12, 120);
-  const ringMat = new THREE.MeshBasicMaterial({
-    color: 0x38bdf8,
-    transparent: true,
-    opacity: 0.45,
-  });
-  const ringPrimary = new THREE.Mesh(ringGeo, ringMat);
-  ringPrimary.rotation.x = Math.PI * 0.36;
-  ringPrimary.rotation.y = Math.PI * 0.14;
-  sculptureGroup.add(ringPrimary);
-
-  const ringSecondaryGeo = new THREE.TorusGeometry(3.15, 0.01, 10, 120);
-  const ringSecondaryMat = new THREE.MeshBasicMaterial({
-    color: 0xa855f7,
-    transparent: true,
-    opacity: 0.34,
-  });
-  const ringSecondary = new THREE.Mesh(ringSecondaryGeo, ringSecondaryMat);
-  ringSecondary.rotation.x = -Math.PI * 0.28;
-  ringSecondary.rotation.z = Math.PI * 0.2;
-  sculptureGroup.add(ringSecondary);
-
-  // 5. Five category satellites
-  const satelliteColors = [0x38bdf8, 0xfbbf24, 0x10b981, 0xf43f5e, 0xa855f7];
-  const satellites: THREE.Mesh[] = [];
-  const satGeo = new THREE.OctahedronGeometry(0.16, 0);
-
-  satelliteColors.forEach((hex, index) => {
-    const satMat = new THREE.MeshStandardMaterial({
-      color: hex,
-      emissive: hex,
-      emissiveIntensity: 0.55,
-      roughness: 0.2,
-      metalness: 0.5,
-      flatShading: true,
-    });
-    const sat = new THREE.Mesh(satGeo, satMat);
-    const angle = (index / satelliteColors.length) * Math.PI * 2;
-    sat.position.set(Math.cos(angle) * 2.65, Math.sin(angle) * 0.85, Math.sin(angle) * 2.65);
-    sculptureGroup.add(sat);
-    satellites.push(sat);
-  });
-
-  // 6. Custom GLSL Topographic Wave Grid below sculpture
-  const waveGeo = new THREE.PlaneGeometry(24, 24, 64, 64);
-  const waveMat = new THREE.ShaderMaterial({
-    vertexShader: WAVE_VERTEX_SHADER,
-    fragmentShader: WAVE_FRAGMENT_SHADER,
+  // 2. Translucent Turquoise Crystalline Water Plane (Cula-inspired)
+  const waterGeo = new THREE.PlaneGeometry(36, 36, 56, 56);
+  waterGeo.rotateX(-Math.PI / 2);
+  const waterMat = new THREE.ShaderMaterial({
+    vertexShader: WATER_VERTEX_SHADER,
+    fragmentShader: WATER_FRAGMENT_SHADER,
     uniforms: {
       uTime: { value: 0 },
     },
@@ -256,31 +218,239 @@ function mountLandingScene(): SceneCleanupHandle | null {
     depthWrite: false,
     side: THREE.DoubleSide,
   });
-  const waveMesh = new THREE.Mesh(waveGeo, waveMat);
-  waveMesh.rotation.x = -Math.PI * 0.44;
-  waveMesh.position.set(0, -2.55, -1.2);
-  scene.add(waveMesh);
+  const waterMesh = new THREE.Mesh(waterGeo, waterMat);
+  waterMesh.position.y = -0.82;
+  worldGroup.add(waterMesh);
 
-  // 7. Atmospheric particles
-  const particleCount = prefersReducedMotion ? 220 : 850;
-  const positions = new Float32Array(particleCount * 3);
-  for (let i = 0; i < particleCount; i++) {
-    positions[i * 3] = (Math.random() - 0.5) * 18;
-    positions[i * 3 + 1] = (Math.random() - 0.5) * 14;
-    positions[i * 3 + 2] = (Math.random() - 0.5) * 14 - 1.5;
+  // 3. Instanced Architectural Pines on Elevated Slopes
+  const pinePositions: Array<{ x: number; y: number; z: number; scale: number }> = [];
+  for (let i = 0; i < 160 && pinePositions.length < 44; i++) {
+    const angle = i * 2.399963; // golden angle
+    const radius = 5.0 + ((i * 1.37) % 10.2);
+    const x = Math.cos(angle) * radius;
+    const z = Math.sin(angle) * radius;
+    const y = terrainElevation(x, z);
+    if (y > -0.35 && y < 1.35) {
+      pinePositions.push({ x, y, z, scale: 0.75 + ((i * 17) % 10) * 0.06 });
+    }
   }
-  const particleGeo = new THREE.BufferGeometry();
-  particleGeo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
-  const particleMat = new THREE.PointsMaterial({
-    color: 0xfde68a,
-    size: 0.032,
-    transparent: true,
-    opacity: 0.6,
-  });
-  const particleField = new THREE.Points(particleGeo, particleMat);
-  scene.add(particleField);
 
-  // Smooth scrolling with Lenis + GSAP ScrollTrigger
+  const pineGeo = new THREE.ConeGeometry(0.18, 0.72, 6);
+  pineGeo.translate(0, 0.36, 0);
+  const pineMat = new THREE.MeshStandardMaterial({
+    color: 0x2b6c6f,
+    roughness: 0.7,
+    metalness: 0.05,
+    flatShading: true,
+  });
+  const pineInstances = new THREE.InstancedMesh(pineGeo, pineMat, Math.max(1, pinePositions.length));
+  const dummy = new THREE.Object3D();
+  pinePositions.forEach((p, idx) => {
+    dummy.position.set(p.x, p.y - 0.05, p.z);
+    dummy.rotation.set(0, idx * 0.9, 0);
+    dummy.scale.setScalar(p.scale);
+    dummy.updateMatrix();
+    pineInstances.setMatrixAt(idx, dummy.matrix);
+  });
+  pineInstances.instanceMatrix.needsUpdate = true;
+  worldGroup.add(pineInstances);
+
+  // 4. Instanced Drifting Low-Poly Cloud Clusters
+  const cloudCount = 26;
+  const cloudGeo = new THREE.IcosahedronGeometry(0.52, 0);
+  const cloudMat = new THREE.MeshStandardMaterial({
+    color: 0xffffff,
+    roughness: 0.9,
+    metalness: 0,
+    transparent: true,
+    opacity: 0.75,
+    flatShading: true,
+  });
+  const cloudInstances = new THREE.InstancedMesh(cloudGeo, cloudMat, cloudCount);
+  const cloudSeeds = Array.from({ length: cloudCount }, (_, idx) => ({
+    angle: (idx / cloudCount) * Math.PI * 2,
+    radius: 6.5 + (idx % 5) * 2.1,
+    y: 3.1 + (idx % 4) * 0.65,
+    sx: 1.1 + (idx % 3) * 0.45,
+    sy: 0.45 + (idx % 2) * 0.15,
+    sz: 0.8 + (idx % 3) * 0.25,
+    speed: 0.025 + (idx % 4) * 0.008,
+  }));
+  worldGroup.add(cloudInstances);
+
+  // 5. "Meridian Astrolabe" — Intricate Kinetic 3-Axis Centerpiece
+  const astrolabeGroup = new THREE.Group();
+  const baseAstrolabeX = window.innerWidth >= 1024 ? 1.55 : 0;
+  astrolabeGroup.position.set(baseAstrolabeX, 0.85, 0);
+  worldGroup.add(astrolabeGroup);
+
+  // 5a. Brushed Brass Core
+  const coreGeo = new THREE.DodecahedronGeometry(0.68, 0);
+  const coreMat = new THREE.MeshStandardMaterial({
+    color: 0xc79a3e,
+    roughness: 0.24,
+    metalness: 0.78,
+    flatShading: true,
+  });
+  const coreMesh = new THREE.Mesh(coreGeo, coreMat);
+  astrolabeGroup.add(coreMesh);
+
+  // 5b. Frosted Glacier Glass Geodesic Shell
+  const shellGeo = new THREE.IcosahedronGeometry(1.18, 1);
+  const shellMat = new THREE.MeshPhysicalMaterial({
+    color: 0xe0f2fe,
+    roughness: 0.12,
+    metalness: 0.06,
+    clearcoat: 1.0,
+    clearcoatRoughness: 0.1,
+    transparent: true,
+    opacity: 0.42,
+    flatShading: true,
+  });
+  const shellMesh = new THREE.Mesh(shellGeo, shellMat);
+  astrolabeGroup.add(shellMesh);
+
+  const shellWireGeo = new THREE.IcosahedronGeometry(1.22, 1);
+  const shellWireMat = new THREE.MeshBasicMaterial({
+    color: 0x0284c7,
+    wireframe: true,
+    transparent: true,
+    opacity: 0.28,
+  });
+  const shellWire = new THREE.Mesh(shellWireGeo, shellWireMat);
+  astrolabeGroup.add(shellWire);
+
+  // 5c. Three Nested Counter-Rotating Armillary Rings
+  const ringBrass = new THREE.Mesh(
+    new THREE.TorusGeometry(1.62, 0.024, 14, 120),
+    new THREE.MeshStandardMaterial({ color: 0xd97706, roughness: 0.25, metalness: 0.82 })
+  );
+  ringBrass.rotation.x = Math.PI * 0.35;
+  astrolabeGroup.add(ringBrass);
+
+  const ringCobalt = new THREE.Mesh(
+    new THREE.TorusGeometry(1.94, 0.018, 12, 120),
+    new THREE.MeshStandardMaterial({ color: 0x0369a1, roughness: 0.3, metalness: 0.65 })
+  );
+  ringCobalt.rotation.y = Math.PI * 0.28;
+  astrolabeGroup.add(ringCobalt);
+
+  const ringPlatinum = new THREE.Mesh(
+    new THREE.TorusGeometry(2.26, 0.014, 12, 120),
+    new THREE.MeshStandardMaterial({ color: 0x64748b, roughness: 0.35, metalness: 0.7 })
+  );
+  ringPlatinum.rotation.x = -Math.PI * 0.22;
+  ringPlatinum.rotation.z = Math.PI * 0.15;
+  astrolabeGroup.add(ringPlatinum);
+
+  // 5d. 36 Instanced Radial Brass Degree Ticks around Ring Brass
+  const tickCount = 36;
+  const tickGeo = new THREE.BoxGeometry(0.024, 0.11, 0.024);
+  const tickMat = new THREE.MeshStandardMaterial({
+    color: 0xb45309,
+    metalness: 0.8,
+    roughness: 0.25,
+  });
+  const tickInstances = new THREE.InstancedMesh(tickGeo, tickMat, tickCount);
+  for (let i = 0; i < tickCount; i++) {
+    const theta = (i / tickCount) * Math.PI * 2;
+    dummy.position.set(Math.cos(theta) * 1.62, Math.sin(theta) * 1.62, 0);
+    dummy.rotation.set(0, 0, theta + Math.PI / 2);
+    dummy.scale.set(1, i % 3 === 0 ? 1.55 : 0.85, 1);
+    dummy.updateMatrix();
+    tickInstances.setMatrixAt(i, dummy.matrix);
+  }
+  tickInstances.instanceMatrix.needsUpdate = true;
+  ringBrass.add(tickInstances);
+
+  // 6. Twelve Floating Editorial Folio Monoliths in Helix Gallery
+  const folioCount = 12;
+  const folioGroup = new THREE.Group();
+  astrolabeGroup.add(folioGroup);
+
+  const folioGeo = new THREE.BoxGeometry(0.42, 0.56, 0.028);
+  const folioMat = new THREE.MeshStandardMaterial({
+    color: 0xffffff,
+    roughness: 0.32,
+    metalness: 0.1,
+  });
+  const trimGeo = new THREE.BoxGeometry(0.32, 0.025, 0.036);
+  const trimMat = new THREE.MeshStandardMaterial({
+    color: 0xd97706,
+    roughness: 0.25,
+    metalness: 0.75,
+  });
+
+  const folioItems: Array<{ mesh: THREE.Group; baseAngle: number; baseY: number; radius: number }> =
+    [];
+  for (let i = 0; i < folioCount; i++) {
+    const holder = new THREE.Group();
+    const plate = new THREE.Mesh(folioGeo, folioMat);
+    const barTop = new THREE.Mesh(trimGeo, trimMat);
+    barTop.position.y = 0.2;
+    const barSub = new THREE.Mesh(trimGeo, trimMat);
+    barSub.position.y = 0.11;
+    barSub.scale.x = 0.65;
+    holder.add(plate, barTop, barSub);
+
+    const baseAngle = (i / folioCount) * Math.PI * 2;
+    const radius = 2.65 + (i % 2) * 0.38;
+    const baseY = ((i / (folioCount - 1)) - 0.5) * 1.5;
+
+    holder.position.set(Math.cos(baseAngle) * radius, baseY, Math.sin(baseAngle) * radius);
+    holder.lookAt(0, baseY, 0);
+    folioGroup.add(holder);
+    folioItems.push({ mesh: holder, baseAngle, baseY, radius });
+  }
+
+  // 7. Five Glowing Signal Arcs Connecting Mountain Beacons to Astrolabe
+  const beaconMat = new THREE.MeshStandardMaterial({
+    color: 0x0284c7,
+    emissive: 0x38bdf8,
+    emissiveIntensity: 0.45,
+    flatShading: true,
+  });
+  const beaconGeo = new THREE.OctahedronGeometry(0.22, 0);
+  const arcUniforms: Array<{ uTime: { value: number } }> = [];
+
+  for (let i = 0; i < 5; i++) {
+    const angle = (i / 5) * Math.PI * 2 + 0.4;
+    const dist = 7.4 + (i % 2) * 1.4;
+    const bx = Math.cos(angle) * dist;
+    const bz = Math.sin(angle) * dist;
+    const by = terrainElevation(bx, bz) + 0.35;
+
+    const beacon = new THREE.Mesh(beaconGeo, beaconMat);
+    beacon.position.set(bx, by, bz);
+    worldGroup.add(beacon);
+
+    const start = new THREE.Vector3(bx, by, bz);
+    const end = new THREE.Vector3(baseAstrolabeX, 0.85, 0);
+    const mid = start.clone().lerp(end, 0.5);
+    mid.y += 2.6 + (i % 2) * 0.8;
+
+    const curve = new THREE.QuadraticBezierCurve3(start, mid, end);
+    const tubeGeo = new THREE.TubeGeometry(curve, 44, 0.022, 8, false);
+    const uniforms = {
+      uTime: { value: 0 },
+      uOffset: { value: i * 0.21 },
+      uBaseColor: { value: new THREE.Color(0x94a3b8) },
+      uPulseColor: { value: new THREE.Color(i % 2 === 0 ? 0xf59e0b : 0x0284c7) },
+    };
+    arcUniforms.push(uniforms);
+
+    const tubeMat = new THREE.ShaderMaterial({
+      vertexShader: ARC_VERTEX_SHADER,
+      fragmentShader: ARC_FRAGMENT_SHADER,
+      uniforms,
+      transparent: true,
+      depthWrite: false,
+    });
+    const arcMesh = new THREE.Mesh(tubeGeo, tubeMat);
+    worldGroup.add(arcMesh);
+  }
+
+  // Smooth scrolling via Lenis + GSAP ScrollTrigger
   let lenis: Lenis | null = null;
   if (!prefersReducedMotion) {
     lenis = new Lenis({
@@ -293,16 +463,16 @@ function mountLandingScene(): SceneCleanupHandle | null {
 
   const scrollState = {
     camX: 0,
-    camY: 0.25,
-    camZ: 6.4,
-    groupX: window.innerWidth >= 1024 ? 1.35 : 0,
-    groupY: 0,
-    rotY: 0,
-    rotX: 0.15,
-    wireOpacity: 0.24,
+    camY: 2.2,
+    camZ: 8.6,
+    targetX: baseAstrolabeX * 0.45,
+    targetY: 0.55,
+    targetZ: 0,
+    astroX: baseAstrolabeX,
+    astroY: 0.85,
+    folioSpread: 1.0,
+    worldRotY: 0,
   };
-
-  sculptureGroup.position.set(scrollState.groupX, scrollState.groupY, 0);
 
   const chapterWrapper = document.getElementById('scrolly-chapters');
   const timeline = gsap.timeline({
@@ -311,48 +481,57 @@ function mountLandingScene(): SceneCleanupHandle | null {
           trigger: chapterWrapper,
           start: 'top top',
           end: 'bottom bottom',
-          scrub: 1.1,
+          scrub: 1.15,
         }
       : undefined,
   });
 
   if (chapterWrapper) {
     timeline
+      // Ch 1 -> Ch 2: Swoop low across turquoise water & beacons
       .to(scrollState, {
-        groupX: window.innerWidth >= 1024 ? -1.4 : 0,
-        groupY: -0.15,
-        camZ: 5.2,
-        rotY: Math.PI * 0.75,
-        rotX: 0.42,
-        wireOpacity: 0.42,
+        camX: -1.8,
+        camY: 0.95,
+        camZ: 6.4,
+        astroX: window.innerWidth >= 1024 ? -1.45 : 0,
+        astroY: 0.95,
+        targetX: window.innerWidth >= 1024 ? -0.6 : 0,
+        targetY: 0.6,
+        folioSpread: 1.15,
+        worldRotY: Math.PI * 0.35,
         duration: 1,
         ease: 'none',
       })
+      // Ch 2 -> Ch 3: Rise into the fanned Floating Folio Gallery
       .to(scrollState, {
-        groupX: 0,
-        groupY: 0.35,
-        camZ: 4.55,
-        camY: 0.45,
-        rotY: Math.PI * 1.55,
-        rotX: -0.25,
-        wireOpacity: 0.3,
+        camX: 0.6,
+        camY: 1.95,
+        camZ: 5.05,
+        astroX: 0,
+        astroY: 1.05,
+        targetX: 0,
+        targetY: 0.9,
+        folioSpread: 1.48,
+        worldRotY: Math.PI * 0.82,
         duration: 1,
         ease: 'none',
       })
+      // Ch 3 -> Ch 4: Serene panoramic horizon framing
       .to(scrollState, {
-        groupX: 0,
-        groupY: 0.9,
-        camZ: 3.85,
-        camY: 0.1,
-        rotY: Math.PI * 2.35,
-        rotX: 0.12,
-        wireOpacity: 0.5,
+        camX: 0,
+        camY: 2.55,
+        camZ: 7.4,
+        astroX: 0,
+        astroY: 1.25,
+        targetX: 0,
+        targetY: 0.7,
+        folioSpread: 1.12,
+        worldRotY: Math.PI * 1.25,
         duration: 1,
         ease: 'none',
       });
   }
 
-  // Chapter rail tracking & click-to-chapter navigation
   const chapterIds = ['chapter-hero', 'chapter-pulse', 'chapter-featured', 'chapter-enter'];
   chapterIds.forEach((id, idx) => {
     const el = document.getElementById(id);
@@ -361,11 +540,11 @@ function mountLandingScene(): SceneCleanupHandle | null {
       trigger: el,
       start: 'top center',
       end: 'bottom center',
-      onEnter: () => updateRailAndTelemetry(idx),
-      onEnterBack: () => updateRailAndTelemetry(idx),
+      onEnter: () => updateRail(idx),
+      onEnterBack: () => updateRail(idx),
     });
   });
-  updateRailAndTelemetry(0);
+  updateRail(0);
 
   const railButtons = document.querySelectorAll<HTMLButtonElement>('[data-chapter-target]');
   const railClickHandlers: Array<{ btn: HTMLButtonElement; fn: () => void }> = [];
@@ -384,18 +563,17 @@ function mountLandingScene(): SceneCleanupHandle | null {
     railClickHandlers.push({ btn, fn });
   });
 
-  // Subtle reveal choreography for chapter cards
   const revealTweens: gsap.core.Tween[] = [];
   if (!prefersReducedMotion) {
     document.querySelectorAll<HTMLElement>('[data-reveal]').forEach((el) => {
       const tw = gsap.from(el, {
-        y: 28,
+        y: 24,
         opacity: 0,
-        duration: 0.75,
+        duration: 0.7,
         ease: 'power2.out',
         scrollTrigger: {
           trigger: el,
-          start: 'top 84%',
+          start: 'top 85%',
           once: true,
         },
       });
@@ -406,8 +584,8 @@ function mountLandingScene(): SceneCleanupHandle | null {
   let pointerX = 0;
   let pointerY = 0;
   const handlePointerMove = (e: PointerEvent) => {
-    pointerX = (e.clientX / Math.max(1, window.innerWidth) - 0.5) * 0.45;
-    pointerY = (e.clientY / Math.max(1, window.innerHeight) - 0.5) * 0.3;
+    pointerX = (e.clientX / Math.max(1, window.innerWidth) - 0.5) * 0.55;
+    pointerY = (e.clientY / Math.max(1, window.innerHeight) - 0.5) * 0.35;
   };
   window.addEventListener('pointermove', handlePointerMove, { passive: true });
 
@@ -431,50 +609,59 @@ function mountLandingScene(): SceneCleanupHandle | null {
   let rafId = 0;
   let elapsed = 0;
   let lastNow = performance.now();
-  let frameCounter = 0;
-
-  const fpsBadge = document.getElementById('webgl-fps-badge');
-  const fpsInterval = window.setInterval(() => {
-    if (fpsBadge) {
-      fpsBadge.textContent = `${Math.min(144, frameCounter * 2)} FPS`;
-    }
-    frameCounter = 0;
-  }, 500);
 
   const animate = (now: number) => {
     const dt = Math.min(0.05, (now - lastNow) / 1000);
     lastNow = now;
     elapsed += prefersReducedMotion ? dt * 0.25 : dt;
-    frameCounter++;
 
-    waveMat.uniforms.uTime.value = elapsed;
-
-    sculptureGroup.position.x += (scrollState.groupX - sculptureGroup.position.x) * 0.08;
-    sculptureGroup.position.y += (scrollState.groupY - sculptureGroup.position.y) * 0.08;
-    sculptureGroup.rotation.y = scrollState.rotY + elapsed * 0.16 + pointerX * 0.35;
-    sculptureGroup.rotation.x = scrollState.rotX + pointerY * 0.25;
-
-    wireMesh.rotation.y = -elapsed * 0.1;
-    wireMat.opacity = scrollState.wireOpacity;
-    ringPrimary.rotation.z = elapsed * 0.18;
-    ringSecondary.rotation.y = -elapsed * 0.14;
-
-    satellites.forEach((sat, idx) => {
-      const orbitAngle = elapsed * (0.42 + idx * 0.05) + (idx * Math.PI * 2) / satellites.length;
-      const radius = 2.65;
-      sat.position.x = Math.cos(orbitAngle) * radius;
-      sat.position.z = Math.sin(orbitAngle) * radius;
-      sat.position.y = Math.sin(orbitAngle * 2 + idx) * 0.55;
-      sat.rotation.x += dt * 0.9;
-      sat.rotation.y += dt * 1.1;
+    waterMat.uniforms.uTime.value = elapsed;
+    arcUniforms.forEach((u) => {
+      u.uTime.value = elapsed;
     });
 
-    particleField.rotation.y = elapsed * 0.02;
+    worldGroup.rotation.y += (scrollState.worldRotY - worldGroup.rotation.y) * 0.05;
 
-    camera.position.x += (scrollState.camX + pointerX * 0.3 - camera.position.x) * 0.07;
+    astrolabeGroup.position.x += (scrollState.astroX - astrolabeGroup.position.x) * 0.08;
+    astrolabeGroup.position.y +=
+      (scrollState.astroY + Math.sin(elapsed * 0.9) * 0.08 - astrolabeGroup.position.y) * 0.08;
+
+    coreMesh.rotation.y = elapsed * 0.35;
+    coreMesh.rotation.x = elapsed * 0.22;
+    shellMesh.rotation.y = -elapsed * 0.16;
+    shellWire.rotation.y = -elapsed * 0.16;
+
+    ringBrass.rotation.z = elapsed * 0.28;
+    ringCobalt.rotation.x = Math.PI * 0.22 + elapsed * 0.19;
+    ringPlatinum.rotation.y = -elapsed * 0.15;
+
+    // Gentle folio gallery breathing & spread
+    folioItems.forEach((item, idx) => {
+      const a = item.baseAngle + elapsed * 0.08;
+      const r = item.radius * scrollState.folioSpread;
+      item.mesh.position.set(
+        Math.cos(a) * r,
+        item.baseY + Math.sin(elapsed * 1.1 + idx) * 0.08,
+        Math.sin(a) * r
+      );
+      item.mesh.lookAt(0, item.mesh.position.y, 0);
+    });
+
+    // Drifting low-poly sky clouds
+    cloudSeeds.forEach((c, idx) => {
+      const a = c.angle + elapsed * c.speed;
+      dummy.position.set(Math.cos(a) * c.radius, c.y, Math.sin(a) * c.radius);
+      dummy.rotation.set(0, -a, 0);
+      dummy.scale.set(c.sx, c.sy, c.sz);
+      dummy.updateMatrix();
+      cloudInstances.setMatrixAt(idx, dummy.matrix);
+    });
+    cloudInstances.instanceMatrix.needsUpdate = true;
+
+    camera.position.x += (scrollState.camX + pointerX * 0.45 - camera.position.x) * 0.07;
     camera.position.y += (scrollState.camY - pointerY * 0.25 - camera.position.y) * 0.07;
     camera.position.z += (scrollState.camZ - camera.position.z) * 0.07;
-    camera.lookAt(sculptureGroup.position.x * 0.35, sculptureGroup.position.y * 0.35, 0);
+    camera.lookAt(scrollState.targetX, scrollState.targetY, scrollState.targetZ);
 
     renderer.render(scene, camera);
     rafId = requestAnimationFrame(animate);
@@ -485,7 +672,6 @@ function mountLandingScene(): SceneCleanupHandle | null {
   return {
     destroy: () => {
       cancelAnimationFrame(rafId);
-      clearInterval(fpsInterval);
       window.removeEventListener('pointermove', handlePointerMove);
       window.removeEventListener('resize', handleResize);
       railClickHandlers.forEach(({ btn, fn }) => btn.removeEventListener('click', fn));

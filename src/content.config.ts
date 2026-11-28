@@ -12,6 +12,7 @@ const articles = defineCollection({
     title: z.string(),
     excerpt: z.string(),
     bodyHtml: z.string(),
+    hasFullContent: z.boolean().default(false),
     category: categorySchema,
     source: z.string(),
     sourceLang: z.enum(['vi', 'en']),

@@ -42,11 +42,11 @@ pnpm run preview   # Mở bản đã đóng gói hoàn chỉnh
 ## 2. Checklist 5 phút trước giờ lên bảo vệ
 
 1. Mở sẵn **4 tab trình duyệt** trên máy chiếu trước khi bắt đầu nói:
-   - Tab 1: `https://astrapress-se347.netlify.app/` (Trang bìa 3D)
-   - Tab 2: `https://astrapress-se347.netlify.app/news/` (Tòa soạn + Server Island + React)
-   - Tab 3: `https://astrapress-se347.netlify.app/article/astro-7-islands-architecture/` (Trang đọc bài + Svelte 5)
+   - Tab 1: `https://astrapress-se347.netlify.app/demo` (Phòng Điều khiển Dev & Seminar)
+   - Tab 2: `https://astrapress-se347.netlify.app/?demo=1` (Trang bìa 3D Light Mode kèm Demo Overlay)
+   - Tab 3: `https://astrapress-se347.netlify.app/news/?demo=1` (Tòa soạn + Tin nóng trực tiếp + React)
    - Tab 4: `https://github.com/SE347-R12/SE347-R12/actions` (Trang GitHub Actions để bấm demo chạy Robot cào tin)
-2. Bấm thử nút **`X-Ray Islands`** và **`Perf HUD`** trên thanh menu xem hoạt động trơn tru chưa.
+2. Từ `/demo`, kiểm tra công tắc **`Demo Overlay`** để bật thanh nổi chứa **`X-Ray Islands`** và **`Perf HUD`** trước khi chuyển qua giao diện bạn đọc.
 3. Mở sẵn **DevTools (phím F12) → tab Network → chọn bộ lọc `JS`** ở một tab phụ để khi tới Phần 1 & Phần 4 chỉ việc chuyển tab và bấm F5 chứng minh dung lượng JavaScript.
 
 ---

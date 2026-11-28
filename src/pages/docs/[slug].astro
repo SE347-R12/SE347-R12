@@ -1,6 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
-import BaseLayout from '../../layouts/BaseLayout.astro';
+import DevLayout from '../../layouts/DevLayout.astro';
 
 export async function getStaticPaths() {
   const raw = await getCollection('handbook');
@@ -49,7 +49,7 @@ const { Content, headings } = await render(entry);
 const tocHeadings = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
 ---
 
-<BaseLayout title={entry.data.title} description={entry.data.summary}>
+<DevLayout title={entry.data.title} description={entry.data.summary}>
   <div class="grid gap-8 lg:grid-cols-12">
     <!-- Left Sidebar: All 10 Handbook Chapters (Pure Static Astro, 0KB JS) -->
     <aside
@@ -90,6 +90,7 @@ const tocHeadings = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
     <!-- Main Chapter Content (Static HTML indexed by Pagefind) -->
     <article
       data-pagefind-body
+      data-pagefind-filter="section:docs"
       data-island="static"
       data-island-label="Static Handbook Content · 0KB JS"
       class="rounded-3xl border border-zinc-900/10 bg-white p-6 shadow-xs sm:p-10 lg:col-span-8 xl:col-span-9"
@@ -170,4 +171,4 @@ const tocHeadings = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
       </nav>
     </article>
   </div>
-</BaseLayout>
+</DevLayout>

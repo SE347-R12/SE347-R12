@@ -42,17 +42,17 @@ const tocHeadings = renderedEditorial
 <BaseLayout title={article.title} description={article.excerpt} image={coverImage} fullBleed={true}>
   <div id="article-reading-surface" data-reading-theme="light" class="reading-surface py-8 sm:py-12">
     <div class="mx-auto max-w-4xl px-4 sm:px-6">
-      <nav class="mb-6 flex items-center gap-2 font-mono-code text-xs opacity-70">
-        <a href="/news" class="hover:text-amber-600 hover:underline">Tòa soạn</a>
+      <nav class="mb-6 flex items-center gap-2 text-xs opacity-75">
+        <a href="/news" class="hover:text-amber-700 hover:underline">Tin mới</a>
         <span>/</span>
-        <a href={`/category/${category.slug}`} class="hover:text-amber-600 hover:underline">
+        <a href={`/category/${category.slug}`} class="hover:text-amber-700 hover:underline">
           {category.label}
         </a>
         <span>/</span>
-        <span class="truncate">{article.source}</span>
+        <span class="truncate font-medium">{article.source}</span>
       </nav>
 
-      <!-- Svelte 5 Reader Controls Island -->
+      <!-- Reader Controls -->
       <div class="mb-8">
         <ReadingToolbar
           client:visible
@@ -63,18 +63,19 @@ const tocHeadings = renderedEditorial
         />
       </div>
 
-      <!-- Article Header & Body (Static Astro HTML indexed by Pagefind) -->
+      <!-- Article Header & Full Body (indexed under section:article for clean reader search) -->
       <article
         data-pagefind-body
+        data-pagefind-filter="section:article"
         data-island="static"
         data-island-label="Static Article HTML · Zero Core JS"
       >
         <header class="space-y-4">
-          <div class="flex flex-wrap items-center gap-2 font-mono-code text-xs">
+          <div class="flex flex-wrap items-center gap-2 text-xs">
             <span class="rounded-full bg-amber-500 px-3 py-1 font-bold text-zinc-950">
               {category.label}
             </span>
-            <span class="rounded-full border border-current/20 px-3 py-1">
+            <span class="rounded-full border border-current/20 px-3 py-1 font-medium">
               {article.source}
             </span>
             <span class="opacity-70">{formatDateVi(article.publishedAt)}</span>
@@ -90,12 +91,12 @@ const tocHeadings = renderedEditorial
 
           <p class="text-lg leading-relaxed opacity-85 sm:text-xl">{article.excerpt}</p>
 
-          <p class="font-mono-code text-xs opacity-75">
+          <p class="text-xs opacity-75">
             Tác giả / Nguồn: <strong>{article.author}</strong>
           </p>
         </header>
 
-        <figure class="my-8 overflow-hidden rounded-2xl bg-zinc-950 shadow-md">
+        <figure class="my-8 overflow-hidden rounded-2xl bg-zinc-100 shadow-md">
           <img
             src={coverImage}
             alt={article.title}
@@ -111,13 +112,13 @@ const tocHeadings = renderedEditorial
               aria-label="Mục lục bài viết"
               class="mx-auto mb-8 max-w-[68ch] rounded-2xl border border-amber-500/25 bg-amber-500/10 p-4"
             >
-              <p class="font-mono-code text-xs font-bold uppercase tracking-wider text-amber-700">
+              <p class="text-xs font-bold uppercase tracking-wider text-amber-800">
                 Mục lục bài viết
               </p>
               <ul class="mt-2 space-y-1 text-sm">
                 {tocHeadings.map((h) => (
                   <li class={h.depth === 3 ? 'pl-4 opacity-80' : 'font-medium'}>
-                    <a href={`#${h.slug}`} class="hover:text-amber-600 hover:underline">
+                    <a href={`#${h.slug}`} class="hover:text-amber-700 hover:underline">
                       {h.text}
                     </a>
                   </li>
@@ -133,22 +134,36 @@ const tocHeadings = renderedEditorial
 
         {
           article.originalUrl && (
-            <div class="mx-auto mt-10 flex max-w-[68ch] flex-wrap items-center justify-between gap-4 rounded-2xl border border-current/15 bg-current/[0.04] p-5">
-              <div class="text-sm">
-                <p class="font-semibold">Nguồn tin gốc: {article.source}</p>
-                <p class="mt-0.5 text-xs opacity-75">
-                  Dữ liệu được tổng hợp qua GitHub Actions và xác thực bằng Zod Schema.
-                </p>
+            article.hasFullContent ? (
+              <div class="mx-auto mt-10 flex max-w-[68ch] flex-wrap items-center justify-between gap-3 border-t border-current/15 pt-5 text-xs opacity-75">
+                <span>Tổng hợp nguyên văn từ <strong>{article.source}</strong></span>
+                <a
+                  href={article.originalUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="font-semibold text-amber-700 hover:underline"
+                >
+                  Xem bài viết gốc tại {article.source} ↗
+                </a>
               </div>
-              <a
-                href={article.originalUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="rounded-full bg-amber-500 px-5 py-2.5 font-mono-code text-xs font-bold text-zinc-950 transition-colors hover:bg-amber-400"
-              >
-                Đọc toàn văn tại nguồn gốc ↗
-              </a>
-            </div>
+            ) : (
+              <div class="mx-auto mt-10 flex max-w-[68ch] flex-wrap items-center justify-between gap-4 rounded-2xl border border-current/15 bg-current/[0.04] p-5">
+                <div class="text-sm">
+                  <p class="font-semibold">Nguồn: {article.source}</p>
+                  <p class="mt-0.5 text-xs opacity-75">
+                    Bản tin này hiện chỉ có phần tóm tắt nhanh. Mở liên kết gốc để đọc toàn bộ bài viết.
+                  </p>
+                </div>
+                <a
+                  href={article.originalUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="rounded-full bg-amber-500 px-5 py-2.5 text-xs font-bold text-zinc-950 transition-colors hover:bg-amber-400"
+                >
+                  Đọc toàn văn tại {article.source} ↗
+                </a>
+              </div>
+            )
           )
         }
       </article>
@@ -159,7 +174,7 @@ const tocHeadings = renderedEditorial
     related.length > 0 && (
       <section class="mx-auto max-w-7xl px-4 py-12 sm:px-6">
         <h2 class="mb-6 font-editorial text-2xl font-semibold text-zinc-950 sm:text-3xl">
-          Bài viết cùng chuyên mục {category.label}
+          Cùng chuyên mục {category.label}
         </h2>
         <div class="grid gap-6 md:grid-cols-3">
           {related.map((item) => (

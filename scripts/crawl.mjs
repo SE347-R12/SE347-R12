@@ -6,7 +6,9 @@ import {
   escapeHtml,
   estimateReadingTime,
   extractImageFromRssItem,
+  extractReadableArticle,
   makeUniqueSlug,
+  mapWithConcurrency,
   mergeAndBalanceArticles,
   safeHttpUrl,
   safeIsoDate,
@@ -19,10 +21,13 @@ const DATA_DIR = path.join(ROOT_DIR, 'src', 'data');
 const ARTICLES_PATH = path.join(DATA_DIR, 'articles.json');
 const META_PATH = path.join(DATA_DIR, 'crawl-meta.json');
 
+const BROWSER_UA =
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+
 const parser = new Parser({
   timeout: 10000,
   headers: {
-    'User-Agent': 'AstraPress-SE347-Bot/1.0 (+https://astrapress-se347.netlify.app)',
+    'User-Agent': BROWSER_UA,
     Accept: 'application/rss+xml, application/xml, text/xml, */*',
   },
   customFields: {
@@ -37,7 +42,7 @@ async function fetchJson(url, timeoutMs = 10000) {
   const res = await fetch(url, {
     signal: AbortSignal.timeout(timeoutMs),
     headers: {
-      'User-Agent': 'AstraPress-SE347-Bot/1.0',
+      'User-Agent': BROWSER_UA,
       Accept: 'application/json',
     },
   });
@@ -47,62 +52,108 @@ async function fetchJson(url, timeoutMs = 10000) {
   return res.json();
 }
 
-async function crawlRssFeed({ url, source, category, sourceLang, limit = 8 }) {
+async function fetchFullPageHtml(url, timeoutMs = 7000) {
+  const res = await fetch(url, {
+    signal: AbortSignal.timeout(timeoutMs),
+    headers: {
+      'User-Agent': BROWSER_UA,
+      Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+      'Accept-Language': 'vi-VN,vi;q=0.9,en-US;q=0.8,en;q=0.7',
+    },
+  });
+  if (!res.ok) {
+    throw new Error(`HTTP ${res.status}`);
+  }
+  return res.text();
+}
+
+async function crawlRssFeed({
+  url,
+  source,
+  category,
+  sourceLang,
+  limit = 6,
+  extractFullPage = true,
+}) {
   const feed = await parser.parseURL(url);
   const items = (feed.items || []).slice(0, limit);
-  const results = [];
 
-  for (const item of items) {
+  const built = await mapWithConcurrency(items, 2, async (item) => {
     const originalUrl = safeHttpUrl(item.link || item.guid);
     const title = stripHtml(item.title || '');
-    if (!originalUrl || title.length < 4) continue;
+    if (!originalUrl || title.length < 4) return null;
 
     const rawDesc = item.contentSnippet || stripHtml(item.content || item.description || '');
     const excerpt = (rawDesc || title).slice(0, 280);
-    const richHtml = item['content:encoded'] || '';
-    const bodyHtml =
-      richHtml && stripHtml(richHtml).length > excerpt.length + 40
-        ? sanitizeHtml(richHtml)
-        : `<p>${escapeHtml(excerpt)}</p><p>Bản tin được tổng hợp tự động từ <strong>${escapeHtml(source)}</strong> qua hệ thống GitHub Actions Crawler của AstraPress. Bạn có thể đọc toàn văn bài viết gốc ở liên kết bên dưới.</p>`;
+    let image = safeHttpUrl(extractImageFromRssItem(item));
+
+    const richRssHtml = item['content:encoded'] || '';
+    let bodyHtml = '';
+    let hasFullContent = false;
+
+    if (richRssHtml && stripHtml(richRssHtml).length >= 260) {
+      bodyHtml = sanitizeHtml(richRssHtml);
+      hasFullContent = true;
+    } else if (extractFullPage) {
+      try {
+        const rawPage = await fetchFullPageHtml(originalUrl, 7000);
+        const extracted = extractReadableArticle(rawPage, originalUrl);
+        if (extracted) {
+          bodyHtml = extracted.bodyHtml;
+          hasFullContent = true;
+          if (!image && extracted.leadImage) {
+            image = extracted.leadImage;
+          }
+        }
+      } catch {
+        // Gracefully fall back to RSS excerpt
+      }
+    }
+
+    if (!bodyHtml) {
+      bodyHtml = `<p>${escapeHtml(excerpt)}</p><p>Tóm tắt nhanh từ <strong>${escapeHtml(source)}</strong>. Nhấn nút bên dưới để mở toàn văn tại trang gốc.</p>`;
+    }
 
     const slug = makeUniqueSlug(title, originalUrl);
-    results.push({
+    return {
       id: slug,
       slug,
       title,
       excerpt,
       bodyHtml,
+      hasFullContent,
       category,
       source,
       sourceLang,
       author: stripHtml(item.creator || item.author || source) || source,
       publishedAt: safeIsoDate(item.isoDate || item.pubDate),
-      image: safeHttpUrl(extractImageFromRssItem(item)),
+      image,
       originalUrl,
       readingTime: estimateReadingTime(bodyHtml),
       featured: false,
-    });
-  }
-  return results;
+    };
+  });
+
+  return built.filter(Boolean);
 }
 
 async function crawlDevTo() {
   const list = await fetchJson('https://dev.to/api/articles?per_page=8&top=7');
   if (!Array.isArray(list)) return [];
 
-  const results = [];
-  for (let i = 0; i < list.length; i++) {
-    const item = list[i];
+  const built = await mapWithConcurrency(list, 4, async (item) => {
     const originalUrl = safeHttpUrl(item.url);
     const title = stripHtml(item.title || '');
-    if (!originalUrl || title.length < 4) continue;
+    if (!originalUrl || title.length < 4) return null;
 
     let bodyHtml = '';
-    if (i < 4 && item.id) {
+    let hasFullContent = false;
+    if (item.id) {
       try {
         const detail = await fetchJson(`https://dev.to/api/articles/${item.id}`, 8000);
-        if (detail?.body_html) {
+        if (detail?.body_html && stripHtml(detail.body_html).length >= 200) {
           bodyHtml = sanitizeHtml(detail.body_html);
+          hasFullContent = true;
         }
       } catch {
         // Fallback to description below
@@ -115,12 +166,13 @@ async function crawlDevTo() {
     }
 
     const slug = makeUniqueSlug(title, originalUrl);
-    results.push({
+    return {
       id: slug,
       slug,
       title,
       excerpt,
       bodyHtml,
+      hasFullContent,
       category: 'technology',
       source: 'DEV Community',
       sourceLang: 'en',
@@ -130,9 +182,10 @@ async function crawlDevTo() {
       originalUrl,
       readingTime: Number(item.reading_time_minutes) || estimateReadingTime(bodyHtml),
       featured: false,
-    });
-  }
-  return results;
+    };
+  });
+
+  return built.filter(Boolean);
 }
 
 function mapGuardianCategory(sectionId = '') {
@@ -146,7 +199,9 @@ function mapGuardianCategory(sectionId = '') {
 }
 
 async function crawlGuardian() {
-  const apiKey = process.env.GUARDIAN_API_KEY || 'test';
+  const apiKey = process.env.GUARDIAN_API_KEY;
+  if (!apiKey) return [];
+
   const url = `https://content.guardianapis.com/search?api-key=${encodeURIComponent(apiKey)}&show-fields=headline,trailText,body,thumbnail,byline&page-size=8&order-by=newest`;
   const data = await fetchJson(url);
   const items = data?.response?.results;
@@ -160,10 +215,8 @@ async function crawlGuardian() {
 
     const excerpt = stripHtml(item.fields?.trailText || title).slice(0, 280) || title;
     const rawBody = item.fields?.body || '';
-    const bodyHtml =
-      stripHtml(rawBody).length > 60
-        ? sanitizeHtml(rawBody)
-        : `<p>${escapeHtml(excerpt)}</p>`;
+    const hasFullContent = stripHtml(rawBody).length >= 260;
+    const bodyHtml = hasFullContent ? sanitizeHtml(rawBody) : `<p>${escapeHtml(excerpt)}</p>`;
 
     const slug = makeUniqueSlug(title, originalUrl);
     results.push({
@@ -172,6 +225,7 @@ async function crawlGuardian() {
       title,
       excerpt,
       bodyHtml,
+      hasFullContent,
       category: mapGuardianCategory(item.sectionId),
       source: 'The Guardian',
       sourceLang: 'en',
@@ -214,7 +268,8 @@ async function crawlNyTimes() {
         slug,
         title,
         excerpt,
-        bodyHtml: `<p>${escapeHtml(excerpt)}</p><p>Tổng hợp từ The New York Times Top Stories API (${escapeHtml(section)}).</p>`,
+        bodyHtml: `<p>${escapeHtml(excerpt)}</p>`,
+        hasFullContent: false,
         category: section === 'technology' ? 'technology' : 'world',
         source: 'New York Times',
         sourceLang: 'en',
@@ -240,7 +295,7 @@ async function run() {
           source: 'VnExpress Số hóa',
           category: 'technology',
           sourceLang: 'vi',
-          limit: 8,
+          limit: 5,
         }),
     },
     {
@@ -251,7 +306,7 @@ async function run() {
           source: 'VnExpress Khoa học',
           category: 'science',
           sourceLang: 'vi',
-          limit: 6,
+          limit: 4,
         }),
     },
     {
@@ -262,7 +317,7 @@ async function run() {
           source: 'VnExpress Thế giới',
           category: 'world',
           sourceLang: 'vi',
-          limit: 6,
+          limit: 4,
         }),
     },
     {
@@ -273,7 +328,63 @@ async function run() {
           source: 'VnExpress',
           category: 'vietnam',
           sourceLang: 'vi',
-          limit: 8,
+          limit: 5,
+        }),
+    },
+    {
+      label: 'Tuổi Trẻ Tin mới',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://tuoitre.vn/rss/tin-moi-nhat.rss',
+          source: 'Tuổi Trẻ',
+          category: 'vietnam',
+          sourceLang: 'vi',
+          limit: 5,
+        }),
+    },
+    {
+      label: 'Tuổi Trẻ Nhịp sống số',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://tuoitre.vn/rss/nhip-song-so.rss',
+          source: 'Tuổi Trẻ Công nghệ',
+          category: 'technology',
+          sourceLang: 'vi',
+          limit: 4,
+        }),
+    },
+    {
+      label: 'Dân Trí Thời sự',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://dantri.com.vn/rss/home.rss',
+          source: 'Dân Trí',
+          category: 'vietnam',
+          sourceLang: 'vi',
+          limit: 4,
+        }),
+    },
+    {
+      label: 'Dân Trí Thế giới',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://dantri.com.vn/rss/the-gioi.rss',
+          source: 'Dân Trí Thế giới',
+          category: 'world',
+          sourceLang: 'vi',
+          limit: 4,
+        }),
+    },
+    {
+      label: 'Ars Technica',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://feeds.arstechnica.com/arstechnica/index',
+          source: 'Ars Technica',
+          category: 'technology',
+          sourceLang: 'en',
+          limit: 6,
+          extractFullPage: false,
         }),
     },
     {
@@ -284,7 +395,7 @@ async function run() {
           source: 'BBC News',
           category: 'technology',
           sourceLang: 'en',
-          limit: 6,
+          limit: 4,
         }),
     },
     {
@@ -295,7 +406,7 @@ async function run() {
           source: 'BBC News',
           category: 'world',
           sourceLang: 'en',
-          limit: 6,
+          limit: 4,
         }),
     },
     {
@@ -306,7 +417,7 @@ async function run() {
           source: 'BBC Science',
           category: 'science',
           sourceLang: 'en',
-          limit: 6,
+          limit: 4,
         }),
     },
     {
@@ -331,7 +442,8 @@ async function run() {
   settled.forEach((res, idx) => {
     const label = tasks[idx].label;
     if (res.status === 'fulfilled') {
-      console.log(`[crawler] ${label}: fetched ${res.value.length} items`);
+      const fullCount = res.value.filter((a) => a.hasFullContent).length;
+      console.log(`[crawler] ${label}: fetched ${res.value.length} items (${fullCount} full-text)`);
       rawCollected.push(...res.value);
     } else {
       console.warn(`[crawler] ${label}: skipped (${res.reason?.message || res.reason})`);
@@ -354,18 +466,21 @@ async function run() {
     // No previous articles file
   }
 
-  const capped = mergeAndBalanceArticles(freshValidated, previousList, 48, 18);
+  const capped = mergeAndBalanceArticles(freshValidated, previousList, 48, 22);
 
   const bySource = {};
   const byCategory = {};
+  let fullTextArticles = 0;
   for (const item of capped) {
     bySource[item.source] = (bySource[item.source] || 0) + 1;
     byCategory[item.category] = (byCategory[item.category] || 0) + 1;
+    if (item.hasFullContent) fullTextArticles++;
   }
 
   const meta = {
     lastCrawledAt: new Date().toISOString(),
     totalArticles: capped.length,
+    fullTextArticles,
     bySource,
     byCategory,
   };
@@ -374,7 +489,9 @@ async function run() {
   await fs.writeFile(ARTICLES_PATH, JSON.stringify(capped, null, 2) + '\n', 'utf8');
   await fs.writeFile(META_PATH, JSON.stringify(meta, null, 2) + '\n', 'utf8');
 
-  console.log(`[crawler] Wrote ${capped.length} validated articles to src/data/articles.json`);
+  console.log(
+    `[crawler] Wrote ${capped.length} validated articles (${fullTextArticles} full-text) to src/data/articles.json`
+  );
   process.exit(0);
 }
 

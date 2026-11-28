@@ -1,5 +1,5 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
+import DevLayout from '../layouts/DevLayout.astro';
 import crawlMeta from '../data/crawl-meta.json';
 import { getAllUnifiedArticles } from '../lib/news';
 
@@ -53,7 +53,7 @@ const seminarSections = [
 ];
 ---
 
-<BaseLayout
+<DevLayout
   title="Kiến trúc & Kịch bản Demo Seminar"
   description="Bản đồ ánh xạ 1-1 giữa lý thuyết Astro 7 và các tính năng demo trực tiếp trên AstraPress."
 >
@@ -180,4 +180,4 @@ const seminarSections = [
       </table>
     </section>
   </div>
-</BaseLayout>
+</DevLayout>

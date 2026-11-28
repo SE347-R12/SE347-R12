@@ -1,20 +1,24 @@
 {
-  "lastCrawledAt": "2026-11-28T08:23:24.999Z",
+  "lastCrawledAt": "2026-11-28T08:54:30.356Z",
   "totalArticles": 48,
+  "fullTextArticles": 34,
   "bySource": {
-    "BBC News": 12,
-    "VnExpress Số hóa": 8,
-    "VnExpress Thế giới": 6,
-    "VnExpress": 8,
-    "BBC Science": 6,
-    "BBC Culture": 5,
-    "DEV Community": 3
+    "VnExpress Thế giới": 4,
+    "BBC News": 5,
+    "Tuổi Trẻ": 5,
+    "Dân Trí": 4,
+    "Dân Trí Thế giới": 4,
+    "VnExpress Số hóa": 2,
+    "VnExpress": 5,
+    "BBC Science": 1,
+    "Ars Technica": 6,
+    "Tuổi Trẻ Công nghệ": 4,
+    "DEV Community": 8
   },
   "byCategory": {
-    "technology": 17,
-    "world": 12,
-    "vietnam": 8,
-    "science": 6,
-    "culture": 5
+    "world": 11,
+    "technology": 22,
+    "vietnam": 14,
+    "science": 1
   }
 }

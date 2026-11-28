@@ -1,4 +1,6 @@
 import crypto from 'node:crypto';
+import { Readability } from '@mozilla/readability';
+import { parseHTML } from 'linkedom';
 import { z } from 'zod';
 
 export const CategoryEnum = z.enum(['technology', 'world', 'science', 'vietnam', 'culture']);
@@ -9,6 +11,7 @@ export const ArticleSchema = z.object({
   title: z.string().min(3),
   excerpt: z.string().min(1),
   bodyHtml: z.string().min(1),
+  hasFullContent: z.boolean().default(false),
   category: CategoryEnum,
   source: z.string().min(1),
   sourceLang: z.enum(['vi', 'en']),
@@ -103,10 +106,12 @@ export function extractImageFromRssItem(item) {
   return null;
 }
 
-export function safeHttpUrl(url) {
+export function safeHttpUrl(url, baseUrl) {
   if (!url || typeof url !== 'string') return null;
+  const trimmed = url.trim();
+  if (!trimmed || trimmed.startsWith('data:')) return null;
   try {
-    const parsed = new URL(url.trim());
+    const parsed = baseUrl ? new URL(trimmed, baseUrl) : new URL(trimmed);
     if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
       return parsed.toString();
     }
@@ -116,11 +121,122 @@ export function safeHttpUrl(url) {
   }
 }
 
+export function extractReadableArticle(rawHtml, pageUrl) {
+  if (!rawHtml || typeof rawHtml !== 'string') return null;
+  try {
+    const { document } = parseHTML(rawHtml);
+
+    const noisySelectors = [
+      'script',
+      'style',
+      'noscript',
+      'iframe',
+      '.box-tinlienquan',
+      '.box_brief_info',
+      '.related-news',
+      '.social-share',
+      '.author_mail',
+      '.box-comment',
+    ];
+    for (const sel of noisySelectors) {
+      document.querySelectorAll(sel).forEach((el) => {
+        if (!el.querySelector('article, .fck_detail')) {
+          el.remove();
+        }
+      });
+    }
+
+    let leadImage = null;
+    document.querySelectorAll('img').forEach((img) => {
+      const width = img.getAttribute('width');
+      const height = img.getAttribute('height');
+      if (width === '1' || height === '1') {
+        img.remove();
+        return;
+      }
+
+      const rawSrc = img.getAttribute('src') || '';
+      const srcsetAttr = img.getAttribute('data-srcset') || img.getAttribute('srcset') || '';
+      const firstSrcset = srcsetAttr.split(',')[0]?.trim().split(/\s+/)[0] || '';
+      const lazyCandidate =
+        img.getAttribute('data-src') ||
+        img.getAttribute('data-original') ||
+        img.getAttribute('data-lazy-src') ||
+        firstSrcset ||
+        '';
+
+      const chosen =
+        !rawSrc || rawSrc.startsWith('data:') ? lazyCandidate : rawSrc;
+
+      const resolved = safeHttpUrl(chosen, pageUrl);
+      if (!resolved) {
+        img.remove();
+        return;
+      }
+
+      img.setAttribute('src', resolved);
+      img.setAttribute('loading', 'lazy');
+      img.setAttribute('decoding', 'async');
+      img.setAttribute('referrerpolicy', 'no-referrer');
+      img.removeAttribute('srcset');
+      img.removeAttribute('data-src');
+      img.removeAttribute('data-original');
+      img.removeAttribute('data-lazy-src');
+      img.removeAttribute('data-srcset');
+
+      if (!leadImage) {
+        leadImage = resolved;
+      }
+    });
+
+    document.querySelectorAll('a[href]').forEach((a) => {
+      const resolved = safeHttpUrl(a.getAttribute('href'), pageUrl);
+      if (resolved) {
+        a.setAttribute('href', resolved);
+        a.setAttribute('target', '_blank');
+        a.setAttribute('rel', 'noopener noreferrer');
+      }
+    });
+
+    const reader = new Readability(document, { charThreshold: 120 });
+    const parsed = reader.parse();
+    if (!parsed?.content) return null;
+
+    const cleanedHtml = sanitizeHtml(parsed.content)
+      .replace(/<p>\s*(?:&nbsp;|\s|<br\s*\/?>)*<\/p>/gi, '')
+      .trim();
+
+    const plainText = stripHtml(cleanedHtml);
+    if (plainText.length < 260) return null;
+
+    return {
+      bodyHtml: cleanedHtml,
+      textLength: plainText.length,
+      leadImage,
+    };
+  } catch {
+    return null;
+  }
+}
+
+export async function mapWithConcurrency(items, concurrency, worker) {
+  const results = new Array(items.length);
+  let cursor = 0;
+  const workers = Array.from({ length: Math.min(concurrency, Math.max(1, items.length)) }, async () => {
+    while (cursor < items.length) {
+      const idx = cursor++;
+      results[idx] = await worker(items[idx], idx);
+    }
+  });
+  await Promise.all(workers);
+  return results;
+}
+
 export function mergeAndBalanceArticles(
   freshValidated,
   previousList = [],
   cap = 48,
-  maxVi = 18
+  maxVi = 22
 ) {
   const seenUrls = new Set();
   const seenSlugs = new Set();
@@ -148,7 +264,11 @@ export function mergeAndBalanceArticles(
     }
   }
 
-  merged.sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());
+  merged.sort((a, b) => {
+    const fullDiff = Number(b.hasFullContent) - Number(a.hasFullContent);
+    if (fullDiff !== 0) return fullDiff;
+    return new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime();
+  });
 
   const viPool = merged.filter((a) => a.sourceLang === 'vi').slice(0, maxVi);
   const viIds = new Set(viPool.map((a) => a.id));
@@ -159,11 +279,20 @@ export function mergeAndBalanceArticles(
 
   let featuredCount = 0;
   for (const item of balanced) {
-    if (item.image && featuredCount < 4) {
+    if (item.image && item.hasFullContent && featuredCount < 4) {
       item.featured = true;
       featuredCount++;
     } else {
       item.featured = false;
+    }
+  }
+
+  if (featuredCount < 4) {
+    for (const item of balanced) {
+      if (!item.featured && item.image && featuredCount < 4) {
+        item.featured = true;
+        featuredCount++;
+      }
     }
   }
 

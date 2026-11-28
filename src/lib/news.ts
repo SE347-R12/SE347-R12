@@ -63,6 +63,7 @@ export interface UnifiedArticle {
   originalUrl: string | null;
   readingTime: number;
   featured: boolean;
+  hasFullContent?: boolean;
   bodyHtml?: string;
   editorialEntry?: CollectionEntry<'editorial'>;
 }
@@ -92,6 +93,7 @@ export async function getAllUnifiedArticles(): Promise<UnifiedArticle[]> {
     originalUrl: null,
     readingTime: entry.data.readingTime,
     featured: entry.data.featured,
+    hasFullContent: true,
     editorialEntry: entry,
   }));
 
@@ -110,6 +112,7 @@ export async function getAllUnifiedArticles(): Promise<UnifiedArticle[]> {
     originalUrl: entry.data.originalUrl,
     readingTime: entry.data.readingTime,
     featured: entry.data.featured,
+    hasFullContent: entry.data.hasFullContent,
     bodyHtml: entry.data.bodyHtml,
   }));
 

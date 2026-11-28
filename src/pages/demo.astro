@@ -1,0 +1,130 @@
+---
+import DevLayout from '../layouts/DevLayout.astro';
+import crawlMeta from '../data/crawl-meta.json';
+import { getAllUnifiedArticles } from '../lib/news';
+
+const allArticles = await getAllUnifiedArticles();
+const fullCount = allArticles.filter((a) => a.hasFullContent).length;
+
+const launchLinks = [
+  {
+    href: '/?demo=1',
+    title: 'Trang bìa 3D Light Mode (/)',
+    desc: 'Mở Trang bìa Three.js + GLSL + GSAP với Demo Overlay đang bật sẵn.',
+  },
+  {
+    href: '/news/?demo=1',
+    title: 'Tòa soạn & Server Island (/news)',
+    desc: 'Soi ranh giới Static Shell, Server Island (server:defer) & React 19 (client:idle).',
+  },
+  {
+    href: '/category/technology/?demo=1',
+    title: 'Chuyên mục Tĩnh 0KB Framework (/category/technology)',
+    desc: 'Chứng minh route liệt kê tin không tải React, Svelte hay Three.js.',
+  },
+  {
+    href: '/article/astro-7-islands-architecture/?demo=1',
+    title: 'Trang đọc bài & Svelte 5 (/article/...)',
+    desc: 'Soi ranh giới Static Prose HTML + Svelte 5 Toolbar (client:visible).',
+  },
+];
+---
+
+<DevLayout
+  title="Demo Cockpit"
+  description="Bảng điều khiển dành riêng cho lập trình viên và buổi thuyết trình Seminar SE347-R12."
+>
+  <div class="space-y-8">
+    <section class="rounded-3xl bg-zinc-950 p-7 text-zinc-100 shadow-xl sm:p-10">
+      <p class="font-mono-code text-xs font-bold uppercase tracking-widest text-amber-400">
+        SE347-R12 · DEV &amp; SEMINAR CONTROL CENTER
+      </p>
+      <h1 class="mt-3 font-editorial text-4xl font-semibold text-white sm:text-5xl">
+        Phòng Điều Khiển Dev &amp; Demo
+      </h1>
+      <p class="mt-3 max-w-3xl text-sm leading-relaxed text-zinc-300 sm:text-base">
+        Giao diện bạn đọc (<code>/</code>, <code>/news</code>, <code>/category</code>,{' '}
+        <code>/article</code>, <code>/search</code>) đã được làm sạch hoàn toàn khỏi các thuật ngữ
+        kỹ thuật. Khi lên thuyết trình trước thầy Đức, bạn chỉ cần mở từ đây bằng các nút có{' '}
+        <code>?demo=1</code> hoặc bật nút <strong>Demo Overlay</strong> ở góc trên.
+      </p>
+
+      <div class="mt-7 grid gap-4 sm:grid-cols-4">
+        <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-4">
+          <p class="font-mono-code text-xs text-zinc-400">Tổng bài trong kho</p>
+          <p class="mt-1 font-editorial text-2xl font-semibold text-white">{allArticles.length} bài</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-4">
+          <p class="font-mono-code text-xs text-zinc-400">Đọc full nội dung</p>
+          <p class="mt-1 font-editorial text-2xl font-semibold text-emerald-400">{fullCount} bài</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-4">
+          <p class="font-mono-code text-xs text-zinc-400">Git CD ↔ Netlify</p>
+          <p class="mt-1 font-editorial text-2xl font-semibold text-sky-300">Auto Connected</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-4">
+          <p class="font-mono-code text-xs text-zinc-400">Nguồn crawl hiện có</p>
+          <p class="mt-1 font-editorial text-2xl font-semibold text-amber-300">
+            {Object.keys(crawlMeta?.bySource || {}).length} nguồn
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="space-y-4">
+      <h2 class="font-editorial text-2xl font-semibold text-zinc-950">
+        1. Mở nhanh Giao diện Bạn đọc kèm Demo Overlay (?demo=1)
+      </h2>
+      <div class="grid gap-4 md:grid-cols-2">
+        {
+          launchLinks.map((item) => (
+            <a
+              href={item.href}
+              class="group flex flex-col justify-between rounded-2xl border border-zinc-900/10 bg-white p-5 shadow-xs transition-all hover:-translate-y-0.5 hover:border-amber-500/60 hover:shadow-md"
+            >
+              <div>
+                <h3 class="font-editorial text-xl font-semibold text-zinc-950 group-hover:text-amber-700">
+                  {item.title}
+                </h3>
+                <p class="mt-2 text-sm text-zinc-600">{item.desc}</p>
+              </div>
+              <span class="mt-4 font-mono-code text-xs font-bold text-amber-700">
+                Mở kèm X-Ray + Perf HUD →
+              </span>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="grid gap-6 md:grid-cols-2">
+      <a
+        href="/architecture"
+        class="rounded-2xl border border-zinc-900/10 bg-white p-6 shadow-xs transition-all hover:border-sky-500/60"
+      >
+        <p class="font-mono-code text-xs font-bold uppercase text-sky-700">Bản đồ Thuyết trình</p>
+        <h3 class="mt-2 font-editorial text-2xl font-semibold text-zinc-950">
+          Kiến trúc &amp; Bảng So sánh Astro 7 →
+        </h3>
+        <p class="mt-2 text-sm text-zinc-600">
+          Ánh xạ 4 phần Google Sheet vào từng điểm chứng minh trực tiếp trên sản phẩm.
+        </p>
+      </a>
+
+      <a
+        href="/docs/09-so-tay-thuyet-trinh-va-hoi-dap"
+        class="rounded-2xl border border-zinc-900/10 bg-white p-6 shadow-xs transition-all hover:border-emerald-500/60"
+      >
+        <p class="font-mono-code text-xs font-bold uppercase text-emerald-700">
+          Cẩm nang Từ con số 0 (10 chương)
+        </p>
+        <h3 class="mt-2 font-editorial text-2xl font-semibold text-zinc-950">
+          Mở Sổ tay 25 phút &amp; 20 Câu hỏi Phản biện →
+        </h3>
+        <p class="mt-2 text-sm text-zinc-600">
+          Đọc trọn bộ tài liệu giải thích kiến trúc từ đầu đến cuối dành cho người không chuyên tech.
+        </p>
+      </a>
+    </section>
+  </div>
+</DevLayout>

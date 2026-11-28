@@ -1,6 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
-import BaseLayout from '../../layouts/BaseLayout.astro';
+import DevLayout from '../../layouts/DevLayout.astro';
 
 const rawChapters = await getCollection('handbook');
 const chapters = rawChapters
@@ -23,7 +23,7 @@ const grouped = sectionOrder.map((sec) => ({
 }));
 ---
 
-<BaseLayout
+<DevLayout
   title="Tài liệu Từ Con Số 0"
   description="Bộ cẩm nang 10 chương giải thích toàn bộ kiến trúc AstraPress (Astro 7, Islands, 3D Scrollytelling, GitHub Actions, Netlify) cho người chưa từng code."
 >
@@ -117,4 +117,4 @@ const grouped = sectionOrder.map((sec) => ({
       ))
     }
   </div>
-</BaseLayout>
+</DevLayout>

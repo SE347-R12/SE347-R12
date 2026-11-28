@@ -31,7 +31,7 @@ const PAGE_SIZE = 12;
 
 const CATEGORY_TABS = [
   { value: 'all', label: 'Tất cả' },
-  { value: 'editorial', label: 'Longform MDX' },
+  { value: 'editorial', label: 'Chuyên đề' },
   { value: 'technology', label: 'Công nghệ' },
   { value: 'world', label: 'Thế giới' },
   { value: 'science', label: 'Khoa học' },
@@ -142,11 +142,11 @@ export default function NewsExplorer({ articles }: Props) {
       <div className="flex flex-col gap-4 border-b border-zinc-200 pb-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <p className="font-mono-code text-xs font-semibold uppercase tracking-wider text-sky-700">
-              React 19 Client Island · Lọc đa chiều &amp; Lưu bài đọc sau
+            <p className="text-xs font-semibold uppercase tracking-wider text-amber-700">
+              Tổng hợp theo chuyên mục
             </p>
             <h2 className="mt-1 font-editorial text-2xl font-semibold text-zinc-950">
-              Dòng chảy Tin tức ({filteredArticles.length} bài)
+              Tin tức mới nhất ({filteredArticles.length} bài)
             </h2>
           </div>
 
@@ -225,8 +225,8 @@ export default function NewsExplorer({ articles }: Props) {
       {showBookmarks && (
         <div className="mt-4 rounded-xl border border-sky-200 bg-sky-50/70 p-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <h3 className="font-mono-code text-xs font-bold uppercase tracking-wider text-sky-900">
-              Danh sách đọc sau (LocalStorage)
+            <h3 className="text-xs font-bold uppercase tracking-wider text-sky-900">
+              Bài viết đã lưu
             </h3>
             <div className="flex items-center gap-3 font-mono-code text-xs">
               {bookmarks.length > 0 && (

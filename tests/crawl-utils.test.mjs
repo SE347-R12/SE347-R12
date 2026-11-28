@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   ArticleSchema,
   estimateReadingTime,
+  extractReadableArticle,
   makeUniqueSlug,
   mergeAndBalanceArticles,
   safeHttpUrl,
@@ -29,6 +30,40 @@ describe('crawl-utils', () => {
     expect(clean).toContain('<p>Tin tức</p>');
   });
 
+  it('extracts full readable article HTML, promotes lazy data-src images, and strips noisy blocks', () => {
+    const sampleHtml = `
+      <!doctype html>
+      <html>
+        <head><title>Tin thử nghiệm</title></head>
+        <body>
+          <article>
+            <h1>Phát triển công nghệ web thế hệ mới tại Việt Nam</h1>
+            <p>Đoạn mở đầu rất chi tiết phân tích xu hướng kiến trúc web tĩnh kết hợp trải nghiệm tương tác 3D trên trình duyệt hiện đại.</p>
+            <figure>
+              <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/images/hero-photo.jpg" alt="Minh họa" />
+            </figure>
+            <p>Đoạn thứ hai trình bày số liệu thực tế về hiệu năng tải trang, thời gian phản hồi trên thiết bị di động và khả năng tối ưu băng thông cho tòa soạn số.</p>
+            <p>Đoạn thứ ba tổng hợp nhận định của các kỹ sư phần mềm về tự động hóa thu thập dữ liệu và kiểm thử định kỳ qua quy trình CI/CD hiện đại.</p>
+            <div class="box-tinlienquan"><p>Tin liên quan không nên xuất hiện trong nội dung chính</p></div>
+            <script>alert("xss")</script>
+          </article>
+        </body>
+      </html>
+    `;
+
+    const extracted = extractReadableArticle(sampleHtml, 'https://vnexpress.net/bai-viet-1.html');
+    expect(extracted).not.toBeNull();
+    expect(extracted.textLength).toBeGreaterThan(260);
+    expect(extracted.bodyHtml).toContain('https://vnexpress.net/images/hero-photo.jpg');
+    expect(extracted.bodyHtml).not.toContain('box-tinlienquan');
+    expect(extracted.bodyHtml).not.toContain('<script');
+    expect(extracted.leadImage).toBe('https://vnexpress.net/images/hero-photo.jpg');
+  });
+
+  it('rejects short/empty HTML when extracting readable article', () => {
+    expect(extractReadableArticle('<p>Quá ngắn</p>', 'https://example.com')).toBeNull();
+  });
+
   it('estimates reading time accurately with minimum 1 minute', () => {
     expect(estimateReadingTime('<p>Short text</p>')).toBe(1);
     const longBody = `<p>${Array.from({ length: 450 }, () => 'word').join(' ')}</p>`;
@@ -37,8 +72,9 @@ describe('crawl-utils', () => {
 
   it('validates HTTP/HTTPS URLs safely', () => {
     expect(safeHttpUrl('https://vnexpress.net/tin-tuc')).toBe('https://vnexpress.net/tin-tuc');
+    expect(safeHttpUrl('/anh.jpg', 'https://tuoitre.vn/tin.htm')).toBe('https://tuoitre.vn/anh.jpg');
     expect(safeHttpUrl('ftp://files.example.com/a.txt')).toBeNull();
-    expect(safeHttpUrl('not-a-url')).toBeNull();
+    expect(safeHttpUrl('data:image/png;base64,abc')).toBeNull();
   });
 
   it('validates articles with Zod v4 ArticleSchema', () => {
@@ -48,6 +84,7 @@ describe('crawl-utils', () => {
       title: 'Astro 7 Released',
       excerpt: 'Summary',
       bodyHtml: '<p>Full content</p>',
+      hasFullContent: true,
       category: 'technology',
       source: 'DEV Community',
       sourceLang: 'en',
@@ -68,7 +105,8 @@ describe('crawl-utils', () => {
       slug: 'vn-1',
       title: 'Tin Việt Nam cũ hơn',
       excerpt: 'Tóm tắt VN',
-      bodyHtml: '<p>Nội dung VN</p>',
+      bodyHtml: '<p>Nội dung VN đầy đủ</p>',
+      hasFullContent: true,
       category: 'vietnam',
       source: 'VnExpress',
       sourceLang: 'vi',
@@ -86,6 +124,7 @@ describe('crawl-utils', () => {
       title: `Global Tech Story ${idx}`,
       excerpt: 'Summary',
       bodyHtml: '<p>Body</p>',
+      hasFullContent: false,
       category: 'technology',
       source: 'BBC News',
       sourceLang: 'en',

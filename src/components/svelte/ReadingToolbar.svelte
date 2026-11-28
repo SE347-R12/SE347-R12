@@ -133,11 +133,10 @@
   class="sticky top-20 z-30 rounded-2xl border border-zinc-900/10 bg-white/90 p-4 text-zinc-900 shadow-sm backdrop-blur"
 >
   <div class="flex flex-wrap items-center justify-between gap-3">
-    <div class="flex items-center gap-2 font-mono-code text-xs">
-      <span class="rounded-full bg-orange-500/15 px-2.5 py-1 font-bold text-orange-700">
-        Svelte 5 Reader
+    <div class="flex items-center gap-2 text-xs">
+      <span class="rounded-full bg-amber-500/15 px-2.5 py-1 font-semibold text-amber-800">
+        Đang đọc · {progress}%
       </span>
-      <span class="text-zinc-500">Tiến độ: <strong class="text-zinc-900">{progress}%</strong></span>
     </div>
 
     <div class="flex flex-wrap items-center gap-2 font-mono-code text-xs">

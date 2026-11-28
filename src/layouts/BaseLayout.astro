@@ -2,21 +2,22 @@
 import { ClientRouter } from 'astro:transitions';
 import { Font } from 'astro:assets';
 import crawlMeta from '../data/crawl-meta.json';
+import { CATEGORIES } from '../lib/news';
 import '../styles/global.css';
 
 interface Props {
   title: string;
   description?: string;
   image?: string;
-  darkHeader?: boolean;
+  transparentHeader?: boolean;
   fullBleed?: boolean;
 }
 
 const {
   title,
-  description = 'AstraPress — Tạp chí Số & Tòa soạn Tin tức Thế hệ mới vận hành trên Astro 7, 3D Scrollytelling, GitHub Actions & Netlify.',
+  description = 'AstraPress — Ấn phẩm tin tức kỹ thuật số tổng hợp công nghệ, thế giới, khoa học, đời sống Việt Nam và văn hóa sáng tạo.',
   image = '/editorial-covers/islands-arch.svg',
-  darkHeader = false,
+  transparentHeader = false,
   fullBleed = false,
 } = Astro.props;
 
@@ -25,28 +26,22 @@ const siteOrigin = Astro.site?.toString().replace(/\/$/, '') || 'https://astrapr
 const canonicalUrl = new URL(pathname, siteOrigin).toString();
 const ogImageUrl = image.startsWith('http') ? image : new URL(image, siteOrigin).toString();
 
-const buildTimestamp = new Intl.DateTimeFormat('vi-VN', {
-  dateStyle: 'short',
-  timeStyle: 'medium',
-  timeZone: 'Asia/Ho_Chi_Minh',
-}).format(new Date());
-
-const crawledTimestamp = crawlMeta?.lastCrawledAt
+const updatedTimestamp = crawlMeta?.lastCrawledAt
   ? new Intl.DateTimeFormat('vi-VN', {
       dateStyle: 'short',
       timeStyle: 'short',
       timeZone: 'Asia/Ho_Chi_Minh',
     }).format(new Date(crawlMeta.lastCrawledAt))
-  : buildTimestamp;
+  : 'Hôm nay';
 
-const navLinks = [
-  { href: '/', label: '3D Cover' },
-  { href: '/news', label: 'Tòa soạn' },
+const readerNavLinks = [
+  { href: '/', label: 'Trang bìa' },
+  { href: '/news', label: 'Tin mới' },
   { href: '/category/technology', label: 'Công nghệ' },
   { href: '/category/world', label: 'Thế giới' },
-  { href: '/search', label: 'Tìm kiếm' },
-  { href: '/docs', label: 'Tài liệu' },
-  { href: '/architecture', label: 'Kiến trúc & Demo' },
+  { href: '/category/science', label: 'Khoa học' },
+  { href: '/category/vietnam', label: 'Việt Nam' },
+  { href: '/category/culture', label: 'Văn hóa' },
 ];
 ---
 
@@ -66,7 +61,7 @@ const navLinks = [
     <meta name="twitter:title" content={`${title} · AstraPress`} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImageUrl} />
-    <meta name="theme-color" content="#07090e" />
+    <meta name="theme-color" content="#f8f7f3" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="alternate" type="application/rss+xml" title="AstraPress RSS" href="/rss.xml" />
@@ -76,40 +71,32 @@ const navLinks = [
     <Font cssVariable="--font-mono" />
     <ClientRouter />
   </head>
-  <body class={darkHeader ? 'bg-[#07090e] text-zinc-100' : 'bg-[#faf8f3] text-zinc-900'}>
+  <body class="bg-[#f8f7f3] text-zinc-900 antialiased">
     <header
       data-island="static"
-      data-island-label="Static Astro Header · 0KB JS"
+      data-island-label="Static Header · 0KB JS"
       class:list={[
         'sticky top-0 z-50 border-b backdrop-blur-md transition-colors',
-        darkHeader
-          ? 'border-white/10 bg-[#07090e]/75 text-zinc-100'
-          : 'border-zinc-900/10 bg-[#faf8f3]/85 text-zinc-900',
+        transparentHeader
+          ? 'border-zinc-900/10 bg-[#f4f7fb]/75 text-zinc-900'
+          : 'border-zinc-900/10 bg-[#f8f7f3]/90 text-zinc-900',
       ]}
     >
-      <div class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
         <a href="/" class="group flex shrink-0 items-center gap-2.5">
           <span
-            class="flex h-8 w-8 items-center justify-center rounded-lg bg-amber-500 font-editorial text-lg font-bold text-zinc-950 transition-transform group-hover:scale-105"
+            class="flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-950 font-editorial text-lg font-bold text-amber-400 transition-transform group-hover:scale-105"
           >
             A
           </span>
-          <div>
-            <span class="font-editorial text-xl font-semibold tracking-tight">AstraPress</span>
-            <span
-              class:list={[
-                'ml-2 hidden rounded px-1.5 py-0.5 font-mono-code text-[10px] uppercase tracking-wider sm:inline-block',
-                darkHeader ? 'bg-white/10 text-amber-300' : 'bg-zinc-900/5 text-amber-700',
-              ]}
-            >
-              Astro 7
-            </span>
-          </div>
+          <span class="font-editorial text-2xl font-semibold tracking-tight text-zinc-950">
+            AstraPress
+          </span>
         </a>
 
-        <nav class="hidden items-center gap-0.5 xl:flex" aria-label="Điều hướng chính">
+        <nav class="hidden items-center gap-1 lg:flex" aria-label="Chuyên mục báo chí">
           {
-            navLinks.map((link) => {
+            readerNavLinks.map((link) => {
               const isActive =
                 link.href === '/'
                   ? pathname === '/'
@@ -118,14 +105,10 @@ const navLinks = [
                 <a
                   href={link.href}
                   class:list={[
-                    'rounded-full px-3 py-1.5 text-sm font-medium transition-colors',
+                    'rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors',
                     isActive
-                      ? darkHeader
-                        ? 'bg-amber-400/20 text-amber-300'
-                        : 'bg-zinc-900 text-amber-300'
-                      : darkHeader
-                        ? 'text-zinc-300 hover:bg-white/10 hover:text-white'
-                        : 'text-zinc-700 hover:bg-zinc-900/5 hover:text-zinc-950',
+                      ? 'bg-zinc-900 text-amber-300'
+                      : 'text-zinc-700 hover:bg-zinc-900/5 hover:text-zinc-950',
                   ]}
                 >
                   {link.label}
@@ -136,67 +119,49 @@ const navLinks = [
         </nav>
 
         <div class="flex items-center gap-2">
-          <button
-            id="xray-toggle-btn"
-            type="button"
-            aria-pressed="false"
-            title="Bật chế độ soi ranh giới Astro Islands phục vụ thuyết trình"
+          <a
+            href="/search"
+            aria-label="Tìm kiếm bài viết"
             class:list={[
-              'flex cursor-pointer items-center gap-1.5 rounded-full border px-3 py-1.5 font-mono-code text-xs font-semibold transition-all',
-              darkHeader
-                ? 'border-white/20 bg-white/5 text-zinc-200 hover:border-amber-400/60 hover:text-amber-300'
-                : 'border-zinc-900/15 bg-white text-zinc-800 hover:border-amber-600 hover:text-amber-700',
+              'inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-colors',
+              pathname.startsWith('/search')
+                ? 'border-zinc-900 bg-zinc-900 text-white'
+                : 'border-zinc-900/15 bg-white text-zinc-800 hover:border-amber-600 hover:text-amber-800',
             ]}
           >
-            <span class="h-2 w-2 rounded-full bg-emerald-400" id="xray-dot"></span>
-            <span>X-Ray Islands</span>
-          </button>
-
-          <button
-            id="perf-toggle-btn"
-            type="button"
-            aria-pressed="false"
-            title="Hiển thị bảng đo số file JS & các Astro Islands trên trang hiện tại"
-            class:list={[
-              'hidden cursor-pointer items-center gap-1.5 rounded-full border px-3 py-1.5 font-mono-code text-xs font-semibold transition-all sm:flex',
-              darkHeader
-                ? 'border-white/20 bg-white/5 text-zinc-200 hover:border-sky-400/60 hover:text-sky-300'
-                : 'border-zinc-900/15 bg-white text-zinc-800 hover:border-sky-600 hover:text-sky-700',
-            ]}
-          >
-            <span class="h-2 w-2 rounded-full bg-sky-400"></span>
-            <span>Perf HUD</span>
-          </button>
+            <svg
+              class="h-3.5 w-3.5"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m20 20-3.5-3.5"></path>
+            </svg>
+            <span>Tìm kiếm</span>
+          </a>
 
           <a
             href="/news"
-            class:list={[
-              'rounded-full px-3 py-1.5 text-xs font-semibold xl:hidden',
-              darkHeader ? 'bg-amber-400 text-zinc-950' : 'bg-zinc-900 text-white',
-            ]}
+            class="rounded-full bg-zinc-900 px-3.5 py-1.5 text-xs font-semibold text-amber-300 lg:hidden"
           >
-            Tin mới
+            Đọc báo
           </a>
         </div>
       </div>
 
-      <div
-        class:list={[
-          'flex items-center gap-2 overflow-x-auto border-t px-4 py-2 text-xs xl:hidden',
-          darkHeader ? 'border-white/10' : 'border-zinc-900/10',
-        ]}
-      >
+      <div class="flex items-center gap-2 overflow-x-auto border-t border-zinc-900/10 px-4 py-2 text-xs lg:hidden">
         {
-          navLinks.map((link) => (
+          readerNavLinks.map((link) => (
             <a
               href={link.href}
               class:list={[
-                'shrink-0 rounded-full px-2.5 py-1 font-medium',
+                'shrink-0 rounded-full px-3 py-1 font-medium',
                 pathname === link.href || (link.href !== '/' && pathname.startsWith(`${link.href}/`))
-                  ? 'bg-amber-500 text-zinc-950'
-                  : darkHeader
-                    ? 'text-zinc-300'
-                    : 'text-zinc-700',
+                  ? 'bg-zinc-900 text-amber-300'
+                  : 'text-zinc-700',
               ]}
             >
               {link.label}
@@ -206,12 +171,13 @@ const navLinks = [
       </div>
     </header>
 
+    <!-- X-Ray Legend (ONLY shown when Demo Overlay X-Ray is enabled) -->
     <div
       id="xray-legend"
       class="hidden border-b border-amber-500/30 bg-zinc-950 px-4 py-2 text-xs text-zinc-200"
     >
       <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 font-mono-code">
-        <span class="font-semibold text-amber-400">X-RAY ISLANDS ACTIVE:</span>
+        <span class="font-semibold text-amber-400">DEMO · X-RAY ISLANDS:</span>
         <div class="flex flex-wrap items-center gap-3">
           <span class="flex items-center gap-1.5"><i class="inline-block h-2.5 w-2.5 rounded-full bg-slate-400"></i> Static HTML (0KB JS)</span>
           <span class="flex items-center gap-1.5"><i class="inline-block h-2.5 w-2.5 rounded-full bg-purple-500"></i> WebGL 3D (Three.js + GLSL + GSAP)</span>
@@ -222,95 +188,167 @@ const navLinks = [
       </div>
     </div>
 
-    <!-- Live Performance & Island Telemetry HUD -->
-    <aside
-      id="perf-hud-panel"
-      aria-live="polite"
-      class="fixed bottom-5 left-4 z-50 hidden max-w-xs rounded-2xl border border-sky-400/35 bg-zinc-950/90 p-3.5 font-mono-code text-[11px] text-zinc-200 shadow-2xl backdrop-blur-xl"
-    >
-      <div class="flex items-center justify-between border-b border-white/10 pb-1.5">
-        <span class="font-bold text-sky-400">ASTRO 7 · PERF HUD</span>
-        <span id="perf-hud-timing" class="text-emerald-400">0 ms</span>
-      </div>
-      <div id="perf-hud-body" class="mt-2 space-y-1 text-zinc-300"></div>
-    </aside>
-
     <main class={fullBleed ? '' : 'mx-auto max-w-7xl px-4 py-8 sm:px-6'}>
       <slot />
     </main>
 
+    <!-- Opt-in Floating Dev / Seminar Demo Bar (invisible to normal readers unless ?demo=1 or enabled from /demo) -->
+    <aside
+      id="demo-floating-bar"
+      class="fixed bottom-4 left-4 z-50 hidden max-w-sm rounded-2xl border border-zinc-700 bg-zinc-950/92 p-3 font-mono-code text-[11px] text-zinc-200 shadow-2xl backdrop-blur-xl"
+    >
+      <div class="flex items-center justify-between gap-3 border-b border-white/10 pb-2">
+        <span class="font-bold text-amber-400">DEMO OVERLAY</span>
+        <div class="flex items-center gap-1.5">
+          <a href="/demo" class="rounded bg-white/10 px-2 py-0.5 text-zinc-200 hover:bg-white/20">
+            Studio
+          </a>
+          <a href="/architecture" class="rounded bg-white/10 px-2 py-0.5 text-zinc-200 hover:bg-white/20">
+            Kiến trúc
+          </a>
+          <a href="/docs" class="rounded bg-white/10 px-2 py-0.5 text-zinc-200 hover:bg-white/20">
+            Docs
+          </a>
+          <button
+            id="demo-exit-btn"
+            type="button"
+            title="Tắt thanh Demo"
+            class="cursor-pointer rounded bg-rose-500/20 px-2 py-0.5 text-rose-300 hover:bg-rose-500/40"
+          >
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <div class="mt-2 flex flex-wrap items-center gap-1.5">
+        <button
+          id="xray-toggle-btn"
+          type="button"
+          class="cursor-pointer rounded-full border border-white/20 bg-white/5 px-2.5 py-1 font-semibold text-zinc-200 hover:border-amber-400"
+        >
+          X-Ray Islands
+        </button>
+        <button
+          id="perf-toggle-btn"
+          type="button"
+          class="cursor-pointer rounded-full border border-white/20 bg-white/5 px-2.5 py-1 font-semibold text-zinc-200 hover:border-sky-400"
+        >
+          Perf HUD
+        </button>
+      </div>
+
+      <div id="perf-hud-panel" class="mt-2.5 hidden rounded-xl border border-sky-500/30 bg-black/50 p-2.5">
+        <div class="flex items-center justify-between text-sky-400">
+          <span class="font-bold">TELEMETRY</span>
+          <span id="perf-hud-timing" class="text-emerald-400">0 ms</span>
+        </div>
+        <div id="perf-hud-body" class="mt-1 space-y-0.5 text-zinc-300"></div>
+      </div>
+    </aside>
+
     <footer
       data-island="static"
-      data-island-label="Static Astro Footer · 0KB JS"
-      class:list={[
-        'mt-16 border-t py-10 text-sm',
-        darkHeader
-          ? 'border-white/10 bg-[#05070b] text-zinc-400'
-          : 'border-zinc-900/10 bg-[#f3efe6] text-zinc-600',
-      ]}
+      data-island-label="Static Footer · 0KB JS"
+      class="mt-16 border-t border-zinc-900/10 bg-[#f1eee6] py-12 text-sm text-zinc-600"
     >
       <div class="mx-auto grid max-w-7xl gap-8 px-4 sm:grid-cols-3 sm:px-6">
         <div>
-          <p class="font-editorial text-lg font-semibold text-amber-500">AstraPress · SE347-R12</p>
+          <p class="font-editorial text-xl font-semibold text-zinc-950">AstraPress</p>
           <p class="mt-2 leading-relaxed">
-            Đồ án &amp; Seminar kiến trúc <strong>Astro 7</strong>: kết hợp 3D Scrollytelling Cover,
-            Tòa soạn tĩnh Content Layer, Multi-Framework Islands &amp; Server Islands trên Netlify.
+            Ấn phẩm tin tức kỹ thuật số tổng hợp góc nhìn công nghệ, thế giới, khoa học, đời sống
+            Việt Nam và văn hóa sáng tạo mỗi ngày.
           </p>
+          <p class="mt-3 text-xs text-zinc-500">Số cập nhật gần nhất: {updatedTimestamp}</p>
         </div>
 
-        <div class="space-y-1.5 font-mono-code text-xs">
-          <p class="font-semibold uppercase tracking-wider opacity-75">Dữ liệu &amp; Build tĩnh</p>
-          <p>Static Build lúc: <span class="text-amber-500">{buildTimestamp}</span></p>
-          <p>Lần cào tin gần nhất: <span>{crawledTimestamp}</span></p>
-          <p>Tổng tin crawl hiện có: <span>{crawlMeta?.totalArticles ?? 0} bài</span></p>
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-zinc-800">Chuyên mục</p>
+          <ul class="mt-3 grid grid-cols-2 gap-2 text-xs">
+            {
+              CATEGORIES.map((cat) => (
+                <li>
+                  <a href={`/category/${cat.slug}`} class="hover:text-amber-700 hover:underline">
+                    {cat.label}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
         </div>
 
-        <div class="flex flex-col gap-2 font-mono-code text-xs sm:items-end">
-          <p class="font-semibold uppercase tracking-wider opacity-75">Liên kết kỹ thuật</p>
-          <a href="/docs" class="hover:text-amber-500 hover:underline">Cẩm nang 10 chương từ con số 0 (/docs)</a>
-          <a href="/architecture" class="hover:text-amber-500 hover:underline">Sơ đồ Kiến trúc &amp; Kịch bản Demo</a>
-          <a href="/search" class="hover:text-amber-500 hover:underline">Tìm kiếm tĩnh (Pagefind)</a>
-          <a href="/rss.xml" class="hover:text-amber-500 hover:underline">RSS Feed (/rss.xml)</a>
+        <div class="flex flex-col justify-between gap-4 sm:items-end">
+          <div class="flex flex-col gap-2 text-xs sm:items-end">
+            <p class="font-bold uppercase tracking-wider text-zinc-800">Tiện ích bạn đọc</p>
+            <a href="/news" class="hover:text-amber-700 hover:underline">Tòa soạn Tin mới</a>
+            <a href="/search" class="hover:text-amber-700 hover:underline">Tìm kiếm bài viết</a>
+            <a href="/rss.xml" class="hover:text-amber-700 hover:underline">Theo dõi qua RSS</a>
+          </div>
+
+          <a
+            href="/demo"
+            class="font-mono-code text-[11px] text-zinc-400 transition-colors hover:text-zinc-800 hover:underline"
+          >
+            Dev &amp; Demo Studio →
+          </a>
         </div>
       </div>
     </footer>
 
     <script is:inline>
       (() => {
+        const DEMO_KEY = 'astrapress_demo_mode';
         const XRAY_KEY = 'astrapress_xray_mode';
         const PERF_KEY = 'astrapress_perf_hud';
 
-        const applyXRayState = () => {
-          const enabled = sessionStorage.getItem(XRAY_KEY) === '1';
-          document.documentElement.classList.toggle('xray-mode', enabled);
-          const btn = document.getElementById('xray-toggle-btn');
-          const legend = document.getElementById('xray-legend');
-          if (btn) {
-            btn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
-            btn.classList.toggle('ring-2', enabled);
-            btn.classList.toggle('ring-amber-400', enabled);
-          }
-          if (legend) {
-            legend.classList.toggle('hidden', !enabled);
+        const syncDemoFromQuery = () => {
+          const params = new URLSearchParams(window.location.search);
+          const d = params.get('demo');
+          if (d === '1') {
+            sessionStorage.setItem(DEMO_KEY, '1');
+            sessionStorage.setItem(XRAY_KEY, '1');
+            sessionStorage.setItem(PERF_KEY, '1');
+          } else if (d === '0') {
+            sessionStorage.setItem(DEMO_KEY, '0');
+            sessionStorage.setItem(XRAY_KEY, '0');
+            sessionStorage.setItem(PERF_KEY, '0');
           }
         };
 
-        const renderPerfHud = () => {
-          const enabled = sessionStorage.getItem(PERF_KEY) === '1';
-          const btn = document.getElementById('perf-toggle-btn');
+        const applyDemoOverlay = () => {
+          syncDemoFromQuery();
+          const demoOn = sessionStorage.getItem(DEMO_KEY) === '1';
+          const bar = document.getElementById('demo-floating-bar');
+          if (bar) {
+            bar.classList.toggle('hidden', !demoOn);
+          }
+
+          const xrayOn = demoOn && sessionStorage.getItem(XRAY_KEY) === '1';
+          document.documentElement.classList.toggle('xray-mode', xrayOn);
+
+          const xrayBtn = document.getElementById('xray-toggle-btn');
+          const legend = document.getElementById('xray-legend');
+          if (xrayBtn) {
+            xrayBtn.classList.toggle('border-amber-400', xrayOn);
+            xrayBtn.classList.toggle('text-amber-300', xrayOn);
+          }
+          if (legend) {
+            legend.classList.toggle('hidden', !xrayOn);
+          }
+
+          const perfOn = demoOn && sessionStorage.getItem(PERF_KEY) === '1';
+          const perfBtn = document.getElementById('perf-toggle-btn');
           const panel = document.getElementById('perf-hud-panel');
           const body = document.getElementById('perf-hud-body');
           const timingEl = document.getElementById('perf-hud-timing');
 
-          if (btn) {
-            btn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
-            btn.classList.toggle('ring-2', enabled);
-            btn.classList.toggle('ring-sky-400', enabled);
+          if (perfBtn) {
+            perfBtn.classList.toggle('border-sky-400', perfOn);
+            perfBtn.classList.toggle('text-sky-300', perfOn);
           }
           if (!panel || !body || !timingEl) return;
 
-          panel.classList.toggle('hidden', !enabled);
-          if (!enabled) return;
+          panel.classList.toggle('hidden', !perfOn);
+          if (!perfOn) return;
 
           const resources = performance.getEntriesByType('resource');
           const jsEntries = resources.filter(
@@ -331,7 +369,8 @@ const navLinks = [
           };
 
           const nav = performance.getEntriesByType('navigation')[0];
-          const ms = nav && nav.domInteractive ? Math.round(nav.domInteractive) : Math.round(performance.now());
+          const ms =
+            nav && nav.domInteractive ? Math.round(nav.domInteractive) : Math.round(performance.now());
           timingEl.textContent = `${ms} ms`;
 
           const activeIslands = Object.entries(counts)
@@ -356,38 +395,44 @@ const navLinks = [
           }
         };
 
-        if (!window.__astraHudBound) {
-          window.__astraHudBound = true;
+        if (!window.__astraReaderOverlayBound) {
+          window.__astraReaderOverlayBound = true;
 
           document.addEventListener('click', (event) => {
             const target = event.target;
             if (!(target instanceof Element)) return;
 
+            if (target.closest('#demo-exit-btn')) {
+              sessionStorage.setItem(DEMO_KEY, '0');
+              sessionStorage.setItem(XRAY_KEY, '0');
+              sessionStorage.setItem(PERF_KEY, '0');
+              applyDemoOverlay();
+              return;
+            }
+
             if (target.closest('#xray-toggle-btn')) {
               const next = sessionStorage.getItem(XRAY_KEY) !== '1';
               sessionStorage.setItem(XRAY_KEY, next ? '1' : '0');
-              applyXRayState();
+              applyDemoOverlay();
               return;
             }
 
             if (target.closest('#perf-toggle-btn')) {
               const next = sessionStorage.getItem(PERF_KEY) !== '1';
               sessionStorage.setItem(PERF_KEY, next ? '1' : '0');
-              renderPerfHud();
+              applyDemoOverlay();
             }
           });
 
-          const refreshAll = () => {
-            applyXRayState();
-            window.setTimeout(renderPerfHud, 120);
+          const refresh = () => {
+            window.setTimeout(applyDemoOverlay, 100);
           };
 
-          document.addEventListener('astro:after-swap', refreshAll);
-          document.addEventListener('astro:page-load', refreshAll);
+          document.addEventListener('astro:after-swap', refresh);
+          document.addEventListener('astro:page-load', refresh);
         }
 
-        applyXRayState();
-        renderPerfHud();
+        applyDemoOverlay();
       })();
     </script>
   </body>

@@ -12,8 +12,17 @@ import {
 
 const allArticles = await getAllUnifiedArticles();
 const editorialArticles = allArticles.filter((a) => a.kind === 'editorial');
-const leadArticle = editorialArticles[0] || allArticles[0];
-const secondaryEditorial = editorialArticles.slice(1, 4);
+const fullTextCrawled = allArticles.filter((a) => a.kind === 'crawled' && a.hasFullContent);
+const leadArticle = fullTextCrawled.find((a) => a.image) || editorialArticles[0] || allArticles[0];
+const secondaryEditorial = editorialArticles.slice(0, 3);
+
+const todayFormatted = new Intl.DateTimeFormat('vi-VN', {
+  weekday: 'long',
+  day: '2-digit',
+  month: '2-digit',
+  year: 'numeric',
+  timeZone: 'Asia/Ho_Chi_Minh',
+}).format(new Date());
 
 const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
   id: a.id,
@@ -34,18 +43,18 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
 
 <BaseLayout
   title="Tòa soạn Tin tức"
-  description="Trang tổng hợp tin tức tĩnh Astro 7 với Server Island trực tiếp, bộ lọc React và chuyên mục Longform MDX."
+  description="Bản tin tổng hợp Công nghệ, Thế giới, Khoa học, Việt Nam và Văn hóa cập nhật hàng ngày trên AstraPress."
 >
   <div class="space-y-10">
-    <!-- Category Strip (Pure Static Astro, 0KB JS) -->
+    <!-- Clean Newspaper Masthead -->
     <div
       data-island="static"
-      data-island-label="Static Category Strip · 0KB JS"
-      class="flex flex-wrap items-center justify-between gap-4 border-b border-zinc-900/10 pb-5"
+      data-island-label="Static Masthead · 0KB JS"
+      class="flex flex-wrap items-end justify-between gap-4 border-b border-zinc-900/15 pb-5"
     >
       <div>
-        <p class="font-mono-code text-xs font-semibold uppercase tracking-wider text-amber-700">
-          AstraPress Digital Newsroom
+        <p class="text-xs font-semibold uppercase tracking-widest text-amber-700 capitalize">
+          {todayFormatted}
         </p>
         <h1 class="mt-1 font-editorial text-4xl font-semibold tracking-tight text-zinc-950 sm:text-5xl">
           Tòa soạn Tin tức
@@ -57,7 +66,7 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
           CATEGORIES.map((cat) => (
             <a
               href={`/category/${cat.slug}`}
-              class="rounded-full border border-zinc-900/15 bg-white px-3.5 py-1.5 text-xs font-semibold text-zinc-800 transition-colors hover:border-amber-500 hover:bg-amber-50 hover:text-amber-800"
+              class="rounded-full border border-zinc-900/15 bg-white px-3.5 py-1.5 text-xs font-semibold text-zinc-800 transition-colors hover:border-amber-600 hover:bg-amber-50 hover:text-amber-800"
             >
               {cat.label}
             </a>
@@ -66,39 +75,40 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
       </div>
     </div>
 
-    <!-- Server Island (On-Demand SSR via Netlify Functions) -->
+    <!-- Live International Wire -->
     <LiveBreakingWidget server:defer>
       <div
         slot="fallback"
-        class="rounded-2xl border border-emerald-500/20 bg-zinc-950 p-5 text-zinc-400"
+        class="rounded-2xl border border-zinc-900/12 bg-white p-5 text-zinc-500 shadow-xs"
       >
-        <div class="flex items-center gap-2 font-mono-code text-xs text-emerald-400">
-          <span class="h-2.5 w-2.5 animate-pulse rounded-full bg-emerald-400"></span>
-          <span>Đang kết nối Server Island (server:defer)...</span>
+        <div class="flex items-center gap-2 text-xs font-semibold text-rose-700">
+          <span class="h-2.5 w-2.5 animate-pulse rounded-full bg-rose-500"></span>
+          <span>Đang cập nhật bản tin trực tiếp...</span>
         </div>
         <div class="mt-4 grid gap-3 md:grid-cols-3">
-          <div class="h-20 animate-pulse rounded-xl bg-white/5"></div>
-          <div class="h-20 animate-pulse rounded-xl bg-white/5"></div>
-          <div class="h-20 animate-pulse rounded-xl bg-white/5"></div>
+          <div class="h-20 animate-pulse rounded-xl bg-zinc-100"></div>
+          <div class="h-20 animate-pulse rounded-xl bg-zinc-100"></div>
+          <div class="h-20 animate-pulse rounded-xl bg-zinc-100"></div>
         </div>
       </div>
     </LiveBreakingWidget>
 
-    <!-- Lead Editorial Spotlight (Static Astro) -->
+    <!-- Lead Spotlight -->
     {
       leadArticle && (
         <section
           data-island="static"
-          data-island-label="Static Editorial Spotlight · 0KB JS"
+          data-island-label="Static Lead Spotlight · 0KB JS"
           class="grid gap-6 rounded-3xl border border-zinc-900/10 bg-white p-5 shadow-xs lg:grid-cols-12 lg:p-6"
         >
           <a
             href={`/article/${leadArticle.slug}`}
-            class="group relative block aspect-16/10 overflow-hidden rounded-2xl bg-zinc-950 lg:col-span-7"
+            class="group relative block aspect-16/10 overflow-hidden rounded-2xl bg-zinc-100 lg:col-span-7"
           >
             <img
               src={leadArticle.image || '/editorial-covers/fallback-news.svg'}
               alt={leadArticle.title}
+              referrerpolicy="no-referrer"
               transition:name={`cover-${leadArticle.slug}`}
               class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
             />
@@ -106,11 +116,11 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
 
           <div class="flex flex-col justify-between lg:col-span-5">
             <div>
-              <div class="flex flex-wrap items-center gap-2 font-mono-code text-xs">
+              <div class="flex flex-wrap items-center gap-2 text-xs">
                 <span class="rounded-full bg-amber-500 px-2.5 py-0.5 font-bold text-zinc-950">
-                  Tiêu điểm Biên tập
+                  Tiêu điểm Hôm nay
                 </span>
-                <span class="text-zinc-500">{getCategoryMeta(leadArticle.category).label}</span>
+                <span class="font-medium text-zinc-600">{getCategoryMeta(leadArticle.category).label}</span>
                 <span class="text-zinc-400">·</span>
                 <span class="text-zinc-500">{formatDateVi(leadArticle.publishedAt)}</span>
               </div>
@@ -129,13 +139,13 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
               </p>
             </div>
 
-            <div class="mt-6 flex items-center justify-between border-t border-zinc-200 pt-4 font-mono-code text-xs text-zinc-500">
-              <span>{leadArticle.author}</span>
+            <div class="mt-6 flex items-center justify-between border-t border-zinc-200 pt-4 text-xs text-zinc-500">
+              <span class="font-medium text-zinc-700">{leadArticle.source}</span>
               <a
                 href={`/article/${leadArticle.slug}`}
                 class="font-bold text-amber-700 hover:underline"
               >
-                Đọc toàn văn ({leadArticle.readingTime} phút) →
+                Đọc toàn bài ({leadArticle.readingTime} phút) →
               </a>
             </div>
           </div>
@@ -143,24 +153,24 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
       )
     }
 
-    <!-- React Interactive Explorer Island -->
+    <!-- Interactive News Explorer -->
     <NewsExplorer client:idle articles={explorerPayload} />
 
-    <!-- Static Longform MDX Section -->
+    <!-- Editorial Features -->
     {
       secondaryEditorial.length > 0 && (
         <section
           data-island="static"
-          data-island-label="Static Longform Archive · 0KB JS"
+          data-island-label="Static Editorial Archive · 0KB JS"
           class="space-y-5"
         >
           <div class="flex items-end justify-between border-b border-zinc-900/10 pb-3">
             <div>
-              <p class="font-mono-code text-xs font-semibold uppercase tracking-wider text-zinc-500">
-                Chuyên đề Nội bộ (MDX Content Layer)
+              <p class="text-xs font-semibold uppercase tracking-wider text-amber-700">
+                Góc nhìn Biên tập
               </p>
               <h2 class="font-editorial text-2xl font-semibold text-zinc-950 sm:text-3xl">
-                Bài phân tích chuyên sâu
+                Chuyên đề &amp; Phân tích
               </h2>
             </div>
           </div>

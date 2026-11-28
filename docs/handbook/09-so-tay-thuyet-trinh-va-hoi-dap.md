@@ -19,10 +19,11 @@ audience: "Người mới hoàn toàn (0 nền tảng code)"
 
 ### Phần 2 (04:30 – 10:30) · Kiến trúc Islands & Framework-Agnostic
 - **Nói**: *"Trên cùng một trang web, Astro giữ 90% giao diện đứng yên thành HTML tĩnh, chỉ chỗ nào cần tương tác mới tạo thành một Hòn đảo độc lập — thậm chí dùng chung React, Svelte và Three.js."*
-- **Demo**: Bấm nút **`X-Ray Islands`** trên Header:
-  - Ở `/`: Chỉ vào đảo Tím (**Three.js + GLSL + GSAP**).
+- **Demo**: Mở `/demo` bật **Demo Overlay** (hoặc truy cập `?demo=1`), rồi bật **`X-Ray Islands`** trên thanh nổi góc dưới trái:
+  - Ở `/`: Chỉ vào đảo Tím (**Three.js + GLSL Light Archipelago & Astrolabe**).
   - Bấm sang `/news`: Chỉ vào đảo Xanh lá (**Server Island `server:defer`**) và đảo Xanh dương (**React 19 `client:idle`**). Thử bấm lọc chuyên mục + lưu bài.
   - Mở 1 bài viết `/article/astro-7-islands-architecture`: Chỉ vào đảo Cam (**Svelte 5 `client:visible`**), thử bấm nền **Giấy**, tăng cỡ chữ `A+`, và bấm **`Nghe báo`**.
+  - Lưu ý nhấn mạnh với thầy: *"Ở chế độ bạn đọc bình thường (`/news`), mọi thuật ngữ Dev/Astro đều được ẩn sạch sang `/demo` để người dùng cuối thấy đúng một tờ báo hoàn chỉnh."*
 
 ### Phần 3 (10:30 – 16:30) · Cú pháp `.astro`, SSG vs SSR, Crawler & Deploy Netlify
 - **Nói**: Giải thích cấu trúc 2 tầng của file `.astro` (`---` Frontmatter chạy build/server, Template HTML + Scoped CSS bên dưới) và `src/content.config.ts` (Content Layer + Zod). Trả lời luôn câu hỏi *"Astro là tĩnh hay động?"*.

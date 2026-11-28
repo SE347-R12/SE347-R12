@@ -11,13 +11,11 @@ const serverRenderedAt = new Intl.DateTimeFormat('vi-VN', {
   hour: '2-digit',
   minute: '2-digit',
   second: '2-digit',
-  day: '2-digit',
-  month: '2-digit',
   timeZone: 'Asia/Ho_Chi_Minh',
 }).format(new Date());
 
 let stories: LiveStory[] = [];
-let modeLabel = 'Live HackerNews API (SSR)';
+let wireBadge = 'Bản tin Quốc tế';
 
 try {
   const idsRes = await fetch('https://hacker-news.firebaseio.com/v0/topstories.json', {
@@ -43,14 +41,14 @@ try {
     )
     .slice(0, 3)
     .map((item) => ({
-      title: item.title || 'Tech Dispatch',
+      title: item.title || 'Tin quốc tế',
       url: item.url || `https://news.ycombinator.com/item?id=${item.id}`,
-      meta: `${item.score ?? 0} pts · @${item.by ?? 'hn'}`,
+      meta: `${item.score ?? 0} lượt quan tâm`,
     }));
 
   if (stories.length === 0) throw new Error('Empty live stories');
 } catch {
-  modeLabel = 'Fallback Local Snapshot (SSR)';
+  wireBadge = 'Tiêu điểm trong ngày';
   stories = (articlesData as Array<{ title: string; slug: string; source: string }>)
     .slice(0, 3)
     .map((a) => ({
@@ -64,22 +62,22 @@ try {
 <section
   data-island="server"
   data-island-label="Server Island · server:defer (Netlify SSR)"
-  class="rounded-2xl border border-emerald-500/30 bg-zinc-950 p-5 text-zinc-100 shadow-lg"
+  class="rounded-2xl border border-zinc-900/12 bg-white p-5 text-zinc-900 shadow-xs"
 >
-  <div class="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-3">
+  <div class="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-200 pb-3">
     <div class="flex items-center gap-2.5">
       <span class="relative flex h-2.5 w-2.5">
-        <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
-        <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
+        <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-rose-500 opacity-75"></span>
+        <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-rose-600"></span>
       </span>
-      <h2 class="font-mono-code text-xs font-bold uppercase tracking-wider text-emerald-300">
-        Live Wire · Server Island (On-Demand)
+      <h2 class="text-xs font-bold uppercase tracking-wider text-zinc-900">
+        Tin nóng quốc tế · Trực tiếp
       </h2>
     </div>
 
-    <div class="flex flex-wrap items-center gap-2 font-mono-code text-[11px] text-zinc-400">
-      <span class="rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-emerald-300">{modeLabel}</span>
-      <span>Render lúc: <strong class="text-white">{serverRenderedAt}</strong></span>
+    <div class="flex flex-wrap items-center gap-2 text-xs text-zinc-500">
+      <span class="rounded-full bg-rose-50 px-2.5 py-0.5 font-semibold text-rose-700">{wireBadge}</span>
+      <span>Cập nhật: <strong class="text-zinc-900">{serverRenderedAt}</strong></span>
     </div>
   </div>
 
@@ -90,10 +88,12 @@ try {
           href={story.url}
           target={story.url.startsWith('http') ? '_blank' : undefined}
           rel={story.url.startsWith('http') ? 'noopener noreferrer' : undefined}
-          class="group rounded-xl border border-white/10 bg-white/[0.03] p-3.5 transition-colors hover:border-emerald-400/50 hover:bg-white/[0.07]"
+          class="group rounded-xl border border-zinc-200 bg-zinc-50/70 p-3.5 transition-colors hover:border-amber-500/60 hover:bg-amber-50/40"
         >
-          <p class="font-mono-code text-[11px] text-emerald-400">LIVE #{idx + 1} · {story.meta}</p>
-          <p class="mt-1.5 line-clamp-2 text-sm font-medium leading-snug text-zinc-100 group-hover:text-emerald-200">
+          <p class="text-[11px] font-semibold uppercase tracking-wide text-amber-700">
+            Điểm tin #{idx + 1} · {story.meta}
+          </p>
+          <p class="mt-1.5 line-clamp-2 text-sm font-medium leading-snug text-zinc-900 group-hover:text-amber-800">
             {story.title}
           </p>
         </a>
