@@ -7,25 +7,33 @@ islands and deferred server-rendered components.
 
 ## Repository structure
 
-- `src/pages/` — Astro routes, including news, articles, categories, docs,
-  search, and the RSS endpoint.
-- `src/components/` — UI components grouped by Astro, React, Svelte, 3D
-  scenes, and server-rendered components.
-- `src/layouts/` — shared page layouts.
-- `src/styles/` — global styles.
-- `src/lib/` — shared application utilities.
-- `src/content.config.ts` — content collections and schemas.
-- `src/data/` — crawled news, metadata, and editorial Markdown/MDX content.
-- `public/` — static assets, including cover images.
-- `scripts/` — news crawler and asset-caching utilities.
-- `docs/` — project documentation and handbook content used by the site.
-- `tests/` — Vitest tests, primarily for crawler utilities.
-- `.github/workflows/` — CI and scheduled news crawling.
-- `astro.config.mjs`, `netlify.toml`, `vitest.config.mjs` — build, deployment,
-  and test configuration.
+```text
+.
+├── src/
+│   ├── pages/           # Astro routes and RSS endpoint
+│   ├── components/      # Astro, React, Svelte, 3D, and server components
+│   ├── layouts/         # Shared page layouts
+│   ├── styles/          # Global styles
+│   ├── lib/             # Shared utilities
+│   ├── data/            # Crawled news and editorial Markdown/MDX
+│   └── content.config.ts # Content collections and schemas
+├── public/              # Static assets and cover images
+├── scripts/             # News crawler and asset-caching utilities
+├── docs/                # Project documentation and site handbook
+├── tests/               # Vitest tests, primarily for crawler utilities
+├── .github/workflows/   # CI and scheduled news crawling
+├── astro.config.mjs     # Astro build configuration
+├── netlify.toml         # Deployment configuration
+└── vitest.config.mjs    # Test configuration
+```
 
 ## Common commands
 
 Use pnpm: `pnpm install`, `pnpm dev`, `pnpm test`, `pnpm check`, and
 `pnpm build`. The build also generates the Pagefind search index. Run
 `pnpm crawl` to refresh news data.
+
+## Commits
+
+Use Conventional Commits, for example `feat: add news filter` or
+`fix(crawler): handle missing images`.
