@@ -14,9 +14,11 @@ for (let round = 0; round < 3 && scenePool.length < 8; round++) {
   for (const cat of CATEGORIES) {
     if (scenePool.length >= 8) break;
     const pool = allArticles.filter((a) => a.category === cat.slug && a.image && !chosenSlugs.has(a.slug));
-    const sameOriginFirst = pool.filter(
-      (a) => Boolean(manifestMap[a.slug]) || Boolean(a.image?.startsWith('/'))
-    );
+    const cachedNewsFirst = pool.filter((a) => a.kind === 'crawled' && Boolean(manifestMap[a.slug]));
+    const sameOriginFirst =
+      cachedNewsFirst.length > 0
+        ? cachedNewsFirst
+        : pool.filter((a) => Boolean(manifestMap[a.slug]) || Boolean(a.image?.startsWith('/')));
     const fullFirst = sameOriginFirst.filter((a) => a.hasFullContent);
     const pick = fullFirst[0] || sameOriginFirst[0] || pool[0];
     if (pick) {
@@ -59,6 +61,9 @@ const spotlightSlugs = new Set<string>();
 const spotlightStories = [];
 for (const cat of CATEGORIES) {
   const best =
+    allArticles.find(
+      (a) => a.category === cat.slug && a.kind === 'crawled' && a.hasFullContent && a.image
+    ) ||
     allArticles.find((a) => a.category === cat.slug && a.hasFullContent && a.image) ||
     allArticles.find((a) => a.category === cat.slug);
   if (best && !spotlightSlugs.has(best.slug)) {
