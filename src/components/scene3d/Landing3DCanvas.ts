@@ -39,12 +39,17 @@ const VERMILION_HEX = 0xb83b24;
 const BRASS_HEX = 0xb68d40;
 const MUTED_RING_HEX = 0x8c877c;
 const GLOBE_RADIUS = 2.02;
+const GLOBE_CENTER_Y = 0.04;
 const PRIMARY_SCALE = 0.7;
 const WORLD_SCALE = 0.46;
-const MIN_CAM_Z = 2.85;
-const MAX_CAM_Z = 7.4;
+const MIN_SURFACE_DIST = 0.56;
+const MAX_SURFACE_DIST = 5.38;
+const SIDE_VIEW_DIST = 0.82;
+const MAX_TILT_RAD = 1.29; // ~74° near-ground horizon view
+const SIDE_VIEW_TILT_RAD = 1.22; // 70° cinematic landmark side profile
+const MAX_LAT_ROT = 1.32; // ~75.6° full-latitude centering
 
-const getDefaultCamZ = (aspect: number) => (aspect < 1.05 ? 6.5 : 5.75);
+const getDefaultSurfaceDist = (aspect: number) => (aspect < 1.05 ? 4.48 : 3.73);
 
 const ATMOSPHERE_VERTEX = `
   varying vec3 vNormalView;
@@ -301,16 +306,22 @@ function mountLandingScene(): SceneCleanupHandle | null {
   bronzeRim.position.set(-6, 3, -5);
   scene.add(bronzeRim);
 
-  const camera = new THREE.PerspectiveCamera(42, initialAspect, 0.1, 80);
-  let baseCamZ = getDefaultCamZ(initialAspect);
-  let zoomTargetZ = baseCamZ;
-  const baseCamY = 0.4;
-  const baseLookAt = new THREE.Vector3(0, 0.02, 0);
-  camera.position.set(0, baseCamY, baseCamZ);
+  const camera = new THREE.PerspectiveCamera(42, initialAspect, 0.03, 80);
+  let baseSurfaceDist = getDefaultSurfaceDist(initialAspect);
+  let targetSurfaceDist = baseSurfaceDist;
+  let currentSurfaceDist = baseSurfaceDist;
+  let tiltTargetRad = 0;
+  let currentTiltRad = 0;
+  let autoTiltLinked = true;
+  let orbitYawTarget = 0;
+  let currentOrbitYaw = 0;
+  const overviewLift = 0.36;
+  const baseLookAt = new THREE.Vector3(0, GLOBE_CENTER_Y, GLOBE_RADIUS);
+  camera.position.set(0, GLOBE_CENTER_Y + overviewLift, GLOBE_RADIUS + baseSurfaceDist);
   camera.lookAt(baseLookAt);
 
   const globeRoot = new THREE.Group();
-  globeRoot.position.set(0, 0.04, 0);
+  globeRoot.position.set(0, GLOBE_CENTER_Y, 0);
   scene.add(globeRoot);
 
   const globePivot = new THREE.Group();
@@ -524,10 +535,10 @@ function mountLandingScene(): SceneCleanupHandle | null {
 
   const allHitMeshes: THREE.Mesh[] = [...primaryHitMeshes, ...worldHitMeshes];
 
-  // Initial orientation facing lead landmark
+  // Initial orientation facing lead landmark at full latitude alignment
   const firstDir = pinEntries[0]?.surfaceDir || new THREE.Vector3(0, 0, 1);
   const rotState = {
-    x: THREE.MathUtils.clamp(Math.asin(THREE.MathUtils.clamp(firstDir.y, -1, 1)) * 0.62, -0.52, 0.52),
+    x: THREE.MathUtils.clamp(Math.asin(THREE.MathUtils.clamp(firstDir.y, -1, 1)), -MAX_LAT_ROT, MAX_LAT_ROT),
     y: -Math.atan2(firstDir.x, firstDir.z),
   };
   globePivot.rotation.set(rotState.x, rotState.y, 0);
@@ -556,6 +567,10 @@ function mountLandingScene(): SceneCleanupHandle | null {
   const zoomOutBtn = document.getElementById('globe-zoom-out') as HTMLButtonElement | null;
   const zoomInBtn = document.getElementById('globe-zoom-in') as HTMLButtonElement | null;
   const zoomLevelEl = document.getElementById('globe-zoom-level');
+  const tiltDownBtn = document.getElementById('globe-tilt-down') as HTMLButtonElement | null;
+  const tiltUpBtn = document.getElementById('globe-tilt-up') as HTMLButtonElement | null;
+  const tiltLevelEl = document.getElementById('globe-tilt-level');
+  const sideViewBtn = document.getElementById('globe-side-btn') as HTMLButtonElement | null;
   const pinSelectButtons = document.querySelectorAll<HTMLButtonElement>('[data-pin-select]');
 
   let activeCategory = 'all';
@@ -564,22 +579,68 @@ function mountLandingScene(): SceneCleanupHandle | null {
   let hoveredPinIndex: number | null = null;
   let hoveredWorldIndex: number | null = null;
   let focusedWorldIndex: number | null = null;
+  let activeTipHeight = pinEntries[0]?.tipHeight ?? 0.22;
   let autoRotateEnabled = !prefersReducedMotion;
   let isFlying = false;
   let lastFocusClock = performance.now();
   let lastCalloutKey = '';
 
-  const updateZoomReadout = () => {
-    if (!zoomLevelEl) return;
-    const factor = THREE.MathUtils.clamp(baseCamZ / Math.max(MIN_CAM_Z, zoomTargetZ), 0.7, 2.3);
-    zoomLevelEl.textContent = `${factor.toFixed(1)}×`;
+  const computeAutoTilt = (dist: number) => {
+    const closeFactor = THREE.MathUtils.clamp(
+      (baseSurfaceDist - dist) / Math.max(0.5, baseSurfaceDist - MIN_SURFACE_DIST),
+      0,
+      1
+    );
+    return THREE.MathUtils.smoothstep(closeFactor, 0.06, 0.88) * SIDE_VIEW_TILT_RAD;
   };
-  updateZoomReadout();
 
-  const setZoomTarget = (nextZ: number) => {
-    zoomTargetZ = THREE.MathUtils.clamp(nextZ, MIN_CAM_Z, MAX_CAM_Z);
+  const isSideViewActive = () => tiltTargetRad >= 0.72 && targetSurfaceDist <= 1.55;
+
+  const updateCameraHudReadouts = () => {
+    if (zoomLevelEl) {
+      const factor = THREE.MathUtils.clamp(
+        baseSurfaceDist / Math.max(MIN_SURFACE_DIST, targetSurfaceDist),
+        0.7,
+        7.0
+      );
+      zoomLevelEl.textContent = `${factor.toFixed(1)}×`;
+    }
+    if (tiltLevelEl) {
+      tiltLevelEl.textContent = `${Math.round(THREE.MathUtils.radToDeg(tiltTargetRad))}°`;
+    }
+    if (sideViewBtn) {
+      const active = isSideViewActive();
+      sideViewBtn.textContent = active ? 'Full Globe' : 'Side View';
+      sideViewBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      sideViewBtn.classList.toggle('bg-[#121212]', active);
+      sideViewBtn.classList.toggle('text-[#F3F0E8]', active);
+      sideViewBtn.classList.toggle('bg-[#FAF8F3]/95', !active);
+      sideViewBtn.classList.toggle('text-[#121212]', !active);
+    }
+  };
+  updateCameraHudReadouts();
+
+  const setZoomDistance = (nextDist: number) => {
+    targetSurfaceDist = THREE.MathUtils.clamp(nextDist, MIN_SURFACE_DIST, MAX_SURFACE_DIST);
     lastFocusClock = performance.now();
-    updateZoomReadout();
+    if (targetSurfaceDist >= baseSurfaceDist - 0.14) {
+      autoTiltLinked = true;
+      orbitYawTarget = shortestAngleTarget(orbitYawTarget, 0);
+    }
+    if (autoTiltLinked) {
+      tiltTargetRad = computeAutoTilt(targetSurfaceDist);
+    }
+    updateCameraHudReadouts();
+  };
+
+  const setManualTilt = (nextTiltRad: number) => {
+    autoTiltLinked = false;
+    tiltTargetRad = THREE.MathUtils.clamp(nextTiltRad, 0, MAX_TILT_RAD);
+    if (tiltTargetRad > 0.45 && targetSurfaceDist > 1.75) {
+      targetSurfaceDist = Math.min(targetSurfaceDist, 1.35);
+    }
+    lastFocusClock = performance.now();
+    updateCameraHudReadouts();
   };
 
   const updatePinListUI = () => {
@@ -677,9 +738,9 @@ function mountLandingScene(): SceneCleanupHandle | null {
   const rotateToDirection = (d: THREE.Vector3) => {
     const desiredY = shortestAngleTarget(rotState.y, -Math.atan2(d.x, d.z));
     const desiredX = THREE.MathUtils.clamp(
-      Math.asin(THREE.MathUtils.clamp(d.y, -1, 1)) * 0.62,
-      -0.68,
-      0.68
+      Math.asin(THREE.MathUtils.clamp(d.y, -1, 1)),
+      -MAX_LAT_ROT,
+      MAX_LAT_ROT
     );
     gsap.to(rotState, {
       x: desiredX,
@@ -690,12 +751,35 @@ function mountLandingScene(): SceneCleanupHandle | null {
     });
   };
 
+  const enterSideView = () => {
+    autoTiltLinked = true;
+    targetSurfaceDist = SIDE_VIEW_DIST;
+    tiltTargetRad = SIDE_VIEW_TILT_RAD;
+    lastFocusClock = performance.now();
+    const targetDir =
+      focusedWorldIndex !== null
+        ? worldEntries[focusedWorldIndex]?.surfaceDir
+        : visiblePins[activePinRank]?.surfaceDir;
+    if (targetDir) rotateToDirection(targetDir);
+    updateCameraHudReadouts();
+  };
+
+  const exitSideView = () => {
+    autoTiltLinked = true;
+    targetSurfaceDist = baseSurfaceDist;
+    tiltTargetRad = 0;
+    orbitYawTarget = shortestAngleTarget(orbitYawTarget, 0);
+    lastFocusClock = performance.now();
+    updateCameraHudReadouts();
+  };
+
   const focusPinByRank = (rank: number, animateSpin = true) => {
     if (visiblePins.length === 0) return;
     focusedWorldIndex = null;
     lastFocusClock = performance.now();
     activePinRank = ((rank % visiblePins.length) + visiblePins.length) % visiblePins.length;
     const targetEntry = visiblePins[activePinRank];
+    activeTipHeight = targetEntry.tipHeight;
     updateDock(targetEntry, activePinRank, visiblePins.length);
     refreshPinHighlights();
 
@@ -708,6 +792,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
     const wEntry = worldEntries[wIdx];
     if (!wEntry) return;
     focusedWorldIndex = wIdx;
+    activeTipHeight = wEntry.tipHeight;
     lastFocusClock = performance.now() + 1000;
     if (hudCoordsEl) {
       hudCoordsEl.textContent = formatCoordTelemetry(
@@ -774,15 +859,27 @@ function mountLandingScene(): SceneCleanupHandle | null {
   const onResetStage = () => {
     autoRotateEnabled = !prefersReducedMotion;
     syncAutoRotateLabel();
-    setZoomTarget(baseCamZ);
+    exitSideView();
     applyCategoryFilter('all', true);
   };
   resetBtn?.addEventListener('click', onResetStage);
 
-  const onZoomIn = () => setZoomTarget(zoomTargetZ - 0.75);
-  const onZoomOut = () => setZoomTarget(zoomTargetZ + 0.75);
+  const onZoomIn = () => setZoomDistance(targetSurfaceDist * 0.74);
+  const onZoomOut = () => setZoomDistance(targetSurfaceDist / 0.74);
+  const onTiltUp = () => setManualTilt(tiltTargetRad + 0.26);
+  const onTiltDown = () => setManualTilt(tiltTargetRad - 0.26);
+  const onToggleSideView = () => {
+    if (isSideViewActive()) {
+      exitSideView();
+    } else {
+      enterSideView();
+    }
+  };
   zoomInBtn?.addEventListener('click', onZoomIn);
   zoomOutBtn?.addEventListener('click', onZoomOut);
+  tiltUpBtn?.addEventListener('click', onTiltUp);
+  tiltDownBtn?.addEventListener('click', onTiltDown);
+  sideViewBtn?.addEventListener('click', onToggleSideView);
 
   const filterButtons = document.querySelectorAll<HTMLButtonElement>('[data-gallery-filter]');
   const filterHandlers: Array<{ btn: HTMLButtonElement; fn: () => void }> = [];
@@ -820,8 +917,17 @@ function mountLandingScene(): SceneCleanupHandle | null {
     if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
     if (e.key === 'ArrowLeft') focusPinByRank(activePinRank - 1, true);
     if (e.key === 'ArrowRight') focusPinByRank(activePinRank + 1, true);
-    if (e.key === '=' || e.key === '+') setZoomTarget(zoomTargetZ - 0.65);
-    if (e.key === '-' || e.key === '_') setZoomTarget(zoomTargetZ + 0.65);
+    if (e.key === '=' || e.key === '+') setZoomDistance(targetSurfaceDist * 0.78);
+    if (e.key === '-' || e.key === '_') setZoomDistance(targetSurfaceDist / 0.78);
+    if (e.key === 't' || e.key === 'T') onToggleSideView();
+    if (e.key === 'q' || e.key === 'Q') {
+      orbitYawTarget -= 0.45;
+      lastFocusClock = performance.now();
+    }
+    if (e.key === 'e' || e.key === 'E') {
+      orbitYawTarget += 0.45;
+      lastFocusClock = performance.now();
+    }
   };
   window.addEventListener('keydown', onKeyDown);
 
@@ -856,6 +962,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
   let smoothParallaxY = 0;
 
   let isDragging = false;
+  let isTilting = false;
   let dragLastX = 0;
   let dragLastY = 0;
   let dragStartX = 0;
@@ -892,6 +999,8 @@ function mountLandingScene(): SceneCleanupHandle | null {
     return Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y);
   };
 
+  const preventContextMenu = (e: MouseEvent) => e.preventDefault();
+
   const handlePointerDown = (e: PointerEvent) => {
     if (isFlying || isUiTarget(e.target)) return;
 
@@ -899,9 +1008,22 @@ function mountLandingScene(): SceneCleanupHandle | null {
       touchPointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
       if (touchPointers.size === 2) {
         isDragging = false;
+        isTilting = false;
         lastPinchDist = getTouchDistance();
         return;
       }
+    }
+
+    if (e.button === 2 || (e.button === 0 && e.shiftKey)) {
+      isTilting = true;
+      isDragging = false;
+      dragStartX = e.clientX;
+      dragStartY = e.clientY;
+      dragLastX = e.clientX;
+      dragLastY = e.clientY;
+      dragMoved = 0;
+      canvas.style.cursor = 'move';
+      return;
     }
 
     if (e.button !== 0 && e.pointerType !== 'touch') return;
@@ -923,7 +1045,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
       if (touchPointers.size === 2) {
         const nextDist = getTouchDistance();
         if (lastPinchDist !== null && nextDist > 0) {
-          setZoomTarget(zoomTargetZ - (nextDist - lastPinchDist) * 0.012);
+          setZoomDistance(targetSurfaceDist - (nextDist - lastPinchDist) * 0.008);
         }
         lastPinchDist = nextDist;
         return;
@@ -944,6 +1066,18 @@ function mountLandingScene(): SceneCleanupHandle | null {
       pointerNdc.copy(ndc);
     }
 
+    if (isTilting) {
+      const dx = e.clientX - dragLastX;
+      const dy = e.clientY - dragLastY;
+      dragLastX = e.clientX;
+      dragLastY = e.clientY;
+      dragMoved = Math.max(dragMoved, Math.hypot(e.clientX - dragStartX, e.clientY - dragStartY));
+
+      orbitYawTarget -= dx * 0.008;
+      setManualTilt(tiltTargetRad - dy * 0.0065);
+      return;
+    }
+
     if (isDragging) {
       const dx = e.clientX - dragLastX;
       const dy = e.clientY - dragLastY;
@@ -952,15 +1086,20 @@ function mountLandingScene(): SceneCleanupHandle | null {
       dragMoved = Math.max(dragMoved, Math.hypot(e.clientX - dragStartX, e.clientY - dragStartY));
 
       const zoomDragScale = THREE.MathUtils.clamp(
-        (camera.position.z - GLOBE_RADIUS) / Math.max(0.5, baseCamZ - GLOBE_RADIUS),
-        0.28,
+        currentSurfaceDist / Math.max(0.5, baseSurfaceDist),
+        0.14,
         1.3
       );
 
-      rotState.y += dx * 0.0065 * zoomDragScale;
-      rotState.x = THREE.MathUtils.clamp(rotState.x + dy * 0.0055 * zoomDragScale, -0.68, 0.68);
-      inertiaVelY = dx * 0.0065 * zoomDragScale;
-      inertiaVelX = dy * 0.0055 * zoomDragScale;
+      const cosA = Math.cos(currentOrbitYaw);
+      const sinA = Math.sin(currentOrbitYaw);
+      const dLon = dx * cosA + dy * sinA;
+      const dLat = -dx * sinA + dy * cosA;
+
+      rotState.y += dLon * 0.0062 * zoomDragScale;
+      rotState.x = THREE.MathUtils.clamp(rotState.x + dLat * 0.0052 * zoomDragScale, -MAX_LAT_ROT, MAX_LAT_ROT);
+      inertiaVelY = dLon * 0.0062 * zoomDragScale;
+      inertiaVelX = dLat * 0.0052 * zoomDragScale;
       return;
     }
 
@@ -983,8 +1122,9 @@ function mountLandingScene(): SceneCleanupHandle | null {
       touchPointers.delete(e.pointerId);
       if (touchPointers.size < 2) lastPinchDist = null;
     }
-    if (!isDragging) return;
+    if (!isDragging && !isTilting) return;
     isDragging = false;
+    isTilting = false;
     lastFocusClock = performance.now();
     canvas.style.cursor =
       hoveredPinIndex !== null || hoveredWorldIndex !== null ? 'pointer' : 'grab';
@@ -993,19 +1133,20 @@ function mountLandingScene(): SceneCleanupHandle | null {
   const handleWheel = (e: WheelEvent) => {
     if (isFlying) return;
     const isPinch = e.ctrlKey;
-    if (!isPinch && e.deltaY > 0 && zoomTargetZ >= baseCamZ - 0.04) {
+    if (!isPinch && e.deltaY > 0 && targetSurfaceDist >= baseSurfaceDist - 0.05) {
       return; // Allow natural downward page scroll when at default 1.0x framing
     }
     e.preventDefault();
-    setZoomTarget(zoomTargetZ + e.deltaY * (isPinch ? 0.012 : 0.0032));
+    const factor = Math.exp(e.deltaY * (isPinch ? 0.0055 : 0.0014));
+    setZoomDistance(targetSurfaceDist * factor);
   };
 
   const handleDblClick = (e: MouseEvent) => {
     if (isFlying || isUiTarget(e.target) || dragMoved > 8) return;
-    if (zoomTargetZ > 4.0) {
-      setZoomTarget(zoomTargetZ - 1.25);
+    if (targetSurfaceDist > 1.55) {
+      enterSideView();
     } else {
-      setZoomTarget(baseCamZ);
+      exitSideView();
     }
   };
 
@@ -1042,7 +1183,12 @@ function mountLandingScene(): SceneCleanupHandle | null {
       const globeWorld = new THREE.Vector3();
       globeRoot.getWorldPosition(globeWorld);
       const outward = tipWorld.clone().sub(globeWorld).normalize();
-      const destCam = tipWorld.clone().addScaledVector(outward, 1.45);
+      const fromCam = camera.position.clone().sub(tipWorld);
+      const flyDir =
+        fromCam.lengthSq() > 0.01
+          ? outward.clone().multiplyScalar(0.55).addScaledVector(fromCam.normalize(), 0.75).normalize()
+          : outward;
+      const destCam = tipWorld.clone().addScaledVector(flyDir, 1.05);
 
       flightState.camX = camera.position.x;
       flightState.camY = camera.position.y;
@@ -1073,10 +1219,16 @@ function mountLandingScene(): SceneCleanupHandle | null {
     }
 
     if (typeof hitData.worldLandmarkIndex === 'number') {
-      focusWorldLandmark(hitData.worldLandmarkIndex);
+      const wIdx = hitData.worldLandmarkIndex;
+      if (focusedWorldIndex === wIdx && !isSideViewActive()) {
+        enterSideView();
+      } else {
+        focusWorldLandmark(wIdx);
+      }
     }
   };
 
+  canvas.addEventListener('contextmenu', preventContextMenu);
   canvas.addEventListener('pointerdown', handlePointerDown);
   canvas.addEventListener('click', handleClick);
   canvas.addEventListener('dblclick', handleDblClick);
@@ -1088,14 +1240,14 @@ function mountLandingScene(): SceneCleanupHandle | null {
   const syncRendererSize = () => {
     const { width, height } = measureStage();
     const aspect = width / Math.max(1, height);
-    const prevBase = baseCamZ;
-    baseCamZ = getDefaultCamZ(aspect);
-    if (Math.abs(zoomTargetZ - prevBase) < 0.08) {
-      zoomTargetZ = baseCamZ;
+    const prevBase = baseSurfaceDist;
+    baseSurfaceDist = getDefaultSurfaceDist(aspect);
+    if (Math.abs(targetSurfaceDist - prevBase) < 0.08) {
+      targetSurfaceDist = baseSurfaceDist;
     }
     camera.aspect = aspect;
     camera.updateProjectionMatrix();
-    updateZoomReadout();
+    updateCameraHudReadouts();
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.setSize(width, height, false);
   };
@@ -1108,6 +1260,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
   let rafId = 0;
   let elapsed = 0;
   let lastNow = performance.now();
+  let currentLookHeight = 0;
   const lookAtCurrent = baseLookAt.clone();
   const tipWorldVec = new THREE.Vector3();
   const globeWorldVec = new THREE.Vector3();
@@ -1124,10 +1277,10 @@ function mountLandingScene(): SceneCleanupHandle | null {
     smoothParallaxX = THREE.MathUtils.lerp(smoothParallaxX, parallaxTargetX, 0.06);
     smoothParallaxY = THREE.MathUtils.lerp(smoothParallaxY, parallaxTargetY, 0.06);
 
-    if (!isDragging && !isFlying) {
+    if (!isDragging && !isTilting && !isFlying) {
       if (Math.abs(inertiaVelY) > 0.0005 || Math.abs(inertiaVelX) > 0.0005) {
         rotState.y += inertiaVelY;
-        rotState.x = THREE.MathUtils.clamp(rotState.x + inertiaVelX, -0.68, 0.68);
+        rotState.x = THREE.MathUtils.clamp(rotState.x + inertiaVelX, -MAX_LAT_ROT, MAX_LAT_ROT);
         inertiaVelY *= 0.92;
         inertiaVelX *= 0.92;
       } else if (
@@ -1135,17 +1288,24 @@ function mountLandingScene(): SceneCleanupHandle | null {
         hoveredPinIndex === null &&
         hoveredWorldIndex === null &&
         now - lastHoverClock > 1200 &&
-        now - lastFocusClock > 3500 &&
-        activeCategory === 'all'
+        now - lastFocusClock > 3500
       ) {
-        rotState.y += dt * 0.032;
+        if (currentSurfaceDist < 1.35 && currentTiltRad > 0.65) {
+          orbitYawTarget += dt * 0.14;
+        } else if (
+          currentSurfaceDist >= baseSurfaceDist - 0.35 &&
+          currentTiltRad < 0.25 &&
+          activeCategory === 'all'
+        ) {
+          rotState.y += dt * 0.032;
+        }
       }
     }
 
     globePivot.rotation.x = THREE.MathUtils.lerp(globePivot.rotation.x, rotState.x, 0.14);
     globePivot.rotation.y = THREE.MathUtils.lerp(globePivot.rotation.y, rotState.y, 0.14);
 
-    if (pointerInsideStage && !isDragging && !isFlying) {
+    if (pointerInsideStage && !isDragging && !isTilting && !isFlying) {
       raycaster.setFromCamera(pointerNdc, camera);
       const hits = raycaster.intersectObjects(allHitMeshes, false);
 
@@ -1197,19 +1357,44 @@ function mountLandingScene(): SceneCleanupHandle | null {
       lookAtCurrent.set(flightState.targetX, flightState.targetY, flightState.targetZ);
       camera.lookAt(lookAtCurrent);
     } else {
+      currentSurfaceDist = THREE.MathUtils.lerp(currentSurfaceDist, targetSurfaceDist, 0.11);
+      currentTiltRad = THREE.MathUtils.lerp(currentTiltRad, tiltTargetRad, 0.11);
+      currentOrbitYaw = THREE.MathUtils.lerp(currentOrbitYaw, orbitYawTarget, 0.11);
+
       const parallaxZoomAtten = THREE.MathUtils.clamp(
-        (camera.position.z - GLOBE_RADIUS) / Math.max(0.5, baseCamZ - GLOBE_RADIUS),
-        0.35,
+        currentSurfaceDist / Math.max(0.5, baseSurfaceDist),
+        0.22,
         1.1
       );
-      const desiredCamX = smoothParallaxX * 0.25 * parallaxZoomAtten;
-      const desiredCamY = baseCamY * parallaxZoomAtten + smoothParallaxY * 0.16 * parallaxZoomAtten;
-      camera.position.x = THREE.MathUtils.lerp(camera.position.x, desiredCamX, 0.08);
-      camera.position.y = THREE.MathUtils.lerp(camera.position.y, desiredCamY, 0.08);
-      camera.position.z = THREE.MathUtils.lerp(camera.position.z, zoomTargetZ, 0.12);
+      const tiltNorm = THREE.MathUtils.clamp(currentTiltRad / SIDE_VIEW_TILT_RAD, 0, 1);
+      currentLookHeight = THREE.MathUtils.lerp(
+        currentLookHeight,
+        activeTipHeight * 0.48 * tiltNorm,
+        0.12
+      );
 
-      lookAtCurrent.x = THREE.MathUtils.lerp(lookAtCurrent.x, -smoothParallaxX * 0.06 * parallaxZoomAtten, 0.08);
-      lookAtCurrent.y = THREE.MathUtils.lerp(lookAtCurrent.y, baseLookAt.y - smoothParallaxY * 0.05 * parallaxZoomAtten, 0.08);
+      const targetX = -smoothParallaxX * 0.06 * parallaxZoomAtten;
+      const targetY = GLOBE_CENTER_Y - smoothParallaxY * 0.05 * parallaxZoomAtten;
+      const targetZ = GLOBE_RADIUS + currentLookHeight;
+
+      const effAz = currentOrbitYaw + smoothParallaxX * 0.08 * parallaxZoomAtten;
+      const effTilt = THREE.MathUtils.clamp(
+        currentTiltRad - smoothParallaxY * 0.045 * parallaxZoomAtten,
+        0,
+        MAX_TILT_RAD + 0.04
+      );
+      const sinT = Math.sin(effTilt);
+      const cosT = Math.cos(effTilt);
+      const sinA = Math.sin(effAz);
+      const cosA = Math.cos(effAz);
+
+      const camX = targetX + currentSurfaceDist * sinT * sinA;
+      const camY = targetY + overviewLift * (1 - tiltNorm) - currentSurfaceDist * sinT * cosA;
+      const camZ = targetZ + currentSurfaceDist * cosT;
+
+      camera.up.set(-sinA * cosT, cosA * cosT, sinT).normalize();
+      camera.position.set(camX, camY, camZ);
+      lookAtCurrent.set(targetX, targetY, targetZ);
       camera.lookAt(lookAtCurrent);
     }
 
@@ -1289,6 +1474,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
     destroy: () => {
       cancelAnimationFrame(rafId);
       resizeObserver.disconnect();
+      canvas.removeEventListener('contextmenu', preventContextMenu);
       canvas.removeEventListener('pointerdown', handlePointerDown);
       canvas.removeEventListener('click', handleClick);
       canvas.removeEventListener('dblclick', handleDblClick);
@@ -1301,6 +1487,9 @@ function mountLandingScene(): SceneCleanupHandle | null {
       resetBtn?.removeEventListener('click', onResetStage);
       zoomInBtn?.removeEventListener('click', onZoomIn);
       zoomOutBtn?.removeEventListener('click', onZoomOut);
+      tiltUpBtn?.removeEventListener('click', onTiltUp);
+      tiltDownBtn?.removeEventListener('click', onTiltDown);
+      sideViewBtn?.removeEventListener('click', onToggleSideView);
       prevBtn?.removeEventListener('click', onPrev);
       nextBtn?.removeEventListener('click', onNext);
       filterHandlers.forEach(({ btn, fn }) => btn.removeEventListener('click', fn));

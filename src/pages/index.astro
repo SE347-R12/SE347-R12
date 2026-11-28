@@ -264,7 +264,7 @@ const serializedSceneStories = JSON.stringify(sceneStories).replace(/<\//g, '<\\
         <div
           id="globe-stage-wrap"
           data-island="webgl"
-          data-island-label="Three.js Interactive Obsidian Globe · Natural Earth + 100 Landmarks + Zoom"
+          data-island-label="Three.js Interactive Obsidian Globe · 100 Landmarks · Zoom & Side-View Tilt"
           class="relative h-[470px] overflow-hidden bg-[#F3F0E8] sm:h-[540px] lg:col-span-7 lg:h-[calc(100svh-57px)] lg:min-h-[600px] lg:max-h-[780px] xl:col-span-8"
         >
           <canvas
@@ -316,15 +316,11 @@ const serializedSceneStories = JSON.stringify(sceneStories).replace(/<\//g, '<\\
             )
           }
 
-          <!-- Bottom-Left Corner HUD: Interaction Guide, Zoom Controls & Playback -->
+          <!-- Bottom-Left Corner HUD: Zoom, Tilt Angle, Side View & Playback -->
           <div
             data-ui-panel
             class="pointer-events-auto absolute bottom-3.5 left-3.5 z-20 flex flex-wrap items-center gap-1.5 font-mono-code text-[10px] uppercase tracking-wider"
           >
-            <span class="hidden rounded-none border border-[#121212]/20 bg-[#FAF8F3]/92 px-2.5 py-1 text-[#52504A] backdrop-blur-xs sm:inline-block">
-              100 3D Landmarks · Drag 360° · Scroll to Zoom
-            </span>
-
             <div class="inline-flex items-center rounded-none border border-[#121212]/30 bg-[#FAF8F3]/95 backdrop-blur-xs">
               <button
                 id="globe-zoom-out"
@@ -352,6 +348,43 @@ const serializedSceneStories = JSON.stringify(sceneStories).replace(/<\//g, '<\\
               </button>
             </div>
 
+            <div class="inline-flex items-center rounded-none border border-[#121212]/30 bg-[#FAF8F3]/95 backdrop-blur-xs">
+              <button
+                id="globe-tilt-down"
+                type="button"
+                aria-label="Tilt toward top-down"
+                title="Tilt toward top-down"
+                class="cursor-pointer px-2 py-1 font-bold text-[#121212] transition-colors hover:bg-[#121212] hover:text-[#F3F0E8]"
+              >
+                −
+              </button>
+              <span
+                id="globe-tilt-level"
+                title="Camera pitch angle (0° top-down to 74° side view)"
+                class="border-x border-[#121212]/20 px-2 py-1 font-semibold text-[#121212]"
+              >
+                0°
+              </span>
+              <button
+                id="globe-tilt-up"
+                type="button"
+                aria-label="Tilt toward side view"
+                title="Tilt toward side view"
+                class="cursor-pointer px-2 py-1 font-bold text-[#121212] transition-colors hover:bg-[#121212] hover:text-[#F3F0E8]"
+              >
+                +
+              </button>
+            </div>
+
+            <button
+              id="globe-side-btn"
+              type="button"
+              aria-pressed="false"
+              class="cursor-pointer rounded-none border border-[#121212] bg-[#FAF8F3]/95 px-2.5 py-1 font-semibold text-[#121212] transition-colors hover:bg-[#121212] hover:text-[#F3F0E8]"
+            >
+              Side View
+            </button>
+
             <button
               id="globe-autorotate-btn"
               type="button"
@@ -367,6 +400,13 @@ const serializedSceneStories = JSON.stringify(sceneStories).replace(/<\//g, '<\\
             >
               Reset
             </button>
+          </div>
+
+          <div
+            data-ui-panel
+            class="pointer-events-none absolute right-3.5 bottom-3.5 z-20 hidden rounded-none border border-[#121212]/20 bg-[#FAF8F3]/92 px-2.5 py-1 font-mono-code text-[10px] uppercase tracking-wider text-[#52504A] backdrop-blur-xs xl:block"
+          >
+            Drag: Rotate · Scroll: Zoom · Right-Drag: Tilt &amp; Orbit
           </div>
 
           <!-- Dynamic 3D-Projected Landmark Callout -->
