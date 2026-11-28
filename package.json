@@ -1,16 +1,16 @@
 {
   "name": "astrapress-se347",
-  "version": "1.0.0",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@10.30.3",
+  "packageManager": "pnpm@12.23.0",
   "scripts": {
     "dev": "astro dev",
     "crawl": "node scripts/crawl.mjs",
     "test": "vitest run",
     "check": "astro check",
     "build": "astro build && pagefind --site dist",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "astro": "astro"
   },
   "dependencies": {
     "@astrojs/mdx": "^8.1.6",
