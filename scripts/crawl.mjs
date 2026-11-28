@@ -16,6 +16,7 @@ import {
   stripHtml,
   upgradeImageUrl,
 } from './crawl-utils.mjs';
+import { cache3DCovers } from './cache-3d-covers.mjs';
 
 const ROOT_DIR = process.cwd();
 const DATA_DIR = path.join(ROOT_DIR, 'src', 'data');
@@ -491,6 +492,13 @@ async function run() {
   await fs.mkdir(DATA_DIR, { recursive: true });
   await fs.writeFile(ARTICLES_PATH, JSON.stringify(capped, null, 2) + '\n', 'utf8');
   await fs.writeFile(META_PATH, JSON.stringify(meta, null, 2) + '\n', 'utf8');
+
+  try {
+    const manifest = await cache3DCovers(capped, ROOT_DIR);
+    console.log(`[crawler] Cached ${Object.keys(manifest).length} same-origin 3D cover images.`);
+  } catch (err) {
+    console.warn('[crawler] 3D cover cache warning:', err?.message || err);
+  }
 
   console.log(
     `[crawler] Wrote ${capped.length} validated articles (${fullTextArticles} full-text) to src/data/articles.json`
