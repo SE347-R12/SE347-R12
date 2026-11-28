@@ -1,0 +1,74 @@
+---
+import type { UnifiedArticle } from '../../lib/news';
+import { formatDateVi, getCategoryMeta } from '../../lib/news';
+
+interface Props {
+  article: UnifiedArticle;
+  compact?: boolean;
+}
+
+const { article, compact = false } = Astro.props;
+const cat = getCategoryMeta(article.category);
+const coverImage = article.image || '/editorial-covers/fallback-news.svg';
+---
+
+<article
+  class="group flex flex-col overflow-hidden rounded-2xl border border-zinc-900/10 bg-white shadow-xs transition-all hover:-translate-y-0.5 hover:border-amber-500/40 hover:shadow-md"
+>
+  <a href={`/article/${article.slug}`} class="relative block aspect-16/10 overflow-hidden bg-zinc-950">
+    <img
+      src={coverImage}
+      alt={article.title}
+      loading="lazy"
+      decoding="async"
+      referrerpolicy="no-referrer"
+      transition:name={`cover-${article.slug}`}
+      class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+    />
+    <div class="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent"></div>
+    <div class="absolute bottom-3 left-3 flex flex-wrap items-center gap-1.5">
+      <span
+        class="rounded-full bg-zinc-950/85 px-2.5 py-0.5 font-mono-code text-[11px] font-semibold uppercase tracking-wide text-amber-300 backdrop-blur"
+      >
+        {cat.label}
+      </span>
+      {
+        article.kind === 'editorial' && (
+          <span class="rounded-full bg-amber-500 px-2.5 py-0.5 font-mono-code text-[11px] font-bold text-zinc-950">
+            Longform MDX
+          </span>
+        )
+      }
+    </div>
+  </a>
+
+  <div class="flex flex-1 flex-col justify-between p-5">
+    <div>
+      <div class="mb-2 flex items-center justify-between gap-2 font-mono-code text-xs text-zinc-500">
+        <span class="truncate font-semibold text-zinc-700">{article.source}</span>
+        <span class="shrink-0">{formatDateVi(article.publishedAt)}</span>
+      </div>
+
+      <h3
+        transition:name={`title-${article.slug}`}
+        class:list={[
+          'font-editorial font-semibold leading-snug text-zinc-950 transition-colors group-hover:text-amber-700',
+          compact ? 'text-lg' : 'text-xl',
+        ]}
+      >
+        <a href={`/article/${article.slug}`}>{article.title}</a>
+      </h3>
+
+      {
+        !compact && (
+          <p class="mt-2.5 line-clamp-3 text-sm leading-relaxed text-zinc-600">{article.excerpt}</p>
+        )
+      }
+    </div>
+
+    <div class="mt-4 flex items-center justify-between border-t border-zinc-100 pt-3 font-mono-code text-xs text-zinc-500">
+      <span>{article.readingTime} phút đọc</span>
+      <span class="uppercase">{article.sourceLang}</span>
+    </div>
+  </div>
+</article>

@@ -1,0 +1,45 @@
+---
+title: "Kiến trúc Islands & Zero-JS trong Astro 7: Vì sao báo chí hiện đại quay lại Static-First?"
+excerpt: "Phân tích cách Astro 7 kết hợp trình biên dịch Rust, Content Layer API và kiến trúc Islands để phục vụ trang đọc báo tức thì mà vẫn gánh được các trải nghiệm WebGL 3D phức tạp."
+category: "technology"
+source: "AstraPress Editorial"
+sourceLang: "vi"
+author: "Ban Biên Tập Công Nghệ · SE347-R12"
+publishedAt: "2026-11-28T07:00:00Z"
+image: "/editorial-covers/islands-arch.svg"
+readingTime: 6
+featured: true
+---
+
+Trong suốt nhiều năm, phần lớn website tin tức hiện đại rơi vào cái bẫy của **Single Page Application (SPA)**: người đọc chỉ muốn mở một bài báo 1.200 chữ, nhưng trình duyệt phải tải hàng trăm kilobyte JavaScript để *hydrate* cả phần header, footer và nội dung tĩnh vốn không bao giờ thay đổi sau khi xuất bản.
+
+**Astro** đảo ngược giả định đó ngay từ thiết kế gốc.
+
+## 1. Zero-JS by Default: Trả lại HTML thuần cho nội dung tĩnh
+
+Khi Astro build một trang đọc báo như chính bài viết bạn đang đọc, toàn bộ frontmatter (`---`) chạy lúc build (hoặc trên server khi bật on-demand), render ra HTML + CSS thuần túy và **loại bỏ JavaScript mặc định** ở phía client.
+
+> "Cách nhanh nhất để trình duyệt thực thi JavaScript là đừng gửi JavaScript xuống nếu phần giao diện đó không cần tương tác."
+
+Điều này tạo ra khác biệt cực lớn khi đo bằng Core Web Vitals:
+
+- **LCP (Largest Contentful Paint)** giảm mạnh vì trình duyệt vẽ tiêu đề và ảnh bìa ngay lập tức mà không chờ JS parse/execute.
+- **TBT (Total Blocking Time)** gần bằng `0 ms` trên các trang bài viết thuần túy.
+- **Cô lập hoàn toàn theo route**: Trang chủ `/` của AstraPress chạy một cảnh 3D Three.js + GSAP ScrollTrigger hoàn chỉnh, nhưng khi bạn chuyển sang trang bài viết này, bundle Three.js **không hề tồn tại** trong tài nguyên trang bài viết.
+
+## 2. Islands Architecture: Trộn React, Svelte và Vanilla WebGL
+
+Không phải mọi thành phần đều đứng yên. Một tòa soạn hiện đại vẫn cần:
+
+1. **Thanh công cụ đọc bài** (tăng cỡ chữ, đổi nền Light/Sepia/Dark, thanh tiến độ cuộn) → được viết bằng **Svelte 5** và gắn directive `client:visible`.
+2. **Bộ lọc tin & Danh sách đọc sau** trên trang `/news` → viết bằng **React** và gắn `client:idle`.
+3. **Trang bìa 3D Scrollytelling** tại `/` → viết bằng **Three.js + GSAP + Lenis** thuần để tối ưu FPS.
+4. **Live Breaking Ticker** → chạy dưới dạng **Server Island (`server:defer`)** trên Netlify Functions.
+
+Nhờ cơ chế Islands, Astro trở thành khung xương trung tính (**UI-framework agnostic**): mỗi đảo tự quyết định công nghệ phù hợp nhất và thời điểm *hydrate* riêng.
+
+## 3. Astro 7 & Content Layer API
+
+Ở phiên bản mới, Astro hợp nhất dữ liệu cục bộ (`.mdx`) và dữ liệu cào tự động (`articles.json` do GitHub Actions cập nhật định kỳ) thông qua **Content Layer API** trong `src/content.config.ts` với xác thực kiểu nghiêm ngặt bằng **Zod**.
+
+Hãy thử bật nút **X-Ray Islands** trên thanh điều hướng phía trên để quan sát trực tiếp ranh giới các đảo tĩnh và đảo động ngay trên giao diện này.

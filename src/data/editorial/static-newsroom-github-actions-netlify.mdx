@@ -1,0 +1,36 @@
+---
+title: "Vận hành Tòa soạn Tĩnh không Backend: GitHub Actions Crawler, Server Islands & Netlify"
+excerpt: "Mô hình JAMstack thế hệ mới thay thế backend truyền thống cho web tin tức: tự động thu thập RSS/API theo lịch, đóng gói tìm kiếm Pagefind và render nóng từng phần với Server Islands."
+category: "science"
+source: "AstraPress Editorial"
+sourceLang: "vi"
+author: "Tổ Hạ Tầng & Tự Động Hóa · SE347-R12"
+publishedAt: "2026-11-26T10:15:00Z"
+image: "/editorial-covers/pipeline-netlify.svg"
+readingTime: 6
+featured: true
+---
+
+Một câu hỏi thường gặp khi xây dựng web đọc báo là: *"Nếu không tự dựng backend và database, làm sao trang web vẫn có tin mới hàng ngày, tìm kiếm toàn văn và dữ liệu thời gian thực?"*
+
+Câu trả lời của AstraPress là kết hợp **Static Generation theo lịch**, **Static Search Index**, và **On-demand Server Islands**.
+
+## 1. GitHub Actions làm bộ thu thập dữ liệu định kỳ
+
+Thay vì nuôi một server Node.js 24/7 chỉ để chạy cronjob, workflow `.github/workflows/crawl-news.yml` chạy mỗi 6 giờ trên hạ tầng GitHub Actions:
+
+- Thu thập song song nhiều nguồn công khai (VnExpress RSS, BBC RSS, DEV Community API, The Guardian API).
+- Chuẩn hóa dữ liệu về một schema duy nhất và kiểm tra hợp lệ bằng **Zod** để bảo đảm không một bản tin lỗi định dạng nào làm sập bước build.
+- Chỉ khi có bài viết mới, workflow mới commit cập nhật `src/data/articles.json` và kích hoạt Netlify build bản HTML mới.
+
+## 2. Tìm kiếm toàn văn không cần Elasticsearch nhờ Pagefind
+
+Sau khi `astro build` xuất ra toàn bộ các trang tĩnh trong `dist/`, công cụ **Pagefind** quét trực tiếp nội dung HTML (đánh dấu bằng `data-pagefind-body`) và cắt nhỏ thành các *index chunks* tĩnh. Khi người dùng vào `/search`, trình duyệt chỉ tải đúng vài KB chunk khớp từ khóa mà không cần server tìm kiếm nào đứng sau.
+
+## 3. SSG hay SSR? Dùng cả hai trên cùng một trang
+
+Với adapter `@astrojs/netlify` và cấu hình mặc định `output: 'static'`, 99% trang web được phục vụ trực tiếp từ CDN toàn cầu. Riêng khu vực **Live Breaking Ticker** trên `/news` gắn `server:defer`: phần vỏ tĩnh xuất hiện tức thì trong khi riêng widget đó chạy trên **Netlify Functions** để lấy dữ liệu thời gian thực mỗi lần tải lại trang.
+
+## 4. Bàn giao cho biên tập viên không rành kỹ thuật
+
+Trong thực tế triển khai cho khách hàng non-tech, nhóm kỹ thuật không yêu cầu biên tập viên mở VS Code hay gõ Git: chỉ cần gắn thêm Headless CMS (như **Decap CMS**, **Keystatic** hoặc **Sanity**) kèm **Netlify Build Hook** — biên tập viên bấm *Publish* trên giao diện web là GitHub Actions/Netlify tự động xuất bản trong vài chục giây.

@@ -1,0 +1,268 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import { Font } from 'astro:assets';
+import crawlMeta from '../data/crawl-meta.json';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  darkHeader?: boolean;
+  fullBleed?: boolean;
+}
+
+const {
+  title,
+  description = 'AstraPress — Tạp chí Số & Tòa soạn Tin tức Thế hệ mới vận hành trên Astro 7, 3D Scrollytelling, GitHub Actions & Netlify.',
+  darkHeader = false,
+  fullBleed = false,
+} = Astro.props;
+
+const pathname = Astro.url.pathname;
+const buildTimestamp = new Intl.DateTimeFormat('vi-VN', {
+  dateStyle: 'short',
+  timeStyle: 'medium',
+  timeZone: 'Asia/Ho_Chi_Minh',
+}).format(new Date());
+
+const crawledTimestamp = crawlMeta?.lastCrawledAt
+  ? new Intl.DateTimeFormat('vi-VN', {
+      dateStyle: 'short',
+      timeStyle: 'short',
+      timeZone: 'Asia/Ho_Chi_Minh',
+    }).format(new Date(crawlMeta.lastCrawledAt))
+  : buildTimestamp;
+
+const navLinks = [
+  { href: '/', label: '3D Cover' },
+  { href: '/news', label: 'Tòa soạn' },
+  { href: '/category/technology', label: 'Công nghệ' },
+  { href: '/category/world', label: 'Thế giới' },
+  { href: '/search', label: 'Tìm kiếm' },
+  { href: '/architecture', label: 'Kiến trúc & Demo' },
+];
+---
+
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" type="application/rss+xml" title="AstraPress RSS" href="/rss.xml" />
+    <title>{title} · AstraPress</title>
+    <Font cssVariable="--font-serif" preload />
+    <Font cssVariable="--font-sans" preload />
+    <Font cssVariable="--font-mono" />
+    <ClientRouter />
+  </head>
+  <body class={darkHeader ? 'bg-[#07090e] text-zinc-100' : 'bg-[#faf8f3] text-zinc-900'}>
+    <header
+      data-island="static"
+      data-island-label="Static Astro Header · 0KB JS"
+      class:list={[
+        'sticky top-0 z-50 border-b backdrop-blur-md transition-colors',
+        darkHeader
+          ? 'border-white/10 bg-[#07090e]/75 text-zinc-100'
+          : 'border-zinc-900/10 bg-[#faf8f3]/85 text-zinc-900',
+      ]}
+    >
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
+        <a href="/" class="group flex items-center gap-2.5">
+          <span
+            class="flex h-8 w-8 items-center justify-center rounded-lg bg-amber-500 font-editorial text-lg font-bold text-zinc-950 transition-transform group-hover:scale-105"
+          >
+            A
+          </span>
+          <div>
+            <span class="font-editorial text-xl font-semibold tracking-tight">AstraPress</span>
+            <span
+              class:list={[
+                'ml-2 hidden rounded px-1.5 py-0.5 font-mono-code text-[10px] uppercase tracking-wider sm:inline-block',
+                darkHeader ? 'bg-white/10 text-amber-300' : 'bg-zinc-900/5 text-amber-700',
+              ]}
+            >
+              Astro 7
+            </span>
+          </div>
+        </a>
+
+        <nav class="hidden items-center gap-1 lg:flex" aria-label="Điều hướng chính">
+          {
+            navLinks.map((link) => {
+              const isActive =
+                link.href === '/'
+                  ? pathname === '/'
+                  : pathname === link.href || pathname.startsWith(`${link.href}/`);
+              return (
+                <a
+                  href={link.href}
+                  class:list={[
+                    'rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors',
+                    isActive
+                      ? darkHeader
+                        ? 'bg-amber-400/20 text-amber-300'
+                        : 'bg-zinc-900 text-amber-300'
+                      : darkHeader
+                        ? 'text-zinc-300 hover:bg-white/10 hover:text-white'
+                        : 'text-zinc-700 hover:bg-zinc-900/5 hover:text-zinc-950',
+                  ]}
+                >
+                  {link.label}
+                </a>
+              );
+            })
+          }
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button
+            id="xray-toggle-btn"
+            type="button"
+            aria-pressed="false"
+            title="Bật chế độ soi ranh giới Astro Islands phục vụ thuyết trình"
+            class:list={[
+              'flex items-center gap-1.5 rounded-full border px-3 py-1.5 font-mono-code text-xs font-semibold transition-all cursor-pointer',
+              darkHeader
+                ? 'border-white/20 bg-white/5 text-zinc-200 hover:border-amber-400/60 hover:text-amber-300'
+                : 'border-zinc-900/15 bg-white text-zinc-800 hover:border-amber-600 hover:text-amber-700',
+            ]}
+          >
+            <span class="h-2 w-2 rounded-full bg-emerald-400" id="xray-dot"></span>
+            <span>X-Ray Islands</span>
+          </button>
+
+          <a
+            href="/news"
+            class:list={[
+              'rounded-full px-3 py-1.5 text-xs font-semibold lg:hidden',
+              darkHeader ? 'bg-amber-400 text-zinc-950' : 'bg-zinc-900 text-white',
+            ]}
+          >
+            Tin mới
+          </a>
+        </div>
+      </div>
+
+      <div
+        class:list={[
+          'flex items-center gap-2 overflow-x-auto border-t px-4 py-2 text-xs lg:hidden',
+          darkHeader ? 'border-white/10' : 'border-zinc-900/10',
+        ]}
+      >
+        {
+          navLinks.map((link) => (
+            <a
+              href={link.href}
+              class:list={[
+                'shrink-0 rounded-full px-2.5 py-1 font-medium',
+                pathname === link.href
+                  ? 'bg-amber-500 text-zinc-950'
+                  : darkHeader
+                    ? 'text-zinc-300'
+                    : 'text-zinc-700',
+              ]}
+            >
+              {link.label}
+            </a>
+          ))
+        }
+      </div>
+    </header>
+
+    <div
+      id="xray-legend"
+      class="hidden border-b border-amber-500/30 bg-zinc-950 px-4 py-2 text-xs text-zinc-200"
+    >
+      <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 font-mono-code">
+        <span class="font-semibold text-amber-400">X-RAY ISLANDS ACTIVE:</span>
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="flex items-center gap-1.5"><i class="inline-block h-2.5 w-2.5 rounded-full bg-slate-400"></i> Static HTML (0KB JS)</span>
+          <span class="flex items-center gap-1.5"><i class="inline-block h-2.5 w-2.5 rounded-full bg-purple-500"></i> WebGL 3D (Three.js + GSAP)</span>
+          <span class="flex items-center gap-1.5"><i class="inline-block h-2.5 w-2.5 rounded-full bg-sky-400"></i> React Island (client:idle)</span>
+          <span class="flex items-center gap-1.5"><i class="inline-block h-2.5 w-2.5 rounded-full bg-orange-400"></i> Svelte 5 Island (client:visible)</span>
+          <span class="flex items-center gap-1.5"><i class="inline-block h-2.5 w-2.5 rounded-full bg-emerald-400"></i> Server Island (server:defer)</span>
+        </div>
+      </div>
+    </div>
+
+    <main class={fullBleed ? '' : 'mx-auto max-w-7xl px-4 py-8 sm:px-6'}>
+      <slot />
+    </main>
+
+    <footer
+      data-island="static"
+      data-island-label="Static Astro Footer · 0KB JS"
+      class:list={[
+        'mt-16 border-t py-10 text-sm',
+        darkHeader
+          ? 'border-white/10 bg-[#05070b] text-zinc-400'
+          : 'border-zinc-900/10 bg-[#f3efe6] text-zinc-600',
+      ]}
+    >
+      <div class="mx-auto grid max-w-7xl gap-8 px-4 sm:grid-cols-3 sm:px-6">
+        <div>
+          <p class="font-editorial text-lg font-semibold text-amber-500">AstraPress · SE347-R12</p>
+          <p class="mt-2 leading-relaxed">
+            Đồ án & Seminar kiến trúc <strong>Astro 7</strong>: kết hợp 3D Scrollytelling Cover,
+            Tòa soạn tĩnh Content Layer, Multi-Framework Islands & Server Islands trên Netlify.
+          </p>
+        </div>
+
+        <div class="space-y-1.5 font-mono-code text-xs">
+          <p class="font-semibold uppercase tracking-wider opacity-75">Dữ liệu & Build tĩnh</p>
+          <p>Static Build lúc: <span class="text-amber-500">{buildTimestamp}</span></p>
+          <p>Lần cào tin gần nhất: <span>{crawledTimestamp}</span></p>
+          <p>Tổng tin crawl hiện có: <span>{crawlMeta?.totalArticles ?? 0} bài</span></p>
+        </div>
+
+        <div class="flex flex-col gap-2 font-mono-code text-xs sm:items-end">
+          <p class="font-semibold uppercase tracking-wider opacity-75">Liên kết kỹ thuật</p>
+          <a href="/architecture" class="hover:text-amber-500 hover:underline">Sơ đồ Kiến trúc & Kịch bản Demo</a>
+          <a href="/search" class="hover:text-amber-500 hover:underline">Tìm kiếm tĩnh (Pagefind)</a>
+          <a href="/rss.xml" class="hover:text-amber-500 hover:underline">RSS Feed (/rss.xml)</a>
+        </div>
+      </div>
+    </footer>
+
+    <script is:inline>
+      (() => {
+        const STORAGE_KEY = 'astrapress_xray_mode';
+
+        const applyXRayState = () => {
+          const enabled = sessionStorage.getItem(STORAGE_KEY) === '1';
+          document.documentElement.classList.toggle('xray-mode', enabled);
+          const btn = document.getElementById('xray-toggle-btn');
+          const legend = document.getElementById('xray-legend');
+          if (btn) {
+            btn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
+            btn.classList.toggle('ring-2', enabled);
+            btn.classList.toggle('ring-amber-400', enabled);
+          }
+          if (legend) {
+            legend.classList.toggle('hidden', !enabled);
+          }
+        };
+
+        if (!window.__astraXRayBound) {
+          window.__astraXRayBound = true;
+          document.addEventListener('click', (event) => {
+            const target = event.target;
+            if (!(target instanceof Element)) return;
+            const btn = target.closest('#xray-toggle-btn');
+            if (!btn) return;
+            const next = sessionStorage.getItem(STORAGE_KEY) !== '1';
+            sessionStorage.setItem(STORAGE_KEY, next ? '1' : '0');
+            applyXRayState();
+          });
+
+          document.addEventListener('astro:after-swap', applyXRayState);
+          document.addEventListener('astro:page-load', applyXRayState);
+        }
+
+        applyXRayState();
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,183 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import crawlMeta from '../data/crawl-meta.json';
+import { getAllUnifiedArticles } from '../lib/news';
+
+const totalArticles = (await getAllUnifiedArticles()).length;
+
+const seminarSections = [
+  {
+    step: '01',
+    topic: 'Giới thiệu Astro & Zero-JS by Default',
+    theory:
+      'Giải quyết vấn đề JS bloat của SPA truyền thống: Astro tối ưu cho trang nhiều nội dung bằng việc xuất HTML tĩnh mặc định, chỉ tải JavaScript ở đúng nơi cần tương tác.',
+    demoAction:
+      'Mở DevTools → Network (JS) trên trang chuyên mục /category/technology (0 framework JS) rồi đối chiếu với trang chủ / (tải Three.js + GSAP biệt lập).',
+    demoHref: '/category/technology',
+    demoLabel: 'Mở trang Tĩnh /category/technology →',
+    badge: 'Content-Driven · Zero JS',
+  },
+  {
+    step: '02',
+    topic: 'Astro Islands & Framework Agnostic',
+    theory:
+      'Mỗi phần tương tác là một "đảo" độc lập có chiến lược hydrate riêng (client:load, client:idle, client:visible) và Server Island (server:defer), cho phép dùng chung React, Svelte và Vanilla WebGL.',
+    demoAction:
+      'Bấm nút "X-Ray Islands" trên thanh menu phía trên, sau đó ghé /news (React 19 + Server Island) và /article/astro-7-islands-architecture (Svelte 5).',
+    demoHref: '/news',
+    demoLabel: 'Mở Tòa soạn đa Island (/news) →',
+    badge: 'React 19 + Svelte 5 + Three.js',
+  },
+  {
+    step: '03',
+    topic: 'Cú pháp .astro, Content Layer, SSG vs SSR & Deploy Netlify',
+    theory:
+      'Frontmatter (---) chạy lúc build/server; Content Layer hợp nhất MDX + JSON (crawl-news.yml) qua Zod; mặc định SSG nhưng vẫn chạy được on-demand SSR từng phần nhờ @astrojs/netlify.',
+    demoAction:
+      'Refresh trang /news để xem đồng hồ Live Server Island nhảy giây trong khi Static Build ở Footer giữ nguyên; xem workflow GitHub Actions tự cào tin.',
+    demoHref: '/article/static-newsroom-github-actions-netlify',
+    demoLabel: 'Đọc bài kiến trúc Pipeline & Handoff →',
+    badge: 'SSG + On-Demand SSR',
+  },
+  {
+    step: '04',
+    topic: 'So sánh công nghệ & Tối ưu Trải nghiệm (Astro 7)',
+    theory:
+      'So sánh Astro 7 với Next.js / React SPA về JS payload, LCP, TBT; kết hợp Built-in Fonts API, Pagefind tìm kiếm tĩnh và dọn WebGL context khi chuyển trang bằng <ClientRouter />.',
+    demoAction:
+      'Chuyển qua lại giữa 3D Cover (/) và Trang bài viết để kiểm chứng <ClientRouter /> không rò rỉ RAM, sau đó thử tìm kiếm Pagefind ở /search.',
+    demoHref: '/',
+    demoLabel: 'Quay lại Trang bìa 3D (/) →',
+    badge: 'Astro 7 · Vite + Rust Compiler',
+  },
+];
+---
+
+<BaseLayout
+  title="Kiến trúc & Kịch bản Demo Seminar"
+  description="Bản đồ ánh xạ 1-1 giữa lý thuyết Astro 7 và các tính năng demo trực tiếp trên AstraPress."
+>
+  <div class="space-y-10">
+    <section
+      data-island="static"
+      data-island-label="Static Architecture Overview · 0KB JS"
+      class="rounded-3xl bg-zinc-950 p-7 text-zinc-100 shadow-xl sm:p-10"
+    >
+      <p class="font-mono-code text-xs font-bold uppercase tracking-widest text-amber-400">
+        SE347-R12 · Seminar + Project Defense Cockpit
+      </p>
+      <h1 class="mt-3 font-editorial text-4xl font-semibold text-white sm:text-5xl">
+        Bản đồ Kiến trúc &amp; Demo Trực tiếp
+      </h1>
+      <p class="mt-4 max-w-3xl text-sm leading-relaxed text-zinc-300 sm:text-base">
+        Mỗi thẻ bên dưới nối thẳng phần thuyết trình lý thuyết Astro với đúng trang demo đang chạy
+        thực tế trên <strong>AstraPress</strong>. Bấm nút <strong>X-Ray Islands</strong> ở góc phải
+        trên để soi ranh giới các đảo HTML/JS/Server ngay lúc trình chiếu.
+      </p>
+
+      <div class="mt-7 grid gap-4 sm:grid-cols-4">
+        <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-4">
+          <p class="font-mono-code text-xs text-zinc-400">Framework Core</p>
+          <p class="mt-1 font-editorial text-2xl font-semibold text-amber-300">Astro 7</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-4">
+          <p class="font-mono-code text-xs text-zinc-400">Kho bài viết</p>
+          <p class="mt-1 font-editorial text-2xl font-semibold text-white">{totalArticles} bài</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-4">
+          <p class="font-mono-code text-xs text-zinc-400">Tin cào tự động</p>
+          <p class="mt-1 font-editorial text-2xl font-semibold text-sky-300">
+            {crawlMeta?.totalArticles ?? 0} bài
+          </p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-4">
+          <p class="font-mono-code text-xs text-zinc-400">Hosting &amp; SSR</p>
+          <p class="mt-1 font-editorial text-2xl font-semibold text-emerald-300">Netlify</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid gap-6 md:grid-cols-2">
+      {
+        seminarSections.map((item) => (
+          <article class="flex flex-col justify-between rounded-2xl border border-zinc-900/10 bg-white p-6 shadow-xs">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-mono-code text-xs font-bold text-amber-700">
+                  PHẦN {item.step}
+                </span>
+                <span class="rounded-full bg-zinc-900 px-3 py-1 font-mono-code text-[11px] font-semibold text-amber-300">
+                  {item.badge}
+                </span>
+              </div>
+
+              <h2 class="mt-3 font-editorial text-2xl font-semibold text-zinc-950">{item.topic}</h2>
+              <p class="mt-3 text-sm leading-relaxed text-zinc-600">{item.theory}</p>
+
+              <div class="mt-4 rounded-xl border border-amber-500/25 bg-amber-50/70 p-3.5 text-xs leading-relaxed text-zinc-800">
+                <strong class="font-mono-code uppercase text-amber-900">Thao tác Demo:</strong>{' '}
+                {item.demoAction}
+              </div>
+            </div>
+
+            <div class="mt-5 pt-2">
+              <a
+                href={item.demoHref}
+                class="inline-flex items-center rounded-full bg-zinc-900 px-4 py-2 font-mono-code text-xs font-semibold text-white transition-colors hover:bg-amber-500 hover:text-zinc-950"
+              >
+                {item.demoLabel}
+              </a>
+            </div>
+          </article>
+        ))
+      }
+    </section>
+
+    <!-- Comparison & Deploy Table -->
+    <section
+      data-island="static"
+      data-island-label="Static Comparison Matrix · 0KB JS"
+      class="overflow-x-auto rounded-2xl border border-zinc-900/10 bg-white p-6 shadow-xs"
+    >
+      <h2 class="font-editorial text-2xl font-semibold text-zinc-950">
+        Đối chiếu Mô hình: Astro 7 vs Next.js App Router vs React SPA
+      </h2>
+      <table class="mt-4 w-full min-w-[640px] border-collapse text-left text-sm">
+        <thead>
+          <tr class="border-b border-zinc-200 font-mono-code text-xs uppercase text-zinc-500">
+            <th class="py-3 pr-4">Tiêu chí</th>
+            <th class="py-3 pr-4 text-amber-700">AstraPress (Astro 7)</th>
+            <th class="py-3 pr-4">Next.js (React RSC)</th>
+            <th class="py-3">React SPA (Vite)</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-zinc-100 text-zinc-700">
+          <tr>
+            <td class="py-3 pr-4 font-semibold">JS mặc định trang bài viết</td>
+            <td class="py-3 pr-4 font-bold text-emerald-700">Gần 0 KB (chỉ hydrate Svelte khi thấy)</td>
+            <td class="py-3 pr-4">~85–140 KB (React runtime + Router)</td>
+            <td class="py-3">Toàn bộ app bundle (&gt;150 KB)</td>
+          </tr>
+          <tr>
+            <td class="py-3 pr-4 font-semibold">Cô lập 3D Three.js + GSAP</td>
+            <td class="py-3 pr-4">Chỉ nạp tại <code>/</code>, 0 KB ở trang tin</td>
+            <td class="py-3 pr-4">Cần dynamic import + client boundary</td>
+            <td class="py-3">Phải code-split thủ công theo route</td>
+          </tr>
+          <tr>
+            <td class="py-3 pr-4 font-semibold">Đa UI Framework</td>
+            <td class="py-3 pr-4">Dùng chung React + Svelte + Vanilla</td>
+            <td class="py-3 pr-4">Khóa chặt hệ sinh thái React</td>
+            <td class="py-3">Khóa chặt hệ sinh thái React</td>
+          </tr>
+          <tr>
+            <td class="py-3 pr-4 font-semibold">Deploy &amp; Dữ liệu tin</td>
+            <td class="py-3 pr-4">Static CDN + Server Island trên Netlify</td>
+            <td class="py-3 pr-4">Serverless / Edge Node</td>
+            <td class="py-3">Static CDN + Client Fetch (chậm SEO)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+</BaseLayout>

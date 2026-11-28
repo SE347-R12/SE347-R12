@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <radialGradient id="bg2" cx="55%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#2a1a12"/>
+      <stop offset="55%" stop-color="#111015"/>
+      <stop offset="100%" stop-color="#07080c"/>
+    </radialGradient>
+    <linearGradient id="gold2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg2)"/>
+  <circle cx="660" cy="315" r="220" stroke="url(#gold2)" stroke-opacity="0.28" stroke-width="1.5"/>
+  <circle cx="660" cy="315" r="175" stroke="#fbbf24" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="6 8"/>
+  <polygon points="660,125 815,215 815,415 660,505 505,415 505,215" fill="#f59e0b" fill-opacity="0.09" stroke="#fbbf24" stroke-width="2"/>
+  <polygon points="660,125 815,215 660,315" fill="#fbbf24" fill-opacity="0.16" stroke="#fde68a" stroke-opacity="0.5"/>
+  <polygon points="660,315 815,415 660,505" fill="#f97316" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.4"/>
+  <polygon points="505,215 660,315 505,415" fill="#fbbf24" fill-opacity="0.08" stroke="#fbbf24" stroke-opacity="0.35"/>
+  <circle cx="885" cy="215" r="10" fill="#38bdf8"/>
+  <circle cx="445" cy="410" r="8" fill="#10b981"/>
+  <text x="120" y="290" fill="#fef3c7" font-family="Georgia, serif" font-size="42">Three.js + GSAP</text>
+  <text x="120" y="340" fill="#fbbf24" font-family="monospace" font-size="20">3D SCROLLYTELLING ENGINE</text>
+</svg>

@@ -1,0 +1,146 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import NewsCard from '../../components/astro/NewsCard.astro';
+import ReadingToolbar from '../../components/svelte/ReadingToolbar.svelte';
+import {
+  formatDateVi,
+  getAllUnifiedArticles,
+  getCategoryMeta,
+  type UnifiedArticle,
+} from '../../lib/news';
+
+export async function getStaticPaths() {
+  const all = await getAllUnifiedArticles();
+  return all.map((article) => ({
+    params: { slug: article.slug },
+    props: {
+      article,
+      related: all
+        .filter((item) => item.slug !== article.slug && item.category === article.category)
+        .slice(0, 3),
+    },
+  }));
+}
+
+interface Props {
+  article: UnifiedArticle;
+  related: UnifiedArticle[];
+}
+
+const { article, related } = Astro.props;
+const category = getCategoryMeta(article.category);
+const coverImage = article.image || '/editorial-covers/fallback-news.svg';
+
+const renderedEditorial = article.editorialEntry ? await render(article.editorialEntry) : null;
+const EditorialContent = renderedEditorial ? renderedEditorial.Content : null;
+---
+
+<BaseLayout title={article.title} description={article.excerpt} fullBleed={true}>
+  <div id="article-reading-surface" data-reading-theme="light" class="reading-surface py-8 sm:py-12">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6">
+      <nav class="mb-6 flex items-center gap-2 font-mono-code text-xs opacity-70">
+        <a href="/news" class="hover:text-amber-600 hover:underline">Tòa soạn</a>
+        <span>/</span>
+        <a href={`/category/${category.slug}`} class="hover:text-amber-600 hover:underline">
+          {category.label}
+        </a>
+        <span>/</span>
+        <span class="truncate">{article.source}</span>
+      </nav>
+
+      <!-- Svelte 5 Reader Controls Island -->
+      <div class="mb-8">
+        <ReadingToolbar
+          client:visible
+          slug={article.slug}
+          title={article.title}
+          source={article.source}
+        />
+      </div>
+
+      <!-- Article Header & Body (Static Astro HTML indexed by Pagefind) -->
+      <article
+        data-pagefind-body
+        data-island="static"
+        data-island-label="Static Article HTML · Zero Core JS"
+      >
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-2 font-mono-code text-xs">
+            <span class="rounded-full bg-amber-500 px-3 py-1 font-bold text-zinc-950">
+              {category.label}
+            </span>
+            <span class="rounded-full border border-current/20 px-3 py-1">
+              {article.source}
+            </span>
+            <span class="opacity-70">{formatDateVi(article.publishedAt)}</span>
+            <span class="opacity-70">· {article.readingTime} phút đọc</span>
+          </div>
+
+          <h1
+            transition:name={`title-${article.slug}`}
+            class="font-editorial text-3xl font-semibold leading-[1.15] sm:text-5xl"
+          >
+            {article.title}
+          </h1>
+
+          <p class="text-lg leading-relaxed opacity-85 sm:text-xl">{article.excerpt}</p>
+
+          <p class="font-mono-code text-xs opacity-75">
+            Tác giả / Nguồn: <strong>{article.author}</strong>
+          </p>
+        </header>
+
+        <figure class="my-8 overflow-hidden rounded-2xl bg-zinc-950 shadow-md">
+          <img
+            src={coverImage}
+            alt={article.title}
+            referrerpolicy="no-referrer"
+            transition:name={`cover-${article.slug}`}
+            class="max-h-[460px] w-full object-cover"
+          />
+        </figure>
+
+        <div id="article-prose-body" class="article-prose mx-auto">
+          {EditorialContent ? <EditorialContent /> : <div set:html={article.bodyHtml || ''} />}
+        </div>
+
+        {
+          article.originalUrl && (
+            <div class="mx-auto mt-10 flex max-w-[68ch] flex-wrap items-center justify-between gap-4 rounded-2xl border border-current/15 bg-current/[0.04] p-5">
+              <div class="text-sm">
+                <p class="font-semibold">Nguồn tin gốc: {article.source}</p>
+                <p class="mt-0.5 text-xs opacity-75">
+                  Dữ liệu được tổng hợp qua GitHub Actions và xác thực bằng Zod Schema.
+                </p>
+              </div>
+              <a
+                href={article.originalUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="rounded-full bg-amber-500 px-5 py-2.5 font-mono-code text-xs font-bold text-zinc-950 transition-colors hover:bg-amber-400"
+              >
+                Đọc toàn văn tại nguồn gốc ↗
+              </a>
+            </div>
+          )
+        }
+      </article>
+    </div>
+  </div>
+
+  {
+    related.length > 0 && (
+      <section class="mx-auto max-w-7xl px-4 py-12 sm:px-6">
+        <h2 class="mb-6 font-editorial text-2xl font-semibold text-zinc-950 sm:text-3xl">
+          Bài viết cùng chuyên mục {category.label}
+        </h2>
+        <div class="grid gap-6 md:grid-cols-3">
+          {related.map((item) => (
+            <NewsCard article={item} compact={true} />
+          ))}
+        </div>
+      </section>
+    )
+  }
+</BaseLayout>

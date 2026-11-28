@@ -1,0 +1,40 @@
+---
+title: "3D Scrollytelling trên Web hiện đại: Giải phẫu Trang bìa Three.js + GSAP của AstraPress"
+excerpt: "Làm thế nào để giữ trải nghiệm kể chuyện 3D cuộn mượt 60fps kiểu Awwwards nhưng vẫn chuyển trang tức thì và không rò rỉ WebGL context khi dùng View Transitions?"
+category: "culture"
+source: "AstraPress Editorial"
+sourceLang: "vi"
+author: "Phòng Đồ Họa Tương Tác · SE347-R12"
+publishedAt: "2026-11-27T15:30:00Z"
+image: "/editorial-covers/scrolly-3d.svg"
+readingTime: 5
+featured: true
+---
+
+Những website được vinh danh trên Awwwards hay các chuyên đề tương tác của *The New York Times Interactive* thường khiến người xem ấn tượng ở khoảnh khắc thanh cuộn chuột điều khiển trực tiếp góc máy camera, ánh sáng và nhịp chuyển cảnh 3D.
+
+## Bộ ba công nghệ cốt lõi
+
+Thay vì phụ thuộc một framework nặng nề duy nhất, cảnh 3D tại trang chủ `/` của AstraPress phối hợp đúng ba lớp gọn nhẹ:
+
+1. **Three.js (WebGL)**: Dựng khối **Low-Poly Data Globe** bằng hình học thủ tục (`IcosahedronGeometry` với `flatShading`), các vòng kinh tuyến phát sáng, vệ tinh chuyên mục quay quanh quỹ đạo và trường hạt khí quyển. Nhờ dùng hình học thủ tục thay vì file `.glb` hàng chục MB, tổng dung lượng khởi tạo luôn nhẹ và tải gần như tức thì.
+2. **Lenis Smooth Scroll**: Chuẩn hóa độ mượt cuộn chuột có quán tính trên desktop để loại bỏ hiện tượng giật cục theo từng nấc bánh xe chuột.
+3. **GSAP + ScrollTrigger**: Ánh xạ tiến trình cuộn qua từng chặng nội dung (`#chapter-hero` đến `#chapter-enter`) sang tọa độ camera, góc nghiêng khối cầu và cường độ ánh sáng.
+
+## Bẫy chết người khi kết hợp 3D với ClientRouter
+
+Khi dùng `<ClientRouter />` của Astro để chuyển trang không reload toàn bộ trình duyệt, cảnh 3D gặp một rủi ro kinh điển: **rò rỉ bộ nhớ GPU và mất WebGL context** sau vài lần chuyển qua lại giữa `/` và `/news`.
+
+Giải pháp bắt buộc trong `Landing3DCanvas.ts`:
+
+```ts
+// Hủy sạch tài nguyên trước khi Astro thay DOM trang mới
+document.addEventListener('astro:before-swap', () => {
+  cancelAnimationFrame(rafId);
+  ScrollTrigger.getAll().forEach((trigger) => trigger.kill());
+  lenis?.destroy();
+  renderer?.dispose();
+});
+```
+
+Nhờ chu trình khởi tạo ở `astro:page-load` và giải phóng triệt để ở `astro:before-swap`, người đọc có thể chuyển qua lại hàng chục lần giữa Trang bìa 3D và Tòa soạn tĩnh mà RAM và GPU luôn giữ mức ổn định.

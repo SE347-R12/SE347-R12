@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#090d16"/>
+  <g opacity="0.18" stroke="#38bdf8" stroke-width="1">
+    <path d="M120 315H1080"/>
+  </g>
+  <rect x="110" y="220" width="240" height="190" rx="16" fill="#111827" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="480" y="220" width="240" height="190" rx="16" fill="#111827" stroke="#a855f7" stroke-width="2"/>
+  <rect x="850" y="220" width="240" height="190" rx="16" fill="#111827" stroke="#10b981" stroke-width="2"/>
+  <path d="M350 315H480M720 315H850" stroke="#e2e8f0" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="230" y="305" fill="#f8fafc" font-family="monospace" font-size="22" text-anchor="middle">RSS / APIs</text>
+  <text x="230" y="340" fill="#38bdf8" font-family="monospace" font-size="14" text-anchor="middle">VnExpress · BBC · Dev.to</text>
+  <text x="600" y="305" fill="#f8fafc" font-family="monospace" font-size="22" text-anchor="middle">GH Actions</text>
+  <text x="600" y="340" fill="#c084fc" font-family="monospace" font-size="14" text-anchor="middle">Cron + Zod Validate</text>
+  <text x="970" y="305" fill="#f8fafc" font-family="monospace" font-size="22" text-anchor="middle">Netlify</text>
+  <text x="970" y="340" fill="#34d399" font-family="monospace" font-size="14" text-anchor="middle">CDN + Server Islands</text>
+</svg>

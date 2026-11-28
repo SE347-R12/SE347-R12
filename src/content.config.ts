@@ -1,0 +1,43 @@
+import { defineCollection } from 'astro:content';
+import { file, glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+
+const categorySchema = z.enum(['technology', 'world', 'science', 'vietnam', 'culture']);
+
+const articles = defineCollection({
+  loader: file('src/data/articles.json'),
+  schema: z.object({
+    id: z.string(),
+    slug: z.string(),
+    title: z.string(),
+    excerpt: z.string(),
+    bodyHtml: z.string(),
+    category: categorySchema,
+    source: z.string(),
+    sourceLang: z.enum(['vi', 'en']),
+    author: z.string(),
+    publishedAt: z.coerce.date(),
+    image: z.string().nullable(),
+    originalUrl: z.string(),
+    readingTime: z.number(),
+    featured: z.boolean(),
+  }),
+});
+
+const editorial = defineCollection({
+  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/data/editorial' }),
+  schema: z.object({
+    title: z.string(),
+    excerpt: z.string(),
+    category: categorySchema,
+    source: z.string().default('AstraPress Editorial'),
+    sourceLang: z.enum(['vi', 'en']).default('vi'),
+    author: z.string(),
+    publishedAt: z.coerce.date(),
+    image: z.string().nullable().default(null),
+    readingTime: z.number().default(5),
+    featured: z.boolean().default(true),
+  }),
+});
+
+export const collections = { articles, editorial };
