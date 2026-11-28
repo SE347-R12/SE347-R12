@@ -12,6 +12,71 @@ interface SceneCleanupHandle {
 let activeHandle: SceneCleanupHandle | null = null;
 let lifecycleListenersBound = false;
 
+const WAVE_VERTEX_SHADER = `
+  uniform float uTime;
+  varying float vElevation;
+  varying vec2 vUv;
+
+  void main() {
+    vUv = uv;
+    vec3 pos = position;
+    float wave1 = sin(pos.x * 0.48 + uTime * 0.85) * 0.34;
+    float wave2 = cos(pos.y * 0.55 - uTime * 0.65) * 0.28;
+    float ripple = sin(length(pos.xy) * 0.65 - uTime * 1.1) * 0.16;
+    pos.z += wave1 + wave2 + ripple;
+    vElevation = pos.z;
+    gl_Position = projectionMatrix * modelViewMatrix * vec4(pos, 1.0);
+  }
+`;
+
+const WAVE_FRAGMENT_SHADER = `
+  uniform float uTime;
+  varying float vElevation;
+  varying vec2 vUv;
+
+  void main() {
+    float gridX = abs(fract(vUv.x * 36.0 - 0.5) - 0.5) / fwidth(vUv.x * 36.0);
+    float gridY = abs(fract(vUv.y * 36.0 - 0.5) - 0.5) / fwidth(vUv.y * 36.0);
+    float line = 1.0 - min(min(gridX, gridY), 1.0);
+
+    vec3 deep = vec3(0.03, 0.05, 0.09);
+    vec3 cyan = vec3(0.22, 0.74, 0.97);
+    vec3 amber = vec3(0.96, 0.62, 0.04);
+
+    float mixFactor = smoothstep(-0.55, 0.65, vElevation);
+    vec3 glowColor = mix(cyan, amber, mixFactor);
+    vec3 color = mix(deep, glowColor, line * 0.72);
+
+    float dist = distance(vUv, vec2(0.5));
+    float alpha = smoothstep(0.55, 0.14, dist) * (0.28 + line * 0.42);
+    gl_FragColor = vec4(color, alpha);
+  }
+`;
+
+const FRESNEL_VERTEX_SHADER = `
+  varying vec3 vNormal;
+  varying vec3 vViewDir;
+
+  void main() {
+    vec4 mvPos = modelViewMatrix * vec4(position, 1.0);
+    vNormal = normalize(normalMatrix * normal);
+    vViewDir = normalize(-mvPos.xyz);
+    gl_Position = projectionMatrix * mvPos;
+  }
+`;
+
+const FRESNEL_FRAGMENT_SHADER = `
+  uniform vec3 uColor;
+  uniform float uIntensity;
+  varying vec3 vNormal;
+  varying vec3 vViewDir;
+
+  void main() {
+    float fresnel = pow(1.0 - max(dot(normalize(vNormal), normalize(vViewDir)), 0.0), 2.8);
+    gl_FragColor = vec4(uColor, fresnel * uIntensity);
+  }
+`;
+
 function disposeSceneResources(scene: THREE.Scene, renderer: THREE.WebGLRenderer) {
   scene.traverse((obj) => {
     if (obj instanceof THREE.Mesh || obj instanceof THREE.Points || obj instanceof THREE.Line) {
@@ -23,6 +88,22 @@ function disposeSceneResources(scene: THREE.Scene, renderer: THREE.WebGLRenderer
     }
   });
   renderer.dispose();
+}
+
+function updateRailAndTelemetry(activeIndex: number) {
+  const dots = document.querySelectorAll<HTMLElement>('[data-chapter-dot]');
+  dots.forEach((dot, idx) => {
+    const isCurrent = idx === activeIndex;
+    dot.setAttribute('aria-current', isCurrent ? 'true' : 'false');
+    dot.classList.toggle('bg-amber-400', isCurrent);
+    dot.classList.toggle('scale-125', isCurrent);
+    dot.classList.toggle('bg-white/25', !isCurrent);
+  });
+
+  const chapterLabel = document.getElementById('webgl-chapter-label');
+  if (chapterLabel) {
+    chapterLabel.textContent = `0${activeIndex + 1}/04`;
+  }
 }
 
 function mountLandingScene(): SceneCleanupHandle | null {
@@ -46,7 +127,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
   }
 
   const scene = new THREE.Scene();
-  scene.fog = new THREE.FogExp2(0x07090e, 0.065);
+  scene.fog = new THREE.FogExp2(0x07090e, 0.06);
 
   const camera = new THREE.PerspectiveCamera(
     45,
@@ -54,22 +135,21 @@ function mountLandingScene(): SceneCleanupHandle | null {
     0.1,
     100
   );
-  camera.position.set(0, 0.2, 6.4);
+  camera.position.set(0, 0.25, 6.4);
 
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.setSize(window.innerWidth, window.innerHeight);
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.15;
 
-  // Atmospheric editorial lighting (Organimo dark rim + Cula crisp low-poly facets)
-  const ambientLight = new THREE.AmbientLight(0xdbeafe, 0.38);
-  scene.add(ambientLight);
+  // Lighting
+  scene.add(new THREE.AmbientLight(0xdbeafe, 0.4));
 
-  const keyLight = new THREE.DirectionalLight(0xfbbf24, 2.6);
+  const keyLight = new THREE.DirectionalLight(0xfbbf24, 2.7);
   keyLight.position.set(5, 6, 4);
   scene.add(keyLight);
 
-  const rimLight = new THREE.PointLight(0x38bdf8, 4.5, 18);
+  const rimLight = new THREE.PointLight(0x38bdf8, 4.6, 18);
   rimLight.position.set(-4.5, -2.5, 3);
   scene.add(rimLight);
 
@@ -77,22 +157,39 @@ function mountLandingScene(): SceneCleanupHandle | null {
   emberLight.position.set(3.5, -3.2, -2.5);
   scene.add(emberLight);
 
-  // Main sculptural group
+  // Main sculpture group
   const sculptureGroup = new THREE.Group();
   scene.add(sculptureGroup);
 
   // 1. Low-poly faceted globe
-  const globeGeo = new THREE.IcosahedronGeometry(1.75, 2);
+  const globeGeo = new THREE.IcosahedronGeometry(1.72, 2);
   const globeMat = new THREE.MeshStandardMaterial({
     color: 0x111827,
-    roughness: 0.35,
-    metalness: 0.65,
+    roughness: 0.34,
+    metalness: 0.68,
     flatShading: true,
   });
   const globeMesh = new THREE.Mesh(globeGeo, globeMat);
   sculptureGroup.add(globeMesh);
 
-  // 2. Crisp glowing wireframe meridian shell
+  // 2. GLSL Fresnel atmospheric rim halo
+  const fresnelGeo = new THREE.SphereGeometry(2.04, 36, 36);
+  const fresnelMat = new THREE.ShaderMaterial({
+    vertexShader: FRESNEL_VERTEX_SHADER,
+    fragmentShader: FRESNEL_FRAGMENT_SHADER,
+    uniforms: {
+      uColor: { value: new THREE.Color(0xf59e0b) },
+      uIntensity: { value: 0.72 },
+    },
+    transparent: true,
+    blending: THREE.AdditiveBlending,
+    depthWrite: false,
+    side: THREE.FrontSide,
+  });
+  const fresnelMesh = new THREE.Mesh(fresnelGeo, fresnelMat);
+  sculptureGroup.add(fresnelMesh);
+
+  // 3. Wireframe meridian shell
   const wireGeo = new THREE.IcosahedronGeometry(1.88, 2);
   const wireMat = new THREE.MeshBasicMaterial({
     color: 0xf59e0b,
@@ -103,7 +200,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
   const wireMesh = new THREE.Mesh(wireGeo, wireMat);
   sculptureGroup.add(wireMesh);
 
-  // 3. Outer tilted orbital rings (representing Astro Islands orbiting static core)
+  // 4. Orbital rings
   const ringGeo = new THREE.TorusGeometry(2.65, 0.014, 12, 120);
   const ringMat = new THREE.MeshBasicMaterial({
     color: 0x38bdf8,
@@ -119,14 +216,14 @@ function mountLandingScene(): SceneCleanupHandle | null {
   const ringSecondaryMat = new THREE.MeshBasicMaterial({
     color: 0xa855f7,
     transparent: true,
-    opacity: 0.32,
+    opacity: 0.34,
   });
   const ringSecondary = new THREE.Mesh(ringSecondaryGeo, ringSecondaryMat);
   ringSecondary.rotation.x = -Math.PI * 0.28;
   ringSecondary.rotation.z = Math.PI * 0.2;
   sculptureGroup.add(ringSecondary);
 
-  // 4. Orbiting category crystal satellites (5 category nodes)
+  // 5. Five category satellites
   const satelliteColors = [0x38bdf8, 0xfbbf24, 0x10b981, 0xf43f5e, 0xa855f7];
   const satellites: THREE.Mesh[] = [];
   const satGeo = new THREE.OctahedronGeometry(0.16, 0);
@@ -147,7 +244,24 @@ function mountLandingScene(): SceneCleanupHandle | null {
     satellites.push(sat);
   });
 
-  // 5. Atmospheric particle field
+  // 6. Custom GLSL Topographic Wave Grid below sculpture
+  const waveGeo = new THREE.PlaneGeometry(24, 24, 64, 64);
+  const waveMat = new THREE.ShaderMaterial({
+    vertexShader: WAVE_VERTEX_SHADER,
+    fragmentShader: WAVE_FRAGMENT_SHADER,
+    uniforms: {
+      uTime: { value: 0 },
+    },
+    transparent: true,
+    depthWrite: false,
+    side: THREE.DoubleSide,
+  });
+  const waveMesh = new THREE.Mesh(waveGeo, waveMat);
+  waveMesh.rotation.x = -Math.PI * 0.44;
+  waveMesh.position.set(0, -2.55, -1.2);
+  scene.add(waveMesh);
+
+  // 7. Atmospheric particles
   const particleCount = prefersReducedMotion ? 220 : 850;
   const positions = new Float32Array(particleCount * 3);
   for (let i = 0; i < particleCount; i++) {
@@ -166,7 +280,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
   const particleField = new THREE.Points(particleGeo, particleMat);
   scene.add(particleField);
 
-  // Smooth scrolling with Lenis + GSAP ScrollTrigger sync
+  // Smooth scrolling with Lenis + GSAP ScrollTrigger
   let lenis: Lenis | null = null;
   if (!prefersReducedMotion) {
     lenis = new Lenis({
@@ -179,7 +293,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
 
   const scrollState = {
     camX: 0,
-    camY: 0.2,
+    camY: 0.25,
     camZ: 6.4,
     groupX: window.innerWidth >= 1024 ? 1.35 : 0,
     groupY: 0,
@@ -228,7 +342,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
       .to(scrollState, {
         groupX: 0,
         groupY: 0.9,
-        camZ: 3.8,
+        camZ: 3.85,
         camY: 0.1,
         rotY: Math.PI * 2.35,
         rotX: 0.12,
@@ -236,6 +350,57 @@ function mountLandingScene(): SceneCleanupHandle | null {
         duration: 1,
         ease: 'none',
       });
+  }
+
+  // Chapter rail tracking & click-to-chapter navigation
+  const chapterIds = ['chapter-hero', 'chapter-pulse', 'chapter-featured', 'chapter-enter'];
+  chapterIds.forEach((id, idx) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    ScrollTrigger.create({
+      trigger: el,
+      start: 'top center',
+      end: 'bottom center',
+      onEnter: () => updateRailAndTelemetry(idx),
+      onEnterBack: () => updateRailAndTelemetry(idx),
+    });
+  });
+  updateRailAndTelemetry(0);
+
+  const railButtons = document.querySelectorAll<HTMLButtonElement>('[data-chapter-target]');
+  const railClickHandlers: Array<{ btn: HTMLButtonElement; fn: () => void }> = [];
+  railButtons.forEach((btn) => {
+    const fn = () => {
+      const targetId = btn.dataset.chapterTarget;
+      const targetEl = targetId ? document.getElementById(targetId) : null;
+      if (!targetEl) return;
+      if (lenis) {
+        lenis.scrollTo(targetEl, { offset: -40 });
+      } else {
+        targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    };
+    btn.addEventListener('click', fn);
+    railClickHandlers.push({ btn, fn });
+  });
+
+  // Subtle reveal choreography for chapter cards
+  const revealTweens: gsap.core.Tween[] = [];
+  if (!prefersReducedMotion) {
+    document.querySelectorAll<HTMLElement>('[data-reveal]').forEach((el) => {
+      const tw = gsap.from(el, {
+        y: 28,
+        opacity: 0,
+        duration: 0.75,
+        ease: 'power2.out',
+        scrollTrigger: {
+          trigger: el,
+          start: 'top 84%',
+          once: true,
+        },
+      });
+      revealTweens.push(tw);
+    });
   }
 
   let pointerX = 0;
@@ -266,11 +431,23 @@ function mountLandingScene(): SceneCleanupHandle | null {
   let rafId = 0;
   let elapsed = 0;
   let lastNow = performance.now();
+  let frameCounter = 0;
+
+  const fpsBadge = document.getElementById('webgl-fps-badge');
+  const fpsInterval = window.setInterval(() => {
+    if (fpsBadge) {
+      fpsBadge.textContent = `${Math.min(144, frameCounter * 2)} FPS`;
+    }
+    frameCounter = 0;
+  }, 500);
 
   const animate = (now: number) => {
     const dt = Math.min(0.05, (now - lastNow) / 1000);
     lastNow = now;
     elapsed += prefersReducedMotion ? dt * 0.25 : dt;
+    frameCounter++;
+
+    waveMat.uniforms.uTime.value = elapsed;
 
     sculptureGroup.position.x += (scrollState.groupX - sculptureGroup.position.x) * 0.08;
     sculptureGroup.position.y += (scrollState.groupY - sculptureGroup.position.y) * 0.08;
@@ -308,8 +485,11 @@ function mountLandingScene(): SceneCleanupHandle | null {
   return {
     destroy: () => {
       cancelAnimationFrame(rafId);
+      clearInterval(fpsInterval);
       window.removeEventListener('pointermove', handlePointerMove);
       window.removeEventListener('resize', handleResize);
+      railClickHandlers.forEach(({ btn, fn }) => btn.removeEventListener('click', fn));
+      revealTweens.forEach((tw) => tw.kill());
       if (lenis) {
         gsap.ticker.remove(tickerFn);
         lenis.destroy();

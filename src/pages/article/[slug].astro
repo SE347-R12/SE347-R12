@@ -34,9 +34,12 @@ const coverImage = article.image || '/editorial-covers/fallback-news.svg';
 
 const renderedEditorial = article.editorialEntry ? await render(article.editorialEntry) : null;
 const EditorialContent = renderedEditorial ? renderedEditorial.Content : null;
+const tocHeadings = renderedEditorial
+  ? renderedEditorial.headings.filter((h) => h.depth >= 2 && h.depth <= 3)
+  : [];
 ---
 
-<BaseLayout title={article.title} description={article.excerpt} fullBleed={true}>
+<BaseLayout title={article.title} description={article.excerpt} image={coverImage} fullBleed={true}>
   <div id="article-reading-surface" data-reading-theme="light" class="reading-surface py-8 sm:py-12">
     <div class="mx-auto max-w-4xl px-4 sm:px-6">
       <nav class="mb-6 flex items-center gap-2 font-mono-code text-xs opacity-70">
@@ -56,6 +59,7 @@ const EditorialContent = renderedEditorial ? renderedEditorial.Content : null;
           slug={article.slug}
           title={article.title}
           source={article.source}
+          lang={article.sourceLang}
         />
       </div>
 
@@ -100,6 +104,28 @@ const EditorialContent = renderedEditorial ? renderedEditorial.Content : null;
             class="max-h-[460px] w-full object-cover"
           />
         </figure>
+
+        {
+          tocHeadings.length > 0 && (
+            <nav
+              aria-label="Mục lục bài viết"
+              class="mx-auto mb-8 max-w-[68ch] rounded-2xl border border-amber-500/25 bg-amber-500/10 p-4"
+            >
+              <p class="font-mono-code text-xs font-bold uppercase tracking-wider text-amber-700">
+                Mục lục bài viết
+              </p>
+              <ul class="mt-2 space-y-1 text-sm">
+                {tocHeadings.map((h) => (
+                  <li class={h.depth === 3 ? 'pl-4 opacity-80' : 'font-medium'}>
+                    <a href={`#${h.slug}`} class="hover:text-amber-600 hover:underline">
+                      {h.text}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          )
+        }
 
         <div id="article-prose-body" class="article-prose mx-auto">
           {EditorialContent ? <EditorialContent /> : <div set:html={article.bodyHtml || ''} />}

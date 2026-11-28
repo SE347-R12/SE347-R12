@@ -3,9 +3,10 @@
     slug: string;
     title: string;
     source: string;
+    lang?: 'vi' | 'en';
   }
 
-  let { slug, title, source }: Props = $props();
+  let { slug, title, source, lang = 'vi' }: Props = $props();
 
   const BOOKMARK_KEY = 'astrapress_bookmarks';
 
@@ -13,6 +14,9 @@
   let theme = $state<'light' | 'sepia' | 'dark'>('light');
   let progress = $state(0);
   let isSaved = $state(false);
+  let canSpeak = $state(false);
+  let isSpeaking = $state(false);
+  let copied = $state(false);
 
   function syncBookmarkState() {
     try {
@@ -42,6 +46,50 @@
     }
   }
 
+  function stopSpeech() {
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+      window.speechSynthesis.cancel();
+    }
+    isSpeaking = false;
+  }
+
+  function toggleSpeech() {
+    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+    if (isSpeaking) {
+      stopSpeech();
+      return;
+    }
+
+    const proseEl = document.getElementById('article-prose-body');
+    const rawText = `${title}. ${proseEl?.textContent || ''}`.replace(/\s+/g, ' ').trim();
+    if (!rawText) return;
+
+    window.speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(rawText.slice(0, 4000));
+    utterance.lang = lang === 'vi' ? 'vi-VN' : 'en-US';
+    utterance.rate = 1.02;
+    utterance.onend = () => {
+      isSpeaking = false;
+    };
+    utterance.onerror = () => {
+      isSpeaking = false;
+    };
+    isSpeaking = true;
+    window.speechSynthesis.speak(utterance);
+  }
+
+  async function copyShareLink() {
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      copied = true;
+      window.setTimeout(() => {
+        copied = false;
+      }, 2000);
+    } catch {
+      copied = false;
+    }
+  }
+
   $effect(() => {
     const surface = document.getElementById('article-reading-surface');
     if (surface) {
@@ -52,6 +100,7 @@
 
   $effect(() => {
     syncBookmarkState();
+    canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window;
 
     const updateProgress = () => {
       const target = document.getElementById('article-prose-body');
@@ -62,10 +111,18 @@
       progress = Math.round((scrolled / total) * 100);
     };
 
+    const handleBeforeSwap = () => {
+      stopSpeech();
+    };
+
     updateProgress();
     window.addEventListener('scroll', updateProgress, { passive: true });
+    document.addEventListener('astro:before-swap', handleBeforeSwap);
+
     return () => {
       window.removeEventListener('scroll', updateProgress);
+      document.removeEventListener('astro:before-swap', handleBeforeSwap);
+      stopSpeech();
     };
   });
 </script>
@@ -73,7 +130,7 @@
 <aside
   data-island="svelte"
   data-island-label="Svelte 5 Island · client:visible"
-  class="sticky top-20 rounded-2xl border border-zinc-900/10 bg-white/90 p-4 text-zinc-900 shadow-sm backdrop-blur"
+  class="sticky top-20 z-30 rounded-2xl border border-zinc-900/10 bg-white/90 p-4 text-zinc-900 shadow-sm backdrop-blur"
 >
   <div class="flex flex-wrap items-center justify-between gap-3">
     <div class="flex items-center gap-2 font-mono-code text-xs">
@@ -133,6 +190,28 @@
           Tối
         </button>
       </div>
+
+      {#if canSpeak}
+        <button
+          type="button"
+          onclick={toggleSpeech}
+          class={`cursor-pointer rounded-full px-3 py-1.5 font-semibold transition-colors ${
+            isSpeaking
+              ? 'bg-emerald-600 text-white'
+              : 'border border-zinc-300 bg-white text-zinc-800 hover:border-emerald-500'
+          }`}
+        >
+          {isSpeaking ? 'Dừng đọc ■' : 'Nghe báo ▶'}
+        </button>
+      {/if}
+
+      <button
+        type="button"
+        onclick={copyShareLink}
+        class="cursor-pointer rounded-full border border-zinc-300 bg-white px-3 py-1.5 font-semibold text-zinc-800 transition-colors hover:border-sky-500"
+      >
+        {copied ? 'Đã chép ✓' : 'Chép link'}
+      </button>
 
       <button
         type="button"

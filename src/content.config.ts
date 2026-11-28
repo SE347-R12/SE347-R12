@@ -40,4 +40,16 @@ const editorial = defineCollection({
   }),
 });
 
-export const collections = { articles, editorial };
+const handbook = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './docs/handbook' }),
+  schema: z.object({
+    title: z.string(),
+    order: z.number().int(),
+    section: z.string(),
+    summary: z.string(),
+    readTime: z.number().int().default(5),
+    audience: z.string().default('Người mới hoàn toàn'),
+  }),
+});
+
+export const collections = { articles, editorial, handbook };

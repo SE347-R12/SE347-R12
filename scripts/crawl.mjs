@@ -1,32 +1,23 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import crypto from 'node:crypto';
 import Parser from 'rss-parser';
-import { z } from 'zod';
+import {
+  ArticleSchema,
+  escapeHtml,
+  estimateReadingTime,
+  extractImageFromRssItem,
+  makeUniqueSlug,
+  mergeAndBalanceArticles,
+  safeHttpUrl,
+  safeIsoDate,
+  sanitizeHtml,
+  stripHtml,
+} from './crawl-utils.mjs';
 
 const ROOT_DIR = process.cwd();
 const DATA_DIR = path.join(ROOT_DIR, 'src', 'data');
 const ARTICLES_PATH = path.join(DATA_DIR, 'articles.json');
 const META_PATH = path.join(DATA_DIR, 'crawl-meta.json');
-
-const CategoryEnum = z.enum(['technology', 'world', 'science', 'vietnam', 'culture']);
-
-const ArticleSchema = z.object({
-  id: z.string().min(1),
-  slug: z.string().min(1),
-  title: z.string().min(3),
-  excerpt: z.string().min(1),
-  bodyHtml: z.string().min(1),
-  category: CategoryEnum,
-  source: z.string().min(1),
-  sourceLang: z.enum(['vi', 'en']),
-  author: z.string().min(1),
-  publishedAt: z.iso.datetime(),
-  image: z.url().nullable(),
-  originalUrl: z.url(),
-  readingTime: z.number().int().min(1),
-  featured: z.boolean(),
-});
 
 const parser = new Parser({
   timeout: 10000,
@@ -41,102 +32,6 @@ const parser = new Parser({
     ],
   },
 });
-
-function decodeHtmlEntities(input = '') {
-  return input
-    .replace(/&amp;/g, '&')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>')
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
-    .replace(/&nbsp;/g, ' ')
-    .replace(/&#(\d+);/g, (_, code) => String.fromCharCode(Number(code)));
-}
-
-function stripHtml(html = '') {
-  return decodeHtmlEntities(html.replace(/<[^>]*>/g, ' '))
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-function sanitizeHtml(html = '') {
-  return html
-    .replace(/<script\b[^<]*(?:(?!<\/script>)<[^<]*)*<\/script>/gi, '')
-    .replace(/<style\b[^<]*(?:(?!<\/style>)<[^<]*)*<\/style>/gi, '')
-    .replace(/<iframe\b[^<]*(?:(?!<\/iframe>)<[^<]*)*<\/iframe>/gi, '')
-    .replace(/<(object|embed|form|input|button)\b[^>]*>.*?<\/\1>/gis, '')
-    .replace(/<(object|embed|input)\b[^>]*\/?>/gi, '')
-    .replace(/\son\w+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, '')
-    .replace(/javascript:/gi, '#')
-    .trim();
-}
-
-function escapeHtml(text = '') {
-  return text
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;');
-}
-
-function toAsciiSlug(text = '') {
-  const normalized = text
-    .replace(/đ/g, 'd')
-    .replace(/Đ/g, 'D')
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '')
-    .slice(0, 72);
-  return normalized || 'news-article';
-}
-
-function makeUniqueSlug(title, url) {
-  const hash = crypto.createHash('sha1').update(url).digest('hex').slice(0, 6);
-  return `${toAsciiSlug(title)}-${hash}`;
-}
-
-function safeIsoDate(value) {
-  if (!value) return new Date().toISOString();
-  const parsed = new Date(value);
-  if (Number.isNaN(parsed.getTime())) return new Date().toISOString();
-  return parsed.toISOString();
-}
-
-function estimateReadingTime(textOrHtml = '') {
-  const words = stripHtml(textOrHtml).split(/\s+/).filter(Boolean).length;
-  return Math.max(1, Math.round(words / 200));
-}
-
-function extractImageFromRssItem(item) {
-  if (item.enclosure?.url && /^https?:\/\//i.test(item.enclosure.url)) {
-    return item.enclosure.url;
-  }
-  const thumbUrl = item.mediaThumbnail?.$?.url || item.mediaContent?.$?.url;
-  if (thumbUrl && /^https?:\/\//i.test(thumbUrl)) {
-    return thumbUrl;
-  }
-  const rawHtml = item.content || item['content:encoded'] || item.description || '';
-  const match = rawHtml.match(/<img[^>]+src=["']([^"']+)["']/i);
-  if (match && match[1] && /^https?:\/\//i.test(match[1])) {
-    return decodeHtmlEntities(match[1]);
-  }
-  return null;
-}
-
-function safeHttpUrl(url) {
-  if (!url || typeof url !== 'string') return null;
-  try {
-    const parsed = new URL(url.trim());
-    if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
-      return parsed.toString();
-    }
-    return null;
-  } catch {
-    return null;
-  }
-}
 
 async function fetchJson(url, timeoutMs = 10000) {
   const res = await fetch(url, {
@@ -443,62 +338,23 @@ async function run() {
     }
   });
 
-  const seenUrls = new Set();
-  const seenSlugs = new Set();
-  const validated = [];
+  const freshValidated = rawCollected.filter((c) => ArticleSchema.safeParse(c).success);
 
-  for (const candidate of rawCollected) {
-    if (seenUrls.has(candidate.originalUrl) || seenSlugs.has(candidate.slug)) continue;
-    const parsed = ArticleSchema.safeParse(candidate);
-    if (!parsed.success) continue;
-    seenUrls.add(parsed.data.originalUrl);
-    seenSlugs.add(parsed.data.slug);
-    validated.push(parsed.data);
-  }
-
-  if (validated.length === 0) {
+  if (freshValidated.length === 0) {
     console.warn('[crawler] No new articles fetched; keeping existing articles.json intact.');
     process.exit(0);
   }
 
-  // Preserve previously crawled articles from sources that failed/skipped in this run
-  // (e.g., regional RSS feeds blocked from US GitHub Actions runners)
-  const freshSources = new Set(validated.map((item) => item.source));
+  let previousList = [];
   try {
     const prevRaw = await fs.readFile(ARTICLES_PATH, 'utf8');
-    const prevList = JSON.parse(prevRaw);
-    if (Array.isArray(prevList)) {
-      for (const prev of prevList) {
-        if (freshSources.has(prev?.source)) continue;
-        if (seenUrls.has(prev?.originalUrl) || seenSlugs.has(prev?.slug)) continue;
-        const parsed = ArticleSchema.safeParse(prev);
-        if (!parsed.success) continue;
-        seenUrls.add(parsed.data.originalUrl);
-        seenSlugs.add(parsed.data.slug);
-        validated.push(parsed.data);
-      }
-    }
+    const parsedPrev = JSON.parse(prevRaw);
+    if (Array.isArray(parsedPrev)) previousList = parsedPrev;
   } catch {
     // No previous articles file
   }
 
-  validated.sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());
-
-  const viPool = validated.filter((a) => a.sourceLang === 'vi').slice(0, 18);
-  const viIds = new Set(viPool.map((a) => a.id));
-  const enPool = validated.filter((a) => !viIds.has(a.id)).slice(0, 48 - viPool.length);
-  const capped = [...viPool, ...enPool].sort(
-    (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
-  );
-  let featuredCount = 0;
-  for (const item of capped) {
-    if (item.image && featuredCount < 4) {
-      item.featured = true;
-      featuredCount++;
-    } else {
-      item.featured = false;
-    }
-  }
+  const capped = mergeAndBalanceArticles(freshValidated, previousList, 48, 18);
 
   const bySource = {};
   const byCategory = {};

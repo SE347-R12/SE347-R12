@@ -153,6 +153,31 @@
   text-underline-offset: 3px;
 }
 
+.article-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.92rem;
+  display: block;
+  overflow-x: auto;
+}
+
+.article-prose th,
+.article-prose td {
+  border: 1px solid rgba(113, 113, 122, 0.25);
+  padding: 0.65rem 0.85rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.article-prose th {
+  background: rgba(245, 158, 11, 0.12);
+  font-family: var(--font-code);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
 /* ================================================================
    X-RAY ISLANDS MODE (Seminar Demo Feature)
    Highlights Astro Static vs Client (React/Svelte/3D) vs Server Islands

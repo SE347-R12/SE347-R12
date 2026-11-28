@@ -1,0 +1,120 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const rawChapters = await getCollection('handbook');
+const chapters = rawChapters
+  .map((entry) => ({
+    slug: entry.id.replace(/\.md$/i, ''),
+    ...entry.data,
+  }))
+  .sort((a, b) => a.order - b.order);
+
+const sectionOrder = [
+  'Nền tảng Web',
+  'Kiến trúc Astro',
+  '3D & Tự động hóa',
+  'Deploy & Bảo vệ',
+];
+
+const grouped = sectionOrder.map((sec) => ({
+  name: sec,
+  items: chapters.filter((c) => c.section === sec),
+}));
+---
+
+<BaseLayout
+  title="Tài liệu Từ Con Số 0"
+  description="Bộ cẩm nang 10 chương giải thích toàn bộ kiến trúc AstraPress (Astro 7, Islands, 3D Scrollytelling, GitHub Actions, Netlify) cho người chưa từng code."
+>
+  <div class="space-y-10">
+    <section
+      data-island="static"
+      data-island-label="Static Handbook Hub · 0KB JS"
+      class="rounded-3xl bg-zinc-950 p-7 text-zinc-100 shadow-xl sm:p-10"
+    >
+      <div class="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-500/10 px-3.5 py-1 font-mono-code text-xs text-amber-300">
+        <span>ZERO-TECH HANDBOOK · {chapters.length} CHƯƠNG</span>
+      </div>
+
+      <h1 class="mt-4 font-editorial text-4xl font-semibold text-white sm:text-5xl">
+        Cẩm nang AstraPress từ Con số 0
+      </h1>
+      <p class="mt-3 max-w-3xl text-sm leading-relaxed text-zinc-300 sm:text-base">
+        Bộ tài liệu tiếng Việt viết riêng cho người mới bắt đầu (không cần nền tảng lập trình):
+        từ khái niệm Browser/Server, lý do chọn <strong>Astro 7</strong>, bí mật
+        <strong>3D Scrollytelling</strong>, <strong>GitHub Actions</strong> cho tới kịch bản trả lời
+        20 câu hỏi phản biện trước hội đồng.
+      </p>
+
+      <div class="mt-6 flex flex-wrap gap-3">
+        {
+          chapters[0] && (
+            <a
+              href={`/docs/${chapters[0].slug}`}
+              class="rounded-full bg-amber-500 px-6 py-2.5 text-sm font-bold text-zinc-950 transition-colors hover:bg-amber-400"
+            >
+              Bắt đầu đọc Chương 00 →
+            </a>
+          )
+        }
+        {
+          chapters[chapters.length - 1] && (
+            <a
+              href={`/docs/${chapters[chapters.length - 1].slug}`}
+              class="rounded-full border border-white/20 bg-white/5 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:border-amber-400/60 hover:text-amber-300"
+            >
+              Mở thẳng Sổ tay Hỏi đáp (Chương 09)
+            </a>
+          )
+        }
+      </div>
+    </section>
+
+    {
+      grouped.map((group) => (
+        <section
+          data-island="static"
+          data-island-label={`Static Docs Group · ${group.name}`}
+          class="space-y-4"
+        >
+          <div class="border-b border-zinc-900/10 pb-2">
+            <h2 class="font-editorial text-2xl font-semibold text-zinc-950 sm:text-3xl">
+              {group.name}
+            </h2>
+          </div>
+
+          <div class="grid gap-5 md:grid-cols-2">
+            {group.items.map((chap) => (
+              <a
+                href={`/docs/${chap.slug}`}
+                class="group flex flex-col justify-between rounded-2xl border border-zinc-900/10 bg-white p-6 shadow-xs transition-all hover:-translate-y-0.5 hover:border-amber-500/50 hover:shadow-md"
+              >
+                <div>
+                  <div class="flex items-center justify-between gap-2 font-mono-code text-xs text-zinc-500">
+                    <span class="rounded-full bg-amber-500/15 px-2.5 py-0.5 font-bold text-amber-800">
+                      CHƯƠNG {String(chap.order).padStart(2, '0')}
+                    </span>
+                    <span>{chap.readTime} phút đọc</span>
+                  </div>
+
+                  <h3 class="mt-3 font-editorial text-xl font-semibold leading-snug text-zinc-950 group-hover:text-amber-700">
+                    {chap.title}
+                  </h3>
+                  <p class="mt-2 text-sm leading-relaxed text-zinc-600">{chap.summary}</p>
+                </div>
+
+                <div class="mt-4 flex items-center justify-between border-t border-zinc-100 pt-3 font-mono-code text-xs text-zinc-500">
+                  <span>{chap.audience}</span>
+                  <span class="font-semibold text-amber-700 group-hover:translate-x-1 transition-transform">
+                    Đọc chương →
+                  </span>
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+      ))
+    }
+  </div>
+</BaseLayout>
