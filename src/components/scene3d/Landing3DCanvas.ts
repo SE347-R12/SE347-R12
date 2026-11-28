@@ -196,153 +196,170 @@ const CAMERA_PRESETS: Record<string, CameraPreset> = {
   },
   technology: {
     label: 'Công nghệ',
-    camOffsetX: 1.8,
-    camOffsetY: -0.1,
-    camOffsetZ: -1.45,
+    camOffsetX: 2.35,
+    camOffsetY: 0.05,
+    camOffsetZ: -1.4,
     targetOffsetX: 1.55,
-    targetOffsetY: 0.25,
-    targetOffsetZ: 0.8,
+    targetOffsetY: 0.3,
+    targetOffsetZ: 0.3,
   },
   world: {
     label: 'Thế giới',
-    camOffsetX: -2.15,
-    camOffsetY: 0.05,
-    camOffsetZ: -1.15,
-    targetOffsetX: -1.05,
-    targetOffsetY: 0.2,
-    targetOffsetZ: 0.85,
+    camOffsetX: -1.45,
+    camOffsetY: -0.1,
+    camOffsetZ: -1.1,
+    targetOffsetX: -1.35,
+    targetOffsetY: -0.05,
+    targetOffsetZ: 0.65,
   },
   science: {
     label: 'Khoa học',
-    camOffsetX: 1.9,
+    camOffsetX: 1.95,
     camOffsetY: 1.05,
-    camOffsetZ: -2.1,
-    targetOffsetX: 1.15,
-    targetOffsetY: 1.05,
-    targetOffsetZ: -0.6,
+    camOffsetZ: -1.85,
+    targetOffsetX: 1.1,
+    targetOffsetY: 1.1,
+    targetOffsetZ: -0.75,
   },
   vietnam: {
     label: 'Việt Nam',
-    camOffsetX: 0.55,
-    camOffsetY: -0.65,
-    camOffsetZ: -1.8,
-    targetOffsetX: 0.45,
-    targetOffsetY: -0.35,
-    targetOffsetZ: 1.65,
+    camOffsetX: 0.9,
+    camOffsetY: -0.55,
+    camOffsetZ: -1.7,
+    targetOffsetX: 0.5,
+    targetOffsetY: -0.3,
+    targetOffsetZ: 1.3,
   },
   culture: {
     label: 'Văn hóa',
-    camOffsetX: -1.55,
+    camOffsetX: -0.85,
     camOffsetY: 0.95,
-    camOffsetZ: -1.85,
+    camOffsetZ: -1.65,
     targetOffsetX: -0.75,
-    targetOffsetY: 1.05,
-    targetOffsetZ: -0.4,
+    targetOffsetY: 1.0,
+    targetOffsetZ: -0.65,
   },
 };
 
-function createFolioTexture(story: SceneStory, index: number, maxAnisotropy: number): THREE.CanvasTexture {
+function resolveCanvasFonts(): { serif: string; mono: string } {
+  const h1El = document.querySelector('h1');
+  const monoEl = document.querySelector('.font-mono-code');
+  const serif = h1El ? getComputedStyle(h1El).fontFamily : '"Times New Roman", serif';
+  const mono = monoEl ? getComputedStyle(monoEl).fontFamily : '"Courier New", monospace';
+  return { serif, mono };
+}
+
+function drawFolioCanvas(canvas: HTMLCanvasElement, story: SceneStory, index: number) {
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return;
+
+  const { serif, mono } = resolveCanvasFonts();
+
+  // Ivory Swiss paper sheet
+  ctx.fillStyle = '#FAF8F3';
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  // Outer sharp border
+  ctx.strokeStyle = '#121212';
+  ctx.lineWidth = 4;
+  ctx.strokeRect(18, 18, canvas.width - 36, canvas.height - 36);
+
+  // Top masthead bar
+  ctx.fillStyle = '#121212';
+  ctx.fillRect(36, 40, canvas.width - 72, 3);
+
+  // Issue index & category tag
+  ctx.font = `700 17px ${mono}`;
+  ctx.fillStyle = '#B83B24';
+  ctx.fillText(story.categoryLabel.toUpperCase(), 38, 76);
+
+  ctx.fillStyle = '#52504A';
+  ctx.textAlign = 'right';
+  ctx.fillText(`NO. ${String(index + 1).padStart(2, '0')}`, canvas.width - 38, 76);
+  ctx.textAlign = 'left';
+
+  // Hairline divider
+  ctx.fillStyle = 'rgba(18,18,18,0.22)';
+  ctx.fillRect(36, 94, canvas.width - 72, 1.5);
+
+  // Recent live indicator dot + label
+  if (story.isRecent) {
+    ctx.fillStyle = '#B83B24';
+    ctx.fillRect(36, 118, 10, 10);
+    ctx.font = `700 13px ${mono}`;
+    ctx.fillText('MỚI CẬP NHẬT', 56, 128);
+  } else {
+    ctx.font = `500 13px ${mono}`;
+    ctx.fillStyle = '#52504A';
+    ctx.fillText(story.publishedLabel, 36, 128);
+  }
+
+  // Wrapped Editorial Headline
+  ctx.fillStyle = '#121212';
+  ctx.font = `600 32px ${serif}`;
+  const words = story.title.split(/\s+/);
+  const lines: string[] = [];
+  let current = '';
+  const maxW = canvas.width - 76;
+
+  for (const word of words) {
+    const candidate = current ? `${current} ${word}` : word;
+    if (ctx.measureText(candidate).width > maxW && current) {
+      lines.push(current);
+      current = word;
+      if (lines.length >= 6) break;
+    } else {
+      current = candidate;
+    }
+  }
+  if (current && lines.length < 6) {
+    lines.push(current);
+  }
+
+  let yCursor = 186;
+  for (const line of lines) {
+    ctx.fillText(line, 36, yCursor);
+    yCursor += 44;
+  }
+
+  // Subtle Swiss architectural rules representing printed columns
+  ctx.fillStyle = 'rgba(18,18,18,0.16)';
+  const ruleStartY = Math.max(yCursor + 24, 475);
+  for (let r = 0; r < 4; r++) {
+    const ry = ruleStartY + r * 20;
+    if (ry < 575) {
+      ctx.fillRect(36, ry, r === 3 ? (canvas.width - 72) * 0.65 : canvas.width - 72, 2);
+    }
+  }
+
+  // Bottom footer rule & source
+  ctx.fillStyle = '#121212';
+  ctx.fillRect(36, 602, canvas.width - 72, 2);
+  ctx.font = `700 14px ${mono}`;
+  ctx.fillStyle = '#121212';
+  ctx.fillText(story.source.slice(0, 22).toUpperCase(), 36, 632);
+
+  ctx.textAlign = 'right';
+  ctx.fillStyle = '#B83B24';
+  ctx.fillText('ĐỌC BÀI ↗', canvas.width - 36, 632);
+  ctx.textAlign = 'left';
+}
+
+function createFolioTexture(
+  story: SceneStory,
+  index: number,
+  maxAnisotropy: number
+): { canvas: HTMLCanvasElement; texture: THREE.CanvasTexture } {
   const canvas = document.createElement('canvas');
   canvas.width = 512;
   canvas.height = 672;
-  const ctx = canvas.getContext('2d');
-
-  if (ctx) {
-    // Ivory Swiss paper sheet
-    ctx.fillStyle = '#FAF8F3';
-    ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-    // Outer sharp border
-    ctx.strokeStyle = '#121212';
-    ctx.lineWidth = 4;
-    ctx.strokeRect(18, 18, canvas.width - 36, canvas.height - 36);
-
-    // Top masthead bar
-    ctx.fillStyle = '#121212';
-    ctx.fillRect(36, 40, canvas.width - 72, 3);
-
-    // Issue index & category tag
-    ctx.font = 'bold 18px "JetBrains Mono", monospace';
-    ctx.fillStyle = '#B83B24';
-    ctx.fillText(story.categoryLabel.toUpperCase(), 38, 76);
-
-    ctx.fillStyle = '#52504A';
-    ctx.textAlign = 'right';
-    ctx.fillText(`NO. ${String(index + 1).padStart(2, '0')}`, canvas.width - 38, 76);
-    ctx.textAlign = 'left';
-
-    // Hairline divider
-    ctx.fillStyle = 'rgba(18,18,18,0.22)';
-    ctx.fillRect(36, 94, canvas.width - 72, 1.5);
-
-    // Recent live indicator dot + label
-    if (story.isRecent) {
-      ctx.fillStyle = '#B83B24';
-      ctx.fillRect(36, 118, 10, 10);
-      ctx.font = 'bold 14px "JetBrains Mono", monospace';
-      ctx.fillText('MỚI CẬP NHẬT', 56, 128);
-    } else {
-      ctx.font = '14px "JetBrains Mono", monospace';
-      ctx.fillStyle = '#52504A';
-      ctx.fillText(story.publishedLabel, 36, 128);
-    }
-
-    // Wrapped Editorial Headline
-    ctx.fillStyle = '#121212';
-    ctx.font = '600 34px Georgia, "Times New Roman", serif';
-    const words = story.title.split(/\s+/);
-    const lines: string[] = [];
-    let current = '';
-    const maxW = canvas.width - 76;
-
-    for (const word of words) {
-      const candidate = current ? `${current} ${word}` : word;
-      if (ctx.measureText(candidate).width > maxW && current) {
-        lines.push(current);
-        current = word;
-        if (lines.length >= 6) break;
-      } else {
-        current = candidate;
-      }
-    }
-    if (current && lines.length < 6) {
-      lines.push(current);
-    }
-
-    let yCursor = 186;
-    for (const line of lines) {
-      ctx.fillText(line, 36, yCursor);
-      yCursor += 44;
-    }
-
-    // Subtle Swiss architectural rules representing printed columns
-    ctx.fillStyle = 'rgba(18,18,18,0.16)';
-    const ruleStartY = Math.max(yCursor + 24, 475);
-    for (let r = 0; r < 4; r++) {
-      const ry = ruleStartY + r * 20;
-      if (ry < 575) {
-        ctx.fillRect(36, ry, r === 3 ? (canvas.width - 72) * 0.65 : canvas.width - 72, 2);
-      }
-    }
-
-    // Bottom footer rule & source
-    ctx.fillStyle = '#121212';
-    ctx.fillRect(36, 602, canvas.width - 72, 2);
-    ctx.font = 'bold 15px "JetBrains Mono", monospace';
-    ctx.fillStyle = '#121212';
-    ctx.fillText(story.source.slice(0, 22).toUpperCase(), 36, 632);
-
-    ctx.textAlign = 'right';
-    ctx.fillStyle = '#B83B24';
-    ctx.fillText('ĐỌC BÀI ↗', canvas.width - 36, 632);
-    ctx.textAlign = 'left';
-  }
+  drawFolioCanvas(canvas, story, index);
 
   const texture = new THREE.CanvasTexture(canvas);
   texture.colorSpace = THREE.SRGBColorSpace;
   texture.anisotropy = Math.min(8, maxAnisotropy);
   texture.needsUpdate = true;
-  return texture;
+  return { canvas, texture };
 }
 
 function parseSceneStories(): SceneStory[] {
@@ -382,25 +399,25 @@ function slotCoordinatesForCategory(
   switch (category) {
     case 'technology':
       return idxInCat % 2 === 0
-        ? new THREE.Vector3(shift + 1.55, 0.72, 1.35)
-        : new THREE.Vector3(shift + 2.65, 0.15, 0.45);
+        ? new THREE.Vector3(shift + 1.9, 0.85, 0.85)
+        : new THREE.Vector3(shift + 2.85, -0.35, -0.45);
     case 'world':
       return idxInCat % 2 === 0
-        ? new THREE.Vector3(shift - 1.55, 0.68, 1.3)
-        : new THREE.Vector3(shift - 2.35, -0.05, 0.25);
+        ? new THREE.Vector3(shift - 1.55, 0.2, 0.95)
+        : new THREE.Vector3(shift - 2.1, -0.65, -0.65);
     case 'science':
       return idxInCat % 2 === 0
-        ? new THREE.Vector3(shift + 1.4, 1.55, -0.75)
-        : new THREE.Vector3(shift + 2.45, 1.15, -1.35);
+        ? new THREE.Vector3(shift + 1.05, 1.85, -1.25)
+        : new THREE.Vector3(shift + 2.5, 1.45, -1.95);
     case 'vietnam':
       return idxInCat % 2 === 0
-        ? new THREE.Vector3(shift + 0.18, -0.25, 2.05)
-        : new THREE.Vector3(shift + 1.15, -0.52, 2.35);
+        ? new THREE.Vector3(shift + 0.05, -0.35, 1.95)
+        : new THREE.Vector3(shift + 1.45, -0.7, 1.75);
     case 'culture':
     default:
       return idxInCat % 2 === 0
-        ? new THREE.Vector3(shift - 0.95, 1.48, -0.55)
-        : new THREE.Vector3(shift - 1.95, 1.08, -1.2);
+        ? new THREE.Vector3(shift - 0.85, 1.72, -1.05)
+        : new THREE.Vector3(shift - 2.05, 1.25, -1.75);
   }
 }
 
@@ -480,8 +497,8 @@ function mountLandingScene(): SceneCleanupHandle | null {
     100
   );
   const isDesktop = window.innerWidth >= 1024;
-  const centerX = isDesktop ? 1.35 : 0;
-  camera.position.set(isDesktop ? -0.35 : 0, 1.35, isDesktop ? 7.8 : 9.2);
+  const centerX = isDesktop ? 2.15 : 0;
+  camera.position.set(isDesktop ? -0.35 : 0, 1.45, isDesktop ? 8.6 : 9.8);
 
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.setSize(window.innerWidth, window.innerHeight);
@@ -643,7 +660,13 @@ function mountLandingScene(): SceneCleanupHandle | null {
   }
 
   const folioEntries: FolioEntry[] = [];
-  const folioGeo = new THREE.PlaneGeometry(1.18, 1.56, 18, 22);
+  const canvasTexBindings: Array<{
+    canvas: HTMLCanvasElement;
+    texture: THREE.CanvasTexture;
+    story: SceneStory;
+    idx: number;
+  }> = [];
+  const folioGeo = new THREE.PlaneGeometry(1.12, 1.48, 18, 22);
   const radarGeo = new THREE.PlaneGeometry(1.05, 1.05);
   radarGeo.rotateX(-Math.PI / 2);
 
@@ -652,8 +675,9 @@ function mountLandingScene(): SceneCleanupHandle | null {
     catCounters[story.category] = catCount + 1;
 
     const basePos = slotCoordinatesForCategory(story.category, catCount, centerX);
-    const texture = createFolioTexture(story, idx, maxAniso);
+    const { canvas: folioCanvas, texture } = createFolioTexture(story, idx, maxAniso);
     createdTextures.push(texture);
+    canvasTexBindings.push({ canvas: folioCanvas, texture, story, idx });
 
     const uniforms = {
       uTime: { value: 0 },
@@ -682,7 +706,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
     // Charcoal hairline tether down to the dot-matrix floor
     const tetherPositions = new Float32Array([
       basePos.x,
-      basePos.y - 0.78,
+      basePos.y - 0.74,
       basePos.z,
       basePos.x,
       FLOOR_Y + 0.02,
@@ -743,11 +767,21 @@ function mountLandingScene(): SceneCleanupHandle | null {
   }
 
   const baseCamX = isDesktop ? -0.35 : 0;
-  const baseCamY = 1.35;
-  const baseCamZ = isDesktop ? 7.8 : 9.2;
-  const baseTargetX = centerX * 0.72;
+  const baseCamY = 1.45;
+  const baseCamZ = isDesktop ? 8.6 : 9.8;
+  const baseTargetX = isDesktop ? 1.5 : 0;
   const baseTargetY = 0.35;
   const baseTargetZ = 0;
+
+  // Redraw 3D paper folios once web fonts (Newsreader & JetBrains Mono) finish loading
+  let destroyed = false;
+  document.fonts?.ready.then(() => {
+    if (destroyed) return;
+    canvasTexBindings.forEach((item) => {
+      drawFolioCanvas(item.canvas, item.story, item.idx);
+      item.texture.needsUpdate = true;
+    });
+  });
 
   const scrollState = {
     camX: baseCamX,
@@ -1246,7 +1280,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
       f.mesh.lookAt(camera.position.x * 0.35 + centerX * 0.4, f.mesh.position.y, camera.position.z + 2.5);
 
       const posAttr = f.tetherGeo.getAttribute('position') as THREE.BufferAttribute;
-      posAttr.setXYZ(0, f.mesh.position.x, f.mesh.position.y - 0.78, f.mesh.position.z);
+      posAttr.setXYZ(0, f.mesh.position.x, f.mesh.position.y - 0.74, f.mesh.position.z);
       posAttr.setXYZ(1, f.mesh.position.x, FLOOR_Y + 0.02, f.mesh.position.z);
       posAttr.needsUpdate = true;
     }
@@ -1287,6 +1321,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
 
   return {
     destroy: () => {
+      destroyed = true;
       cancelAnimationFrame(rafId);
       window.removeEventListener('pointermove', handlePointerMove);
       window.removeEventListener('pointerdown', handlePointerDown);
