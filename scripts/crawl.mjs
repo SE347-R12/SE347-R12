@@ -461,9 +461,35 @@ async function run() {
     process.exit(0);
   }
 
+  // Preserve previously crawled articles from sources that failed/skipped in this run
+  // (e.g., regional RSS feeds blocked from US GitHub Actions runners)
+  const freshSources = new Set(validated.map((item) => item.source));
+  try {
+    const prevRaw = await fs.readFile(ARTICLES_PATH, 'utf8');
+    const prevList = JSON.parse(prevRaw);
+    if (Array.isArray(prevList)) {
+      for (const prev of prevList) {
+        if (freshSources.has(prev?.source)) continue;
+        if (seenUrls.has(prev?.originalUrl) || seenSlugs.has(prev?.slug)) continue;
+        const parsed = ArticleSchema.safeParse(prev);
+        if (!parsed.success) continue;
+        seenUrls.add(parsed.data.originalUrl);
+        seenSlugs.add(parsed.data.slug);
+        validated.push(parsed.data);
+      }
+    }
+  } catch {
+    // No previous articles file
+  }
+
   validated.sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());
 
-  const capped = validated.slice(0, 48);
+  const viPool = validated.filter((a) => a.sourceLang === 'vi').slice(0, 18);
+  const viIds = new Set(viPool.map((a) => a.id));
+  const enPool = validated.filter((a) => !viIds.has(a.id)).slice(0, 48 - viPool.length);
+  const capped = [...viPool, ...enPool].sort(
+    (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
+  );
   let featuredCount = 0;
   for (const item of capped) {
     if (item.image && featuredCount < 4) {

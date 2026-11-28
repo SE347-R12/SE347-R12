@@ -1,15 +1,19 @@
 {
-  "lastCrawledAt": "2026-11-28T08:20:33.316Z",
-  "totalArticles": 31,
+  "lastCrawledAt": "2026-11-28T08:22:30.568Z",
+  "totalArticles": 48,
   "bySource": {
     "BBC News": 12,
+    "VnExpress Số hóa": 8,
+    "VnExpress Thế giới": 6,
+    "VnExpress": 8,
     "BBC Science": 6,
     "BBC Culture": 5,
-    "DEV Community": 8
+    "DEV Community": 3
   },
   "byCategory": {
-    "technology": 14,
-    "world": 6,
+    "technology": 17,
+    "world": 12,
+    "vietnam": 8,
     "science": 6,
     "culture": 5
   }
