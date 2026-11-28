@@ -6,7 +6,7 @@
     lang?: 'vi' | 'en';
   }
 
-  let { slug, title, source, lang = 'vi' }: Props = $props();
+  let { slug, title, source, lang = 'en' }: Props = $props();
 
   const BOOKMARK_KEY = 'astrapress_bookmarks';
 
@@ -135,7 +135,7 @@
   <div class="flex flex-wrap items-center justify-between gap-3">
     <div class="flex items-center gap-2 font-mono-code text-xs uppercase tracking-wider">
       <span class="border border-[#121212] bg-[#121212] px-2.5 py-1 font-semibold text-[#F3F0E8]">
-        Đang đọc · {progress}%
+        Reading · {progress}%
       </span>
     </div>
 
@@ -145,7 +145,7 @@
           type="button"
           onclick={() => (fontSize = Math.max(15, fontSize - 1))}
           class="cursor-pointer rounded-none px-2.5 py-1 font-semibold hover:bg-[#121212] hover:text-[#F3F0E8]"
-          title="Giảm cỡ chữ"
+          title="Decrease font size"
         >
           A-
         </button>
@@ -154,7 +154,7 @@
           type="button"
           onclick={() => (fontSize = Math.min(23, fontSize + 1))}
           class="cursor-pointer rounded-none px-2.5 py-1 font-semibold hover:bg-[#121212] hover:text-[#F3F0E8]"
-          title="Tăng cỡ chữ"
+          title="Increase font size"
         >
           A+
         </button>
@@ -168,7 +168,7 @@
             theme === 'light' ? 'bg-[#121212] text-[#F3F0E8]' : 'text-[#52504A] hover:text-[#121212]'
           }`}
         >
-          Sáng
+          Light
         </button>
         <button
           type="button"
@@ -177,7 +177,7 @@
             theme === 'sepia' ? 'bg-[#121212] text-[#F3F0E8]' : 'text-[#52504A] hover:text-[#121212]'
           }`}
         >
-          Giấy
+          Sepia
         </button>
         <button
           type="button"
@@ -186,7 +186,7 @@
             theme === 'dark' ? 'bg-[#121212] text-[#F3F0E8]' : 'text-[#52504A] hover:text-[#121212]'
           }`}
         >
-          Tối
+          Dark
         </button>
       </div>
 
@@ -204,12 +204,12 @@
             <svg class="h-3 w-3" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
               <rect x="3" y="3" width="10" height="10" />
             </svg>
-            <span>Dừng đọc</span>
+            <span>Stop</span>
           {:else}
             <svg class="h-3 w-3" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
               <polygon points="4,2 14,8 4,14" />
             </svg>
-            <span>Nghe báo</span>
+            <span>Listen</span>
           {/if}
         </button>
       {/if}
@@ -230,7 +230,7 @@
           >
             <polyline points="3,8 6.5,11.5 13,4.5" />
           </svg>
-          <span>Đã chép</span>
+          <span>Copied</span>
         {:else}
           <svg
             class="h-3 w-3"
@@ -243,7 +243,7 @@
             <rect x="5" y="5" width="8" height="8" />
             <path d="M3 11V3h8" />
           </svg>
-          <span>Chép link</span>
+          <span>Copy link</span>
         {/if}
       </button>
 
@@ -266,7 +266,7 @@
         >
           <path d="M4 2h8v12l-4-3-4 3V2z" />
         </svg>
-        <span>{isSaved ? 'Đã lưu' : 'Lưu bài'}</span>
+        <span>{isSaved ? 'Saved' : 'Save'}</span>
       </button>
     </div>
   </div>

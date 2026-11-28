@@ -1,11 +1,11 @@
 {
-  "name": "AstraPress · SE347-R12",
+  "name": "AstraPress · Interactive Global Edition",
   "short_name": "AstraPress",
-  "description": "Tạp chí Số & Tòa soạn Tin tức Thế hệ mới trên Astro 7, Three.js + GLSL, GitHub Actions & Netlify.",
+  "description": "Digital publication and interactive 3D atlas built with Astro 7, Three.js, GitHub Actions, and Netlify.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#07090e",
-  "theme_color": "#f59e0b",
+  "background_color": "#F3F0E8",
+  "theme_color": "#121212",
   "icons": [
     {
       "src": "/favicon.svg",

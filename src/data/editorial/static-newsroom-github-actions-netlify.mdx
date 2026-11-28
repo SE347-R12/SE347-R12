@@ -1,36 +1,32 @@
 ---
-title: "Vận hành Tòa soạn Tĩnh không Backend: GitHub Actions Crawler, Server Islands & Netlify"
-excerpt: "Mô hình JAMstack thế hệ mới thay thế backend truyền thống cho web tin tức: tự động thu thập RSS/API theo lịch, đóng gói tìm kiếm Pagefind và render nóng từng phần với Server Islands."
+title: "Operating a Backendless Newsroom: GitHub Actions Crawlers, Server Islands & Netlify"
+excerpt: "How modern JAMstack workflows replace heavy servers with scheduled RSS ingestion, static Pagefind search indexes, and on-demand Server Islands."
 category: "science"
 source: "AstraPress Editorial"
-sourceLang: "vi"
-author: "Tổ Hạ Tầng & Tự Động Hóa · SE347-R12"
+sourceLang: "en"
+author: "Infrastructure & Automation Desk · SE347-R12"
 publishedAt: "2026-11-26T10:15:00Z"
 image: "/editorial-covers/pipeline-netlify.svg"
 readingTime: 6
 featured: true
 ---
 
-Một câu hỏi thường gặp khi xây dựng web đọc báo là: *"Nếu không tự dựng backend và database, làm sao trang web vẫn có tin mới hàng ngày, tìm kiếm toàn văn và dữ liệu thời gian thực?"*
+A classic question when architecting a modern digital newspaper is: *"Without running a 24/7 database and backend API, how do we keep headlines fresh every few hours, serve instant search, and show live wire updates?"*
 
-Câu trả lời của AstraPress là kết hợp **Static Generation theo lịch**, **Static Search Index**, và **On-demand Server Islands**.
+AstraPress answers this by combining **Scheduled Static Regeneration**, **Client-Side Sharded Search**, and **Server Islands**.
 
-## 1. GitHub Actions làm bộ thu thập dữ liệu định kỳ
+## 1. GitHub Actions as the Scheduled Wire Ingestor
 
-Thay vì nuôi một server Node.js 24/7 chỉ để chạy cronjob, workflow `.github/workflows/crawl-news.yml` chạy mỗi 6 giờ trên hạ tầng GitHub Actions:
+Instead of maintaining an always-on scraper server, `.github/workflows/crawl-news.yml` runs every 6 hours on GitHub Actions:
 
-- Thu thập song song nhiều nguồn công khai (VnExpress RSS, BBC RSS, DEV Community API, The Guardian API).
-- Chuẩn hóa dữ liệu về một schema duy nhất và kiểm tra hợp lệ bằng **Zod** để bảo đảm không một bản tin lỗi định dạng nào làm sập bước build.
-- Chỉ khi có bài viết mới, workflow mới commit cập nhật `src/data/articles.json` và kích hoạt Netlify build bản HTML mới.
+- Concurrently fetches global RSS & API feeds across Vietnam, Technology, World, Science, and Culture desks.
+- Normalizes, deduplicates, balances category quotas, extracts full readable prose via Mozilla Readability, and validates every record with **Zod**.
+- Commits updated snapshots (`src/data/articles.json`, `src/data/crawl-meta.json`, and cached cover thumbnails) to trigger automated static builds on Netlify.
 
-## 2. Tìm kiếm toàn văn không cần Elasticsearch nhờ Pagefind
+## 2. Zero-Backend Full-Text Search with Pagefind
 
-Sau khi `astro build` xuất ra toàn bộ các trang tĩnh trong `dist/`, công cụ **Pagefind** quét trực tiếp nội dung HTML (đánh dấu bằng `data-pagefind-body`) và cắt nhỏ thành các *index chunks* tĩnh. Khi người dùng vào `/search`, trình duyệt chỉ tải đúng vài KB chunk khớp từ khóa mà không cần server tìm kiếm nào đứng sau.
+Right after `astro build` emits static HTML into `dist/`, **Pagefind** scans every article annotated with `data-pagefind-body` and compiles compact WebAssembly/binary index chunks. Visiting `/search` downloads only the tiny chunk matching your query in milliseconds.
 
-## 3. SSG hay SSR? Dùng cả hai trên cùng một trang
+## 3. SSG + SSR Side by Side on Every Page
 
-Với adapter `@astrojs/netlify` và cấu hình mặc định `output: 'static'`, 99% trang web được phục vụ trực tiếp từ CDN toàn cầu. Riêng khu vực **Live Breaking Ticker** trên `/news` gắn `server:defer`: phần vỏ tĩnh xuất hiện tức thì trong khi riêng widget đó chạy trên **Netlify Functions** để lấy dữ liệu thời gian thực mỗi lần tải lại trang.
-
-## 4. Bàn giao cho biên tập viên không rành kỹ thuật
-
-Trong thực tế triển khai cho khách hàng non-tech, nhóm kỹ thuật không yêu cầu biên tập viên mở VS Code hay gõ Git: chỉ cần gắn thêm Headless CMS (như **Decap CMS**, **Keystatic** hoặc **Sanity**) kèm **Netlify Build Hook** — biên tập viên bấm *Publish* trên giao diện web là GitHub Actions/Netlify tự động xuất bản trong vài chục giây.
+Using `@astrojs/netlify` with static output by default, 99% of pages serve straight from global edge CDN nodes. Only the **Live Global Wire** strip on `/news` sets `server:defer` to fetch fresh wire headlines dynamically via Netlify Functions without delaying initial page paint.

@@ -13,37 +13,37 @@ export interface CategoryMeta {
 export const CATEGORIES: CategoryMeta[] = [
   {
     slug: 'technology',
-    label: 'Công nghệ',
+    label: 'Technology',
     labelEn: 'Technology',
-    description: 'Kiến trúc Web, AI, bán dẫn và xu hướng kỹ thuật số toàn cầu.',
+    description: 'Web architecture, AI engineering, semiconductors, and global digital shifts.',
     accent: 'text-[#121212] border-[#121212]/25 bg-[#EAE6DC]',
   },
   {
     slug: 'world',
-    label: 'Thế giới',
+    label: 'World',
     labelEn: 'World',
-    description: 'Bản tin quốc tế tổng hợp đa nguồn từ Guardian, BBC và báo chí thế giới.',
+    description: 'International reporting curated from BBC, NPR, Al Jazeera, and The New York Times.',
     accent: 'text-[#121212] border-[#121212]/25 bg-[#EAE6DC]',
   },
   {
     slug: 'science',
-    label: 'Khoa học',
+    label: 'Science',
     labelEn: 'Science',
-    description: 'Khám phá vũ trụ, năng lượng sạch, công nghệ sinh học và dữ liệu mở.',
+    description: 'Space exploration, climate science, biotechnology, and open research.',
     accent: 'text-[#121212] border-[#121212]/25 bg-[#EAE6DC]',
   },
   {
     slug: 'vietnam',
-    label: 'Việt Nam',
+    label: 'Vietnam',
     labelEn: 'Vietnam',
-    description: 'Nhịp sống kinh tế, xã hội và chuyển đổi số trong nước.',
+    description: 'Economy, infrastructure, society, and daily dispatches across Vietnam.',
     accent: 'text-[#B83B24] border-[#B83B24]/30 bg-[#FAF8F3]',
   },
   {
     slug: 'culture',
-    label: 'Văn hóa & Sáng tạo',
+    label: 'Culture',
     labelEn: 'Culture',
-    description: 'Creative Coding, báo chí tương tác 3D và nghệ thuật thiết kế số.',
+    description: 'Interactive journalism, arts, cinema, creative coding, and global design.',
     accent: 'text-[#121212] border-[#121212]/25 bg-[#EAE6DC]',
   },
 ];
@@ -122,10 +122,10 @@ export async function getAllUnifiedArticles(): Promise<UnifiedArticle[]> {
 }
 
 export function formatDateVi(date: Date): string {
-  return new Intl.DateTimeFormat('vi-VN', {
+  return new Intl.DateTimeFormat('en-US', {
+    month: 'short',
     day: '2-digit',
-    month: '2-digit',
     year: 'numeric',
-    timeZone: 'Asia/Ho_Chi_Minh',
+    timeZone: 'UTC',
   }).format(date);
 }

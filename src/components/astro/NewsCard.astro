@@ -21,7 +21,7 @@ const coverImage = article.image || '/editorial-covers/fallback-news.svg';
       {
         article.kind === 'editorial' && (
           <span class="border border-[#121212] bg-[#121212] px-1.5 py-0.5 text-[10px] font-bold text-[#F3F0E8]">
-            CHUYÊN ĐỀ
+            FEATURE
           </span>
         )
       }
@@ -65,9 +65,9 @@ const coverImage = article.image || '/editorial-covers/fallback-news.svg';
     </div>
 
     <div class="mt-4 flex items-center justify-between border-t border-[#121212]/12 pt-3 font-mono-code text-[11px] uppercase tracking-wider text-[#52504A]">
-      <span>{article.readingTime} phút đọc</span>
+      <span>{article.readingTime} min read</span>
       <span class="font-semibold text-[#121212] group-hover:text-[#B83B24]">
-        {article.sourceLang} · Đọc →
+        Read →
       </span>
     </div>
   </div>

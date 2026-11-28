@@ -41,6 +41,10 @@ const MUTED_RING_HEX = 0x8c877c;
 const GLOBE_RADIUS = 2.02;
 const PRIMARY_SCALE = 0.7;
 const WORLD_SCALE = 0.46;
+const MIN_CAM_Z = 2.85;
+const MAX_CAM_Z = 7.4;
+
+const getDefaultCamZ = (aspect: number) => (aspect < 1.05 ? 6.5 : 5.75);
 
 const ATMOSPHERE_VERTEX = `
   varying vec3 vNormalView;
@@ -62,7 +66,7 @@ const ATMOSPHERE_FRAGMENT = `
   void main() {
     float ndv = clamp(dot(normalize(vNormalView), normalize(vViewDir)), 0.0, 1.0);
     float rim = pow(1.0 - ndv, 2.8);
-    float alpha = rim * 0.30;
+    float alpha = rim * 0.26;
     if (alpha < 0.005) discard;
 
     gl_FragColor = vec4(uRimColor, alpha);
@@ -93,7 +97,7 @@ const ARC_FRAGMENT = `
     float pulse = smoothstep(0.16, 0.0, wrapDist);
 
     vec3 linearCol = mix(uBaseColor, uPulseColor, pulse);
-    float alpha = 0.24 + pulse * 0.74;
+    float alpha = 0.26 + pulse * 0.74;
 
     gl_FragColor = vec4(linearCol, alpha);
     #include <tonemapping_fragment>
@@ -153,9 +157,9 @@ function createContactShadowTexture(): THREE.CanvasTexture {
   const ctx = canvas.getContext('2d');
   if (ctx) {
     const grad = ctx.createRadialGradient(64, 64, 8, 64, 64, 62);
-    grad.addColorStop(0, 'rgba(18, 22, 28, 0.24)');
-    grad.addColorStop(0.55, 'rgba(18, 22, 28, 0.08)');
-    grad.addColorStop(1, 'rgba(18, 22, 28, 0.0)');
+    grad.addColorStop(0, 'rgba(18, 16, 14, 0.28)');
+    grad.addColorStop(0.55, 'rgba(18, 16, 14, 0.09)');
+    grad.addColorStop(1, 'rgba(18, 16, 14, 0.0)');
     ctx.fillStyle = grad;
     ctx.fillRect(0, 0, 128, 128);
   }
@@ -178,21 +182,21 @@ function parseSceneStories(): SceneStory[] {
   }
   return [
     {
-      slug: 'kien-truc-islands-astro',
-      title: 'Bản tin tổng hợp Công nghệ & Thế giới AstraPress',
-      excerpt: 'Cập nhật đa nguồn theo thời gian thực.',
+      slug: 'astro-7-islands-architecture',
+      title: 'AstraPress Interactive Global Edition',
+      excerpt: 'Multi-source global dispatches updated in real time.',
       category: 'vietnam',
-      categoryLabel: 'Việt Nam',
+      categoryLabel: 'Vietnam',
       source: 'AstraPress',
-      publishedLabel: 'Hôm nay',
+      publishedLabel: 'Today',
       localCover: '/editorial-covers/fallback-news.svg',
       readingTime: 4,
       isRecent: true,
       lat: 21.03,
       lon: 105.85,
-      cityLabel: 'HÀ NỘI',
+      cityLabel: 'HANOI',
       landmarkId: 'turtle-tower',
-      landmarkName: 'Tháp Rùa · Hồ Hoàn Kiếm',
+      landmarkName: 'Turtle Tower · Hoan Kiem',
     },
   ];
 }
@@ -269,9 +273,10 @@ function mountLandingScene(): SceneCleanupHandle | null {
   }
 
   const initialSize = measureStage();
+  const initialAspect = initialSize.width / Math.max(1, initialSize.height);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.NeutralToneMapping;
-  renderer.toneMappingExposure = 1.04;
+  renderer.toneMappingExposure = 1.06;
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.setSize(initialSize.width, initialSize.height, false);
 
@@ -285,24 +290,20 @@ function mountLandingScene(): SceneCleanupHandle | null {
   scene.environment = envRT.texture;
   scene.environmentIntensity = 0.72;
 
-  const hemiLight = new THREE.HemisphereLight(0xfffdf8, 0xa8b8c4, 0.78);
+  const hemiLight = new THREE.HemisphereLight(0xfffaf0, 0x9c8e7a, 0.82);
   scene.add(hemiLight);
 
-  const studioKey = new THREE.DirectionalLight(0xfffaf0, 1.6);
+  const studioKey = new THREE.DirectionalLight(0xfff5e4, 1.65);
   studioKey.position.set(6, 7, 8);
   scene.add(studioKey);
 
-  const coolRim = new THREE.DirectionalLight(0x9bc8e8, 0.72);
-  coolRim.position.set(-6, 3, -5);
-  scene.add(coolRim);
+  const bronzeRim = new THREE.DirectionalLight(0xe5c898, 0.72);
+  bronzeRim.position.set(-6, 3, -5);
+  scene.add(bronzeRim);
 
-  const camera = new THREE.PerspectiveCamera(
-    42,
-    initialSize.width / Math.max(1, initialSize.height),
-    0.1,
-    80
-  );
-  let baseCamZ = initialSize.width / Math.max(1, initialSize.height) < 1.05 ? 6.6 : 5.75;
+  const camera = new THREE.PerspectiveCamera(42, initialAspect, 0.1, 80);
+  let baseCamZ = getDefaultCamZ(initialAspect);
+  let zoomTargetZ = baseCamZ;
   const baseCamY = 0.4;
   const baseLookAt = new THREE.Vector3(0, 0.02, 0);
   camera.position.set(0, baseCamY, baseCamZ);
@@ -315,39 +316,26 @@ function mountLandingScene(): SceneCleanupHandle | null {
   const globePivot = new THREE.Group();
   globeRoot.add(globePivot);
 
-  // 1. Physical Natural Earth Sphere (Deep Sapphire Ocean + Green/Ochre/Alpine Biomes)
+  // 1. Editorial Sculptural Sphere (Warm Obsidian + Smoked Bronze + Terracotta Stoneware)
   const globeMaps = createEditorialGlobeTextures();
   const sphereGeo = new THREE.SphereGeometry(GLOBE_RADIUS, 72, 72);
   const sphereMat = new THREE.MeshStandardMaterial({
     map: globeMaps.albedoMap,
     roughnessMap: globeMaps.roughnessMap,
     bumpMap: globeMaps.bumpMap,
-    bumpScale: 0.042,
+    bumpScale: 0.055,
     roughness: 1.0,
-    metalness: 0.04,
+    metalness: 0.06,
   });
   globePivot.add(new THREE.Mesh(sphereGeo, sphereMat));
 
-  // 2. Sheer Drifting Cloud Layer
-  const cloudGeo = new THREE.SphereGeometry(GLOBE_RADIUS * 1.012, 56, 56);
-  const cloudMat = new THREE.MeshStandardMaterial({
-    map: globeMaps.cloudMap,
-    transparent: true,
-    opacity: 0.72,
-    depthWrite: false,
-    roughness: 0.9,
-    metalness: 0.0,
-  });
-  const cloudMesh = new THREE.Mesh(cloudGeo, cloudMat);
-  globePivot.add(cloudMesh);
-
-  // 3. Luminous Sky-Azure Fresnel Atmospheric Rim Shell (zero obstructing outer rings)
+  // 2. Warm Champagne-Gold Fresnel Atmospheric Rim
   const atmoGeo = new THREE.SphereGeometry(GLOBE_RADIUS * 1.032, 48, 48);
   const atmoMat = new THREE.ShaderMaterial({
     vertexShader: ATMOSPHERE_VERTEX,
     fragmentShader: ATMOSPHERE_FRAGMENT,
     uniforms: {
-      uRimColor: { value: new THREE.Color(0x72b2dc) },
+      uRimColor: { value: new THREE.Color(0xdfc79a) },
     },
     transparent: true,
     depthWrite: false,
@@ -355,14 +343,14 @@ function mountLandingScene(): SceneCleanupHandle | null {
   });
   globeRoot.add(new THREE.Mesh(atmoGeo, atmoMat));
 
-  // 4. Soft Studio Contact Shadow right beneath the Globe
+  // 3. Soft Studio Contact Shadow below the Sculptural Globe
   const createdTextures: THREE.Texture[] = [];
   const shadowTex = createContactShadowTexture();
   createdTextures.push(shadowTex);
   const shadowMat = new THREE.MeshBasicMaterial({
     map: shadowTex,
     transparent: true,
-    opacity: 0.8,
+    opacity: 0.82,
     depthWrite: false,
   });
   const shadowPlane = new THREE.Mesh(new THREE.PlaneGeometry(4.2, 4.2), shadowMat);
@@ -370,7 +358,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
   shadowPlane.position.y = -2.32;
   globeRoot.add(shadowPlane);
 
-  // 5. 12 Primary News Landmarks + 88 World Exploration Landmarks = 100 Landmarks
+  // 4. 12 Primary News Landmarks + 88 World Exploration Landmarks = 100 Interactive Monuments
   const stories = parseSceneStories();
   const sharedPrimaryHitGeo = new THREE.SphereGeometry(0.26, 8, 8);
   const sharedWorldHitGeo = new THREE.SphereGeometry(0.16, 8, 8);
@@ -411,7 +399,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
   const pinEntries: PinEntry[] = [];
   const worldEntries: WorldPinEntry[] = [];
 
-  const hubStory = stories.find((s) => s.cityLabel === 'HÀ NỘI') ?? stories[0];
+  const hubStory = stories.find((s) => s.cityLabel === 'HANOI') ?? stories[0];
   const hubPos = latLonToVec3(hubStory?.lat ?? 21.03, hubStory?.lon ?? 105.85, GLOBE_RADIUS + 0.02);
 
   stories.forEach((story, idx) => {
@@ -471,7 +459,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
       const arcU = {
         uTime: { value: 0 },
         uOffset: { value: idx * 0.17 },
-        uBaseColor: { value: new THREE.Color(0x5288a8) },
+        uBaseColor: { value: new THREE.Color(0xb68d40) },
         uPulseColor: { value: new THREE.Color(VERMILION_HEX) },
       };
       arcUniformsList.push(arcU);
@@ -499,10 +487,9 @@ function mountLandingScene(): SceneCleanupHandle | null {
     });
   });
 
-  // Mount 88 World Exploration Landmarks across all continents
+  // Mount 88 curated World Exploration Landmarks
   WORLD_LANDMARKS_CATALOG.forEach((item) => {
     const surfacePos = latLonToVec3(item.lat, item.lon, GLOBE_RADIUS);
-    // Guard against landing directly inside an existing primary hub plinth
     if (pinEntries.some((p) => p.surfacePos.distanceTo(surfacePos) < 0.075)) {
       return;
     }
@@ -537,7 +524,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
 
   const allHitMeshes: THREE.Mesh[] = [...primaryHitMeshes, ...worldHitMeshes];
 
-  // Initial globe orientation cleanly facing pin 0
+  // Initial orientation facing lead landmark
   const firstDir = pinEntries[0]?.surfaceDir || new THREE.Vector3(0, 0, 1);
   const rotState = {
     x: THREE.MathUtils.clamp(Math.asin(THREE.MathUtils.clamp(firstDir.y, -1, 1)) * 0.62, -0.52, 0.52),
@@ -566,6 +553,9 @@ function mountLandingScene(): SceneCleanupHandle | null {
 
   const autoRotateBtn = document.getElementById('globe-autorotate-btn') as HTMLButtonElement | null;
   const resetBtn = document.getElementById('globe-reset-btn') as HTMLButtonElement | null;
+  const zoomOutBtn = document.getElementById('globe-zoom-out') as HTMLButtonElement | null;
+  const zoomInBtn = document.getElementById('globe-zoom-in') as HTMLButtonElement | null;
+  const zoomLevelEl = document.getElementById('globe-zoom-level');
   const pinSelectButtons = document.querySelectorAll<HTMLButtonElement>('[data-pin-select]');
 
   let activeCategory = 'all';
@@ -578,6 +568,19 @@ function mountLandingScene(): SceneCleanupHandle | null {
   let isFlying = false;
   let lastFocusClock = performance.now();
   let lastCalloutKey = '';
+
+  const updateZoomReadout = () => {
+    if (!zoomLevelEl) return;
+    const factor = THREE.MathUtils.clamp(baseCamZ / Math.max(MIN_CAM_Z, zoomTargetZ), 0.7, 2.3);
+    zoomLevelEl.textContent = `${factor.toFixed(1)}×`;
+  };
+  updateZoomReadout();
+
+  const setZoomTarget = (nextZ: number) => {
+    zoomTargetZ = THREE.MathUtils.clamp(nextZ, MIN_CAM_Z, MAX_CAM_Z);
+    lastFocusClock = performance.now();
+    updateZoomReadout();
+  };
 
   const updatePinListUI = () => {
     const activeGlobalIdx = visiblePins[activePinRank]?.index ?? 0;
@@ -604,10 +607,10 @@ function mountLandingScene(): SceneCleanupHandle | null {
     if (dockIndexEl) {
       dockIndexEl.textContent = `${String(rank + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
     }
-    if (dockLocationEl) dockLocationEl.textContent = entry.story.cityLabel || 'TOÀN CẦU';
+    if (dockLocationEl) dockLocationEl.textContent = entry.story.cityLabel || 'GLOBAL';
     if (dockCatEl) dockCatEl.textContent = entry.story.categoryLabel;
     if (dockDateEl) dockDateEl.textContent = entry.story.publishedLabel;
-    if (dockLandmarkEl) dockLandmarkEl.textContent = entry.story.landmarkName || 'Điểm tin';
+    if (dockLandmarkEl) dockLandmarkEl.textContent = entry.story.landmarkName || '3D Landmark';
     if (dockImgEl && entry.story.localCover) {
       dockImgEl.src = entry.story.localCover;
       dockImgEl.alt = entry.story.title;
@@ -615,13 +618,13 @@ function mountLandingScene(): SceneCleanupHandle | null {
     if (dockTitleEl) dockTitleEl.textContent = entry.story.title;
     if (dockExcerptEl) dockExcerptEl.textContent = entry.story.excerpt;
     if (dockSourceEl) dockSourceEl.textContent = entry.story.source;
-    if (dockTimeEl) dockTimeEl.textContent = `${entry.story.readingTime} phút đọc`;
+    if (dockTimeEl) dockTimeEl.textContent = `${entry.story.readingTime} min read`;
     if (dockLinkEl) dockLinkEl.href = `/article/${entry.story.slug}`;
     if (hudCoordsEl) {
       hudCoordsEl.textContent = formatCoordTelemetry(
         entry.story.lat ?? 20,
         entry.story.lon ?? 0,
-        entry.story.cityLabel || 'TOÀN CẦU'
+        entry.story.cityLabel || 'GLOBAL'
       );
     }
     updatePinListUI();
@@ -705,7 +708,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
     const wEntry = worldEntries[wIdx];
     if (!wEntry) return;
     focusedWorldIndex = wIdx;
-    lastFocusClock = performance.now() + 1000; // Extra grace pause when exploring
+    lastFocusClock = performance.now() + 1000;
     if (hudCoordsEl) {
       hudCoordsEl.textContent = formatCoordTelemetry(
         wEntry.item.lat,
@@ -757,7 +760,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
 
   const syncAutoRotateLabel = () => {
     if (!autoRotateBtn) return;
-    autoRotateBtn.textContent = autoRotateEnabled ? 'Tự xoay: Bật' : 'Tự xoay: Tắt';
+    autoRotateBtn.textContent = autoRotateEnabled ? 'Auto-Spin: On' : 'Auto-Spin: Off';
     autoRotateBtn.setAttribute('aria-pressed', autoRotateEnabled ? 'true' : 'false');
   };
   syncAutoRotateLabel();
@@ -771,9 +774,15 @@ function mountLandingScene(): SceneCleanupHandle | null {
   const onResetStage = () => {
     autoRotateEnabled = !prefersReducedMotion;
     syncAutoRotateLabel();
+    setZoomTarget(baseCamZ);
     applyCategoryFilter('all', true);
   };
   resetBtn?.addEventListener('click', onResetStage);
+
+  const onZoomIn = () => setZoomTarget(zoomTargetZ - 0.75);
+  const onZoomOut = () => setZoomTarget(zoomTargetZ + 0.75);
+  zoomInBtn?.addEventListener('click', onZoomIn);
+  zoomOutBtn?.addEventListener('click', onZoomOut);
 
   const filterButtons = document.querySelectorAll<HTMLButtonElement>('[data-gallery-filter]');
   const filterHandlers: Array<{ btn: HTMLButtonElement; fn: () => void }> = [];
@@ -811,6 +820,8 @@ function mountLandingScene(): SceneCleanupHandle | null {
     if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
     if (e.key === 'ArrowLeft') focusPinByRank(activePinRank - 1, true);
     if (e.key === 'ArrowRight') focusPinByRank(activePinRank + 1, true);
+    if (e.key === '=' || e.key === '+') setZoomTarget(zoomTargetZ - 0.65);
+    if (e.key === '-' || e.key === '_') setZoomTarget(zoomTargetZ + 0.65);
   };
   window.addEventListener('keydown', onKeyDown);
 
@@ -832,9 +843,12 @@ function mountLandingScene(): SceneCleanupHandle | null {
     });
   }
 
-  // Container-Scoped Pointer Interaction (never hijacks page scroll)
+  // Container-Scoped Pointer Interaction: Drag 360°, Pinch/Wheel/DoubleClick Zoom, Landmark Raycasting
   const raycaster = new THREE.Raycaster();
   const pointerNdc = new THREE.Vector2(99, 99);
+  const touchPointers = new Map<number, { x: number; y: number }>();
+  let lastPinchDist: number | null = null;
+
   let pointerInsideStage = false;
   let parallaxTargetX = 0;
   let parallaxTargetY = 0;
@@ -872,8 +886,25 @@ function mountLandingScene(): SceneCleanupHandle | null {
     );
   };
 
+  const getTouchDistance = () => {
+    const pts = Array.from(touchPointers.values());
+    if (pts.length < 2) return 0;
+    return Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y);
+  };
+
   const handlePointerDown = (e: PointerEvent) => {
-    if (isFlying || e.button !== 0 || isUiTarget(e.target)) return;
+    if (isFlying || isUiTarget(e.target)) return;
+
+    if (e.pointerType === 'touch') {
+      touchPointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (touchPointers.size === 2) {
+        isDragging = false;
+        lastPinchDist = getTouchDistance();
+        return;
+      }
+    }
+
+    if (e.button !== 0 && e.pointerType !== 'touch') return;
     isDragging = true;
     dragStartX = e.clientX;
     dragStartY = e.clientY;
@@ -887,6 +918,18 @@ function mountLandingScene(): SceneCleanupHandle | null {
   };
 
   const handlePointerMove = (e: PointerEvent) => {
+    if (e.pointerType === 'touch' && touchPointers.has(e.pointerId)) {
+      touchPointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (touchPointers.size === 2) {
+        const nextDist = getTouchDistance();
+        if (lastPinchDist !== null && nextDist > 0) {
+          setZoomTarget(zoomTargetZ - (nextDist - lastPinchDist) * 0.012);
+        }
+        lastPinchDist = nextDist;
+        return;
+      }
+    }
+
     const rect = stageWrap.getBoundingClientRect();
     const insideRect =
       e.clientX >= rect.left &&
@@ -908,10 +951,16 @@ function mountLandingScene(): SceneCleanupHandle | null {
       dragLastY = e.clientY;
       dragMoved = Math.max(dragMoved, Math.hypot(e.clientX - dragStartX, e.clientY - dragStartY));
 
-      rotState.y += dx * 0.0065;
-      rotState.x = THREE.MathUtils.clamp(rotState.x + dy * 0.0055, -0.68, 0.68);
-      inertiaVelY = dx * 0.0065;
-      inertiaVelX = dy * 0.0055;
+      const zoomDragScale = THREE.MathUtils.clamp(
+        (camera.position.z - GLOBE_RADIUS) / Math.max(0.5, baseCamZ - GLOBE_RADIUS),
+        0.28,
+        1.3
+      );
+
+      rotState.y += dx * 0.0065 * zoomDragScale;
+      rotState.x = THREE.MathUtils.clamp(rotState.x + dy * 0.0055 * zoomDragScale, -0.68, 0.68);
+      inertiaVelY = dx * 0.0065 * zoomDragScale;
+      inertiaVelX = dy * 0.0055 * zoomDragScale;
       return;
     }
 
@@ -929,12 +978,35 @@ function mountLandingScene(): SceneCleanupHandle | null {
     pointerInsideStage = true;
   };
 
-  const handlePointerUp = () => {
+  const handlePointerUp = (e: PointerEvent) => {
+    if (e.pointerType === 'touch') {
+      touchPointers.delete(e.pointerId);
+      if (touchPointers.size < 2) lastPinchDist = null;
+    }
     if (!isDragging) return;
     isDragging = false;
     lastFocusClock = performance.now();
     canvas.style.cursor =
       hoveredPinIndex !== null || hoveredWorldIndex !== null ? 'pointer' : 'grab';
+  };
+
+  const handleWheel = (e: WheelEvent) => {
+    if (isFlying) return;
+    const isPinch = e.ctrlKey;
+    if (!isPinch && e.deltaY > 0 && zoomTargetZ >= baseCamZ - 0.04) {
+      return; // Allow natural downward page scroll when at default 1.0x framing
+    }
+    e.preventDefault();
+    setZoomTarget(zoomTargetZ + e.deltaY * (isPinch ? 0.012 : 0.0032));
+  };
+
+  const handleDblClick = (e: MouseEvent) => {
+    if (isFlying || isUiTarget(e.target) || dragMoved > 8) return;
+    if (zoomTargetZ > 4.0) {
+      setZoomTarget(zoomTargetZ - 1.25);
+    } else {
+      setZoomTarget(baseCamZ);
+    }
   };
 
   const handleClick = (e: MouseEvent) => {
@@ -961,7 +1033,6 @@ function mountLandingScene(): SceneCleanupHandle | null {
         return;
       }
 
-      // Clicked already focused news landmark -> fly in + View Transition to full article
       isFlying = true;
       canvas.style.cursor = 'wait';
       calloutEl?.classList.add('hidden');
@@ -1008,6 +1079,8 @@ function mountLandingScene(): SceneCleanupHandle | null {
 
   canvas.addEventListener('pointerdown', handlePointerDown);
   canvas.addEventListener('click', handleClick);
+  canvas.addEventListener('dblclick', handleDblClick);
+  canvas.addEventListener('wheel', handleWheel, { passive: false });
   window.addEventListener('pointermove', handlePointerMove, { passive: true });
   window.addEventListener('pointerup', handlePointerUp);
   window.addEventListener('pointercancel', handlePointerUp);
@@ -1015,9 +1088,14 @@ function mountLandingScene(): SceneCleanupHandle | null {
   const syncRendererSize = () => {
     const { width, height } = measureStage();
     const aspect = width / Math.max(1, height);
+    const prevBase = baseCamZ;
+    baseCamZ = getDefaultCamZ(aspect);
+    if (Math.abs(zoomTargetZ - prevBase) < 0.08) {
+      zoomTargetZ = baseCamZ;
+    }
     camera.aspect = aspect;
     camera.updateProjectionMatrix();
-    baseCamZ = aspect < 1.05 ? 6.6 : 5.75;
+    updateZoomReadout();
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.setSize(width, height, false);
   };
@@ -1066,9 +1144,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
 
     globePivot.rotation.x = THREE.MathUtils.lerp(globePivot.rotation.x, rotState.x, 0.14);
     globePivot.rotation.y = THREE.MathUtils.lerp(globePivot.rotation.y, rotState.y, 0.14);
-    cloudMesh.rotation.y = elapsed * 0.012;
 
-    // Raycast all 100 landmarks inside stage
     if (pointerInsideStage && !isDragging && !isFlying) {
       raycaster.setFromCamera(pointerNdc, camera);
       const hits = raycaster.intersectObjects(allHitMeshes, false);
@@ -1121,20 +1197,24 @@ function mountLandingScene(): SceneCleanupHandle | null {
       lookAtCurrent.set(flightState.targetX, flightState.targetY, flightState.targetZ);
       camera.lookAt(lookAtCurrent);
     } else {
-      const desiredCamX = smoothParallaxX * 0.25;
-      const desiredCamY = baseCamY + smoothParallaxY * 0.16;
+      const parallaxZoomAtten = THREE.MathUtils.clamp(
+        (camera.position.z - GLOBE_RADIUS) / Math.max(0.5, baseCamZ - GLOBE_RADIUS),
+        0.35,
+        1.1
+      );
+      const desiredCamX = smoothParallaxX * 0.25 * parallaxZoomAtten;
+      const desiredCamY = baseCamY * parallaxZoomAtten + smoothParallaxY * 0.16 * parallaxZoomAtten;
       camera.position.x = THREE.MathUtils.lerp(camera.position.x, desiredCamX, 0.08);
       camera.position.y = THREE.MathUtils.lerp(camera.position.y, desiredCamY, 0.08);
-      camera.position.z = THREE.MathUtils.lerp(camera.position.z, baseCamZ, 0.08);
+      camera.position.z = THREE.MathUtils.lerp(camera.position.z, zoomTargetZ, 0.12);
 
-      lookAtCurrent.x = THREE.MathUtils.lerp(lookAtCurrent.x, -smoothParallaxX * 0.08, 0.08);
-      lookAtCurrent.y = THREE.MathUtils.lerp(lookAtCurrent.y, baseLookAt.y - smoothParallaxY * 0.06, 0.08);
+      lookAtCurrent.x = THREE.MathUtils.lerp(lookAtCurrent.x, -smoothParallaxX * 0.06 * parallaxZoomAtten, 0.08);
+      lookAtCurrent.y = THREE.MathUtils.lerp(lookAtCurrent.y, baseLookAt.y - smoothParallaxY * 0.05 * parallaxZoomAtten, 0.08);
       camera.lookAt(lookAtCurrent);
     }
 
     renderer.render(scene, camera);
 
-    // Update 3D-to-2D Projected Landmark Callout (supports both 12 news hubs & 88 world landmarks)
     if (calloutEl && !isFlying) {
       let targetHolder: THREE.Group | null = null;
       let targetTipH = 0;
@@ -1148,10 +1228,10 @@ function mountLandingScene(): SceneCleanupHandle | null {
         const pEntry = pinEntries[primaryIdx];
         targetHolder = pEntry.holder;
         targetTipH = pEntry.tipHeight;
-        cityText = pEntry.story.cityLabel || 'TOÀN CẦU';
+        cityText = pEntry.story.cityLabel || 'GLOBAL';
         landmarkText = pEntry.story.landmarkName || '';
         const isFocused = primaryIdx === (visiblePins[activePinRank]?.index ?? -1);
-        hintText = isFocused ? 'Nhấn lần nữa để mở bài ↗' : 'Nhấn để xoay tới đây';
+        hintText = isFocused ? 'Click again to open ↗' : 'Click to focus';
         calloutId = `p:${primaryIdx}:${isFocused ? '1' : '0'}`;
       } else {
         const wIdx = hoveredWorldIndex ?? focusedWorldIndex ?? -1;
@@ -1161,7 +1241,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
           targetTipH = wEntry.tipHeight;
           cityText = `${wEntry.item.country.toUpperCase()} · ${wEntry.item.city}`;
           landmarkText = wEntry.item.name;
-          hintText = wIdx === focusedWorldIndex ? 'Địa danh biểu tượng thế giới' : 'Địa danh 3D · Nhấn để phóng tới';
+          hintText = wIdx === focusedWorldIndex ? 'Iconic World Landmark' : '3D Landmark · Click to fly';
           calloutId = `w:${wIdx}:${wIdx === focusedWorldIndex ? '1' : '0'}`;
         }
       }
@@ -1211,12 +1291,16 @@ function mountLandingScene(): SceneCleanupHandle | null {
       resizeObserver.disconnect();
       canvas.removeEventListener('pointerdown', handlePointerDown);
       canvas.removeEventListener('click', handleClick);
+      canvas.removeEventListener('dblclick', handleDblClick);
+      canvas.removeEventListener('wheel', handleWheel);
       window.removeEventListener('pointermove', handlePointerMove);
       window.removeEventListener('pointerup', handlePointerUp);
       window.removeEventListener('pointercancel', handlePointerUp);
       window.removeEventListener('keydown', onKeyDown);
       autoRotateBtn?.removeEventListener('click', onToggleAutoRotate);
       resetBtn?.removeEventListener('click', onResetStage);
+      zoomInBtn?.removeEventListener('click', onZoomIn);
+      zoomOutBtn?.removeEventListener('click', onZoomOut);
       prevBtn?.removeEventListener('click', onPrev);
       nextBtn?.removeEventListener('click', onNext);
       filterHandlers.forEach(({ btn, fn }) => btn.removeEventListener('click', fn));

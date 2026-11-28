@@ -43,7 +43,7 @@ const tocHeadings = renderedEditorial
   <div id="article-reading-surface" data-reading-theme="light" class="reading-surface py-8 sm:py-12">
     <div class="mx-auto max-w-4xl px-4 sm:px-6">
       <nav class="mb-6 flex items-center gap-2 font-mono-code text-xs uppercase tracking-wider opacity-75">
-        <a href="/news" class="hover:text-[#B83B24] hover:underline">Tin mới</a>
+        <a href="/news" class="hover:text-[#B83B24] hover:underline">Newsroom</a>
         <span>/</span>
         <a href={`/category/${category.slug}`} class="hover:text-[#B83B24] hover:underline">
           {category.label}
@@ -63,7 +63,7 @@ const tocHeadings = renderedEditorial
         />
       </div>
 
-      <!-- Article Header & Full Body (indexed under section:article for clean reader search) -->
+      <!-- Article Header & Full Body -->
       <article
         data-pagefind-body
         data-pagefind-filter="section:article"
@@ -79,7 +79,7 @@ const tocHeadings = renderedEditorial
               {article.source}
             </span>
             <span class="opacity-70">{formatDateVi(article.publishedAt)}</span>
-            <span class="opacity-70">· {article.readingTime} phút đọc</span>
+            <span class="opacity-70">· {article.readingTime} min read</span>
           </div>
 
           <h1
@@ -92,7 +92,7 @@ const tocHeadings = renderedEditorial
           <p class="text-lg leading-relaxed opacity-85 sm:text-xl">{article.excerpt}</p>
 
           <p class="font-mono-code text-xs uppercase tracking-wider opacity-75">
-            Tác giả / Nguồn: <strong>{article.author}</strong>
+            Author / Desk: <strong>{article.author}</strong>
           </p>
         </header>
 
@@ -109,11 +109,11 @@ const tocHeadings = renderedEditorial
         {
           tocHeadings.length > 0 && (
             <nav
-              aria-label="Mục lục bài viết"
+              aria-label="Table of Contents"
               class="mx-auto mb-8 max-w-[68ch] rounded-none border border-[#121212]/20 bg-[#EAE6DC]/60 p-4"
             >
               <p class="font-mono-code text-xs font-bold uppercase tracking-widest text-[#B83B24]">
-                Mục lục bài viết
+                Table of Contents
               </p>
               <ul class="mt-2 space-y-1 text-sm">
                 {tocHeadings.map((h) => (
@@ -136,22 +136,22 @@ const tocHeadings = renderedEditorial
           article.originalUrl && (
             article.hasFullContent ? (
               <div class="mx-auto mt-10 flex max-w-[68ch] flex-wrap items-center justify-between gap-3 border-t border-current/20 pt-5 font-mono-code text-xs uppercase tracking-wider opacity-80">
-                <span>Tổng hợp nguyên văn từ <strong>{article.source}</strong></span>
+                <span>Syndicated full text from <strong>{article.source}</strong></span>
                 <a
                   href={article.originalUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   class="font-bold text-[#B83B24] hover:underline"
                 >
-                  Xem bài viết gốc tại {article.source} ↗
+                  View original story on {article.source} ↗
                 </a>
               </div>
             ) : (
               <div class="mx-auto mt-10 flex max-w-[68ch] flex-wrap items-center justify-between gap-4 rounded-none border border-current/25 bg-current/[0.04] p-5">
                 <div class="text-sm">
-                  <p class="font-mono-code text-xs font-bold uppercase tracking-wider">Nguồn: {article.source}</p>
+                  <p class="font-mono-code text-xs font-bold uppercase tracking-wider">Source: {article.source}</p>
                   <p class="mt-1 text-xs opacity-75">
-                    Bản tin này hiện chỉ có phần tóm tắt nhanh. Mở liên kết gốc để đọc toàn bộ bài viết.
+                    This item contains a wire summary. Open the publisher link to read the complete story.
                   </p>
                 </div>
                 <a
@@ -160,7 +160,7 @@ const tocHeadings = renderedEditorial
                   rel="noopener noreferrer"
                   class="rounded-none bg-[#B83B24] px-5 py-2.5 font-mono-code text-xs font-bold uppercase tracking-wider text-[#F3F0E8] transition-colors hover:bg-[#962C19]"
                 >
-                  Đọc toàn văn tại {article.source} ↗
+                  Read Full Text at {article.source} ↗
                 </a>
               </div>
             )
@@ -174,7 +174,7 @@ const tocHeadings = renderedEditorial
     related.length > 0 && (
       <section class="mx-auto max-w-7xl border-t border-[#121212]/15 px-4 py-12 sm:px-6">
         <h2 class="mb-6 font-editorial text-2xl font-semibold text-[#121212] sm:text-3xl">
-          Cùng chuyên mục {category.label}
+          More from {category.label}
         </h2>
         <div class="grid gap-6 md:grid-cols-3">
           {related.map((item) => (

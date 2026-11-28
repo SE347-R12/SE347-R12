@@ -7,15 +7,17 @@ interface LiveStory {
   meta: string;
 }
 
-const serverRenderedAt = new Intl.DateTimeFormat('vi-VN', {
-  hour: '2-digit',
-  minute: '2-digit',
-  second: '2-digit',
-  timeZone: 'Asia/Ho_Chi_Minh',
-}).format(new Date());
+const serverRenderedAt =
+  new Intl.DateTimeFormat('en-US', {
+    hour: '2-digit',
+    minute: '2-digit',
+    second: '2-digit',
+    timeZone: 'UTC',
+    hour12: false,
+  }).format(new Date()) + ' UTC';
 
 let stories: LiveStory[] = [];
-let wireBadge = 'Bản tin Quốc tế';
+let wireBadge = 'International Wire';
 
 try {
   const idsRes = await fetch('https://hacker-news.firebaseio.com/v0/topstories.json', {
@@ -41,14 +43,14 @@ try {
     )
     .slice(0, 3)
     .map((item) => ({
-      title: item.title || 'Tin quốc tế',
+      title: item.title || 'Global Dispatch',
       url: item.url || `https://news.ycombinator.com/item?id=${item.id}`,
-      meta: `${item.score ?? 0} lượt quan tâm`,
+      meta: `${item.score ?? 0} points`,
     }));
 
   if (stories.length === 0) throw new Error('Empty live stories');
 } catch {
-  wireBadge = 'Tiêu điểm trong ngày';
+  wireBadge = "Today's Top Stories";
   stories = (articlesData as Array<{ title: string; slug: string; source: string }>)
     .slice(0, 3)
     .map((a) => ({
@@ -71,7 +73,7 @@ try {
         <span class="relative inline-flex h-2 w-2 rounded-none bg-[#B83B24]"></span>
       </span>
       <h2 class="font-mono-code text-xs font-bold uppercase tracking-widest text-[#121212]">
-        Tin nóng quốc tế · Trực tiếp
+        Global Wire · Live
       </h2>
     </div>
 
@@ -79,7 +81,7 @@ try {
       <span class="border border-[#B83B24]/40 bg-[#F3F0E8] px-2 py-0.5 font-semibold uppercase tracking-wider text-[#B83B24]">
         {wireBadge}
       </span>
-      <span>Cập nhật: <strong class="text-[#121212]">{serverRenderedAt}</strong></span>
+      <span>Updated: <strong class="text-[#121212]">{serverRenderedAt}</strong></span>
     </div>
   </div>
 
@@ -93,7 +95,7 @@ try {
           class="group block py-3 transition-colors hover:bg-[#F3F0E8] md:px-4 md:first:pl-0 md:last:pr-0"
         >
           <p class="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[#B83B24]">
-            Điểm tin #{idx + 1} · {story.meta}
+            Brief #{idx + 1} · {story.meta}
           </p>
           <p class="mt-1.5 line-clamp-2 font-editorial text-base font-medium leading-snug text-[#121212] group-hover:underline">
             {story.title}

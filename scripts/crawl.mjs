@@ -57,7 +57,7 @@ async function fetchFullPageHtml(url, timeoutMs = 5500) {
     headers: {
       'User-Agent': BROWSER_UA,
       Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
-      'Accept-Language': 'vi-VN,vi;q=0.9,en-US;q=0.8,en;q=0.7',
+      'Accept-Language': 'en-US,en;q=0.9',
     },
   });
 }
@@ -121,7 +121,7 @@ async function crawlRssFeed({
     }
 
     if (!bodyHtml) {
-      bodyHtml = `<p>${escapeHtml(excerpt)}</p><p>Tóm tắt nhanh từ <strong>${escapeHtml(source)}</strong>. Nhấn nút bên dưới để mở toàn văn tại trang gốc.</p>`;
+      bodyHtml = `<p>${escapeHtml(excerpt)}</p><p>Brief dispatch from <strong>${escapeHtml(source)}</strong>. Open the original link below for the complete story.</p>`;
     }
 
     const slug = makeUniqueSlug(title, originalUrl);
@@ -297,119 +297,53 @@ async function crawlNyTimes() {
 
 async function run() {
   const tasks = [
-    // Việt Nam
+    // Vietnam (English edition)
     {
-      label: 'VnExpress Tin mới',
+      label: 'VnExpress International News',
       fn: () =>
         crawlRssFeed({
-          url: 'https://vnexpress.net/rss/tin-moi-nhat.rss',
-          source: 'VnExpress',
+          url: 'https://e.vnexpress.net/rss/news.rss',
+          source: 'VnExpress International',
           category: 'vietnam',
-          sourceLang: 'vi',
+          sourceLang: 'en',
+          limit: 14,
+        }),
+    },
+    {
+      label: 'VnExpress International Business',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://e.vnexpress.net/rss/business.rss',
+          source: 'VnExpress Business',
+          category: 'vietnam',
+          sourceLang: 'en',
+          limit: 12,
+        }),
+    },
+    {
+      label: 'VnExpress International Life',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://e.vnexpress.net/rss/life.rss',
+          source: 'VnExpress Life',
+          category: 'vietnam',
+          sourceLang: 'en',
           limit: 10,
         }),
     },
     {
-      label: 'VnExpress Kinh doanh',
+      label: 'VnExpress International Travel',
       fn: () =>
         crawlRssFeed({
-          url: 'https://vnexpress.net/rss/kinh-doanh.rss',
-          source: 'VnExpress Kinh doanh',
+          url: 'https://e.vnexpress.net/rss/travel.rss',
+          source: 'VnExpress Travel',
           category: 'vietnam',
-          sourceLang: 'vi',
-          limit: 8,
-        }),
-    },
-    {
-      label: 'Tuổi Trẻ Tin mới',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://tuoitre.vn/rss/tin-moi-nhat.rss',
-          source: 'Tuổi Trẻ',
-          category: 'vietnam',
-          sourceLang: 'vi',
+          sourceLang: 'en',
           limit: 10,
-        }),
-    },
-    {
-      label: 'Tuổi Trẻ Kinh doanh',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://tuoitre.vn/rss/kinh-doanh.rss',
-          source: 'Tuổi Trẻ Kinh doanh',
-          category: 'vietnam',
-          sourceLang: 'vi',
-          limit: 8,
-        }),
-    },
-    {
-      label: 'Dân Trí Thời sự',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://dantri.com.vn/rss/home.rss',
-          source: 'Dân Trí',
-          category: 'vietnam',
-          sourceLang: 'vi',
-          limit: 10,
-        }),
-    },
-    {
-      label: 'Dân Trí Kinh doanh',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://dantri.com.vn/rss/kinh-doanh.rss',
-          source: 'Dân Trí Kinh doanh',
-          category: 'vietnam',
-          sourceLang: 'vi',
-          limit: 8,
         }),
     },
 
-    // Công nghệ
-    {
-      label: 'VnExpress Số hóa',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://vnexpress.net/rss/so-hoa.rss',
-          source: 'VnExpress Số hóa',
-          category: 'technology',
-          sourceLang: 'vi',
-          limit: 10,
-        }),
-    },
-    {
-      label: 'Tuổi Trẻ Nhịp sống số',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://tuoitre.vn/rss/nhip-song-so.rss',
-          source: 'Tuổi Trẻ Công nghệ',
-          category: 'technology',
-          sourceLang: 'vi',
-          limit: 10,
-        }),
-    },
-    {
-      label: 'Dân Trí Công nghệ',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://dantri.com.vn/rss/cong-nghe.rss',
-          source: 'Dân Trí Công nghệ',
-          category: 'technology',
-          sourceLang: 'vi',
-          limit: 10,
-        }),
-    },
-    {
-      label: 'Thanh Niên Công nghệ',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://thanhnien.vn/rss/cong-nghe.rss',
-          source: 'Thanh Niên Công nghệ',
-          category: 'technology',
-          sourceLang: 'vi',
-          limit: 8,
-        }),
-    },
+    // Technology
     {
       label: 'Ars Technica',
       fn: () =>
@@ -430,6 +364,30 @@ async function run() {
           source: 'The Verge',
           category: 'technology',
           sourceLang: 'en',
+          limit: 12,
+          extractFullPage: false,
+        }),
+    },
+    {
+      label: 'TechCrunch',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://techcrunch.com/feed/',
+          source: 'TechCrunch',
+          category: 'technology',
+          sourceLang: 'en',
+          limit: 12,
+          extractFullPage: false,
+        }),
+    },
+    {
+      label: 'WIRED',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://www.wired.com/feed/rss',
+          source: 'WIRED',
+          category: 'technology',
+          sourceLang: 'en',
           limit: 10,
           extractFullPage: false,
         }),
@@ -439,48 +397,15 @@ async function run() {
       fn: () =>
         crawlRssFeed({
           url: 'https://feeds.bbci.co.uk/news/technology/rss.xml',
-          source: 'BBC News',
+          source: 'BBC Technology',
           category: 'technology',
           sourceLang: 'en',
-          limit: 6,
+          limit: 10,
           extractFullPage: false,
         }),
     },
 
-    // Thế giới
-    {
-      label: 'VnExpress Thế giới',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://vnexpress.net/rss/the-gioi.rss',
-          source: 'VnExpress Thế giới',
-          category: 'world',
-          sourceLang: 'vi',
-          limit: 10,
-        }),
-    },
-    {
-      label: 'Tuổi Trẻ Thế giới',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://tuoitre.vn/rss/the-gioi.rss',
-          source: 'Tuổi Trẻ Thế giới',
-          category: 'world',
-          sourceLang: 'vi',
-          limit: 10,
-        }),
-    },
-    {
-      label: 'Dân Trí Thế giới',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://dantri.com.vn/rss/the-gioi.rss',
-          source: 'Dân Trí Thế giới',
-          category: 'world',
-          sourceLang: 'vi',
-          limit: 10,
-        }),
-    },
+    // World
     {
       label: 'BBC World',
       fn: () =>
@@ -489,45 +414,59 @@ async function run() {
           source: 'BBC News',
           category: 'world',
           sourceLang: 'en',
+          limit: 12,
+          extractFullPage: false,
+        }),
+    },
+    {
+      label: 'BBC Asia',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://feeds.bbci.co.uk/news/world/asia/rss.xml',
+          source: 'BBC Asia',
+          category: 'world',
+          sourceLang: 'en',
           limit: 10,
           extractFullPage: false,
         }),
     },
+    {
+      label: 'NPR World',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://feeds.npr.org/1004/rss.xml',
+          source: 'NPR World',
+          category: 'world',
+          sourceLang: 'en',
+          limit: 10,
+        }),
+    },
+    {
+      label: 'Al Jazeera',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://www.aljazeera.com/xml/rss/all.xml',
+          source: 'Al Jazeera',
+          category: 'world',
+          sourceLang: 'en',
+          limit: 12,
+          extractFullPage: false,
+        }),
+    },
+    {
+      label: 'New York Times World',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://rss.nytimes.com/services/xml/rss/nyt/World.xml',
+          source: 'NYT World',
+          category: 'world',
+          sourceLang: 'en',
+          limit: 12,
+          extractFullPage: false,
+        }),
+    },
 
-    // Khoa học
-    {
-      label: 'VnExpress Khoa học',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://vnexpress.net/rss/khoa-hoc.rss',
-          source: 'VnExpress Khoa học',
-          category: 'science',
-          sourceLang: 'vi',
-          limit: 10,
-        }),
-    },
-    {
-      label: 'Tuổi Trẻ Khoa học',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://tuoitre.vn/rss/khoa-hoc.rss',
-          source: 'Tuổi Trẻ Khoa học',
-          category: 'science',
-          sourceLang: 'vi',
-          limit: 10,
-        }),
-    },
-    {
-      label: 'Dân Trí Khoa học',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://dantri.com.vn/rss/khoa-hoc.rss',
-          source: 'Dân Trí Khoa học',
-          category: 'science',
-          sourceLang: 'vi',
-          limit: 10,
-        }),
-    },
+    // Science
     {
       label: 'NASA News',
       fn: () =>
@@ -536,7 +475,7 @@ async function run() {
           source: 'NASA',
           category: 'science',
           sourceLang: 'en',
-          limit: 8,
+          limit: 10,
           extractFullPage: false,
         }),
     },
@@ -548,7 +487,43 @@ async function run() {
           source: 'NPR Science',
           category: 'science',
           sourceLang: 'en',
-          limit: 8,
+          limit: 10,
+        }),
+    },
+    {
+      label: 'BBC Science',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://feeds.bbci.co.uk/news/science_and_environment/rss.xml',
+          source: 'BBC Science',
+          category: 'science',
+          sourceLang: 'en',
+          limit: 10,
+          extractFullPage: false,
+        }),
+    },
+    {
+      label: 'New York Times Science',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://rss.nytimes.com/services/xml/rss/nyt/Science.xml',
+          source: 'NYT Science',
+          category: 'science',
+          sourceLang: 'en',
+          limit: 10,
+          extractFullPage: false,
+        }),
+    },
+    {
+      label: 'Space.com',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://www.space.com/feeds/all',
+          source: 'Space.com',
+          category: 'science',
+          sourceLang: 'en',
+          limit: 10,
+          extractFullPage: false,
         }),
     },
     {
@@ -563,75 +538,8 @@ async function run() {
           extractFullPage: false,
         }),
     },
-    {
-      label: 'BBC Science',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://feeds.bbci.co.uk/news/science_and_environment/rss.xml',
-          source: 'BBC Science',
-          category: 'science',
-          sourceLang: 'en',
-          limit: 8,
-          extractFullPage: false,
-        }),
-    },
 
-    // Văn hóa & Sáng tạo
-    {
-      label: 'Tuổi Trẻ Văn hóa',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://tuoitre.vn/rss/van-hoa.rss',
-          source: 'Tuổi Trẻ Văn hóa',
-          category: 'culture',
-          sourceLang: 'vi',
-          limit: 10,
-        }),
-    },
-    {
-      label: 'Tuổi Trẻ Giải trí',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://tuoitre.vn/rss/giai-tri.rss',
-          source: 'Tuổi Trẻ Giải trí',
-          category: 'culture',
-          sourceLang: 'vi',
-          limit: 8,
-        }),
-    },
-    {
-      label: 'Dân Trí Giải trí',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://dantri.com.vn/rss/giai-tri.rss',
-          source: 'Dân Trí Văn hóa',
-          category: 'culture',
-          sourceLang: 'vi',
-          limit: 10,
-        }),
-    },
-    {
-      label: 'Thanh Niên Văn hóa',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://thanhnien.vn/rss/van-hoa.rss',
-          source: 'Thanh Niên Văn hóa',
-          category: 'culture',
-          sourceLang: 'vi',
-          limit: 8,
-        }),
-    },
-    {
-      label: 'VnExpress Giải trí',
-      fn: () =>
-        crawlRssFeed({
-          url: 'https://vnexpress.net/rss/giai-tri.rss',
-          source: 'VnExpress Giải trí',
-          category: 'culture',
-          sourceLang: 'vi',
-          limit: 8,
-        }),
-    },
+    // Culture
     {
       label: 'NPR Arts & Life',
       fn: () =>
@@ -640,7 +548,7 @@ async function run() {
           source: 'NPR Culture',
           category: 'culture',
           sourceLang: 'en',
-          limit: 8,
+          limit: 12,
         }),
     },
     {
@@ -651,7 +559,43 @@ async function run() {
           source: 'BBC Culture',
           category: 'culture',
           sourceLang: 'en',
-          limit: 8,
+          limit: 12,
+          extractFullPage: false,
+        }),
+    },
+    {
+      label: 'New York Times Arts',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml',
+          source: 'NYT Arts',
+          category: 'culture',
+          sourceLang: 'en',
+          limit: 12,
+          extractFullPage: false,
+        }),
+    },
+    {
+      label: 'The Verge Culture',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://www.theverge.com/rss/culture/index.xml',
+          source: 'The Verge Culture',
+          category: 'culture',
+          sourceLang: 'en',
+          limit: 10,
+          extractFullPage: false,
+        }),
+    },
+    {
+      label: 'Smithsonian Magazine',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://www.smithsonianmag.com/rss/latest_articles/',
+          source: 'Smithsonian Magazine',
+          category: 'culture',
+          sourceLang: 'en',
+          limit: 10,
           extractFullPage: false,
         }),
     },
@@ -690,7 +634,8 @@ async function run() {
     // No previous articles file
   }
 
-  const capped = mergeAndBalanceArticles(freshValidated, previousList, 180, 108);
+  const englishPrev = previousList.filter((a) => a.sourceLang === 'en');
+  const capped = mergeAndBalanceArticles(freshValidated, englishPrev, 180, 0);
 
   const bySource = {};
   const byCategory = {};

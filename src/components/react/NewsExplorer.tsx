@@ -30,18 +30,17 @@ const BOOKMARK_STORAGE_KEY = 'astrapress_bookmarks';
 const PAGE_SIZE = 18;
 
 const CATEGORY_TABS = [
-  { value: 'all', label: 'Tất cả' },
-  { value: 'editorial', label: 'Chuyên đề' },
-  { value: 'technology', label: 'Công nghệ' },
-  { value: 'world', label: 'Thế giới' },
-  { value: 'science', label: 'Khoa học' },
-  { value: 'vietnam', label: 'Việt Nam' },
-  { value: 'culture', label: 'Văn hóa' },
+  { value: 'all', label: 'All' },
+  { value: 'editorial', label: 'Editorial' },
+  { value: 'technology', label: 'Technology' },
+  { value: 'world', label: 'World' },
+  { value: 'science', label: 'Science' },
+  { value: 'vietnam', label: 'Vietnam' },
+  { value: 'culture', label: 'Culture' },
 ];
 
 export default function NewsExplorer({ articles }: Props) {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
-  const [selectedLang, setSelectedLang] = useState<'all' | 'vi' | 'en'>('all');
   const [selectedSource, setSelectedSource] = useState<string>('all');
   const [query, setQuery] = useState<string>('');
   const [visibleCount, setVisibleCount] = useState<number>(PAGE_SIZE);
@@ -67,7 +66,7 @@ export default function NewsExplorer({ articles }: Props) {
 
   const sourceOptions = useMemo(() => {
     return Array.from(new Set(articles.map((a) => a.source))).sort((a, b) =>
-      a.localeCompare(b, 'vi')
+      a.localeCompare(b, 'en')
     );
   }, [articles]);
 
@@ -93,7 +92,7 @@ export default function NewsExplorer({ articles }: Props) {
 
   useEffect(() => {
     setVisibleCount(PAGE_SIZE);
-  }, [selectedCategory, selectedLang, selectedSource, query]);
+  }, [selectedCategory, selectedSource, query]);
 
   const bookmarkedSlugs = useMemo(
     () => new Set(bookmarks.map((b) => b.slug)),
@@ -133,7 +132,6 @@ export default function NewsExplorer({ articles }: Props) {
       ) {
         return false;
       }
-      if (selectedLang !== 'all' && item.sourceLang !== selectedLang) return false;
       if (selectedSource !== 'all' && item.source !== selectedSource) return false;
       if (
         q &&
@@ -145,7 +143,7 @@ export default function NewsExplorer({ articles }: Props) {
       }
       return true;
     });
-  }, [articles, selectedCategory, selectedLang, selectedSource, query]);
+  }, [articles, selectedCategory, selectedSource, query]);
 
   const visibleArticles = filteredArticles.slice(0, visibleCount);
   const remainingCount = Math.max(0, filteredArticles.length - visibleArticles.length);
@@ -160,31 +158,14 @@ export default function NewsExplorer({ articles }: Props) {
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <p className="font-mono-code text-xs font-semibold uppercase tracking-widest text-[#B83B24]">
-              Tổng hợp theo chuyên mục
+              Browse by Desk
             </p>
             <h2 className="mt-1 font-editorial text-2xl font-semibold text-[#121212] sm:text-3xl">
-              Tin tức mới nhất ({filteredArticles.length} bài)
+              Latest Dispatches ({filteredArticles.length} stories)
             </h2>
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <div className="inline-flex rounded-none border border-[#121212]/20 bg-[#F3F0E8] font-mono-code text-xs">
-              {(['all', 'vi', 'en'] as const).map((lang) => (
-                <button
-                  key={lang}
-                  type="button"
-                  onClick={() => setSelectedLang(lang)}
-                  className={`cursor-pointer rounded-none px-3 py-1.5 font-semibold uppercase tracking-wider transition-colors ${
-                    selectedLang === lang
-                      ? 'bg-[#121212] text-[#F3F0E8]'
-                      : 'text-[#52504A] hover:text-[#121212]'
-                  }`}
-                >
-                  {lang === 'all' ? 'All' : lang}
-                </button>
-              ))}
-            </div>
-
             <button
               type="button"
               onClick={() => setShowBookmarks((v) => !v)}
@@ -194,7 +175,7 @@ export default function NewsExplorer({ articles }: Props) {
                   : 'border-[#121212]/25 bg-[#F3F0E8] text-[#121212] hover:border-[#B83B24] hover:text-[#B83B24]'
               }`}
             >
-              Đã lưu ({bookmarks.length})
+              Saved ({bookmarks.length})
             </button>
           </div>
         </div>
@@ -219,12 +200,12 @@ export default function NewsExplorer({ articles }: Props) {
 
           <div className="flex flex-col gap-2 sm:flex-row sm:items-center">
             <select
-              aria-label="Lọc theo nguồn báo"
+              aria-label="Filter by source"
               value={selectedSource}
               onChange={(e) => setSelectedSource(e.target.value)}
               className="rounded-none border border-[#121212]/25 bg-[#F3F0E8] px-3.5 py-2 font-mono-code text-xs font-medium text-[#121212] outline-none focus:border-[#B83B24]"
             >
-              <option value="all">Tất cả nguồn ({sourceOptions.length})</option>
+              <option value="all">All Sources ({sourceOptions.length})</option>
               {sourceOptions.map((src) => (
                 <option key={src} value={src}>
                   {src}
@@ -236,7 +217,7 @@ export default function NewsExplorer({ articles }: Props) {
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Lọc nhanh theo tiêu đề, nguồn..."
+              placeholder="Filter by headline or source..."
               className="w-full rounded-none border border-[#121212]/25 bg-[#F3F0E8] px-4 py-2 text-sm text-[#121212] outline-none focus:border-[#B83B24] sm:w-64"
             />
           </div>
@@ -247,7 +228,7 @@ export default function NewsExplorer({ articles }: Props) {
         <div className="mt-4 rounded-none border border-[#121212]/25 bg-[#EAE6DC] p-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h3 className="font-mono-code text-xs font-bold uppercase tracking-widest text-[#121212]">
-              Bài viết đã lưu
+              Saved Stories
             </h3>
             <div className="flex items-center gap-3 font-mono-code text-xs">
               {bookmarks.length > 0 && (
@@ -256,7 +237,7 @@ export default function NewsExplorer({ articles }: Props) {
                   onClick={() => persistBookmarks([])}
                   className="cursor-pointer uppercase text-[#B83B24] hover:underline"
                 >
-                  Xóa tất cả
+                  Clear All
                 </button>
               )}
               <button
@@ -264,13 +245,13 @@ export default function NewsExplorer({ articles }: Props) {
                 onClick={() => setShowBookmarks(false)}
                 className="cursor-pointer uppercase text-[#121212] hover:underline"
               >
-                Đóng
+                Close
               </button>
             </div>
           </div>
           {bookmarks.length === 0 ? (
             <p className="mt-2 text-sm text-[#52504A]">
-              Chưa có bài báo nào được lưu. Nhấn nút “+ LƯU” ở bất kỳ thẻ bài nào.
+              No saved articles yet. Click “+ SAVE” on any dispatch card below.
             </p>
           ) : (
             <ul className="mt-3 grid gap-2 sm:grid-cols-2">
@@ -289,7 +270,7 @@ export default function NewsExplorer({ articles }: Props) {
                     <span className="font-mono-code text-[11px] text-[#52504A]">{b.source}</span>
                     <button
                       type="button"
-                      aria-label={`Bỏ lưu ${b.title}`}
+                      aria-label={`Remove bookmark ${b.title}`}
                       onClick={() => removeBookmark(b.slug)}
                       className="cursor-pointer rounded-none px-1.5 py-0.5 font-mono-code text-xs text-[#52504A] hover:bg-[#121212] hover:text-[#F3F0E8]"
                     >
@@ -305,7 +286,7 @@ export default function NewsExplorer({ articles }: Props) {
 
       {visibleArticles.length === 0 ? (
         <div className="py-12 text-center font-mono-code text-xs uppercase tracking-wider text-[#52504A]">
-          Không tìm thấy bài viết khớp bộ lọc hiện tại.
+          No articles match the current filters.
         </div>
       ) : (
         <>
@@ -350,7 +331,7 @@ export default function NewsExplorer({ articles }: Props) {
                     </div>
 
                     <div className="mt-4 flex items-center justify-between border-t border-[#121212]/12 pt-3 font-mono-code text-[11px] uppercase tracking-wider text-[#52504A]">
-                      <span>{article.readingTime} phút · {article.sourceLang}</span>
+                      <span>{article.readingTime} min read</span>
                       <button
                         type="button"
                         onClick={() => toggleBookmark(article)}
@@ -360,7 +341,7 @@ export default function NewsExplorer({ articles }: Props) {
                             : 'border-[#121212]/25 bg-[#FAF8F3] text-[#121212] hover:border-[#121212] hover:bg-[#121212] hover:text-[#F3F0E8]'
                         }`}
                       >
-                        {isSaved ? 'ĐÃ LƯU' : '+ LƯU'}
+                        {isSaved ? 'SAVED' : '+ SAVE'}
                       </button>
                     </div>
                   </div>
@@ -376,7 +357,7 @@ export default function NewsExplorer({ articles }: Props) {
                 onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}
                 className="cursor-pointer rounded-none border border-[#121212] bg-[#121212] px-6 py-2.5 font-mono-code text-xs font-semibold uppercase tracking-wider text-[#F3F0E8] transition-colors hover:bg-[#B83B24] hover:border-[#B83B24]"
               >
-                Xem thêm (+{Math.min(PAGE_SIZE, remainingCount)} / còn {remainingCount} bài)
+                Load More (+{Math.min(PAGE_SIZE, remainingCount)} / {remainingCount} remaining)
               </button>
             </div>
           )}

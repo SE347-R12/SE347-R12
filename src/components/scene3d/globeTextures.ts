@@ -8,14 +8,11 @@ export interface EditorialGlobeTextures {
   albedoMap: THREE.CanvasTexture;
   roughnessMap: THREE.CanvasTexture;
   bumpMap: THREE.CanvasTexture;
-  cloudMap: THREE.CanvasTexture;
   dispose: () => void;
 }
 
 const TEX_W = 2048;
 const TEX_H = 1024;
-const CLOUD_W = 1024;
-const CLOUD_H = 512;
 
 function lonToX(lon: number, width = TEX_W): number {
   return ((lon + 180) / 360) * width;
@@ -146,63 +143,6 @@ function seededRand(seed: number): () => number {
   };
 }
 
-function createCloudTexture(): THREE.CanvasTexture {
-  const canvas = document.createElement('canvas');
-  canvas.width = CLOUD_W;
-  canvas.height = CLOUD_H;
-  const ctx = canvas.getContext('2d');
-
-  if (ctx) {
-    ctx.clearRect(0, 0, CLOUD_W, CLOUD_H);
-    const rng = seededRand(20261128);
-
-    // Subtle wispy synoptic cloud eddies concentrated in trade-wind & mid-latitude belts
-    const bands = [
-      { latCenter: 48, latSpread: 14, count: 44 },
-      { latCenter: 6, latSpread: 9, count: 38 },
-      { latCenter: -46, latSpread: 14, count: 42 },
-    ];
-
-    for (const band of bands) {
-      for (let i = 0; i < band.count; i++) {
-        const lat = band.latCenter + (rng() - 0.5) * 2 * band.latSpread;
-        const lon = -180 + rng() * 360;
-        const rx = 26 + rng() * 58;
-        const ry = 8 + rng() * 16;
-        const alpha = 0.08 + rng() * 0.13;
-        const cx = lonToX(lon, CLOUD_W);
-        const cy = latToY(lat, CLOUD_H);
-        const tilt = (rng() - 0.5) * 0.35;
-
-        const drawPuff = (xPos: number) => {
-          ctx.save();
-          ctx.translate(xPos, cy);
-          ctx.rotate(tilt);
-          ctx.scale(1, ry / rx);
-          const grad = ctx.createRadialGradient(0, 0, rx * 0.1, 0, 0, rx);
-          grad.addColorStop(0, `rgba(255, 255, 255, ${alpha.toFixed(3)})`);
-          grad.addColorStop(0.55, `rgba(248, 251, 255, ${(alpha * 0.45).toFixed(3)})`);
-          grad.addColorStop(1, 'rgba(248, 251, 255, 0)');
-          ctx.fillStyle = grad;
-          ctx.beginPath();
-          ctx.arc(0, 0, rx, 0, Math.PI * 2);
-          ctx.fill();
-          ctx.restore();
-        };
-
-        drawPuff(cx);
-        if (cx + rx > CLOUD_W) drawPuff(cx - CLOUD_W);
-        if (cx - rx < 0) drawPuff(cx + CLOUD_W);
-      }
-    }
-  }
-
-  const cloudMap = new THREE.CanvasTexture(canvas);
-  cloudMap.colorSpace = THREE.SRGBColorSpace;
-  cloudMap.wrapS = THREE.RepeatWrapping;
-  return cloudMap;
-}
-
 export function createEditorialGlobeTextures(): EditorialGlobeTextures {
   const topology = countriesAtlas as unknown as Topology;
   const countriesObj = topology.objects.countries as GeometryCollection;
@@ -215,7 +155,7 @@ export function createEditorialGlobeTextures(): EditorialGlobeTextures {
       polygons: extractPolygons(f.geometry),
     }));
 
-  // 1. Albedo Canvas: Deep Sapphire-Marine Oceans + Natural Earth Biomes (zero ocean lines)
+  // 1. Albedo Canvas: Warm Obsidian Oceans + Smoked Bronze Shelves + Burnished Terracotta/Clay Continents
   const albedoCanvas = document.createElement('canvas');
   albedoCanvas.width = TEX_W;
   albedoCanvas.height = TEX_H;
@@ -223,122 +163,116 @@ export function createEditorialGlobeTextures(): EditorialGlobeTextures {
 
   if (aCtx) {
     const oceanGrad = aCtx.createLinearGradient(0, 0, 0, TEX_H);
-    oceanGrad.addColorStop(0.0, '#284A63');
-    oceanGrad.addColorStop(0.15, '#18364F');
-    oceanGrad.addColorStop(0.48, '#122B42');
-    oceanGrad.addColorStop(0.85, '#18364F');
-    oceanGrad.addColorStop(1.0, '#294A63');
+    oceanGrad.addColorStop(0.0, '#292622');
+    oceanGrad.addColorStop(0.18, '#201E1B');
+    oceanGrad.addColorStop(0.5, '#191715');
+    oceanGrad.addColorStop(0.82, '#201E1B');
+    oceanGrad.addColorStop(1.0, '#292622');
     aCtx.fillStyle = oceanGrad;
     aCtx.fillRect(0, 0, TEX_W, TEX_H);
 
-    // Deep abyssal basin depth variations
+    // Subtle deep charcoal abyssal basins
     const basins: Array<[number, number, number]> = [
-      [12, -160, 290], // Mid-Pacific abyss
-      [-18, -135, 250], // South Pacific basin
-      [28, -42, 220],  // North Atlantic basin
-      [-22, -16, 210], // South Atlantic basin
-      [-14, 78, 225],  // Indian Ocean basin
+      [12, -160, 290],
+      [-18, -135, 250],
+      [28, -42, 220],
+      [-22, -16, 210],
+      [-14, 78, 225],
     ];
     for (const [lat, lon, rad] of basins) {
       paintWrappedRadial(aCtx, lat, lon, rad, [
-        [0, 'rgba(8, 20, 34, 0.24)'],
-        [0.65, 'rgba(8, 20, 34, 0.08)'],
-        [1, 'rgba(8, 20, 34, 0)'],
+        [0, 'rgba(10, 9, 8, 0.28)'],
+        [0.65, 'rgba(10, 9, 8, 0.1)'],
+        [1, 'rgba(10, 9, 8, 0)'],
       ]);
     }
 
-    // Coastal continental shelf shallow-water glow around coastlines
+    // Smoked bronze coastal shelves around continents
     aCtx.lineJoin = 'round';
     aCtx.lineCap = 'round';
     traceCombinedLandPath(aCtx, prepared);
-    aCtx.strokeStyle = 'rgba(38, 108, 128, 0.36)';
+    aCtx.strokeStyle = 'rgba(74, 62, 48, 0.44)';
     aCtx.lineWidth = 14;
     aCtx.stroke();
-    aCtx.strokeStyle = 'rgba(62, 142, 158, 0.28)';
+    aCtx.strokeStyle = 'rgba(122, 99, 72, 0.34)';
     aCtx.lineWidth = 5;
     aCtx.stroke();
 
-    // Natural Physical Earth Biomes clipped strictly inside real continental boundaries
+    // Sculpted burnished sand-clay & terracotta continents clipped strictly inside landmasses
     aCtx.save();
     traceCombinedLandPath(aCtx, prepared);
     aCtx.clip('evenodd');
 
-    // Latitude base vegetation gradient (arctic tundra -> temperate olive -> lush tropics -> southern sage)
     const landGrad = aCtx.createLinearGradient(0, 0, 0, TEX_H);
-    landGrad.addColorStop(0.0, '#7C8C74');
-    landGrad.addColorStop(0.14, '#6A7E62');
-    landGrad.addColorStop(0.24, '#58764C');
-    landGrad.addColorStop(0.32, '#688454');
-    landGrad.addColorStop(0.45, '#496F44');
-    landGrad.addColorStop(0.54, '#3E633C');
-    landGrad.addColorStop(0.64, '#4E7447');
-    landGrad.addColorStop(0.78, '#6B8456');
-    landGrad.addColorStop(0.88, '#7D8F68');
-    landGrad.addColorStop(1.0, '#8A9A78');
+    landGrad.addColorStop(0.0, '#C8B596');
+    landGrad.addColorStop(0.22, '#BCA37E');
+    landGrad.addColorStop(0.48, '#AE8E67');
+    landGrad.addColorStop(0.76, '#C2AA86');
+    landGrad.addColorStop(1.0, '#CEBC9E');
     aCtx.fillStyle = landGrad;
     aCtx.fillRect(0, 0, TEX_W, TEX_H);
 
-    // Arid Deserts & Steppe Highlands
-    const desertPatches: Array<[number, number, number, string, string]> = [
-      [22, 12, 195, 'rgba(201, 167, 118, 0.96)', 'rgba(185, 145, 94, 0.55)'],  // Sahara West/Center
-      [18, 30, 135, 'rgba(201, 167, 118, 0.92)', 'rgba(185, 145, 94, 0.48)'],  // Sahara East/Nubia
-      [24, 47, 118, 'rgba(204, 169, 118, 0.95)', 'rgba(182, 144, 92, 0.45)'],  // Arabian Peninsula / Iran
-      [42, 76, 140, 'rgba(183, 162, 118, 0.85)', 'rgba(164, 142, 100, 0.35)'], // Central Asia Steppe
-      [42, 102, 95, 'rgba(186, 164, 116, 0.82)', 'rgba(166, 144, 98, 0.32)'],  // Gobi / Mongolia
-      [-24, 133, 125, 'rgba(188, 129, 84, 0.92)', 'rgba(201, 151, 104, 0.45)'], // Australian Outback
-      [34, -111, 95, 'rgba(184, 152, 110, 0.86)', 'rgba(164, 132, 92, 0.36)'], // Sonoran / Mexico
-      [-26, -69, 70, 'rgba(169, 152, 120, 0.84)', 'rgba(150, 132, 102, 0.35)'], // Atacama / Altiplano
-      [-44, -69, 60, 'rgba(169, 152, 120, 0.78)', 'rgba(150, 132, 102, 0.32)'], // Patagonia
-      [-23, 20, 78, 'rgba(190, 159, 110, 0.84)', 'rgba(168, 138, 94, 0.36)'],  // Kalahari / Namibia
+    // Warm terracotta & burnt sienna arid mineral plateaus
+    const terracottaPlates: Array<[number, number, number]> = [
+      [22, 12, 195],
+      [18, 30, 135],
+      [24, 47, 118],
+      [42, 76, 140],
+      [42, 102, 95],
+      [-24, 133, 125],
+      [34, -111, 95],
+      [-26, -69, 70],
+      [-44, -69, 60],
+      [-23, 20, 78],
     ];
-    for (const [lat, lon, rPx, core, mid] of desertPatches) {
+    for (const [lat, lon, rPx] of terracottaPlates) {
       paintWrappedRadial(aCtx, lat, lon, rPx, [
-        [0, core],
-        [0.52, mid],
-        [1, 'rgba(185, 145, 94, 0)'],
+        [0, 'rgba(166, 94, 62, 0.56)'],
+        [0.52, 'rgba(148, 84, 56, 0.22)'],
+        [1, 'rgba(148, 84, 56, 0)'],
       ]);
     }
 
-    // Deep Emerald Tropical Rainforest Belts
-    const forestPatches: Array<[number, number, number]> = [
-      [-4, -62, 135],  // Amazon Basin
-      [0, 22, 105],    // Congo Basin
-      [15, 106, 98],   // Vietnam & Indochina
-      [-1, 114, 110],  // Maritime SE Asia
-      [22, 85, 88],    // India & Bengal
+    // Rich smoked umber-bronze equatorial & tropical basins
+    const umberBasins: Array<[number, number, number]> = [
+      [-4, -62, 135],
+      [0, 22, 105],
+      [15, 106, 98],
+      [-1, 114, 110],
+      [22, 85, 88],
     ];
-    for (const [lat, lon, rPx] of forestPatches) {
+    for (const [lat, lon, rPx] of umberBasins) {
       paintWrappedRadial(aCtx, lat, lon, rPx, [
-        [0, 'rgba(46, 92, 54, 0.86)'],
-        [0.55, 'rgba(58, 106, 62, 0.42)'],
-        [1, 'rgba(58, 106, 62, 0)'],
+        [0, 'rgba(108, 84, 58, 0.42)'],
+        [0.55, 'rgba(124, 98, 70, 0.16)'],
+        [1, 'rgba(124, 98, 70, 0)'],
       ]);
     }
 
-    // Alpine Snow & High Cordillera Ridges
-    const alpinePeaks: Array<[number, number, number, boolean]> = [
-      [32, 85, 88, true],   // Himalayas / Tibet
-      [-17, -69, 62, false],
-      [-36, -70, 46, false],
-      [45, -112, 74, false],
-      [46.5, 10, 38, false],
-      [73, -42, 120, true], // Greenland Ice Sheet
+    // Sunlit champagne-gold alpine crests
+    const alpineCrests: Array<[number, number, number]> = [
+      [32, 85, 90],
+      [-17, -69, 62],
+      [-36, -70, 46],
+      [45, -112, 74],
+      [46.5, 10, 38],
+      [73, -42, 120],
     ];
-    for (const [lat, lon, rPx, highSnow] of alpinePeaks) {
+    for (const [lat, lon, rPx] of alpineCrests) {
       paintWrappedRadial(aCtx, lat, lon, rPx, [
-        [0, highSnow ? 'rgba(224, 232, 235, 0.96)' : 'rgba(210, 214, 210, 0.78)'],
-        [0.45, highSnow ? 'rgba(176, 186, 188, 0.55)' : 'rgba(142, 138, 127, 0.5)'],
-        [1, 'rgba(142, 138, 127, 0)'],
+        [0, 'rgba(234, 216, 182, 0.72)'],
+        [0.48, 'rgba(206, 182, 142, 0.30)'],
+        [1, 'rgba(206, 182, 142, 0)'],
       ]);
     }
 
-    // Feathered soft-gradient terrain shading washes (no hard circular edges)
+    // Feathered stoneware tonal washes across continents
     const texRng = seededRand(99421);
-    for (let i = 0; i < 480; i++) {
+    for (let i = 0; i < 450; i++) {
       const tx = texRng() * TEX_W;
       const ty = 70 + texRng() * (TEX_H - 160);
-      const rad = 22 + texRng() * 48;
-      const tone = i % 2 === 0 ? 'rgba(26, 42, 24, 0.065)' : 'rgba(242, 234, 212, 0.055)';
+      const rad = 24 + texRng() * 44;
+      const tone = i % 2 === 0 ? 'rgba(42, 32, 22, 0.055)' : 'rgba(245, 232, 206, 0.05)';
       const grad = aCtx.createRadialGradient(tx, ty, rad * 0.05, tx, ty, rad);
       grad.addColorStop(0, tone);
       grad.addColorStop(1, 'rgba(0, 0, 0, 0)');
@@ -349,36 +283,36 @@ export function createEditorialGlobeTextures(): EditorialGlobeTextures {
     }
     aCtx.restore();
 
-    // Ultra-delicate hairline country borders + clean subtle coastal separation
+    // Subtle dark bronze country borders & inlaid antique-gold coastline marquetry
     traceCombinedLandPath(aCtx, prepared);
-    aCtx.strokeStyle = 'rgba(255, 250, 240, 0.17)';
-    aCtx.lineWidth = 0.65;
+    aCtx.strokeStyle = 'rgba(32, 26, 20, 0.34)';
+    aCtx.lineWidth = 0.75;
     aCtx.stroke();
 
-    aCtx.strokeStyle = 'rgba(15, 34, 48, 0.35)';
-    aCtx.lineWidth = 0.9;
+    aCtx.strokeStyle = 'rgba(226, 198, 146, 0.52)';
+    aCtx.lineWidth = 1.15;
     aCtx.stroke();
 
-    // Soft glacial Antarctic ice shelf
+    // Brushed warm pewter-champagne Antarctic shelf
     traceAntarcticaShelf(aCtx);
-    aCtx.fillStyle = '#DCE5E9';
+    aCtx.fillStyle = '#B8ACA0';
     aCtx.fill();
-    aCtx.strokeStyle = '#7A99AB';
+    aCtx.strokeStyle = '#75685A';
     aCtx.lineWidth = 1.1;
     aCtx.stroke();
   }
 
-  // 2. Roughness Canvas: Glossy ocean shimmer (0.35) vs Natural matte land (0.87)
+  // 2. Roughness Canvas: Sleek satin obsidian water (0.40) vs Tactile stoneware land (0.82)
   const roughCanvas = document.createElement('canvas');
   roughCanvas.width = TEX_W;
   roughCanvas.height = TEX_H;
   const rCtx = roughCanvas.getContext('2d');
 
   if (rCtx) {
-    rCtx.fillStyle = '#5A5A5A';
+    rCtx.fillStyle = '#666666';
     rCtx.fillRect(0, 0, TEX_W, TEX_H);
 
-    rCtx.fillStyle = '#DEDEDE';
+    rCtx.fillStyle = '#D2D2D2';
     traceCombinedLandPath(rCtx, prepared);
     rCtx.fill('evenodd');
 
@@ -393,11 +327,11 @@ export function createEditorialGlobeTextures(): EditorialGlobeTextures {
   const bCtx = bumpCanvas.getContext('2d');
 
   if (bCtx) {
-    bCtx.fillStyle = '#202020';
+    bCtx.fillStyle = '#1E1E1E';
     bCtx.fillRect(0, 0, TEX_W, TEX_H);
 
     bCtx.save();
-    bCtx.fillStyle = '#B6B6B6';
+    bCtx.fillStyle = '#B8B8B8';
     bCtx.shadowColor = '#666666';
     bCtx.shadowBlur = 4;
     traceCombinedLandPath(bCtx, prepared);
@@ -428,7 +362,7 @@ export function createEditorialGlobeTextures(): EditorialGlobeTextures {
       paintWrappedRadial(bCtx, lat, lon, rPx, [
         [0, 'rgba(255, 255, 255, 0.94)'],
         [0.55, 'rgba(225, 225, 225, 0.45)'],
-        [1, 'rgba(182, 182, 182, 0)'],
+        [1, 'rgba(184, 184, 184, 0)'],
       ]);
     }
     bCtx.restore();
@@ -445,18 +379,14 @@ export function createEditorialGlobeTextures(): EditorialGlobeTextures {
   const bumpMap = new THREE.CanvasTexture(bumpCanvas);
   bumpMap.wrapS = THREE.RepeatWrapping;
 
-  const cloudMap = createCloudTexture();
-
   return {
     albedoMap,
     roughnessMap,
     bumpMap,
-    cloudMap,
     dispose: () => {
       albedoMap.dispose();
       roughnessMap.dispose();
       bumpMap.dispose();
-      cloudMap.dispose();
     },
   };
 }

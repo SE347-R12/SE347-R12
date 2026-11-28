@@ -17,7 +17,7 @@ const leadArticle = fullTextCrawled.find((a) => a.image) || editorialArticles[0]
 const secondaryEditorial = editorialArticles.slice(0, 3);
 const totalSourcesCount = new Set(allArticles.map((a) => a.source)).size;
 
-// Select 4 diverse full-text brief stories (excluding leadArticle) for crisp newspaper strip
+// Select 4 diverse full-text brief stories (excluding leadArticle)
 const briefUsedCats = new Set<string>();
 const selectedBriefs = [];
 for (const a of fullTextCrawled) {
@@ -36,12 +36,12 @@ for (const a of allArticles) {
   }
 }
 
-const todayFormatted = new Intl.DateTimeFormat('vi-VN', {
+const todayFormatted = new Intl.DateTimeFormat('en-US', {
   weekday: 'long',
+  month: 'short',
   day: '2-digit',
-  month: '2-digit',
   year: 'numeric',
-  timeZone: 'Asia/Ho_Chi_Minh',
+  timeZone: 'UTC',
 }).format(new Date());
 
 const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
@@ -62,8 +62,8 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
 ---
 
 <BaseLayout
-  title="Tòa soạn Tin tức"
-  description="Bản tin tổng hợp Công nghệ, Thế giới, Khoa học, Việt Nam và Văn hóa cập nhật hàng ngày trên AstraPress."
+  title="The Newsroom"
+  description="Daily synthesized coverage across Technology, World, Science, Vietnam, and Culture on AstraPress."
 >
   <div class="space-y-10">
     <!-- Clean Newspaper Masthead -->
@@ -73,11 +73,11 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
       class="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[#121212] pb-5"
     >
       <div>
-        <p class="font-mono-code text-xs font-semibold uppercase tracking-widest text-[#B83B24] capitalize">
-          {todayFormatted} · {allArticles.length} bài viết · {totalSourcesCount} nguồn báo
+        <p class="font-mono-code text-xs font-semibold uppercase tracking-widest text-[#B83B24]">
+          {todayFormatted} · {allArticles.length} stories · {totalSourcesCount} sources
         </p>
         <h1 class="mt-1 font-editorial text-4xl font-semibold tracking-tight text-[#121212] sm:text-5xl">
-          Tòa soạn Tin tức
+          The Newsroom
         </h1>
       </div>
 
@@ -103,7 +103,7 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
       >
         <div class="flex items-center gap-2 font-mono-code text-xs font-semibold uppercase tracking-wider text-[#B83B24]">
           <span class="h-2 w-2 animate-pulse rounded-none bg-[#B83B24]"></span>
-          <span>Đang cập nhật bản tin trực tiếp...</span>
+          <span>Loading live wire...</span>
         </div>
         <div class="mt-4 grid gap-3 md:grid-cols-3">
           <div class="h-20 animate-pulse rounded-none bg-[#EAE6DC]"></div>
@@ -138,7 +138,7 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
             <div>
               <div class="flex flex-wrap items-center gap-2 font-mono-code text-xs uppercase tracking-wider">
                 <span class="bg-[#B83B24] px-2.5 py-0.5 font-bold text-[#F3F0E8]">
-                  Tiêu điểm Hôm nay
+                  Lead Story
                 </span>
                 <span class="font-semibold text-[#121212]">{getCategoryMeta(leadArticle.category).label}</span>
                 <span class="text-[#52504A]">·</span>
@@ -165,7 +165,7 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
                 href={`/article/${leadArticle.slug}`}
                 class="font-bold text-[#B83B24] hover:underline"
               >
-                Đọc toàn bài ({leadArticle.readingTime} phút) →
+                Read full story ({leadArticle.readingTime} min) →
               </a>
             </div>
           </div>
@@ -173,7 +173,7 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
       )
     }
 
-    <!-- Tin mới chọn lọc (4-column editorial brief strip) -->
+    <!-- Editor's Briefs (4-column editorial strip) -->
     {
       selectedBriefs.length > 0 && (
         <section
@@ -182,8 +182,8 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
           class="rounded-none border border-[#121212]/20 bg-[#FAF8F3]"
         >
           <div class="flex items-center justify-between border-b border-[#121212]/15 px-5 py-2.5 font-mono-code text-[11px] font-bold uppercase tracking-widest text-[#121212]">
-            <span>Tin mới chọn lọc · Toàn văn đa chuyên mục</span>
-            <span class="text-[#B83B24]">{selectedBriefs.length} tiêu điểm</span>
+            <span>Editor's Briefs · Multi-Desk Dispatches</span>
+            <span class="text-[#B83B24]">{selectedBriefs.length} spotlights</span>
           </div>
           <div class="grid divide-y divide-[#121212]/15 sm:grid-cols-2 sm:divide-x lg:grid-cols-4 lg:divide-y-0">
             {
@@ -197,7 +197,7 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
                       <span class="font-bold text-[#B83B24]">
                         {getCategoryMeta(brief.category).label}
                       </span>
-                      <span>{brief.readingTime} phút</span>
+                      <span>{brief.readingTime} min</span>
                     </div>
                     <h3 class="mt-2 line-clamp-3 font-editorial text-lg font-semibold leading-snug text-[#121212] group-hover:text-[#B83B24]">
                       {brief.title}
@@ -228,10 +228,10 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
           <div class="flex items-end justify-between border-b-2 border-[#121212] pb-3">
             <div>
               <p class="font-mono-code text-xs font-semibold uppercase tracking-widest text-[#B83B24]">
-                Góc nhìn Biên tập
+                Editorial Desk
               </p>
               <h2 class="font-editorial text-2xl font-semibold text-[#121212] sm:text-3xl">
-                Chuyên đề &amp; Phân tích
+                Features &amp; In-Depth Analysis
               </h2>
             </div>
           </div>
