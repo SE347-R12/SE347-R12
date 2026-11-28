@@ -7,10 +7,12 @@
     "dev": "astro dev",
     "crawl": "node scripts/crawl.mjs",
     "test": "vitest run",
-    "check": "astro check",
+    "check": "astro sync && astro check",
     "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
-    "astro": "astro"
+    "sync": "astro sync",
+    "astro": "astro",
+    "postinstall": "astro sync"
   },
   "dependencies": {
     "@astrojs/mdx": "^8.1.6",
