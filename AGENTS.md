@@ -33,7 +33,6 @@ Use pnpm: `pnpm install`, `pnpm dev`, `pnpm test`, `pnpm check`, and
 `pnpm build`. The build also generates the Pagefind search index. Run
 `pnpm crawl` to refresh news data.
 
-## Commits
+## Rules
 
-Use Conventional Commits, for example `feat: add news filter` or
-`fix(crawler): handle missing images`.
+- Use Conventional Commits
