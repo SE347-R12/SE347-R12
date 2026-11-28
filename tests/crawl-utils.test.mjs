@@ -5,9 +5,11 @@ import {
   extractReadableArticle,
   makeUniqueSlug,
   mergeAndBalanceArticles,
+  pickLargestSrcsetUrl,
   safeHttpUrl,
   sanitizeHtml,
   toAsciiSlug,
+  upgradeImageUrl,
 } from '../scripts/crawl-utils.mjs';
 
 describe('crawl-utils', () => {
@@ -140,5 +142,62 @@ describe('crawl-utils', () => {
     expect(result).toHaveLength(8);
     expect(result.some((a) => a.id === 'vn-1')).toBe(true);
     expect(result.filter((a) => a.featured).length).toBeLessThanOrEqual(4);
+  });
+
+  it('upgrades low-res BBC, Tuoi Tre, and DEV.to image URLs while preserving signed CDN URLs', () => {
+    expect(
+      upgradeImageUrl('https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ac8/live/hero.jpg')
+    ).toBe('https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1ac8/live/hero.jpg');
+
+    expect(
+      upgradeImageUrl('https://cdn2.tuoitre.vn/thumb_w/730/47158475/2026/11/28/photo.jpg')
+    ).toBe('https://cdn2.tuoitre.vn/thumb_w/1200/47158475/2026/11/28/photo.jpg');
+
+    expect(
+      upgradeImageUrl('https://media2.dev.to/dynamic/image/width=640,height=320,fit=cover/https%3A%2F%2Fexample.com%2Fa.jpg')
+    ).toBe('https://media2.dev.to/dynamic/image/width=1200,height=320,fit=cover/https%3A%2F%2Fexample.com%2Fa.jpg');
+
+    const signedVn =
+      'https://i1-vnexpress.vnecdn.net/2026/11/28/a.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=3UcyfA5oYENlsTmdrkaWbQ';
+    expect(upgradeImageUrl(signedVn)).toBe(signedVn);
+
+    const signedDanTri =
+      'https://cdnphoto.dantri.com.vn/Ymz7DY8nP_v_orPQFGucz2Ln9DI=/2026/11/28/a2.jpg';
+    expect(upgradeImageUrl(signedDanTri)).toBe(signedDanTri);
+  });
+
+  it('picks the largest candidate from srcset attributes', () => {
+    expect(
+      pickLargestSrcsetUrl('https://img.test/a-320.jpg 320w, https://img.test/a-1280.jpg 1280w, https://img.test/a-640.jpg 640w')
+    ).toBe('https://img.test/a-1280.jpg');
+  });
+
+  it('extracts ogImage, upgrades Tuoi Tre in-body thumbs, and strips tiny zoom/promo images', () => {
+    const html = `
+      <!doctype html>
+      <html>
+        <head>
+          <meta property="og:image" content="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/lead.jpg" />
+        </head>
+        <body>
+          <article>
+            <h1>Bản tin tổng hợp chất lượng ảnh HD trên nền tảng web hiện đại</h1>
+            <img src="https://cdn2.tuoitre.vn/zoom/100_100/avatar.jpg" alt="tiny zoom" />
+            <img src="https://static-tuoitre.tuoitre.vn/tuoitre/web_images/banner_gg_news_v2.png" alt="promo" />
+            <figure>
+              <img src="https://cdn2.tuoitre.vn/thumb_w/730/47158475/2026/11/28/photo.jpg" alt="main" />
+            </figure>
+            <p>Đoạn văn phân tích chi tiết kiến trúc nâng cấp ảnh tự động khi thu thập dữ liệu báo chí từ các nguồn tin cậy trên internet nhằm bảo đảm hiển thị sắc nét.</p>
+            <p>Nội dung bổ sung kiểm tra ngưỡng độ dài văn bản tối thiểu để trình phân tích Readability trích xuất đầy đủ thân bài viết mà không giữ lại ảnh quảng cáo hay biểu tượng nhỏ.</p>
+          </article>
+        </body>
+      </html>
+    `;
+    const extracted = extractReadableArticle(html, 'https://tuoitre.vn/tin-test.htm');
+    expect(extracted).not.toBeNull();
+    expect(extracted.ogImage).toBe('https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/lead.jpg');
+    expect(extracted.bodyHtml).not.toContain('zoom/100_100');
+    expect(extracted.bodyHtml).not.toContain('banner_gg_news');
+    expect(extracted.bodyHtml).toContain('thumb_w/1200');
   });
 });

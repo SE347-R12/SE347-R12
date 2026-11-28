@@ -137,30 +137,30 @@ export default function NewsExplorer({ articles }: Props) {
     <section
       data-island="react"
       data-island-label="React 19 Island · client:idle"
-      className="rounded-2xl border border-zinc-900/10 bg-white p-5 shadow-xs sm:p-6"
+      className="rounded-none border border-[#121212]/15 bg-[#FAF8F3] p-5 sm:p-6"
     >
-      <div className="flex flex-col gap-4 border-b border-zinc-200 pb-5">
+      <div className="flex flex-col gap-4 border-b border-[#121212]/20 pb-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wider text-amber-700">
+            <p className="font-mono-code text-xs font-semibold uppercase tracking-widest text-[#B83B24]">
               Tổng hợp theo chuyên mục
             </p>
-            <h2 className="mt-1 font-editorial text-2xl font-semibold text-zinc-950">
+            <h2 className="mt-1 font-editorial text-2xl font-semibold text-[#121212] sm:text-3xl">
               Tin tức mới nhất ({filteredArticles.length} bài)
             </h2>
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <div className="inline-flex rounded-full border border-zinc-200 bg-zinc-50 p-0.5 font-mono-code text-xs">
+            <div className="inline-flex rounded-none border border-[#121212]/20 bg-[#F3F0E8] font-mono-code text-xs">
               {(['all', 'vi', 'en'] as const).map((lang) => (
                 <button
                   key={lang}
                   type="button"
                   onClick={() => setSelectedLang(lang)}
-                  className={`cursor-pointer rounded-full px-3 py-1 font-semibold uppercase transition-colors ${
+                  className={`cursor-pointer rounded-none px-3 py-1.5 font-semibold uppercase tracking-wider transition-colors ${
                     selectedLang === lang
-                      ? 'bg-zinc-900 text-amber-300'
-                      : 'text-zinc-600 hover:text-zinc-950'
+                      ? 'bg-[#121212] text-[#F3F0E8]'
+                      : 'text-[#52504A] hover:text-[#121212]'
                   }`}
                 >
                   {lang === 'all' ? 'All' : lang}
@@ -171,7 +171,11 @@ export default function NewsExplorer({ articles }: Props) {
             <button
               type="button"
               onClick={() => setShowBookmarks((v) => !v)}
-              className="cursor-pointer rounded-full border border-sky-600/30 bg-sky-50 px-3.5 py-1.5 font-mono-code text-xs font-semibold text-sky-800 transition-colors hover:bg-sky-100"
+              className={`cursor-pointer rounded-none border px-3.5 py-1.5 font-mono-code text-xs font-semibold uppercase tracking-wider transition-colors ${
+                showBookmarks
+                  ? 'border-[#121212] bg-[#121212] text-[#F3F0E8]'
+                  : 'border-[#121212]/25 bg-[#F3F0E8] text-[#121212] hover:border-[#B83B24] hover:text-[#B83B24]'
+              }`}
             >
               Đã lưu ({bookmarks.length})
             </button>
@@ -185,10 +189,10 @@ export default function NewsExplorer({ articles }: Props) {
                 key={tab.value}
                 type="button"
                 onClick={() => setSelectedCategory(tab.value)}
-                className={`cursor-pointer rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors ${
+                className={`cursor-pointer rounded-none border px-3 py-1.5 font-mono-code text-xs font-semibold uppercase tracking-wider transition-colors ${
                   selectedCategory === tab.value
-                    ? 'bg-amber-500 text-zinc-950'
-                    : 'bg-zinc-100 text-zinc-700 hover:bg-zinc-200'
+                    ? 'border-[#121212] bg-[#121212] text-[#F3F0E8]'
+                    : 'border-[#121212]/15 bg-[#F3F0E8] text-[#52504A] hover:border-[#121212] hover:text-[#121212]'
                 }`}
               >
                 {tab.label}
@@ -201,7 +205,7 @@ export default function NewsExplorer({ articles }: Props) {
               aria-label="Lọc theo nguồn báo"
               value={selectedSource}
               onChange={(e) => setSelectedSource(e.target.value)}
-              className="rounded-full border border-zinc-300 bg-zinc-50 px-3.5 py-2 text-xs font-medium text-zinc-800 outline-none focus:border-amber-500"
+              className="rounded-none border border-[#121212]/25 bg-[#F3F0E8] px-3.5 py-2 font-mono-code text-xs font-medium text-[#121212] outline-none focus:border-[#B83B24]"
             >
               <option value="all">Tất cả nguồn ({sourceOptions.length})</option>
               {sourceOptions.map((src) => (
@@ -216,16 +220,16 @@ export default function NewsExplorer({ articles }: Props) {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Lọc nhanh theo tiêu đề, nguồn..."
-              className="w-full rounded-full border border-zinc-300 bg-zinc-50 px-4 py-2 text-sm text-zinc-900 outline-none focus:border-amber-500 sm:w-64"
+              className="w-full rounded-none border border-[#121212]/25 bg-[#F3F0E8] px-4 py-2 text-sm text-[#121212] outline-none focus:border-[#B83B24] sm:w-64"
             />
           </div>
         </div>
       </div>
 
       {showBookmarks && (
-        <div className="mt-4 rounded-xl border border-sky-200 bg-sky-50/70 p-4">
+        <div className="mt-4 rounded-none border border-[#121212]/25 bg-[#EAE6DC] p-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <h3 className="text-xs font-bold uppercase tracking-wider text-sky-900">
+            <h3 className="font-mono-code text-xs font-bold uppercase tracking-widest text-[#121212]">
               Bài viết đã lưu
             </h3>
             <div className="flex items-center gap-3 font-mono-code text-xs">
@@ -233,7 +237,7 @@ export default function NewsExplorer({ articles }: Props) {
                 <button
                   type="button"
                   onClick={() => persistBookmarks([])}
-                  className="cursor-pointer text-rose-700 hover:underline"
+                  className="cursor-pointer uppercase text-[#B83B24] hover:underline"
                 >
                   Xóa tất cả
                 </button>
@@ -241,36 +245,36 @@ export default function NewsExplorer({ articles }: Props) {
               <button
                 type="button"
                 onClick={() => setShowBookmarks(false)}
-                className="cursor-pointer text-sky-700 hover:underline"
+                className="cursor-pointer uppercase text-[#121212] hover:underline"
               >
                 Đóng
               </button>
             </div>
           </div>
           {bookmarks.length === 0 ? (
-            <p className="mt-2 text-sm text-zinc-600">
-              Chưa có bài báo nào được lưu. Nhấn nút “+ Lưu” ở bất kỳ thẻ bài nào.
+            <p className="mt-2 text-sm text-[#52504A]">
+              Chưa có bài báo nào được lưu. Nhấn nút “+ LƯU” ở bất kỳ thẻ bài nào.
             </p>
           ) : (
             <ul className="mt-3 grid gap-2 sm:grid-cols-2">
               {bookmarks.map((b) => (
                 <li
                   key={b.slug}
-                  className="flex items-center justify-between gap-2 rounded-lg border border-sky-200 bg-white px-3 py-2 text-sm"
+                  className="flex items-center justify-between gap-2 rounded-none border border-[#121212]/15 bg-[#FAF8F3] px-3 py-2 text-sm"
                 >
                   <a
                     href={`/article/${b.slug}`}
-                    className="truncate font-medium text-zinc-900 hover:text-amber-700"
+                    className="truncate font-medium text-[#121212] hover:text-[#B83B24]"
                   >
                     {b.title}
                   </a>
                   <div className="flex shrink-0 items-center gap-2">
-                    <span className="font-mono-code text-[11px] text-zinc-500">{b.source}</span>
+                    <span className="font-mono-code text-[11px] text-[#52504A]">{b.source}</span>
                     <button
                       type="button"
                       aria-label={`Bỏ lưu ${b.title}`}
                       onClick={() => removeBookmark(b.slug)}
-                      className="cursor-pointer rounded px-1.5 py-0.5 font-mono-code text-xs text-zinc-400 hover:bg-rose-50 hover:text-rose-600"
+                      className="cursor-pointer rounded-none px-1.5 py-0.5 font-mono-code text-xs text-[#52504A] hover:bg-[#121212] hover:text-[#F3F0E8]"
                     >
                       ×
                     </button>
@@ -283,7 +287,7 @@ export default function NewsExplorer({ articles }: Props) {
       )}
 
       {visibleArticles.length === 0 ? (
-        <div className="py-12 text-center text-zinc-500">
+        <div className="py-12 text-center font-mono-code text-xs uppercase tracking-wider text-[#52504A]">
           Không tìm thấy bài viết khớp bộ lọc hiện tại.
         </div>
       ) : (
@@ -294,11 +298,16 @@ export default function NewsExplorer({ articles }: Props) {
               return (
                 <article
                   key={article.id}
-                  className="group flex flex-col overflow-hidden rounded-xl border border-zinc-200 bg-zinc-50/60 transition-all hover:border-amber-500/50 hover:bg-white hover:shadow-sm"
+                  className="group flex flex-col rounded-none border border-[#121212]/15 bg-[#F3F0E8] transition-colors hover:border-[#121212]"
                 >
+                  <div className="flex items-center justify-between border-b border-[#121212]/15 px-4 py-2 font-mono-code text-[11px] uppercase tracking-wider text-[#52504A]">
+                    <span className="font-bold text-[#B83B24]">{article.categoryLabel}</span>
+                    <span>{article.publishedLabel}</span>
+                  </div>
+
                   <a
                     href={`/article/${article.slug}`}
-                    className="relative block aspect-16/10 overflow-hidden bg-zinc-900"
+                    className="block aspect-16/10 overflow-hidden border-b border-[#121212]/15 bg-[#EAE6DC]"
                   >
                     <img
                       src={article.image || '/editorial-covers/fallback-news.svg'}
@@ -306,39 +315,35 @@ export default function NewsExplorer({ articles }: Props) {
                       loading="lazy"
                       decoding="async"
                       referrerPolicy="no-referrer"
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                     />
-                    <span className="absolute bottom-2.5 left-2.5 rounded-full bg-zinc-950/85 px-2.5 py-0.5 font-mono-code text-[11px] font-semibold text-amber-300">
-                      {article.categoryLabel}
-                    </span>
                   </a>
 
                   <div className="flex flex-1 flex-col justify-between p-4">
                     <div>
-                      <div className="mb-1.5 flex items-center justify-between font-mono-code text-[11px] text-zinc-500">
-                        <span className="truncate font-semibold text-zinc-700">{article.source}</span>
-                        <span>{article.publishedLabel}</span>
-                      </div>
-                      <h3 className="font-editorial text-lg font-semibold leading-snug text-zinc-950 group-hover:text-amber-700">
+                      <p className="mb-1.5 truncate font-mono-code text-[11px] uppercase tracking-wider text-[#52504A]">
+                        {article.source}
+                      </p>
+                      <h3 className="font-editorial text-lg font-semibold leading-snug text-[#121212] transition-colors group-hover:text-[#B83B24]">
                         <a href={`/article/${article.slug}`}>{article.title}</a>
                       </h3>
-                      <p className="mt-2 line-clamp-2 text-xs leading-relaxed text-zinc-600">
+                      <p className="mt-2 line-clamp-2 text-xs leading-relaxed text-[#52504A]">
                         {article.excerpt}
                       </p>
                     </div>
 
-                    <div className="mt-4 flex items-center justify-between border-t border-zinc-200/80 pt-3 font-mono-code text-[11px] text-zinc-500">
-                      <span>{article.readingTime} phút · {article.sourceLang.toUpperCase()}</span>
+                    <div className="mt-4 flex items-center justify-between border-t border-[#121212]/12 pt-3 font-mono-code text-[11px] uppercase tracking-wider text-[#52504A]">
+                      <span>{article.readingTime} phút · {article.sourceLang}</span>
                       <button
                         type="button"
                         onClick={() => toggleBookmark(article)}
-                        className={`cursor-pointer rounded-full px-2.5 py-1 font-semibold transition-colors ${
+                        className={`cursor-pointer rounded-none border px-2.5 py-1 font-semibold transition-colors ${
                           isSaved
-                            ? 'bg-amber-500 text-zinc-950'
-                            : 'bg-zinc-200/70 text-zinc-700 hover:bg-zinc-300'
+                            ? 'border-[#B83B24] bg-[#B83B24] text-[#F3F0E8]'
+                            : 'border-[#121212]/25 bg-[#FAF8F3] text-[#121212] hover:border-[#121212] hover:bg-[#121212] hover:text-[#F3F0E8]'
                         }`}
                       >
-                        {isSaved ? 'Đã lưu ✓' : '+ Lưu'}
+                        {isSaved ? 'ĐÃ LƯU' : '+ LƯU'}
                       </button>
                     </div>
                   </div>
@@ -352,7 +357,7 @@ export default function NewsExplorer({ articles }: Props) {
               <button
                 type="button"
                 onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}
-                className="cursor-pointer rounded-full border border-zinc-900/20 bg-zinc-950 px-6 py-2.5 font-mono-code text-xs font-semibold text-amber-300 transition-colors hover:bg-amber-500 hover:text-zinc-950"
+                className="cursor-pointer rounded-none border border-[#121212] bg-[#121212] px-6 py-2.5 font-mono-code text-xs font-semibold uppercase tracking-wider text-[#F3F0E8] transition-colors hover:bg-[#B83B24] hover:border-[#B83B24]"
               >
                 Xem thêm (+{Math.min(PAGE_SIZE, remainingCount)} / còn {remainingCount} bài)
               </button>

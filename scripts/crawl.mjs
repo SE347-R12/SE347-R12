@@ -14,6 +14,7 @@ import {
   safeIsoDate,
   sanitizeHtml,
   stripHtml,
+  upgradeImageUrl,
 } from './crawl-utils.mjs';
 
 const ROOT_DIR = process.cwd();
@@ -85,7 +86,7 @@ async function crawlRssFeed({
 
     const rawDesc = item.contentSnippet || stripHtml(item.content || item.description || '');
     const excerpt = (rawDesc || title).slice(0, 280);
-    let image = safeHttpUrl(extractImageFromRssItem(item));
+    let image = upgradeImageUrl(safeHttpUrl(extractImageFromRssItem(item)));
 
     const richRssHtml = item['content:encoded'] || '';
     let bodyHtml = '';
@@ -101,7 +102,9 @@ async function crawlRssFeed({
         if (extracted) {
           bodyHtml = extracted.bodyHtml;
           hasFullContent = true;
-          if (!image && extracted.leadImage) {
+          if (extracted.ogImage) {
+            image = extracted.ogImage;
+          } else if (!image && extracted.leadImage) {
             image = extracted.leadImage;
           }
         }
@@ -178,7 +181,7 @@ async function crawlDevTo() {
       sourceLang: 'en',
       author: item.user?.name || 'DEV Author',
       publishedAt: safeIsoDate(item.published_at),
-      image: safeHttpUrl(item.cover_image || item.social_image),
+      image: upgradeImageUrl(safeHttpUrl(item.cover_image || item.social_image)),
       originalUrl,
       readingTime: Number(item.reading_time_minutes) || estimateReadingTime(bodyHtml),
       featured: false,
@@ -231,7 +234,7 @@ async function crawlGuardian() {
       sourceLang: 'en',
       author: stripHtml(item.fields?.byline || 'The Guardian Staff') || 'The Guardian Staff',
       publishedAt: safeIsoDate(item.webPublicationDate),
-      image: safeHttpUrl(item.fields?.thumbnail),
+      image: upgradeImageUrl(safeHttpUrl(item.fields?.thumbnail)),
       originalUrl,
       readingTime: estimateReadingTime(bodyHtml),
       featured: false,
@@ -275,7 +278,7 @@ async function crawlNyTimes() {
         sourceLang: 'en',
         author: stripHtml(item.byline || 'NYT Staff') || 'NYT Staff',
         publishedAt: safeIsoDate(item.published_date),
-        image: safeHttpUrl(media?.url),
+        image: upgradeImageUrl(safeHttpUrl(media?.url)),
         originalUrl,
         readingTime: 2,
         featured: false,

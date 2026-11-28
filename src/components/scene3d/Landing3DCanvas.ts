@@ -1,9 +1,33 @@
 import * as THREE from 'three';
+import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
+import { navigate } from 'astro:transitions/client';
 
 gsap.registerPlugin(ScrollTrigger);
+
+interface SceneStory {
+  slug: string;
+  title: string;
+  excerpt: string;
+  category: string;
+  categoryLabel: string;
+  source: string;
+  publishedLabel: string;
+  image: string;
+  isRecent: boolean;
+}
+
+interface CameraPreset {
+  label: string;
+  camOffsetX: number;
+  camOffsetY: number;
+  camOffsetZ: number;
+  targetOffsetX: number;
+  targetOffsetY: number;
+  targetOffsetZ: number;
+}
 
 interface SceneCleanupHandle {
   destroy: () => void;
@@ -12,80 +36,398 @@ interface SceneCleanupHandle {
 let activeHandle: SceneCleanupHandle | null = null;
 let lifecycleListenersBound = false;
 
-const WATER_VERTEX_SHADER = `
+const PAPER_HEX = 0xf3f0e8;
+const INK_HEX = 0x121212;
+const VERMILION_HEX = 0xb83b24;
+const FLOOR_Y = -1.65;
+
+const DOT_MATRIX_VERTEX = `
   uniform float uTime;
+  uniform vec3 uMouse;
+  uniform float uMouseActive;
+  attribute float aSeed;
+  varying float vDistFactor;
+  varying float vFogDepth;
+
+  void main() {
+    vec3 pos = position;
+    vec2 delta = pos.xz - uMouse.xz;
+    float d = length(delta);
+    float influence = smoothstep(3.4, 0.0, d) * uMouseActive;
+    vec2 pushDir = d > 0.001 ? normalize(delta) : vec2(0.0, 0.0);
+    pos.xz += pushDir * influence * 0.42;
+    pos.y += influence * 0.24 + sin(uTime * 1.1 + aSeed * 6.2831) * 0.022;
+
+    vDistFactor = influence;
+    vec4 mvPosition = modelViewMatrix * vec4(pos, 1.0);
+    vFogDepth = -mvPosition.z;
+    gl_PointSize = clamp((3.2 + influence * 2.8) * (12.0 / max(1.0, -mvPosition.z)), 2.0, 9.0);
+    gl_Position = projectionMatrix * mvPosition;
+  }
+`;
+
+const DOT_MATRIX_FRAGMENT = `
+  uniform vec3 uInkColor;
+  uniform vec3 uAccentColor;
+  uniform vec3 uFogColor;
+  uniform float uFogDensity;
+  varying float vDistFactor;
+  varying float vFogDepth;
+
+  void main() {
+    vec2 cxy = 2.0 * gl_PointCoord - 1.0;
+    float r = dot(cxy, cxy);
+    if (r > 1.0) discard;
+
+    vec3 base = mix(uInkColor, uAccentColor, vDistFactor * 0.9);
+    float fogFactor = 1.0 - exp(-uFogDensity * uFogDensity * vFogDepth * vFogDepth);
+    vec3 col = mix(base, uFogColor, clamp(fogFactor, 0.0, 1.0));
+    float alpha = (1.0 - smoothstep(0.55, 1.0, r)) * (0.34 + vDistFactor * 0.56) * (1.0 - clamp(fogFactor, 0.0, 1.0));
+    gl_FragColor = vec4(col, alpha);
+  }
+`;
+
+const FOLIO_VERTEX = `
+  uniform float uTime;
+  uniform float uPhase;
+  uniform float uHover;
+  uniform vec2 uLocalMouse;
   varying vec2 vUv;
-  varying float vWave;
+  varying float vBend;
+  varying vec3 vNormalView;
+  varying float vFogDepth;
 
   void main() {
     vUv = uv;
     vec3 pos = position;
-    float w1 = sin(pos.x * 0.75 + uTime * 0.9) * 0.07;
-    float w2 = cos(pos.y * 0.85 - uTime * 0.7) * 0.06;
-    pos.z += w1 + w2;
-    vWave = pos.z;
-    gl_Position = projectionMatrix * modelViewMatrix * vec4(pos, 1.0);
+
+    float breath = sin(uTime * 0.95 + uPhase) * 0.018 * uv.y;
+    float dMouse = length(uv - uLocalMouse);
+    float hoverCurl = exp(-dMouse * dMouse * 7.5) * uHover * 0.16;
+    float foldWave = sin((uv.x - 0.5) * 3.14159 + uv.y * 1.4) * (0.032 + 0.055 * uHover);
+
+    pos.z += breath + hoverCurl + foldWave;
+    vBend = hoverCurl;
+
+    vec4 mvPosition = modelViewMatrix * vec4(pos, 1.0);
+    vFogDepth = -mvPosition.z;
+    vNormalView = normalize(normalMatrix * normal);
+    gl_Position = projectionMatrix * mvPosition;
   }
 `;
 
-const WATER_FRAGMENT_SHADER = `
-  uniform float uTime;
+const FOLIO_FRAGMENT = `
+  uniform sampler2D uMap;
+  uniform float uHover;
+  uniform float uDim;
+  uniform vec3 uFogColor;
+  uniform float uFogDensity;
   varying vec2 vUv;
-  varying float vWave;
+  varying float vBend;
+  varying vec3 vNormalView;
+  varying float vFogDepth;
 
   void main() {
-    vec2 centered = vUv - vec2(0.5);
-    float dist = length(centered);
+    vec4 tex = texture2D(uMap, vUv);
+    vec3 paperBack = vec3(0.918, 0.902, 0.863);
+    vec3 surface = gl_FrontFacing ? tex.rgb : paperBack;
 
-    vec3 deepTeal = vec3(0.11, 0.56, 0.68);
-    vec3 skyCyan = vec3(0.62, 0.90, 0.96);
-    float shimmer = smoothstep(-0.08, 0.11, vWave);
-    float caustic = sin(vUv.x * 48.0 + uTime * 1.1) * cos(vUv.y * 48.0 - uTime * 0.9);
-    vec3 col = mix(deepTeal, skyCyan, shimmer * 0.72 + max(0.0, caustic) * 0.14);
+    vec3 lightDir = normalize(vec3(0.45, 0.72, 0.85));
+    float diff = dot(normalize(vNormalView), lightDir) * 0.5 + 0.5;
+    surface *= (0.88 + diff * 0.14);
+    surface += vec3(0.035, 0.025, 0.018) * vBend * 2.4;
 
-    float alpha = smoothstep(0.50, 0.16, dist) * 0.78;
-    gl_FragColor = vec4(col, alpha);
+    surface = mix(surface, uFogColor, clamp(uDim, 0.0, 0.72));
+
+    float fogFactor = 1.0 - exp(-uFogDensity * uFogDensity * vFogDepth * vFogDepth);
+    vec3 finalColor = mix(surface, uFogColor, clamp(fogFactor, 0.0, 1.0));
+    float alpha = tex.a * (1.0 - clamp(uDim, 0.0, 0.55));
+    gl_FragColor = vec4(finalColor, alpha);
   }
 `;
 
-const ARC_VERTEX_SHADER = `
+const RADAR_VERTEX = `
   varying vec2 vUv;
+  varying float vFogDepth;
+
   void main() {
     vUv = uv;
-    gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+    vec4 mvPosition = modelViewMatrix * vec4(position, 1.0);
+    vFogDepth = -mvPosition.z;
+    gl_Position = projectionMatrix * mvPosition;
   }
 `;
 
-const ARC_FRAGMENT_SHADER = `
+const RADAR_FRAGMENT = `
   uniform float uTime;
-  uniform float uOffset;
-  uniform vec3 uBaseColor;
-  uniform vec3 uPulseColor;
+  uniform float uPhase;
+  uniform float uIntensity;
+  uniform vec3 uAccentColor;
+  uniform vec3 uFogColor;
+  uniform float uFogDensity;
   varying vec2 vUv;
+  varying float vFogDepth;
 
   void main() {
-    float head = fract(uTime * 0.26 + uOffset);
-    float dist = abs(vUv.x - head);
-    float wrapDist = min(dist, 1.0 - dist);
-    float pulse = smoothstep(0.14, 0.0, wrapDist);
-    vec3 col = mix(uBaseColor, uPulseColor, pulse);
-    float alpha = 0.25 + pulse * 0.75;
-    gl_FragColor = vec4(col, alpha);
+    float r = length(vUv - 0.5) * 2.0;
+    float wave1 = fract(uTime * 0.42 + uPhase);
+    float ring1 = smoothstep(0.055, 0.0, abs(r - wave1));
+    float wave2 = fract(uTime * 0.42 + uPhase + 0.5);
+    float ring2 = smoothstep(0.045, 0.0, abs(r - wave2)) * 0.65;
+
+    float alpha = (ring1 * (1.0 - wave1) + ring2 * (1.0 - wave2)) * 0.65 * uIntensity;
+    if (r > 1.0 || alpha < 0.01) discard;
+
+    float fogFactor = 1.0 - exp(-uFogDensity * uFogDensity * vFogDepth * vFogDepth);
+    vec3 col = mix(uAccentColor, uFogColor, clamp(fogFactor, 0.0, 1.0));
+    gl_FragColor = vec4(col, alpha * (1.0 - clamp(fogFactor, 0.0, 1.0)));
   }
 `;
 
-function terrainElevation(x: number, z: number): number {
-  const r = Math.hypot(x, z);
-  const basinMask = THREE.MathUtils.smoothstep(r, 3.6, 9.2);
-  const ridge1 = Math.sin(x * 0.36 + 0.5) * Math.cos(z * 0.34 - 0.3) * 1.45;
-  const ridge2 = Math.sin((x + z) * 0.52) * 0.65;
-  const ridge3 = Math.cos(x * 0.92 - z * 0.78) * 0.32;
-  const peak = (ridge1 + ridge2 + ridge3 + 0.55) * basinMask;
-  const outerFade = 1.0 - THREE.MathUtils.smoothstep(r, 14.5, 19.0);
-  return (peak - 1.35 * (1.0 - basinMask)) * outerFade - 0.5;
+const CAMERA_PRESETS: Record<string, CameraPreset> = {
+  all: {
+    label: 'Toàn bộ',
+    camOffsetX: 0,
+    camOffsetY: 0,
+    camOffsetZ: 0,
+    targetOffsetX: 0,
+    targetOffsetY: 0,
+    targetOffsetZ: 0,
+  },
+  technology: {
+    label: 'Công nghệ',
+    camOffsetX: 1.8,
+    camOffsetY: -0.1,
+    camOffsetZ: -1.45,
+    targetOffsetX: 1.55,
+    targetOffsetY: 0.25,
+    targetOffsetZ: 0.8,
+  },
+  world: {
+    label: 'Thế giới',
+    camOffsetX: -2.15,
+    camOffsetY: 0.05,
+    camOffsetZ: -1.15,
+    targetOffsetX: -1.05,
+    targetOffsetY: 0.2,
+    targetOffsetZ: 0.85,
+  },
+  science: {
+    label: 'Khoa học',
+    camOffsetX: 1.9,
+    camOffsetY: 1.05,
+    camOffsetZ: -2.1,
+    targetOffsetX: 1.15,
+    targetOffsetY: 1.05,
+    targetOffsetZ: -0.6,
+  },
+  vietnam: {
+    label: 'Việt Nam',
+    camOffsetX: 0.55,
+    camOffsetY: -0.65,
+    camOffsetZ: -1.8,
+    targetOffsetX: 0.45,
+    targetOffsetY: -0.35,
+    targetOffsetZ: 1.65,
+  },
+  culture: {
+    label: 'Văn hóa',
+    camOffsetX: -1.55,
+    camOffsetY: 0.95,
+    camOffsetZ: -1.85,
+    targetOffsetX: -0.75,
+    targetOffsetY: 1.05,
+    targetOffsetZ: -0.4,
+  },
+};
+
+function createFolioTexture(story: SceneStory, index: number, maxAnisotropy: number): THREE.CanvasTexture {
+  const canvas = document.createElement('canvas');
+  canvas.width = 512;
+  canvas.height = 672;
+  const ctx = canvas.getContext('2d');
+
+  if (ctx) {
+    // Ivory Swiss paper sheet
+    ctx.fillStyle = '#FAF8F3';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+    // Outer sharp border
+    ctx.strokeStyle = '#121212';
+    ctx.lineWidth = 4;
+    ctx.strokeRect(18, 18, canvas.width - 36, canvas.height - 36);
+
+    // Top masthead bar
+    ctx.fillStyle = '#121212';
+    ctx.fillRect(36, 40, canvas.width - 72, 3);
+
+    // Issue index & category tag
+    ctx.font = 'bold 18px "JetBrains Mono", monospace';
+    ctx.fillStyle = '#B83B24';
+    ctx.fillText(story.categoryLabel.toUpperCase(), 38, 76);
+
+    ctx.fillStyle = '#52504A';
+    ctx.textAlign = 'right';
+    ctx.fillText(`NO. ${String(index + 1).padStart(2, '0')}`, canvas.width - 38, 76);
+    ctx.textAlign = 'left';
+
+    // Hairline divider
+    ctx.fillStyle = 'rgba(18,18,18,0.22)';
+    ctx.fillRect(36, 94, canvas.width - 72, 1.5);
+
+    // Recent live indicator dot + label
+    if (story.isRecent) {
+      ctx.fillStyle = '#B83B24';
+      ctx.fillRect(36, 118, 10, 10);
+      ctx.font = 'bold 14px "JetBrains Mono", monospace';
+      ctx.fillText('MỚI CẬP NHẬT', 56, 128);
+    } else {
+      ctx.font = '14px "JetBrains Mono", monospace';
+      ctx.fillStyle = '#52504A';
+      ctx.fillText(story.publishedLabel, 36, 128);
+    }
+
+    // Wrapped Editorial Headline
+    ctx.fillStyle = '#121212';
+    ctx.font = '600 34px Georgia, "Times New Roman", serif';
+    const words = story.title.split(/\s+/);
+    const lines: string[] = [];
+    let current = '';
+    const maxW = canvas.width - 76;
+
+    for (const word of words) {
+      const candidate = current ? `${current} ${word}` : word;
+      if (ctx.measureText(candidate).width > maxW && current) {
+        lines.push(current);
+        current = word;
+        if (lines.length >= 6) break;
+      } else {
+        current = candidate;
+      }
+    }
+    if (current && lines.length < 6) {
+      lines.push(current);
+    }
+
+    let yCursor = 186;
+    for (const line of lines) {
+      ctx.fillText(line, 36, yCursor);
+      yCursor += 44;
+    }
+
+    // Subtle Swiss architectural rules representing printed columns
+    ctx.fillStyle = 'rgba(18,18,18,0.16)';
+    const ruleStartY = Math.max(yCursor + 24, 475);
+    for (let r = 0; r < 4; r++) {
+      const ry = ruleStartY + r * 20;
+      if (ry < 575) {
+        ctx.fillRect(36, ry, r === 3 ? (canvas.width - 72) * 0.65 : canvas.width - 72, 2);
+      }
+    }
+
+    // Bottom footer rule & source
+    ctx.fillStyle = '#121212';
+    ctx.fillRect(36, 602, canvas.width - 72, 2);
+    ctx.font = 'bold 15px "JetBrains Mono", monospace';
+    ctx.fillStyle = '#121212';
+    ctx.fillText(story.source.slice(0, 22).toUpperCase(), 36, 632);
+
+    ctx.textAlign = 'right';
+    ctx.fillStyle = '#B83B24';
+    ctx.fillText('ĐỌC BÀI ↗', canvas.width - 36, 632);
+    ctx.textAlign = 'left';
+  }
+
+  const texture = new THREE.CanvasTexture(canvas);
+  texture.colorSpace = THREE.SRGBColorSpace;
+  texture.anisotropy = Math.min(8, maxAnisotropy);
+  texture.needsUpdate = true;
+  return texture;
 }
 
-function disposeSceneResources(scene: THREE.Scene, renderer: THREE.WebGLRenderer) {
+function parseSceneStories(): SceneStory[] {
+  const scriptEl = document.getElementById('landing-3d-stories');
+  if (scriptEl?.textContent) {
+    try {
+      const parsed = JSON.parse(scriptEl.textContent) as SceneStory[];
+      if (Array.isArray(parsed) && parsed.length > 0) {
+        return parsed.slice(0, 10);
+      }
+    } catch {
+      // Fallback handled below
+    }
+  }
+
+  return [
+    {
+      slug: 'kien-truc-islands-astro',
+      title: 'Kiến trúc Islands & Tòa soạn Kỹ thuật số Hiện đại',
+      excerpt: 'Tối ưu JavaScript theo từng vùng tương tác để trang đọc báo nhẹ và sắc nét.',
+      category: 'technology',
+      categoryLabel: 'Công nghệ',
+      source: 'AstraPress Editorial',
+      publishedLabel: 'Hôm nay',
+      image: '/editorial-covers/islands-arch.svg',
+      isRecent: true,
+    },
+  ];
+}
+
+function slotCoordinatesForCategory(
+  category: string,
+  idxInCat: number,
+  centerOffsetX: number
+): THREE.Vector3 {
+  const shift = centerOffsetX;
+  switch (category) {
+    case 'technology':
+      return idxInCat % 2 === 0
+        ? new THREE.Vector3(shift + 1.55, 0.72, 1.35)
+        : new THREE.Vector3(shift + 2.65, 0.15, 0.45);
+    case 'world':
+      return idxInCat % 2 === 0
+        ? new THREE.Vector3(shift - 1.55, 0.68, 1.3)
+        : new THREE.Vector3(shift - 2.35, -0.05, 0.25);
+    case 'science':
+      return idxInCat % 2 === 0
+        ? new THREE.Vector3(shift + 1.4, 1.55, -0.75)
+        : new THREE.Vector3(shift + 2.45, 1.15, -1.35);
+    case 'vietnam':
+      return idxInCat % 2 === 0
+        ? new THREE.Vector3(shift + 0.18, -0.25, 2.05)
+        : new THREE.Vector3(shift + 1.15, -0.52, 2.35);
+    case 'culture':
+    default:
+      return idxInCat % 2 === 0
+        ? new THREE.Vector3(shift - 0.95, 1.48, -0.55)
+        : new THREE.Vector3(shift - 1.95, 1.08, -1.2);
+  }
+}
+
+function updateRail(activeIndex: number) {
+  const dots = document.querySelectorAll<HTMLElement>('[data-chapter-dot]');
+  dots.forEach((dot, idx) => {
+    const current = idx === activeIndex;
+    dot.setAttribute('aria-current', current ? 'true' : 'false');
+    dot.classList.toggle('bg-[#B83B24]', current);
+    dot.classList.toggle('scale-125', current);
+    dot.classList.toggle('bg-[#121212]/25', !current);
+  });
+
+  const label = document.getElementById('webgl-chapter-label');
+  if (label) {
+    label.textContent = `0${activeIndex + 1} / 04`;
+  }
+}
+
+function disposeSceneResources(
+  scene: THREE.Scene,
+  renderer: THREE.WebGLRenderer,
+  pmremGenerator: THREE.PMREMGenerator,
+  envRT: THREE.WebGLRenderTarget,
+  roomEnv: RoomEnvironment,
+  textures: THREE.Texture[]
+) {
   scene.traverse((obj) => {
     if (
       obj instanceof THREE.Mesh ||
@@ -100,23 +442,11 @@ function disposeSceneResources(scene: THREE.Scene, renderer: THREE.WebGLRenderer
       }
     }
   });
+  textures.forEach((tex) => tex.dispose());
+  envRT.dispose();
+  roomEnv.dispose();
+  pmremGenerator.dispose();
   renderer.dispose();
-}
-
-function updateRail(activeIndex: number) {
-  const dots = document.querySelectorAll<HTMLElement>('[data-chapter-dot]');
-  dots.forEach((dot, idx) => {
-    const current = idx === activeIndex;
-    dot.setAttribute('aria-current', current ? 'true' : 'false');
-    dot.classList.toggle('bg-amber-600', current);
-    dot.classList.toggle('scale-125', current);
-    dot.classList.toggle('bg-zinc-900/25', !current);
-  });
-
-  const label = document.getElementById('webgl-chapter-label');
-  if (label) {
-    label.textContent = `0${activeIndex + 1} / 04`;
-  }
 }
 
 function mountLandingScene(): SceneCleanupHandle | null {
@@ -131,7 +461,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
     renderer = new THREE.WebGLRenderer({
       canvas,
       antialias: true,
-      alpha: true,
+      alpha: false,
       powerPreference: 'high-performance',
     });
   } catch {
@@ -140,338 +470,302 @@ function mountLandingScene(): SceneCleanupHandle | null {
   }
 
   const scene = new THREE.Scene();
-  scene.fog = new THREE.FogExp2(0xeaf1f8, 0.025);
+  scene.background = new THREE.Color(PAPER_HEX);
+  scene.fog = new THREE.FogExp2(PAPER_HEX, 0.035);
 
   const camera = new THREE.PerspectiveCamera(
-    44,
+    42,
     window.innerWidth / Math.max(1, window.innerHeight),
     0.1,
-    120
+    100
   );
-  camera.position.set(0, 2.2, 8.6);
+  const isDesktop = window.innerWidth >= 1024;
+  const centerX = isDesktop ? 1.35 : 0;
+  camera.position.set(isDesktop ? -0.35 : 0, 1.35, isDesktop ? 7.8 : 9.2);
 
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.setSize(window.innerWidth, window.innerHeight);
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.08;
+  renderer.toneMappingExposure = 1.02;
 
-  // Bright Editorial Daylight Lighting
-  const hemiLight = new THREE.HemisphereLight(0xffffff, 0xcbd5e1, 1.45);
+  // Studio HDRI environment with PMREM + RoomEnvironment (0 external HDR requests)
+  const pmremGenerator = new THREE.PMREMGenerator(renderer);
+  const roomEnv = new RoomEnvironment();
+  const envRT = pmremGenerator.fromScene(roomEnv, 0.04);
+  scene.environment = envRT.texture;
+  scene.environmentIntensity = 0.72;
+
+  const hemiLight = new THREE.HemisphereLight(0xfaf7f0, 0xd8d3c8, 0.65);
   scene.add(hemiLight);
 
-  const sunLight = new THREE.DirectionalLight(0xfff7ed, 2.1);
-  sunLight.position.set(8, 12, 7);
-  scene.add(sunLight);
+  const studioKey = new THREE.DirectionalLight(0xfffdf8, 1.3);
+  studioKey.position.set(6.5, 11, 6.5);
+  scene.add(studioKey);
 
-  const skyFill = new THREE.DirectionalLight(0x93c5fd, 1.3);
-  skyFill.position.set(-9, 6, -5);
-  scene.add(skyFill);
-
-  const brassRim = new THREE.PointLight(0xf59e0b, 2.2, 22);
-  brassRim.position.set(2.5, 2.6, 2.5);
-  scene.add(brassRim);
-
-  // World root for gentle global tilt/drift
   const worldGroup = new THREE.Group();
   scene.add(worldGroup);
 
-  // 1. Sculpted Low-Poly Glacial Archipelago Terrain
-  const terrainGeo = new THREE.PlaneGeometry(38, 38, 72, 72);
-  terrainGeo.rotateX(-Math.PI / 2);
-  const posAttr = terrainGeo.attributes.position;
-  for (let i = 0; i < posAttr.count; i++) {
-    const x = posAttr.getX(i);
-    const z = posAttr.getZ(i);
-    posAttr.setY(i, terrainElevation(x, z));
-  }
-  terrainGeo.computeVertexNormals();
-
-  const terrainMat = new THREE.MeshStandardMaterial({
-    color: 0xf8fafc,
-    roughness: 0.58,
-    metalness: 0.05,
-    flatShading: true,
-  });
-  const terrainMesh = new THREE.Mesh(terrainGeo, terrainMat);
-  worldGroup.add(terrainMesh);
-
-  const contourMat = new THREE.MeshBasicMaterial({
-    color: 0x64748b,
-    wireframe: true,
-    transparent: true,
-    opacity: 0.11,
-  });
-  const contourMesh = new THREE.Mesh(terrainGeo, contourMat);
-  contourMesh.position.y = 0.015;
-  worldGroup.add(contourMesh);
-
-  // 2. Translucent Turquoise Crystalline Water Plane (Cula-inspired)
-  const waterGeo = new THREE.PlaneGeometry(36, 36, 56, 56);
-  waterGeo.rotateX(-Math.PI / 2);
-  const waterMat = new THREE.ShaderMaterial({
-    vertexShader: WATER_VERTEX_SHADER,
-    fragmentShader: WATER_FRAGMENT_SHADER,
-    uniforms: {
-      uTime: { value: 0 },
-    },
-    transparent: true,
-    depthWrite: false,
-    side: THREE.DoubleSide,
-  });
-  const waterMesh = new THREE.Mesh(waterGeo, waterMat);
-  waterMesh.position.y = -0.82;
-  worldGroup.add(waterMesh);
-
-  // 3. Instanced Architectural Pines on Elevated Slopes
-  const pinePositions: Array<{ x: number; y: number; z: number; scale: number }> = [];
-  for (let i = 0; i < 160 && pinePositions.length < 44; i++) {
-    const angle = i * 2.399963; // golden angle
-    const radius = 5.0 + ((i * 1.37) % 10.2);
-    const x = Math.cos(angle) * radius;
-    const z = Math.sin(angle) * radius;
-    const y = terrainElevation(x, z);
-    if (y > -0.35 && y < 1.35) {
-      pinePositions.push({ x, y, z, scale: 0.75 + ((i * 17) % 10) * 0.06 });
+  // 1. Cursor-Reactive Dot-Matrix Newsprint Floor
+  const gridDim = 44;
+  const gridSpan = 28;
+  const dotCount = gridDim * gridDim;
+  const dotPositions = new Float32Array(dotCount * 3);
+  const dotSeeds = new Float32Array(dotCount);
+  let ptr = 0;
+  for (let gx = 0; gx < gridDim; gx++) {
+    for (let gz = 0; gz < gridDim; gz++) {
+      const u = gx / (gridDim - 1) - 0.5;
+      const v = gz / (gridDim - 1) - 0.5;
+      const idx = gx * gridDim + gz;
+      dotPositions[ptr++] = u * gridSpan + centerX * 0.4;
+      dotPositions[ptr++] = FLOOR_Y;
+      dotPositions[ptr++] = v * gridSpan;
+      dotSeeds[idx] = ((idx * 37) % 100) / 100;
     }
   }
 
-  const pineGeo = new THREE.ConeGeometry(0.18, 0.72, 6);
-  pineGeo.translate(0, 0.36, 0);
-  const pineMat = new THREE.MeshStandardMaterial({
-    color: 0x2b6c6f,
-    roughness: 0.7,
-    metalness: 0.05,
-    flatShading: true,
-  });
-  const pineInstances = new THREE.InstancedMesh(pineGeo, pineMat, Math.max(1, pinePositions.length));
-  const dummy = new THREE.Object3D();
-  pinePositions.forEach((p, idx) => {
-    dummy.position.set(p.x, p.y - 0.05, p.z);
-    dummy.rotation.set(0, idx * 0.9, 0);
-    dummy.scale.setScalar(p.scale);
-    dummy.updateMatrix();
-    pineInstances.setMatrixAt(idx, dummy.matrix);
-  });
-  pineInstances.instanceMatrix.needsUpdate = true;
-  worldGroup.add(pineInstances);
+  const dotGeo = new THREE.BufferGeometry();
+  dotGeo.setAttribute('position', new THREE.BufferAttribute(dotPositions, 3));
+  dotGeo.setAttribute('aSeed', new THREE.BufferAttribute(dotSeeds, 1));
 
-  // 4. Instanced Drifting Low-Poly Cloud Clusters
-  const cloudCount = 26;
-  const cloudGeo = new THREE.IcosahedronGeometry(0.52, 0);
-  const cloudMat = new THREE.MeshStandardMaterial({
-    color: 0xffffff,
-    roughness: 0.9,
-    metalness: 0,
+  const dotUniforms = {
+    uTime: { value: 0 },
+    uMouse: { value: new THREE.Vector3(centerX, FLOOR_Y, 0) },
+    uMouseActive: { value: 0 },
+    uInkColor: { value: new THREE.Color(INK_HEX) },
+    uAccentColor: { value: new THREE.Color(VERMILION_HEX) },
+    uFogColor: { value: new THREE.Color(PAPER_HEX) },
+    uFogDensity: { value: 0.035 },
+  };
+
+  const dotMat = new THREE.ShaderMaterial({
+    vertexShader: DOT_MATRIX_VERTEX,
+    fragmentShader: DOT_MATRIX_FRAGMENT,
+    uniforms: dotUniforms,
     transparent: true,
-    opacity: 0.75,
-    flatShading: true,
+    depthWrite: false,
   });
-  const cloudInstances = new THREE.InstancedMesh(cloudGeo, cloudMat, cloudCount);
-  const cloudSeeds = Array.from({ length: cloudCount }, (_, idx) => ({
-    angle: (idx / cloudCount) * Math.PI * 2,
-    radius: 6.5 + (idx % 5) * 2.1,
-    y: 3.1 + (idx % 4) * 0.65,
-    sx: 1.1 + (idx % 3) * 0.45,
-    sy: 0.45 + (idx % 2) * 0.15,
-    sz: 0.8 + (idx % 3) * 0.25,
-    speed: 0.025 + (idx % 4) * 0.008,
-  }));
-  worldGroup.add(cloudInstances);
+  const dotMatrix = new THREE.Points(dotGeo, dotMat);
+  worldGroup.add(dotMatrix);
 
-  // 5. "Meridian Astrolabe" — Intricate Kinetic 3-Axis Centerpiece
-  const astrolabeGroup = new THREE.Group();
-  const baseAstrolabeX = window.innerWidth >= 1024 ? 1.55 : 0;
-  astrolabeGroup.position.set(baseAstrolabeX, 0.85, 0);
-  worldGroup.add(astrolabeGroup);
+  // 2. Sculpted Matte Ceramic Plinth & Frosted Architectural Glass Monolith
+  const plinthGroup = new THREE.Group();
+  plinthGroup.position.set(centerX, 0.1, 0);
+  worldGroup.add(plinthGroup);
 
-  // 5a. Brushed Brass Core
-  const coreGeo = new THREE.DodecahedronGeometry(0.68, 0);
-  const coreMat = new THREE.MeshStandardMaterial({
-    color: 0xc79a3e,
-    roughness: 0.24,
-    metalness: 0.78,
-    flatShading: true,
+  const ceramicMat = new THREE.MeshStandardMaterial({
+    color: 0xe5e0d4,
+    roughness: 0.8,
+    metalness: 0.02,
   });
-  const coreMesh = new THREE.Mesh(coreGeo, coreMat);
-  astrolabeGroup.add(coreMesh);
-
-  // 5b. Frosted Glacier Glass Geodesic Shell
-  const shellGeo = new THREE.IcosahedronGeometry(1.18, 1);
-  const shellMat = new THREE.MeshPhysicalMaterial({
-    color: 0xe0f2fe,
-    roughness: 0.12,
+  const charcoalMat = new THREE.MeshStandardMaterial({
+    color: 0x1e1d1b,
+    roughness: 0.72,
     metalness: 0.06,
-    clearcoat: 1.0,
-    clearcoatRoughness: 0.1,
+  });
+  const frostedGlassMat = new THREE.MeshPhysicalMaterial({
+    color: 0xfaf8f3,
+    roughness: 0.35,
+    metalness: 0.0,
+    transmission: 0.55,
+    thickness: 0.35,
+    ior: 1.36,
     transparent: true,
-    opacity: 0.42,
-    flatShading: true,
+    opacity: 0.86,
   });
-  const shellMesh = new THREE.Mesh(shellGeo, shellMat);
-  astrolabeGroup.add(shellMesh);
 
-  const shellWireGeo = new THREE.IcosahedronGeometry(1.22, 1);
-  const shellWireMat = new THREE.MeshBasicMaterial({
-    color: 0x0284c7,
-    wireframe: true,
-    transparent: true,
-    opacity: 0.28,
-  });
-  const shellWire = new THREE.Mesh(shellWireGeo, shellWireMat);
-  astrolabeGroup.add(shellWire);
+  const baseSlab = new THREE.Mesh(new THREE.BoxGeometry(2.4, 0.24, 1.55), ceramicMat);
+  baseSlab.position.set(0, -1.62, 0);
+  plinthGroup.add(baseSlab);
 
-  // 5c. Three Nested Counter-Rotating Armillary Rings
-  const ringBrass = new THREE.Mesh(
-    new THREE.TorusGeometry(1.62, 0.024, 14, 120),
-    new THREE.MeshStandardMaterial({ color: 0xd97706, roughness: 0.25, metalness: 0.82 })
-  );
-  ringBrass.rotation.x = Math.PI * 0.35;
-  astrolabeGroup.add(ringBrass);
+  const midBlock = new THREE.Mesh(new THREE.BoxGeometry(0.92, 1.95, 0.36), ceramicMat);
+  midBlock.position.set(-0.22, -0.52, -0.18);
+  midBlock.rotation.y = 0.24;
+  plinthGroup.add(midBlock);
 
-  const ringCobalt = new THREE.Mesh(
-    new THREE.TorusGeometry(1.94, 0.018, 12, 120),
-    new THREE.MeshStandardMaterial({ color: 0x0369a1, roughness: 0.3, metalness: 0.65 })
-  );
-  ringCobalt.rotation.y = Math.PI * 0.28;
-  astrolabeGroup.add(ringCobalt);
+  const spineRule = new THREE.Mesh(new THREE.BoxGeometry(0.06, 2.35, 0.42), charcoalMat);
+  spineRule.position.set(0.26, -0.35, -0.14);
+  spineRule.rotation.y = 0.24;
+  plinthGroup.add(spineRule);
 
-  const ringPlatinum = new THREE.Mesh(
-    new THREE.TorusGeometry(2.26, 0.014, 12, 120),
-    new THREE.MeshStandardMaterial({ color: 0x64748b, roughness: 0.35, metalness: 0.7 })
-  );
-  ringPlatinum.rotation.x = -Math.PI * 0.22;
-  ringPlatinum.rotation.z = Math.PI * 0.15;
-  astrolabeGroup.add(ringPlatinum);
+  const glassPaneA = new THREE.Mesh(new THREE.BoxGeometry(1.45, 1.85, 0.05), frostedGlassMat);
+  glassPaneA.position.set(0.2, 0.35, 0.18);
+  glassPaneA.rotation.y = -0.32;
+  plinthGroup.add(glassPaneA);
 
-  // 5d. 36 Instanced Radial Brass Degree Ticks around Ring Brass
-  const tickCount = 36;
-  const tickGeo = new THREE.BoxGeometry(0.024, 0.11, 0.024);
-  const tickMat = new THREE.MeshStandardMaterial({
-    color: 0xb45309,
-    metalness: 0.8,
-    roughness: 0.25,
-  });
-  const tickInstances = new THREE.InstancedMesh(tickGeo, tickMat, tickCount);
-  for (let i = 0; i < tickCount; i++) {
-    const theta = (i / tickCount) * Math.PI * 2;
-    dummy.position.set(Math.cos(theta) * 1.62, Math.sin(theta) * 1.62, 0);
-    dummy.rotation.set(0, 0, theta + Math.PI / 2);
-    dummy.scale.set(1, i % 3 === 0 ? 1.55 : 0.85, 1);
-    dummy.updateMatrix();
-    tickInstances.setMatrixAt(i, dummy.matrix);
-  }
-  tickInstances.instanceMatrix.needsUpdate = true;
-  ringBrass.add(tickInstances);
+  const glassPaneB = new THREE.Mesh(new THREE.BoxGeometry(1.15, 1.4, 0.05), frostedGlassMat);
+  glassPaneB.position.set(-0.45, 0.65, -0.36);
+  glassPaneB.rotation.y = 0.38;
+  plinthGroup.add(glassPaneB);
 
-  // 6. Twelve Floating Editorial Folio Monoliths in Helix Gallery
-  const folioCount = 12;
+  const vernierStrip = new THREE.Mesh(new THREE.BoxGeometry(1.85, 0.035, 0.035), new THREE.MeshStandardMaterial({
+    color: VERMILION_HEX,
+    roughness: 0.62,
+    metalness: 0.05,
+  }));
+  vernierStrip.position.set(0.1, -0.95, 0.55);
+  vernierStrip.rotation.y = -0.14;
+  plinthGroup.add(vernierStrip);
+
+  // 3. 10 Interactive Folded Newsprint Story Folios + Hairline Tethers + Radar Pulses
+  const stories = parseSceneStories();
   const folioGroup = new THREE.Group();
-  astrolabeGroup.add(folioGroup);
+  worldGroup.add(folioGroup);
 
-  const folioGeo = new THREE.BoxGeometry(0.42, 0.56, 0.028);
-  const folioMat = new THREE.MeshStandardMaterial({
-    color: 0xffffff,
-    roughness: 0.32,
-    metalness: 0.1,
-  });
-  const trimGeo = new THREE.BoxGeometry(0.32, 0.025, 0.036);
-  const trimMat = new THREE.MeshStandardMaterial({
-    color: 0xd97706,
-    roughness: 0.25,
-    metalness: 0.75,
-  });
+  const maxAniso = renderer.capabilities.getMaxAnisotropy();
+  const createdTextures: THREE.CanvasTexture[] = [];
+  const catCounters: Record<string, number> = {};
 
-  const folioItems: Array<{ mesh: THREE.Group; baseAngle: number; baseY: number; radius: number }> =
-    [];
-  for (let i = 0; i < folioCount; i++) {
-    const holder = new THREE.Group();
-    const plate = new THREE.Mesh(folioGeo, folioMat);
-    const barTop = new THREE.Mesh(trimGeo, trimMat);
-    barTop.position.y = 0.2;
-    const barSub = new THREE.Mesh(trimGeo, trimMat);
-    barSub.position.y = 0.11;
-    barSub.scale.x = 0.65;
-    holder.add(plate, barTop, barSub);
-
-    const baseAngle = (i / folioCount) * Math.PI * 2;
-    const radius = 2.65 + (i % 2) * 0.38;
-    const baseY = ((i / (folioCount - 1)) - 0.5) * 1.5;
-
-    holder.position.set(Math.cos(baseAngle) * radius, baseY, Math.sin(baseAngle) * radius);
-    holder.lookAt(0, baseY, 0);
-    folioGroup.add(holder);
-    folioItems.push({ mesh: holder, baseAngle, baseY, radius });
+  interface FolioEntry {
+    story: SceneStory;
+    mesh: THREE.Mesh<THREE.PlaneGeometry, THREE.ShaderMaterial>;
+    basePos: THREE.Vector3;
+    phase: number;
+    uniforms: {
+      uTime: { value: number };
+      uPhase: { value: number };
+      uHover: { value: number };
+      uDim: { value: number };
+      uLocalMouse: { value: THREE.Vector2 };
+      uMap: { value: THREE.Texture };
+      uFogColor: { value: THREE.Color };
+      uFogDensity: { value: number };
+    };
+    tetherGeo: THREE.BufferGeometry;
+    radarUniforms: {
+      uTime: { value: number };
+      uPhase: { value: number };
+      uIntensity: { value: number };
+      uAccentColor: { value: THREE.Color };
+      uFogColor: { value: THREE.Color };
+      uFogDensity: { value: number };
+    } | null;
   }
 
-  // 7. Five Glowing Signal Arcs Connecting Mountain Beacons to Astrolabe
-  const beaconMat = new THREE.MeshStandardMaterial({
-    color: 0x0284c7,
-    emissive: 0x38bdf8,
-    emissiveIntensity: 0.45,
-    flatShading: true,
-  });
-  const beaconGeo = new THREE.OctahedronGeometry(0.22, 0);
-  const arcUniforms: Array<{ uTime: { value: number } }> = [];
+  const folioEntries: FolioEntry[] = [];
+  const folioGeo = new THREE.PlaneGeometry(1.18, 1.56, 18, 22);
+  const radarGeo = new THREE.PlaneGeometry(1.05, 1.05);
+  radarGeo.rotateX(-Math.PI / 2);
 
-  for (let i = 0; i < 5; i++) {
-    const angle = (i / 5) * Math.PI * 2 + 0.4;
-    const dist = 7.4 + (i % 2) * 1.4;
-    const bx = Math.cos(angle) * dist;
-    const bz = Math.sin(angle) * dist;
-    const by = terrainElevation(bx, bz) + 0.35;
+  stories.forEach((story, idx) => {
+    const catCount = catCounters[story.category] || 0;
+    catCounters[story.category] = catCount + 1;
 
-    const beacon = new THREE.Mesh(beaconGeo, beaconMat);
-    beacon.position.set(bx, by, bz);
-    worldGroup.add(beacon);
+    const basePos = slotCoordinatesForCategory(story.category, catCount, centerX);
+    const texture = createFolioTexture(story, idx, maxAniso);
+    createdTextures.push(texture);
 
-    const start = new THREE.Vector3(bx, by, bz);
-    const end = new THREE.Vector3(baseAstrolabeX, 0.85, 0);
-    const mid = start.clone().lerp(end, 0.5);
-    mid.y += 2.6 + (i % 2) * 0.8;
-
-    const curve = new THREE.QuadraticBezierCurve3(start, mid, end);
-    const tubeGeo = new THREE.TubeGeometry(curve, 44, 0.022, 8, false);
     const uniforms = {
       uTime: { value: 0 },
-      uOffset: { value: i * 0.21 },
-      uBaseColor: { value: new THREE.Color(0x94a3b8) },
-      uPulseColor: { value: new THREE.Color(i % 2 === 0 ? 0xf59e0b : 0x0284c7) },
+      uPhase: { value: idx * 0.85 },
+      uHover: { value: 0 },
+      uDim: { value: 0 },
+      uLocalMouse: { value: new THREE.Vector2(0.5, 0.5) },
+      uMap: { value: texture },
+      uFogColor: { value: new THREE.Color(PAPER_HEX) },
+      uFogDensity: { value: 0.035 },
     };
-    arcUniforms.push(uniforms);
 
-    const tubeMat = new THREE.ShaderMaterial({
-      vertexShader: ARC_VERTEX_SHADER,
-      fragmentShader: ARC_FRAGMENT_SHADER,
+    const mat = new THREE.ShaderMaterial({
+      vertexShader: FOLIO_VERTEX,
+      fragmentShader: FOLIO_FRAGMENT,
       uniforms,
+      side: THREE.DoubleSide,
       transparent: true,
-      depthWrite: false,
     });
-    const arcMesh = new THREE.Mesh(tubeGeo, tubeMat);
-    worldGroup.add(arcMesh);
-  }
 
-  // Smooth scrolling via Lenis + GSAP ScrollTrigger
+    const mesh = new THREE.Mesh(folioGeo, mat);
+    mesh.position.copy(basePos);
+    mesh.userData.folioIndex = idx;
+    folioGroup.add(mesh);
+
+    // Charcoal hairline tether down to the dot-matrix floor
+    const tetherPositions = new Float32Array([
+      basePos.x,
+      basePos.y - 0.78,
+      basePos.z,
+      basePos.x,
+      FLOOR_Y + 0.02,
+      basePos.z,
+    ]);
+    const tetherGeo = new THREE.BufferGeometry();
+    tetherGeo.setAttribute('position', new THREE.BufferAttribute(tetherPositions, 3));
+    const tetherMat = new THREE.LineBasicMaterial({
+      color: INK_HEX,
+      transparent: true,
+      opacity: 0.22,
+    });
+    const tetherLine = new THREE.Line(tetherGeo, tetherMat);
+    folioGroup.add(tetherLine);
+
+    let radarUniforms: FolioEntry['radarUniforms'] = null;
+    if (story.isRecent) {
+      radarUniforms = {
+        uTime: { value: 0 },
+        uPhase: { value: idx * 0.27 },
+        uIntensity: { value: 1.0 },
+        uAccentColor: { value: new THREE.Color(VERMILION_HEX) },
+        uFogColor: { value: new THREE.Color(PAPER_HEX) },
+        uFogDensity: { value: 0.035 },
+      };
+      const radarMat = new THREE.ShaderMaterial({
+        vertexShader: RADAR_VERTEX,
+        fragmentShader: RADAR_FRAGMENT,
+        uniforms: radarUniforms,
+        transparent: true,
+        depthWrite: false,
+      });
+      const radarMesh = new THREE.Mesh(radarGeo, radarMat);
+      radarMesh.position.set(basePos.x, FLOOR_Y + 0.025, basePos.z);
+      folioGroup.add(radarMesh);
+    }
+
+    folioEntries.push({
+      story,
+      mesh,
+      basePos,
+      phase: idx * 0.85,
+      uniforms,
+      tetherGeo,
+      radarUniforms,
+    });
+  });
+
+  // Smooth scrolling via Lenis + GSAP ScrollTrigger (no OrbitControls zoom hijacking)
   let lenis: Lenis | null = null;
   if (!prefersReducedMotion) {
     lenis = new Lenis({
-      duration: 1.15,
+      duration: 1.1,
       smoothWheel: true,
       wheelMultiplier: 0.95,
     });
     lenis.on('scroll', ScrollTrigger.update);
   }
 
+  const baseCamX = isDesktop ? -0.35 : 0;
+  const baseCamY = 1.35;
+  const baseCamZ = isDesktop ? 7.8 : 9.2;
+  const baseTargetX = centerX * 0.72;
+  const baseTargetY = 0.35;
+  const baseTargetZ = 0;
+
   const scrollState = {
-    camX: 0,
-    camY: 2.2,
-    camZ: 8.6,
-    targetX: baseAstrolabeX * 0.45,
-    targetY: 0.55,
-    targetZ: 0,
-    astroX: baseAstrolabeX,
-    astroY: 0.85,
-    folioSpread: 1.0,
+    camX: baseCamX,
+    camY: baseCamY,
+    camZ: baseCamZ,
+    targetX: baseTargetX,
+    targetY: baseTargetY,
+    targetZ: baseTargetZ,
     worldRotY: 0,
+  };
+
+  const presetState = {
+    camOffsetX: 0,
+    camOffsetY: 0,
+    camOffsetZ: 0,
+    targetOffsetX: 0,
+    targetOffsetY: 0,
+    targetOffsetZ: 0,
   };
 
   const chapterWrapper = document.getElementById('scrolly-chapters');
@@ -481,52 +775,40 @@ function mountLandingScene(): SceneCleanupHandle | null {
           trigger: chapterWrapper,
           start: 'top top',
           end: 'bottom bottom',
-          scrub: 1.15,
+          scrub: 1.1,
         }
       : undefined,
   });
 
   if (chapterWrapper) {
     timeline
-      // Ch 1 -> Ch 2: Swoop low across turquoise water & beacons
       .to(scrollState, {
-        camX: -1.8,
-        camY: 0.95,
-        camZ: 6.4,
-        astroX: window.innerWidth >= 1024 ? -1.45 : 0,
-        astroY: 0.95,
-        targetX: window.innerWidth >= 1024 ? -0.6 : 0,
-        targetY: 0.6,
-        folioSpread: 1.15,
-        worldRotY: Math.PI * 0.35,
+        camX: isDesktop ? -1.45 : -0.35,
+        camY: 1.05,
+        camZ: isDesktop ? 6.5 : 8.2,
+        targetX: isDesktop ? 0.6 : 0,
+        targetY: 0.45,
+        worldRotY: 0.24,
         duration: 1,
         ease: 'none',
       })
-      // Ch 2 -> Ch 3: Rise into the fanned Floating Folio Gallery
       .to(scrollState, {
-        camX: 0.6,
-        camY: 1.95,
-        camZ: 5.05,
-        astroX: 0,
-        astroY: 1.05,
-        targetX: 0,
-        targetY: 0.9,
-        folioSpread: 1.48,
-        worldRotY: Math.PI * 0.82,
+        camX: 0.25,
+        camY: 1.55,
+        camZ: isDesktop ? 5.6 : 7.4,
+        targetX: centerX * 0.45,
+        targetY: 0.65,
+        worldRotY: -0.22,
         duration: 1,
         ease: 'none',
       })
-      // Ch 3 -> Ch 4: Serene panoramic horizon framing
       .to(scrollState, {
-        camX: 0,
-        camY: 2.55,
-        camZ: 7.4,
-        astroX: 0,
-        astroY: 1.25,
-        targetX: 0,
-        targetY: 0.7,
-        folioSpread: 1.12,
-        worldRotY: Math.PI * 1.25,
+        camX: baseCamX,
+        camY: 1.85,
+        camZ: 7.2,
+        targetX: centerX * 0.35,
+        targetY: 0.45,
+        worldRotY: 0.08,
         duration: 1,
         ease: 'none',
       });
@@ -567,13 +849,13 @@ function mountLandingScene(): SceneCleanupHandle | null {
   if (!prefersReducedMotion) {
     document.querySelectorAll<HTMLElement>('[data-reveal]').forEach((el) => {
       const tw = gsap.from(el, {
-        y: 24,
+        y: 20,
         opacity: 0,
-        duration: 0.7,
+        duration: 0.65,
         ease: 'power2.out',
         scrollTrigger: {
           trigger: el,
-          start: 'top 85%',
+          start: 'top 86%',
           once: true,
         },
       });
@@ -581,13 +863,292 @@ function mountLandingScene(): SceneCleanupHandle | null {
     });
   }
 
-  let pointerX = 0;
-  let pointerY = 0;
-  const handlePointerMove = (e: PointerEvent) => {
-    pointerX = (e.clientX / Math.max(1, window.innerWidth) - 0.5) * 0.55;
-    pointerY = (e.clientY / Math.max(1, window.innerHeight) - 0.5) * 0.35;
+  // Interactive State: Mouse Parallax, Raycasting Hover, Click-to-Fly & Camera Preset HUD
+  const raycaster = new THREE.Raycaster();
+  const pointerNdc = new THREE.Vector2(99, 99);
+  const floorPlane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -FLOOR_Y);
+  const floorHitPoint = new THREE.Vector3();
+
+  let parallaxTargetX = 0;
+  let parallaxTargetY = 0;
+  let pointerClientX = 0;
+  let pointerClientY = 0;
+  let pointerInsideCanvas = false;
+  let hoveredIndex: number | null = null;
+  let activeCategory = 'all';
+  let recentOnly = false;
+  let isFlying = false;
+  let pointerDownX = 0;
+  let pointerDownY = 0;
+
+  const flightState = {
+    camX: 0,
+    camY: 0,
+    camZ: 0,
+    targetX: 0,
+    targetY: 0,
+    targetZ: 0,
   };
+
+  const tooltipEl = document.getElementById('landing-3d-tooltip');
+  const tooltipCatEl = document.getElementById('tooltip-category');
+  const tooltipDateEl = document.getElementById('tooltip-date');
+  const tooltipImgEl = document.getElementById('tooltip-image') as HTMLImageElement | null;
+  const tooltipTitleEl = document.getElementById('tooltip-title');
+  const tooltipSourceEl = document.getElementById('tooltip-source');
+  const hudStatusEl = document.getElementById('hud-status');
+
+  const positionTooltip = (cx: number, cy: number) => {
+    if (!tooltipEl) return;
+    const width = 288;
+    const height = 250;
+    const tx = Math.min(Math.max(12, cx + 18), Math.max(12, window.innerWidth - width - 14));
+    const ty = Math.min(Math.max(76, cy - 28), Math.max(76, window.innerHeight - height - 14));
+    tooltipEl.style.transform = `translate3d(${tx}px, ${ty}px, 0)`;
+  };
+
+  const hideTooltip = () => {
+    if (!tooltipEl) return;
+    tooltipEl.classList.add('opacity-0');
+    tooltipEl.classList.remove('opacity-100');
+  };
+
+  const showTooltipForStory = (story: SceneStory, cx: number, cy: number) => {
+    if (!tooltipEl) return;
+    if (tooltipCatEl) tooltipCatEl.textContent = story.categoryLabel;
+    if (tooltipDateEl) tooltipDateEl.textContent = story.publishedLabel;
+    if (tooltipTitleEl) tooltipTitleEl.textContent = story.title;
+    if (tooltipSourceEl) tooltipSourceEl.textContent = story.source;
+    if (tooltipImgEl && tooltipImgEl.src !== story.image) {
+      tooltipImgEl.src = story.image;
+      tooltipImgEl.alt = story.title;
+    }
+    positionTooltip(cx, cy);
+    tooltipEl.classList.remove('opacity-0');
+    tooltipEl.classList.add('opacity-100');
+  };
+
+  const matchesFilter = (story: SceneStory) => {
+    const catMatch = activeCategory === 'all' || story.category === activeCategory;
+    const recMatch = !recentOnly || story.isRecent;
+    return catMatch && recMatch;
+  };
+
+  const refreshFolioStates = () => {
+    let matchCount = 0;
+    folioEntries.forEach((entry, idx) => {
+      const matched = matchesFilter(entry.story);
+      if (matched) matchCount++;
+
+      const isHovered = hoveredIndex === idx;
+      const somethingHovered = hoveredIndex !== null;
+
+      let targetDim = 0;
+      if (!matched) {
+        targetDim = 0.68;
+      } else if (somethingHovered && !isHovered) {
+        targetDim = 0.45;
+      }
+
+      gsap.to(entry.uniforms.uDim, {
+        value: targetDim,
+        duration: 0.35,
+        ease: 'power2.out',
+        overwrite: 'auto',
+      });
+      gsap.to(entry.uniforms.uHover, {
+        value: isHovered ? 1 : 0,
+        duration: 0.32,
+        ease: 'power2.out',
+        overwrite: 'auto',
+      });
+      gsap.to(entry.mesh.scale, {
+        x: isHovered ? 1.1 : matched ? 1.0 : 0.9,
+        y: isHovered ? 1.1 : matched ? 1.0 : 0.9,
+        z: 1,
+        duration: 0.32,
+        ease: 'power2.out',
+        overwrite: 'auto',
+      });
+
+      if (entry.radarUniforms) {
+        gsap.to(entry.radarUniforms.uIntensity, {
+          value: matched ? 1.0 : 0.15,
+          duration: 0.35,
+          overwrite: 'auto',
+        });
+      }
+    });
+
+    // Update Chapter 3 Spotlight cards filter in sync
+    document.querySelectorAll<HTMLElement>('[data-spotlight-card]').forEach((card) => {
+      const cardCat = card.dataset.category || '';
+      const cardRecent = card.dataset.recent === '1';
+      const show =
+        (activeCategory === 'all' || cardCat === activeCategory) && (!recentOnly || cardRecent);
+      card.classList.toggle('hidden', !show);
+    });
+
+    if (hudStatusEl) {
+      const presetInfo = CAMERA_PRESETS[activeCategory] || CAMERA_PRESETS.all;
+      const modeTag = recentOnly ? ' · Tin mới 24h' : '';
+      hudStatusEl.textContent = `Góc nhìn: ${presetInfo.label}${modeTag} (${matchCount} bản tin 3D)`;
+    }
+  };
+
+  const applyCameraPreset = (catSlug: string) => {
+    activeCategory = catSlug;
+    const preset = CAMERA_PRESETS[catSlug] || CAMERA_PRESETS.all;
+    gsap.to(presetState, {
+      camOffsetX: preset.camOffsetX,
+      camOffsetY: preset.camOffsetY,
+      camOffsetZ: preset.camOffsetZ,
+      targetOffsetX: preset.targetOffsetX,
+      targetOffsetY: preset.targetOffsetY,
+      targetOffsetZ: preset.targetOffsetZ,
+      duration: 0.9,
+      ease: 'power3.inOut',
+      overwrite: 'auto',
+    });
+
+    document.querySelectorAll<HTMLButtonElement>('[data-camera-preset]').forEach((btn) => {
+      const isSelected = btn.dataset.cameraPreset === catSlug;
+      btn.classList.toggle('bg-[#121212]', isSelected);
+      btn.classList.toggle('text-[#F3F0E8]', isSelected);
+      btn.classList.toggle('border-[#121212]', isSelected);
+      btn.classList.toggle('bg-[#FAF8F3]', !isSelected);
+      btn.classList.toggle('text-[#52504A]', !isSelected);
+      btn.classList.toggle('border-[#121212]/20', !isSelected);
+    });
+
+    refreshFolioStates();
+  };
+
+  const presetButtons = document.querySelectorAll<HTMLButtonElement>('[data-camera-preset]');
+  const presetClickHandlers: Array<{ btn: HTMLButtonElement; fn: () => void }> = [];
+  presetButtons.forEach((btn) => {
+    const fn = () => {
+      const cat = btn.dataset.cameraPreset || 'all';
+      applyCameraPreset(cat);
+    };
+    btn.addEventListener('click', fn);
+    presetClickHandlers.push({ btn, fn });
+  });
+
+  const recentToggleBtn = document.querySelector<HTMLButtonElement>('[data-recent-toggle]');
+  const onRecentToggle = () => {
+    recentOnly = !recentOnly;
+    if (recentToggleBtn) {
+      recentToggleBtn.setAttribute('aria-pressed', recentOnly ? 'true' : 'false');
+      recentToggleBtn.classList.toggle('bg-[#B83B24]', recentOnly);
+      recentToggleBtn.classList.toggle('text-[#F3F0E8]', recentOnly);
+      recentToggleBtn.classList.toggle('border-[#B83B24]', recentOnly);
+      recentToggleBtn.classList.toggle('bg-[#FAF8F3]', !recentOnly);
+      recentToggleBtn.classList.toggle('text-[#B83B24]', !recentOnly);
+    }
+    refreshFolioStates();
+  };
+  recentToggleBtn?.addEventListener('click', onRecentToggle);
+
+  const isUiTarget = (target: EventTarget | null) =>
+    target instanceof Element &&
+    Boolean(target.closest('[data-ui-panel], a, button, input, select, header, footer, aside'));
+
+  const handlePointerMove = (e: PointerEvent) => {
+    pointerClientX = e.clientX;
+    pointerClientY = e.clientY;
+    const normX = (e.clientX / Math.max(1, window.innerWidth)) * 2 - 1;
+    const normY = -(e.clientY / Math.max(1, window.innerHeight)) * 2 + 1;
+
+    // Mouse Parallax & Elastic Camera Rig input (+-6 deg gentle response)
+    parallaxTargetX = normX;
+    parallaxTargetY = normY;
+
+    if (isUiTarget(e.target) || isFlying) {
+      pointerInsideCanvas = false;
+      if (hoveredIndex !== null) {
+        hoveredIndex = null;
+        canvas.style.cursor = 'default';
+        hideTooltip();
+        refreshFolioStates();
+      }
+      return;
+    }
+
+    pointerInsideCanvas = true;
+    pointerNdc.set(normX, normY);
+    if (hoveredIndex !== null) {
+      positionTooltip(e.clientX, e.clientY);
+    }
+  };
+
+  const handlePointerDown = (e: PointerEvent) => {
+    pointerDownX = e.clientX;
+    pointerDownY = e.clientY;
+  };
+
+  const handleClick = (e: MouseEvent) => {
+    if (isFlying || isUiTarget(e.target)) return;
+    const dragDist = Math.hypot(e.clientX - pointerDownX, e.clientY - pointerDownY);
+    if (dragDist > 8) return;
+
+    const clickNdc = new THREE.Vector2(
+      (e.clientX / Math.max(1, window.innerWidth)) * 2 - 1,
+      -(e.clientY / Math.max(1, window.innerHeight)) * 2 + 1
+    );
+    raycaster.setFromCamera(clickNdc, camera);
+    const hits = raycaster.intersectObjects(
+      folioEntries.map((entry) => entry.mesh),
+      false
+    );
+    if (hits.length === 0) return;
+
+    const hitIdx = hits[0].object.userData.folioIndex as number;
+    const chosen = folioEntries[hitIdx];
+    if (!chosen) return;
+
+    // Click-to-Fly toward hovered 3D folio, then trigger Astro View Transition
+    isFlying = true;
+    canvas.style.cursor = 'wait';
+    hideTooltip();
+
+    const targetWorldPos = new THREE.Vector3();
+    chosen.mesh.getWorldPosition(targetWorldPos);
+    const targetQuat = new THREE.Quaternion();
+    chosen.mesh.getWorldQuaternion(targetQuat);
+    const forward = new THREE.Vector3(0, 0, 1).applyQuaternion(targetQuat).normalize();
+    const destCam = targetWorldPos.clone().addScaledVector(forward, 1.95);
+
+    flightState.camX = camera.position.x;
+    flightState.camY = camera.position.y;
+    flightState.camZ = camera.position.z;
+    flightState.targetX = lookAtCurrent.x;
+    flightState.targetY = lookAtCurrent.y;
+    flightState.targetZ = lookAtCurrent.z;
+
+    gsap.to(flightState, {
+      camX: destCam.x,
+      camY: destCam.y + 0.08,
+      camZ: destCam.z,
+      targetX: targetWorldPos.x,
+      targetY: targetWorldPos.y,
+      targetZ: targetWorldPos.z,
+      duration: 0.78,
+      ease: 'power3.inOut',
+      onComplete: () => {
+        const destUrl = `/article/${chosen.story.slug}`;
+        try {
+          void navigate(destUrl);
+        } catch {
+          window.location.href = destUrl;
+        }
+      },
+    });
+  };
+
   window.addEventListener('pointermove', handlePointerMove, { passive: true });
+  window.addEventListener('pointerdown', handlePointerDown, { passive: true });
+  window.addEventListener('click', handleClick);
 
   const handleResize = () => {
     camera.aspect = window.innerWidth / Math.max(1, window.innerHeight);
@@ -609,59 +1170,114 @@ function mountLandingScene(): SceneCleanupHandle | null {
   let rafId = 0;
   let elapsed = 0;
   let lastNow = performance.now();
+  const lookAtCurrent = new THREE.Vector3(baseTargetX, baseTargetY, baseTargetZ);
+  const folioMeshes = folioEntries.map((f) => f.mesh);
+  let smoothParallaxX = 0;
+  let smoothParallaxY = 0;
+
+  refreshFolioStates();
 
   const animate = (now: number) => {
     const dt = Math.min(0.05, (now - lastNow) / 1000);
     lastNow = now;
     elapsed += prefersReducedMotion ? dt * 0.25 : dt;
 
-    waterMat.uniforms.uTime.value = elapsed;
-    arcUniforms.forEach((u) => {
-      u.uTime.value = elapsed;
-    });
+    dotUniforms.uTime.value = elapsed;
 
-    worldGroup.rotation.y += (scrollState.worldRotY - worldGroup.rotation.y) * 0.05;
+    // Gentle parallax damping
+    smoothParallaxX = THREE.MathUtils.lerp(smoothParallaxX, parallaxTargetX, 0.06);
+    smoothParallaxY = THREE.MathUtils.lerp(smoothParallaxY, parallaxTargetY, 0.06);
 
-    astrolabeGroup.position.x += (scrollState.astroX - astrolabeGroup.position.x) * 0.08;
-    astrolabeGroup.position.y +=
-      (scrollState.astroY + Math.sin(elapsed * 0.9) * 0.08 - astrolabeGroup.position.y) * 0.08;
+    // Subtle rotation of world & plinth
+    worldGroup.rotation.y = THREE.MathUtils.lerp(
+      worldGroup.rotation.y,
+      scrollState.worldRotY,
+      0.06
+    );
+    glassPaneA.rotation.y = -0.32 + Math.sin(elapsed * 0.45) * 0.05;
+    glassPaneB.rotation.y = 0.38 - Math.cos(elapsed * 0.4) * 0.05;
 
-    coreMesh.rotation.y = elapsed * 0.35;
-    coreMesh.rotation.x = elapsed * 0.22;
-    shellMesh.rotation.y = -elapsed * 0.16;
-    shellWire.rotation.y = -elapsed * 0.16;
+    // Raycast dot-matrix floor & 3D story folios
+    if (pointerInsideCanvas && !isFlying) {
+      raycaster.setFromCamera(pointerNdc, camera);
+      if (raycaster.ray.intersectPlane(floorPlane, floorHitPoint)) {
+        dotUniforms.uMouse.value.lerp(floorHitPoint, 0.22);
+        dotUniforms.uMouseActive.value = THREE.MathUtils.lerp(dotUniforms.uMouseActive.value, 1, 0.14);
+      }
 
-    ringBrass.rotation.z = elapsed * 0.28;
-    ringCobalt.rotation.x = Math.PI * 0.22 + elapsed * 0.19;
-    ringPlatinum.rotation.y = -elapsed * 0.15;
+      const hits = raycaster.intersectObjects(folioMeshes, false);
+      if (hits.length > 0) {
+        const hit = hits[0];
+        const hitIdx = hit.object.userData.folioIndex as number;
+        const entry = folioEntries[hitIdx];
+        if (entry && hit.uv) {
+          entry.uniforms.uLocalMouse.value.lerp(hit.uv, 0.35);
+        }
+        if (hoveredIndex !== hitIdx) {
+          hoveredIndex = hitIdx;
+          canvas.style.cursor = 'pointer';
+          if (entry) showTooltipForStory(entry.story, pointerClientX, pointerClientY);
+          refreshFolioStates();
+        }
+      } else if (hoveredIndex !== null) {
+        hoveredIndex = null;
+        canvas.style.cursor = 'default';
+        hideTooltip();
+        refreshFolioStates();
+      }
+    } else {
+      dotUniforms.uMouseActive.value = THREE.MathUtils.lerp(dotUniforms.uMouseActive.value, 0, 0.08);
+    }
 
-    // Gentle folio gallery breathing & spread
-    folioItems.forEach((item, idx) => {
-      const a = item.baseAngle + elapsed * 0.08;
-      const r = item.radius * scrollState.folioSpread;
-      item.mesh.position.set(
-        Math.cos(a) * r,
-        item.baseY + Math.sin(elapsed * 1.1 + idx) * 0.08,
-        Math.sin(a) * r
-      );
-      item.mesh.lookAt(0, item.mesh.position.y, 0);
-    });
+    // Idle ambient breathing + tether alignment + live radar pulse update
+    for (let i = 0; i < folioEntries.length; i++) {
+      const f = folioEntries[i];
+      f.uniforms.uTime.value = elapsed;
+      if (f.radarUniforms) f.radarUniforms.uTime.value = elapsed;
 
-    // Drifting low-poly sky clouds
-    cloudSeeds.forEach((c, idx) => {
-      const a = c.angle + elapsed * c.speed;
-      dummy.position.set(Math.cos(a) * c.radius, c.y, Math.sin(a) * c.radius);
-      dummy.rotation.set(0, -a, 0);
-      dummy.scale.set(c.sx, c.sy, c.sz);
-      dummy.updateMatrix();
-      cloudInstances.setMatrixAt(idx, dummy.matrix);
-    });
-    cloudInstances.instanceMatrix.needsUpdate = true;
+      const floatY = f.basePos.y + Math.sin(elapsed * 0.85 + f.phase) * 0.055;
+      const floatX = f.basePos.x + Math.cos(elapsed * 0.45 + f.phase) * 0.025;
+      const matched = matchesFilter(f.story);
+      const zPush = matched && activeCategory !== 'all' ? 0.32 : 0;
 
-    camera.position.x += (scrollState.camX + pointerX * 0.45 - camera.position.x) * 0.07;
-    camera.position.y += (scrollState.camY - pointerY * 0.25 - camera.position.y) * 0.07;
-    camera.position.z += (scrollState.camZ - camera.position.z) * 0.07;
-    camera.lookAt(scrollState.targetX, scrollState.targetY, scrollState.targetZ);
+      f.mesh.position.x = THREE.MathUtils.lerp(f.mesh.position.x, floatX, 0.08);
+      f.mesh.position.y = THREE.MathUtils.lerp(f.mesh.position.y, floatY, 0.08);
+      f.mesh.position.z = THREE.MathUtils.lerp(f.mesh.position.z, f.basePos.z + zPush, 0.08);
+      f.mesh.lookAt(camera.position.x * 0.35 + centerX * 0.4, f.mesh.position.y, camera.position.z + 2.5);
+
+      const posAttr = f.tetherGeo.getAttribute('position') as THREE.BufferAttribute;
+      posAttr.setXYZ(0, f.mesh.position.x, f.mesh.position.y - 0.78, f.mesh.position.z);
+      posAttr.setXYZ(1, f.mesh.position.x, FLOOR_Y + 0.02, f.mesh.position.z);
+      posAttr.needsUpdate = true;
+    }
+
+    if (isFlying) {
+      camera.position.set(flightState.camX, flightState.camY, flightState.camZ);
+      lookAtCurrent.set(flightState.targetX, flightState.targetY, flightState.targetZ);
+      camera.lookAt(lookAtCurrent);
+    } else {
+      // Combine scroll chapter framing + category preset framing + +-6 deg mouse parallax
+      const desiredCamX =
+        scrollState.camX + presetState.camOffsetX + smoothParallaxX * 0.75;
+      const desiredCamY =
+        scrollState.camY + presetState.camOffsetY + smoothParallaxY * 0.42;
+      const desiredCamZ = scrollState.camZ + presetState.camOffsetZ;
+
+      camera.position.x = THREE.MathUtils.lerp(camera.position.x, desiredCamX, 0.075);
+      camera.position.y = THREE.MathUtils.lerp(camera.position.y, desiredCamY, 0.075);
+      camera.position.z = THREE.MathUtils.lerp(camera.position.z, desiredCamZ, 0.075);
+
+      const desiredTargetX =
+        scrollState.targetX + presetState.targetOffsetX - smoothParallaxX * 0.18;
+      const desiredTargetY =
+        scrollState.targetY + presetState.targetOffsetY - smoothParallaxY * 0.1;
+      const desiredTargetZ = scrollState.targetZ + presetState.targetOffsetZ;
+
+      lookAtCurrent.x = THREE.MathUtils.lerp(lookAtCurrent.x, desiredTargetX, 0.08);
+      lookAtCurrent.y = THREE.MathUtils.lerp(lookAtCurrent.y, desiredTargetY, 0.08);
+      lookAtCurrent.z = THREE.MathUtils.lerp(lookAtCurrent.z, desiredTargetZ, 0.08);
+      camera.lookAt(lookAtCurrent);
+    }
 
     renderer.render(scene, camera);
     rafId = requestAnimationFrame(animate);
@@ -673,16 +1289,22 @@ function mountLandingScene(): SceneCleanupHandle | null {
     destroy: () => {
       cancelAnimationFrame(rafId);
       window.removeEventListener('pointermove', handlePointerMove);
+      window.removeEventListener('pointerdown', handlePointerDown);
+      window.removeEventListener('click', handleClick);
       window.removeEventListener('resize', handleResize);
       railClickHandlers.forEach(({ btn, fn }) => btn.removeEventListener('click', fn));
+      presetClickHandlers.forEach(({ btn, fn }) => btn.removeEventListener('click', fn));
+      recentToggleBtn?.removeEventListener('click', onRecentToggle);
       revealTweens.forEach((tw) => tw.kill());
+      gsap.killTweensOf(presetState);
+      gsap.killTweensOf(flightState);
       if (lenis) {
         gsap.ticker.remove(tickerFn);
         lenis.destroy();
       }
       timeline.kill();
       ScrollTrigger.getAll().forEach((trigger) => trigger.kill());
-      disposeSceneResources(scene, renderer);
+      disposeSceneResources(scene, renderer, pmremGenerator, envRT, roomEnv, createdTextures);
     },
   };
 }

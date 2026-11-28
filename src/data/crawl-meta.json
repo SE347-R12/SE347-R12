@@ -1,13 +1,13 @@
 {
-  "lastCrawledAt": "2026-11-28T08:54:30.356Z",
+  "lastCrawledAt": "2026-11-28T09:07:51.148Z",
   "totalArticles": 48,
-  "fullTextArticles": 34,
+  "fullTextArticles": 35,
   "bySource": {
-    "VnExpress Thế giới": 4,
     "BBC News": 5,
-    "Tuổi Trẻ": 5,
     "Dân Trí": 4,
+    "Tuổi Trẻ": 5,
     "Dân Trí Thế giới": 4,
+    "VnExpress Thế giới": 4,
     "VnExpress Số hóa": 2,
     "VnExpress": 5,
     "BBC Science": 1,
@@ -16,9 +16,9 @@
     "DEV Community": 8
   },
   "byCategory": {
-    "world": 11,
     "technology": 22,
     "vietnam": 14,
+    "world": 11,
     "science": 1
   }
 }

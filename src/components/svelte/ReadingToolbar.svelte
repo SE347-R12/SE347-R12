@@ -130,42 +130,42 @@
 <aside
   data-island="svelte"
   data-island-label="Svelte 5 Island · client:visible"
-  class="sticky top-20 z-30 rounded-2xl border border-zinc-900/10 bg-white/90 p-4 text-zinc-900 shadow-sm backdrop-blur"
+  class="sticky top-16 z-30 rounded-none border border-[#121212]/25 bg-[#F3F0E8]/95 p-3.5 text-[#121212] backdrop-blur"
 >
   <div class="flex flex-wrap items-center justify-between gap-3">
-    <div class="flex items-center gap-2 text-xs">
-      <span class="rounded-full bg-amber-500/15 px-2.5 py-1 font-semibold text-amber-800">
+    <div class="flex items-center gap-2 font-mono-code text-xs uppercase tracking-wider">
+      <span class="border border-[#121212] bg-[#121212] px-2.5 py-1 font-semibold text-[#F3F0E8]">
         Đang đọc · {progress}%
       </span>
     </div>
 
     <div class="flex flex-wrap items-center gap-2 font-mono-code text-xs">
-      <div class="inline-flex items-center rounded-full border border-zinc-200 bg-zinc-50 p-0.5">
+      <div class="inline-flex items-center rounded-none border border-[#121212]/20 bg-[#FAF8F3]">
         <button
           type="button"
           onclick={() => (fontSize = Math.max(15, fontSize - 1))}
-          class="cursor-pointer rounded-full px-2.5 py-1 font-semibold hover:bg-zinc-200"
+          class="cursor-pointer rounded-none px-2.5 py-1 font-semibold hover:bg-[#121212] hover:text-[#F3F0E8]"
           title="Giảm cỡ chữ"
         >
           A-
         </button>
-        <span class="px-1.5 text-zinc-500">{fontSize}px</span>
+        <span class="border-x border-[#121212]/15 px-2 py-1 text-[#52504A]">{fontSize}px</span>
         <button
           type="button"
           onclick={() => (fontSize = Math.min(23, fontSize + 1))}
-          class="cursor-pointer rounded-full px-2.5 py-1 font-semibold hover:bg-zinc-200"
+          class="cursor-pointer rounded-none px-2.5 py-1 font-semibold hover:bg-[#121212] hover:text-[#F3F0E8]"
           title="Tăng cỡ chữ"
         >
           A+
         </button>
       </div>
 
-      <div class="inline-flex items-center rounded-full border border-zinc-200 bg-zinc-50 p-0.5">
+      <div class="inline-flex items-center rounded-none border border-[#121212]/20 bg-[#FAF8F3]">
         <button
           type="button"
           onclick={() => (theme = 'light')}
-          class={`cursor-pointer rounded-full px-2.5 py-1 font-semibold ${
-            theme === 'light' ? 'bg-zinc-900 text-white' : 'text-zinc-600'
+          class={`cursor-pointer rounded-none px-2.5 py-1 font-semibold uppercase tracking-wider ${
+            theme === 'light' ? 'bg-[#121212] text-[#F3F0E8]' : 'text-[#52504A] hover:text-[#121212]'
           }`}
         >
           Sáng
@@ -173,8 +173,8 @@
         <button
           type="button"
           onclick={() => (theme = 'sepia')}
-          class={`cursor-pointer rounded-full px-2.5 py-1 font-semibold ${
-            theme === 'sepia' ? 'bg-amber-800 text-amber-50' : 'text-zinc-600'
+          class={`cursor-pointer rounded-none border-x border-[#121212]/15 px-2.5 py-1 font-semibold uppercase tracking-wider ${
+            theme === 'sepia' ? 'bg-[#121212] text-[#F3F0E8]' : 'text-[#52504A] hover:text-[#121212]'
           }`}
         >
           Giấy
@@ -182,8 +182,8 @@
         <button
           type="button"
           onclick={() => (theme = 'dark')}
-          class={`cursor-pointer rounded-full px-2.5 py-1 font-semibold ${
-            theme === 'dark' ? 'bg-zinc-950 text-amber-300' : 'text-zinc-600'
+          class={`cursor-pointer rounded-none px-2.5 py-1 font-semibold uppercase tracking-wider ${
+            theme === 'dark' ? 'bg-[#121212] text-[#F3F0E8]' : 'text-[#52504A] hover:text-[#121212]'
           }`}
         >
           Tối
@@ -194,41 +194,86 @@
         <button
           type="button"
           onclick={toggleSpeech}
-          class={`cursor-pointer rounded-full px-3 py-1.5 font-semibold transition-colors ${
+          class={`inline-flex cursor-pointer items-center gap-1.5 rounded-none border px-3 py-1 font-semibold uppercase tracking-wider transition-colors ${
             isSpeaking
-              ? 'bg-emerald-600 text-white'
-              : 'border border-zinc-300 bg-white text-zinc-800 hover:border-emerald-500'
+              ? 'border-[#B83B24] bg-[#B83B24] text-[#F3F0E8]'
+              : 'border-[#121212]/25 bg-[#FAF8F3] text-[#121212] hover:border-[#121212]'
           }`}
         >
-          {isSpeaking ? 'Dừng đọc ■' : 'Nghe báo ▶'}
+          {#if isSpeaking}
+            <svg class="h-3 w-3" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <rect x="3" y="3" width="10" height="10" />
+            </svg>
+            <span>Dừng đọc</span>
+          {:else}
+            <svg class="h-3 w-3" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <polygon points="4,2 14,8 4,14" />
+            </svg>
+            <span>Nghe báo</span>
+          {/if}
         </button>
       {/if}
 
       <button
         type="button"
         onclick={copyShareLink}
-        class="cursor-pointer rounded-full border border-zinc-300 bg-white px-3 py-1.5 font-semibold text-zinc-800 transition-colors hover:border-sky-500"
+        class="inline-flex cursor-pointer items-center gap-1.5 rounded-none border border-[#121212]/25 bg-[#FAF8F3] px-3 py-1 font-semibold uppercase tracking-wider text-[#121212] transition-colors hover:border-[#B83B24] hover:text-[#B83B24]"
       >
-        {copied ? 'Đã chép ✓' : 'Chép link'}
+        {#if copied}
+          <svg
+            class="h-3 w-3"
+            viewBox="0 0 16 16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <polyline points="3,8 6.5,11.5 13,4.5" />
+          </svg>
+          <span>Đã chép</span>
+        {:else}
+          <svg
+            class="h-3 w-3"
+            viewBox="0 0 16 16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            aria-hidden="true"
+          >
+            <rect x="5" y="5" width="8" height="8" />
+            <path d="M3 11V3h8" />
+          </svg>
+          <span>Chép link</span>
+        {/if}
       </button>
 
       <button
         type="button"
         onclick={toggleBookmark}
-        class={`cursor-pointer rounded-full px-3 py-1.5 font-semibold transition-colors ${
+        class={`inline-flex cursor-pointer items-center gap-1.5 rounded-none border px-3 py-1 font-semibold uppercase tracking-wider transition-colors ${
           isSaved
-            ? 'bg-amber-500 text-zinc-950'
-            : 'border border-zinc-300 bg-white text-zinc-800 hover:border-amber-500'
+            ? 'border-[#B83B24] bg-[#B83B24] text-[#F3F0E8]'
+            : 'border-[#121212]/25 bg-[#FAF8F3] text-[#121212] hover:border-[#121212] hover:bg-[#121212] hover:text-[#F3F0E8]'
         }`}
       >
-        {isSaved ? 'Đã lưu ✓' : '+ Lưu bài'}
+        <svg
+          class="h-3 w-3"
+          viewBox="0 0 16 16"
+          fill={isSaved ? 'currentColor' : 'none'}
+          stroke="currentColor"
+          stroke-width="1.6"
+          aria-hidden="true"
+        >
+          <path d="M4 2h8v12l-4-3-4 3V2z" />
+        </svg>
+        <span>{isSaved ? 'Đã lưu' : 'Lưu bài'}</span>
       </button>
     </div>
   </div>
 
-  <div class="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-zinc-200">
+  <div class="mt-3 h-[2px] w-full overflow-hidden bg-[#121212]/12">
     <div
-      class="h-full rounded-full bg-gradient-to-r from-amber-500 to-orange-500 transition-[width] duration-150"
+      class="h-full bg-[#B83B24] transition-[width] duration-150"
       style={`width: ${progress}%`}
     ></div>
   </div>

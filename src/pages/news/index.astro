@@ -50,13 +50,13 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
     <div
       data-island="static"
       data-island-label="Static Masthead · 0KB JS"
-      class="flex flex-wrap items-end justify-between gap-4 border-b border-zinc-900/15 pb-5"
+      class="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[#121212] pb-5"
     >
       <div>
-        <p class="text-xs font-semibold uppercase tracking-widest text-amber-700 capitalize">
+        <p class="font-mono-code text-xs font-semibold uppercase tracking-widest text-[#B83B24] capitalize">
           {todayFormatted}
         </p>
-        <h1 class="mt-1 font-editorial text-4xl font-semibold tracking-tight text-zinc-950 sm:text-5xl">
+        <h1 class="mt-1 font-editorial text-4xl font-semibold tracking-tight text-[#121212] sm:text-5xl">
           Tòa soạn Tin tức
         </h1>
       </div>
@@ -66,7 +66,7 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
           CATEGORIES.map((cat) => (
             <a
               href={`/category/${cat.slug}`}
-              class="rounded-full border border-zinc-900/15 bg-white px-3.5 py-1.5 text-xs font-semibold text-zinc-800 transition-colors hover:border-amber-600 hover:bg-amber-50 hover:text-amber-800"
+              class="rounded-none border border-[#121212]/20 bg-[#FAF8F3] px-3 py-1.5 font-mono-code text-xs font-semibold uppercase tracking-wider text-[#121212] transition-colors hover:border-[#121212] hover:bg-[#121212] hover:text-[#F3F0E8]"
             >
               {cat.label}
             </a>
@@ -79,16 +79,16 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
     <LiveBreakingWidget server:defer>
       <div
         slot="fallback"
-        class="rounded-2xl border border-zinc-900/12 bg-white p-5 text-zinc-500 shadow-xs"
+        class="rounded-none border-y-2 border-[#121212] bg-[#FAF8F3] px-5 py-4 text-[#52504A]"
       >
-        <div class="flex items-center gap-2 text-xs font-semibold text-rose-700">
-          <span class="h-2.5 w-2.5 animate-pulse rounded-full bg-rose-500"></span>
+        <div class="flex items-center gap-2 font-mono-code text-xs font-semibold uppercase tracking-wider text-[#B83B24]">
+          <span class="h-2 w-2 animate-pulse rounded-none bg-[#B83B24]"></span>
           <span>Đang cập nhật bản tin trực tiếp...</span>
         </div>
         <div class="mt-4 grid gap-3 md:grid-cols-3">
-          <div class="h-20 animate-pulse rounded-xl bg-zinc-100"></div>
-          <div class="h-20 animate-pulse rounded-xl bg-zinc-100"></div>
-          <div class="h-20 animate-pulse rounded-xl bg-zinc-100"></div>
+          <div class="h-20 animate-pulse rounded-none bg-[#EAE6DC]"></div>
+          <div class="h-20 animate-pulse rounded-none bg-[#EAE6DC]"></div>
+          <div class="h-20 animate-pulse rounded-none bg-[#EAE6DC]"></div>
         </div>
       </div>
     </LiveBreakingWidget>
@@ -99,51 +99,51 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
         <section
           data-island="static"
           data-island-label="Static Lead Spotlight · 0KB JS"
-          class="grid gap-6 rounded-3xl border border-zinc-900/10 bg-white p-5 shadow-xs lg:grid-cols-12 lg:p-6"
+          class="grid gap-6 rounded-none border border-[#121212]/20 bg-[#FAF8F3] p-5 lg:grid-cols-12 lg:p-6"
         >
           <a
             href={`/article/${leadArticle.slug}`}
-            class="group relative block aspect-16/10 overflow-hidden rounded-2xl bg-zinc-100 lg:col-span-7"
+            class="group relative block aspect-16/10 overflow-hidden rounded-none border border-[#121212]/15 bg-[#EAE6DC] lg:col-span-7"
           >
             <img
               src={leadArticle.image || '/editorial-covers/fallback-news.svg'}
               alt={leadArticle.title}
               referrerpolicy="no-referrer"
               transition:name={`cover-${leadArticle.slug}`}
-              class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+              class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
             />
           </a>
 
           <div class="flex flex-col justify-between lg:col-span-5">
             <div>
-              <div class="flex flex-wrap items-center gap-2 text-xs">
-                <span class="rounded-full bg-amber-500 px-2.5 py-0.5 font-bold text-zinc-950">
+              <div class="flex flex-wrap items-center gap-2 font-mono-code text-xs uppercase tracking-wider">
+                <span class="bg-[#B83B24] px-2.5 py-0.5 font-bold text-[#F3F0E8]">
                   Tiêu điểm Hôm nay
                 </span>
-                <span class="font-medium text-zinc-600">{getCategoryMeta(leadArticle.category).label}</span>
-                <span class="text-zinc-400">·</span>
-                <span class="text-zinc-500">{formatDateVi(leadArticle.publishedAt)}</span>
+                <span class="font-semibold text-[#121212]">{getCategoryMeta(leadArticle.category).label}</span>
+                <span class="text-[#52504A]">·</span>
+                <span class="text-[#52504A]">{formatDateVi(leadArticle.publishedAt)}</span>
               </div>
 
               <h2
                 transition:name={`title-${leadArticle.slug}`}
-                class="mt-4 font-editorial text-2xl font-semibold leading-tight text-zinc-950 sm:text-3xl"
+                class="mt-4 font-editorial text-2xl font-semibold leading-tight text-[#121212] sm:text-4xl"
               >
-                <a href={`/article/${leadArticle.slug}`} class="hover:text-amber-700">
+                <a href={`/article/${leadArticle.slug}`} class="hover:text-[#B83B24]">
                   {leadArticle.title}
                 </a>
               </h2>
 
-              <p class="mt-3 text-sm leading-relaxed text-zinc-600 sm:text-base">
+              <p class="mt-3 text-sm leading-relaxed text-[#52504A] sm:text-base">
                 {leadArticle.excerpt}
               </p>
             </div>
 
-            <div class="mt-6 flex items-center justify-between border-t border-zinc-200 pt-4 text-xs text-zinc-500">
-              <span class="font-medium text-zinc-700">{leadArticle.source}</span>
+            <div class="mt-6 flex items-center justify-between border-t border-[#121212]/15 pt-4 font-mono-code text-xs uppercase tracking-wider text-[#52504A]">
+              <span class="font-semibold text-[#121212]">{leadArticle.source}</span>
               <a
                 href={`/article/${leadArticle.slug}`}
-                class="font-bold text-amber-700 hover:underline"
+                class="font-bold text-[#B83B24] hover:underline"
               >
                 Đọc toàn bài ({leadArticle.readingTime} phút) →
               </a>
@@ -164,12 +164,12 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
           data-island-label="Static Editorial Archive · 0KB JS"
           class="space-y-5"
         >
-          <div class="flex items-end justify-between border-b border-zinc-900/10 pb-3">
+          <div class="flex items-end justify-between border-b-2 border-[#121212] pb-3">
             <div>
-              <p class="text-xs font-semibold uppercase tracking-wider text-amber-700">
+              <p class="font-mono-code text-xs font-semibold uppercase tracking-widest text-[#B83B24]">
                 Góc nhìn Biên tập
               </p>
-              <h2 class="font-editorial text-2xl font-semibold text-zinc-950 sm:text-3xl">
+              <h2 class="font-editorial text-2xl font-semibold text-[#121212] sm:text-3xl">
                 Chuyên đề &amp; Phân tích
               </h2>
             </div>

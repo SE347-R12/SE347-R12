@@ -11,8 +11,8 @@
   html {
     font-family: var(--font-body);
     scroll-behavior: auto;
-    background-color: #07090e;
-    color: #f4f4f5;
+    background-color: #f3f0e8;
+    color: #121212;
   }
 
   body {
@@ -20,6 +20,16 @@
     min-height: 100vh;
     overflow-x: clip;
   }
+}
+
+.paper-grain {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  pointer-events: none;
+  opacity: 0.038;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
 }
 
 .font-editorial {
@@ -32,19 +42,19 @@
 
 /* Reading room surface themes controlled by Svelte ReadingToolbar island */
 .reading-surface {
-  background-color: #faf8f3;
-  color: #18181b;
+  background-color: #f3f0e8;
+  color: #121212;
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 .reading-surface[data-reading-theme='sepia'] {
-  background-color: #f2e8d5;
-  color: #2f2519;
+  background-color: #eae2d0;
+  color: #261f17;
 }
 
 .reading-surface[data-reading-theme='dark'] {
-  background-color: #0d1017;
-  color: #e4e4e7;
+  background-color: #141413;
+  color: #ece9e2;
 }
 
 /* Editorial article prose styling */
@@ -62,7 +72,7 @@
   padding-right: 0.65rem;
   padding-top: 0.25rem;
   font-weight: 600;
-  color: #d97706;
+  color: #b83b24;
 }
 
 .article-prose h2 {
@@ -105,7 +115,7 @@
 }
 
 .article-prose blockquote {
-  border-left: 3px solid #f59e0b;
+  border-left: 2px solid #b83b24;
   padding-left: 1.15rem;
   margin: 1.6rem 0;
   font-family: var(--font-display);
@@ -118,21 +128,21 @@
   font-family: var(--font-code);
   font-size: 0.875rem;
   line-height: 1.6;
-  background: #0f172a;
-  color: #e2e8f0;
+  background: #1a1917;
+  color: #f3f0e8;
   padding: 1rem 1.25rem;
-  border-radius: 0.75rem;
+  border-radius: 0;
   overflow-x: auto;
   margin: 1.5rem 0;
-  border: 1px solid rgba(148, 163, 184, 0.2);
+  border: 1px solid rgba(18, 18, 18, 0.25);
 }
 
 .article-prose code {
   font-family: var(--font-code);
   font-size: 0.88em;
   padding: 0.15rem 0.35rem;
-  border-radius: 0.3rem;
-  background: rgba(148, 163, 184, 0.16);
+  border-radius: 0;
+  background: rgba(18, 18, 18, 0.08);
 }
 
 .article-prose pre code {
@@ -141,7 +151,8 @@
 }
 
 .article-prose img {
-  border-radius: 0.75rem;
+  border-radius: 0;
+  border: 1px solid rgba(18, 18, 18, 0.14);
   margin: 1.5rem auto;
   max-width: 100%;
   height: auto;
@@ -155,13 +166,13 @@
 .article-prose figcaption {
   margin-top: 0.5rem;
   text-align: center;
-  font-size: 0.85rem;
-  font-style: italic;
+  font-size: 0.82rem;
+  font-family: var(--font-code);
   opacity: 0.75;
 }
 
 .article-prose a {
-  color: #d97706;
+  color: #b83b24;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -177,14 +188,15 @@
 
 .article-prose th,
 .article-prose td {
-  border: 1px solid rgba(113, 113, 122, 0.25);
+  border: 1px solid rgba(18, 18, 18, 0.18);
   padding: 0.65rem 0.85rem;
   text-align: left;
   vertical-align: top;
 }
 
 .article-prose th {
-  background: rgba(245, 158, 11, 0.12);
+  background: #eae6dc;
+  color: #121212;
   font-family: var(--font-code);
   font-size: 0.8rem;
   text-transform: uppercase;

@@ -121,10 +121,89 @@ export function safeHttpUrl(url, baseUrl) {
   }
 }
 
+export function upgradeImageUrl(url) {
+  if (!url || typeof url !== 'string') return null;
+  const trimmed = url.trim();
+  if (!trimmed) return null;
+
+  try {
+    const parsed = new URL(trimmed);
+    const host = parsed.hostname.toLowerCase();
+
+    // Do NOT rewrite signed URLs (VnExpress &s= HMAC or Dân Trí base64/hash path)
+    if (host.includes('vnecdn.net') || host.includes('dantri.com.vn')) {
+      return trimmed;
+    }
+
+    if (host === 'ichef.bbci.co.uk') {
+      parsed.pathname = parsed.pathname
+        .replace(/\/ace\/standard\/(?:240|320|480|624|640|800)\//i, '/ace/standard/1024/')
+        .replace(/\/news\/(?:240|320|480|624|640|800)\//i, '/news/1024/');
+      return parsed.toString();
+    }
+
+    if (host.endsWith('tuoitre.vn')) {
+      parsed.pathname = parsed.pathname.replace(/\/thumb_w\/(\d+)\//i, (full, w) =>
+        Number(w) < 1200 ? '/thumb_w/1200/' : full
+      );
+      return parsed.toString();
+    }
+
+    if (host === 'media2.dev.to' && parsed.pathname.includes('/dynamic/image/')) {
+      parsed.pathname = parsed.pathname.replace(/width=(\d+)/i, (full, w) =>
+        Number(w) < 1000 ? 'width=1200' : full
+      );
+      return parsed.toString();
+    }
+
+    return trimmed;
+  } catch {
+    return trimmed;
+  }
+}
+
+export function pickLargestSrcsetUrl(srcsetAttr = '') {
+  if (!srcsetAttr || typeof srcsetAttr !== 'string') return '';
+  const entries = srcsetAttr
+    .split(/,\s+/)
+    .map((part) => part.trim())
+    .filter(Boolean);
+
+  let bestUrl = '';
+  let bestScore = -1;
+
+  for (const entry of entries) {
+    const tokens = entry.split(/\s+/);
+    const url = tokens[0] || '';
+    if (!url) continue;
+    const descriptor = tokens[1] || '';
+    const match = descriptor.match(/^(\d+(?:\.\d+)?)(w|x)$/i);
+    let score = 0;
+    if (match) {
+      const val = Number(match[1]);
+      score = match[2].toLowerCase() === 'x' ? val * 1000 : val;
+    }
+    if (score >= bestScore) {
+      bestScore = score;
+      bestUrl = url;
+    }
+  }
+
+  return bestUrl;
+}
+
 export function extractReadableArticle(rawHtml, pageUrl) {
   if (!rawHtml || typeof rawHtml !== 'string') return null;
   try {
     const { document } = parseHTML(rawHtml);
+
+    const metaOg =
+      document.querySelector('meta[property="og:image:secure_url"]')?.getAttribute('content') ||
+      document.querySelector('meta[property="og:image"]')?.getAttribute('content') ||
+      document.querySelector('meta[name="twitter:image"]')?.getAttribute('content') ||
+      '';
+    const resolvedOg = safeHttpUrl(metaOg, pageUrl);
+    const ogImage = resolvedOg ? upgradeImageUrl(resolvedOg) : null;
 
     const noisySelectors = [
       'script',
@@ -148,33 +227,51 @@ export function extractReadableArticle(rawHtml, pageUrl) {
 
     let leadImage = null;
     document.querySelectorAll('img').forEach((img) => {
-      const width = img.getAttribute('width');
-      const height = img.getAttribute('height');
-      if (width === '1' || height === '1') {
+      const widthAttr = img.getAttribute('width');
+      const heightAttr = img.getAttribute('height');
+      const wNum = widthAttr !== null && widthAttr.trim() !== '' ? Number(widthAttr) : NaN;
+      const hNum = heightAttr !== null && heightAttr.trim() !== '' ? Number(heightAttr) : NaN;
+      if ((Number.isFinite(wNum) && wNum <= 40) || (Number.isFinite(hNum) && hNum <= 40)) {
         img.remove();
         return;
       }
 
       const rawSrc = img.getAttribute('src') || '';
       const srcsetAttr = img.getAttribute('data-srcset') || img.getAttribute('srcset') || '';
-      const firstSrcset = srcsetAttr.split(',')[0]?.trim().split(/\s+/)[0] || '';
+      const largestSrcset = pickLargestSrcsetUrl(srcsetAttr);
       const lazyCandidate =
-        img.getAttribute('data-src') ||
         img.getAttribute('data-original') ||
+        img.getAttribute('data-src') ||
         img.getAttribute('data-lazy-src') ||
-        firstSrcset ||
+        largestSrcset ||
         '';
 
-      const chosen =
-        !rawSrc || rawSrc.startsWith('data:') ? lazyCandidate : rawSrc;
+      let chosen = !rawSrc || rawSrc.startsWith('data:') ? lazyCandidate : rawSrc;
+      if (img.getAttribute('data-original')) {
+        chosen = img.getAttribute('data-original') || chosen;
+      } else if (largestSrcset && chosen === rawSrc) {
+        const rawWidthHint = rawSrc.match(/(?:thumb_w|width|w)[/=](\d+)/i);
+        const srcsetWidthHint = largestSrcset.match(/(?:thumb_w|width|w)[/=](\d+)|(\d+)w/i);
+        const rawW = rawWidthHint ? Number(rawWidthHint[1]) : 0;
+        const setW = srcsetWidthHint ? Number(srcsetWidthHint[1] || srcsetWidthHint[2]) : 0;
+        if (!rawSrc || (setW > rawW && rawW > 0)) {
+          chosen = largestSrcset;
+        }
+      }
 
       const resolved = safeHttpUrl(chosen, pageUrl);
-      if (!resolved) {
+      if (
+        !resolved ||
+        /\/zoom\/\d{1,3}_\d{1,3}/i.test(resolved) ||
+        /banner_gg_news|google-news|logo|avatar/i.test(resolved)
+      ) {
         img.remove();
         return;
       }
 
-      img.setAttribute('src', resolved);
+      const finalUrl = upgradeImageUrl(resolved) || resolved;
+
+      img.setAttribute('src', finalUrl);
       img.setAttribute('loading', 'lazy');
       img.setAttribute('decoding', 'async');
       img.setAttribute('referrerpolicy', 'no-referrer');
@@ -185,7 +282,7 @@ export function extractReadableArticle(rawHtml, pageUrl) {
       img.removeAttribute('data-srcset');
 
       if (!leadImage) {
-        leadImage = resolved;
+        leadImage = finalUrl;
       }
     });
 
@@ -213,6 +310,7 @@ export function extractReadableArticle(rawHtml, pageUrl) {
       bodyHtml: cleanedHtml,
       textLength: plainText.length,
       leadImage,
+      ogImage,
     };
   } catch {
     return null;
@@ -248,6 +346,7 @@ export function mergeAndBalanceArticles(
     if (seenUrls.has(parsed.data.originalUrl) || seenSlugs.has(parsed.data.slug)) continue;
     seenUrls.add(parsed.data.originalUrl);
     seenSlugs.add(parsed.data.slug);
+    parsed.data.image = parsed.data.image ? upgradeImageUrl(parsed.data.image) : null;
     merged.push(parsed.data);
   }
 
@@ -260,6 +359,7 @@ export function mergeAndBalanceArticles(
       if (seenUrls.has(parsed.data.originalUrl) || seenSlugs.has(parsed.data.slug)) continue;
       seenUrls.add(parsed.data.originalUrl);
       seenSlugs.add(parsed.data.slug);
+      parsed.data.image = parsed.data.image ? upgradeImageUrl(parsed.data.image) : null;
       merged.push(parsed.data);
     }
   }

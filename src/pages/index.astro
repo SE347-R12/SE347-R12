@@ -3,9 +3,65 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { getAllUnifiedArticles, getCategoryMeta, formatDateVi, CATEGORIES } from '../lib/news';
 
 const allArticles = await getAllUnifiedArticles();
-const fullArticles = allArticles.filter((a) => a.hasFullContent && a.image);
-const featuredStories = fullArticles.slice(0, 3);
-const spotlightStories = featuredStories.length >= 3 ? featuredStories : allArticles.slice(0, 3);
+
+// Select up to 10 balanced articles covering all 5 categories for the interactive 3D folios
+const chosenSlugs = new Set<string>();
+const scenePool = [];
+for (const cat of CATEGORIES) {
+  const perCat = allArticles.filter((a) => a.category === cat.slug && a.image);
+  const fullFirst = perCat.filter((a) => a.hasFullContent);
+  const candidates = fullFirst.length >= 2 ? fullFirst : perCat;
+  for (const item of candidates.slice(0, 2)) {
+    if (!chosenSlugs.has(item.slug)) {
+      chosenSlugs.add(item.slug);
+      scenePool.push(item);
+    }
+  }
+}
+for (const item of allArticles) {
+  if (scenePool.length >= 10) break;
+  if (!chosenSlugs.has(item.slug) && item.image) {
+    chosenSlugs.add(item.slug);
+    scenePool.push(item);
+  }
+}
+
+const nowMs = Date.now();
+const ONE_DAY_MS = 24 * 60 * 60 * 1000;
+
+const sceneStories = scenePool.slice(0, 10).map((story, idx) => ({
+  slug: story.slug,
+  title: story.title,
+  excerpt: story.excerpt,
+  category: story.category,
+  categoryLabel: getCategoryMeta(story.category).label,
+  source: story.source,
+  publishedLabel: formatDateVi(story.publishedAt),
+  image: story.image || '/editorial-covers/fallback-news.svg',
+  isRecent: idx < 4 || nowMs - story.publishedAt.getTime() <= ONE_DAY_MS,
+}));
+
+// Select 6 balanced spotlight cards (at least 1 per category) synced with Camera Preset HUD
+const spotlightSlugs = new Set<string>();
+const spotlightStories = [];
+for (const cat of CATEGORIES) {
+  const best =
+    allArticles.find((a) => a.category === cat.slug && a.hasFullContent && a.image) ||
+    allArticles.find((a) => a.category === cat.slug);
+  if (best && !spotlightSlugs.has(best.slug)) {
+    spotlightSlugs.add(best.slug);
+    spotlightStories.push(best);
+  }
+}
+for (const item of allArticles) {
+  if (spotlightStories.length >= 6) break;
+  if (!spotlightSlugs.has(item.slug) && item.image) {
+    spotlightSlugs.add(item.slug);
+    spotlightStories.push(item);
+  }
+}
+
+const recentSlugSet = new Set(sceneStories.filter((s) => s.isRecent).map((s) => s.slug));
 
 const categoryCounts = Object.fromEntries(
   CATEGORIES.map((cat) => [
@@ -20,38 +76,111 @@ const chapterRail = [
   { id: 'chapter-featured', label: '03 · Tiêu điểm' },
   { id: 'chapter-enter', label: '04 · Tòa soạn' },
 ];
+
+const serializedSceneStories = JSON.stringify(sceneStories).replace(/<\//g, '<\\/');
 ---
 
 <BaseLayout
   title="Trang bìa Ấn phẩm"
-  description="AstraPress — Ấn phẩm tin tức kỹ thuật số kết hợp trang bìa 3D tương tác và trải nghiệm đọc báo tinh gọn."
+  description="AstraPress — Ấn phẩm tin tức kỹ thuật số theo thẩm mỹ báo chí Thụy Sĩ kết hợp không gian 3D tương tác đa lớp."
   transparentHeader={true}
   fullBleed={true}
 >
-  <div class="relative bg-gradient-to-b from-[#eef4fa] via-[#e7eff7] to-[#f8f7f3] text-zinc-900">
-    <!-- Fixed Light-Mode 3D Viewport -->
+  <script id="landing-3d-stories" type="application/json" set:html={serializedSceneStories} />
+
+  <div class="relative bg-[#F3F0E8] text-[#121212]">
+    <!-- Fixed Seamless Swiss Paper 3D Viewport -->
     <div
       data-island="webgl"
-      data-island-label="Three.js + GLSL Light Archipelago + Astrolabe (Only on /)"
-      class="pointer-events-none fixed inset-0 z-0 overflow-hidden"
+      data-island-label="Three.js + RoomEnvironment + Custom GLSL + Raycaster (Only on /)"
+      class="fixed inset-0 z-0 overflow-hidden"
     >
-      <canvas id="landing-3d-canvas" class="h-full w-full"></canvas>
+      <canvas id="landing-3d-canvas" class="pointer-events-auto block h-full w-full"></canvas>
       <div
         id="webgl-fallback-glow"
-        class="hidden h-full w-full bg-[radial-gradient(circle_at_60%_40%,rgba(56,189,248,0.22),rgba(245,158,11,0.12)_45%,transparent_75%)]"
+        class="hidden h-full w-full bg-[radial-gradient(circle_at_64%_42%,rgba(184,59,36,0.08),rgba(18,18,18,0.04)_48%,transparent_75%)]"
       ></div>
-      <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-white/20 via-transparent to-[#f8f7f3]/75"></div>
+    </div>
+
+    <!-- Hover Tooltip for 3D Story Folios -->
+    <div
+      id="landing-3d-tooltip"
+      role="status"
+      aria-live="polite"
+      class="pointer-events-none fixed top-0 left-0 z-40 w-72 rounded-none border border-[#121212] bg-[#FAF8F3]/96 p-3.5 text-[#121212] opacity-0 transition-opacity duration-150"
+    >
+      <div class="mb-2 flex items-center justify-between gap-2 border-b border-[#121212]/15 pb-1.5 font-mono-code text-[10px] uppercase tracking-wider">
+        <span id="tooltip-category" class="font-bold text-[#B83B24]">CHUYÊN MỤC</span>
+        <span id="tooltip-date" class="text-[#52504A]">HÔM NAY</span>
+      </div>
+      <div class="mb-2.5 aspect-16/10 overflow-hidden border border-[#121212]/15 bg-[#EAE6DC]">
+        <img
+          id="tooltip-image"
+          src="/editorial-covers/fallback-news.svg"
+          alt=""
+          referrerpolicy="no-referrer"
+          class="h-full w-full object-cover"
+        />
+      </div>
+      <h3 id="tooltip-title" class="font-editorial text-base font-semibold leading-snug text-[#121212]">
+        Tiêu đề bài viết
+      </h3>
+      <div class="mt-2.5 flex items-center justify-between border-t border-[#121212]/15 pt-2 font-mono-code text-[10px] uppercase tracking-wider">
+        <span id="tooltip-source" class="truncate text-[#52504A]">NGUỒN TIN</span>
+        <span class="shrink-0 font-bold text-[#B83B24]">NHẤN ĐỂ BAY VÀO BÀI VIẾT ↗</span>
+      </div>
+    </div>
+
+    <!-- State-Driven Camera Preset HUD -->
+    <div
+      id="landing-camera-hud"
+      data-ui-panel
+      class="pointer-events-auto fixed bottom-4 left-4 z-40 max-w-[calc(100vw-2rem)] rounded-none border border-[#121212] bg-[#F3F0E8]/94 p-2 sm:left-6"
+    >
+      <div class="flex flex-wrap items-center gap-1 font-mono-code text-[11px] uppercase tracking-wider">
+        <button
+          type="button"
+          data-camera-preset="all"
+          class="cursor-pointer rounded-none border border-[#121212] bg-[#121212] px-2.5 py-1 font-semibold text-[#F3F0E8] transition-colors"
+        >
+          Tổng quan
+        </button>
+        {
+          CATEGORIES.map((cat) => (
+            <button
+              type="button"
+              data-camera-preset={cat.slug}
+              class="cursor-pointer rounded-none border border-[#121212]/20 bg-[#FAF8F3] px-2.5 py-1 font-semibold text-[#52504A] transition-colors hover:border-[#121212] hover:text-[#121212]"
+            >
+              {cat.slug === 'culture' ? 'Văn hóa' : cat.label}
+            </button>
+          ))
+        }
+        <button
+          type="button"
+          data-recent-toggle
+          aria-pressed="false"
+          class="cursor-pointer rounded-none border border-[#B83B24]/40 bg-[#FAF8F3] px-2.5 py-1 font-semibold text-[#B83B24] transition-colors hover:border-[#B83B24]"
+        >
+          Tin mới 24h
+        </button>
+      </div>
+      <div class="mt-1.5 flex items-center justify-between gap-4 border-t border-[#121212]/15 pt-1 font-mono-code text-[10px] uppercase tracking-wider text-[#52504A]">
+        <span id="hud-status">Góc nhìn: Toàn bộ ({sceneStories.length} bản tin 3D)</span>
+        <span class="hidden sm:inline">Chọn góc nhìn hoặc chạm trực tiếp thẻ 3D</span>
+      </div>
     </div>
 
     <!-- Right-edge Chapter Progress Rail -->
     <aside
+      data-ui-panel
       aria-label="Điều hướng các chương"
-      class="fixed top-1/2 right-4 z-40 hidden -translate-y-1/2 flex-col items-end gap-2.5 md:flex"
+      class="pointer-events-auto fixed top-1/2 right-4 z-40 hidden -translate-y-1/2 flex-col items-end gap-2 md:flex"
     >
-      <div class="rounded-full border border-zinc-900/10 bg-white/80 px-3 py-1 text-[11px] font-semibold text-zinc-700 shadow-xs backdrop-blur-md">
+      <div class="rounded-none border border-[#121212]/25 bg-[#F3F0E8]/92 px-3 py-1 font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[#121212]">
         <span id="webgl-chapter-label">01 / 04</span>
       </div>
-      <div class="flex flex-col items-end gap-2.5 rounded-2xl border border-zinc-900/10 bg-white/80 p-2.5 shadow-sm backdrop-blur-md">
+      <div class="flex flex-col items-end gap-2.5 rounded-none border border-[#121212]/25 bg-[#F3F0E8]/92 p-2.5">
         {
           chapterRail.map((ch, idx) => (
             <button
@@ -60,15 +189,15 @@ const chapterRail = [
               title={ch.label}
               class="group flex cursor-pointer items-center gap-2 text-right"
             >
-              <span class="hidden text-[11px] font-medium text-zinc-500 transition-colors group-hover:text-zinc-950 lg:inline">
+              <span class="hidden font-mono-code text-[10px] font-medium uppercase tracking-wider text-[#52504A] transition-colors group-hover:text-[#121212] lg:inline">
                 {ch.label}
               </span>
               <span
                 data-chapter-dot
                 aria-current={idx === 0 ? 'true' : 'false'}
                 class:list={[
-                  'h-2.5 w-2.5 rounded-full transition-all',
-                  idx === 0 ? 'scale-125 bg-amber-600' : 'bg-zinc-900/25 group-hover:bg-amber-500/70',
+                  'h-2 w-2 rounded-none transition-all',
+                  idx === 0 ? 'scale-125 bg-[#B83B24]' : 'bg-[#121212]/25 group-hover:bg-[#B83B24]',
                 ]}
               ></span>
             </button>
@@ -78,75 +207,91 @@ const chapterRail = [
     </aside>
 
     <!-- Floating Quick Jump to Newsroom -->
-    <div class="fixed right-4 bottom-5 z-40 sm:right-6">
+    <div data-ui-panel class="pointer-events-auto fixed right-6 bottom-4 z-40 hidden sm:block">
       <a
         href="/news"
-        class="inline-flex items-center gap-2 rounded-full border border-zinc-900/15 bg-zinc-950 px-5 py-2.5 text-xs font-bold text-amber-300 shadow-lg transition-all hover:-translate-y-0.5 hover:bg-amber-500 hover:text-zinc-950"
+        class="inline-flex items-center gap-2 rounded-none border border-[#121212] bg-[#121212] px-5 py-2.5 font-mono-code text-xs font-bold uppercase tracking-wider text-[#F3F0E8] transition-colors hover:border-[#B83B24] hover:bg-[#B83B24]"
       >
         <span>Vào thẳng trang tin</span>
         <span aria-hidden="true">→</span>
       </a>
     </div>
 
-    <!-- Scrollytelling Chapters -->
-    <div id="scrolly-chapters" class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6">
-      <!-- Chapter 1: Hero Editorial Cover -->
+    <!-- Scrollytelling Chapters (open canvas voids remain pointer-events-none for direct 3D interaction) -->
+    <div id="scrolly-chapters" class="pointer-events-none relative z-10 mx-auto max-w-7xl px-4 sm:px-6">
+      <!-- Chapter 1: Swiss Broadsheet Hero Cover -->
       <section
         id="chapter-hero"
-        class="flex min-h-[92vh] flex-col justify-center py-20 lg:max-w-xl"
+        class="pointer-events-none flex min-h-[92vh] flex-col justify-center py-20 lg:max-w-lg"
       >
         <div
-          class="inline-flex w-fit items-center gap-2 rounded-full border border-zinc-900/12 bg-white/85 px-3.5 py-1 text-xs font-semibold tracking-wider text-amber-800 shadow-xs backdrop-blur"
+          data-ui-panel
+          class="pointer-events-auto inline-flex w-fit items-center gap-2 rounded-none border border-[#121212] bg-[#FAF8F3] px-3 py-1 font-mono-code text-[11px] font-semibold uppercase tracking-widest text-[#121212]"
         >
-          <span class="h-2 w-2 rounded-full bg-amber-500"></span>
+          <span class="h-1.5 w-1.5 bg-[#B83B24]"></span>
           <span>ẤN PHẨM KỸ THUẬT SỐ · SỐ ĐẶC BIỆT 2026</span>
         </div>
 
-        <h1 class="mt-6 font-editorial text-5xl leading-[1.06] font-semibold tracking-tight text-zinc-950 sm:text-7xl">
+        <h1
+          data-ui-panel
+          class="pointer-events-auto mt-6 font-editorial text-5xl leading-[1.04] font-semibold tracking-tight text-[#121212] sm:text-7xl"
+        >
           Nhịp đập Thế giới, <br />
-          <span class="bg-gradient-to-r from-amber-700 via-amber-600 to-sky-700 bg-clip-text text-transparent">
-            trong từng trang chữ.
-          </span>
+          <span class="italic text-[#B83B24]">trong từng trang chữ.</span>
         </h1>
 
-        <p class="mt-6 max-w-lg rounded-2xl border border-zinc-900/8 bg-white/75 p-4 text-base leading-relaxed text-zinc-700 shadow-xs backdrop-blur-md sm:text-lg">
-          Chào mừng bạn đến với <strong>AstraPress</strong> — nơi tin tức thời sự, công nghệ,
-          khoa học và văn hóa toàn cầu được chọn lọc gọn gàng, rõ ràng và dễ đọc trên mọi thiết bị.
+        <p
+          data-ui-panel
+          class="pointer-events-auto mt-6 max-w-md rounded-none border-l-2 border-[#121212] bg-[#FAF8F3]/88 p-4 text-base leading-relaxed text-[#52504A] sm:text-lg"
+        >
+          Chào mừng bạn đến với <strong class="text-[#121212]">AstraPress</strong> — nơi tin tức
+          thời sự, công nghệ, khoa học và văn hóa toàn cầu được chọn lọc gọn gàng, rõ ràng và dễ
+          đọc trên mọi thiết bị.
         </p>
 
-        <div class="mt-7 flex flex-wrap items-center gap-3">
+        <p
+          data-ui-panel
+          class="pointer-events-auto mt-3 w-fit border border-[#121212]/20 bg-[#EAE6DC]/90 px-3 py-1.5 font-mono-code text-[11px] uppercase tracking-wider text-[#121212]"
+        >
+          Rê chuột để tương tác · Nhấn trực tiếp vào trang báo 3D để bay vào bài viết
+        </p>
+
+        <div data-ui-panel class="pointer-events-auto mt-6 flex flex-wrap items-center gap-3">
           <a
             href="/news"
-            class="rounded-full bg-zinc-950 px-7 py-3.5 text-sm font-bold text-amber-300 shadow-lg transition-transform hover:-translate-y-0.5 hover:bg-amber-500 hover:text-zinc-950"
+            class="rounded-none border border-[#121212] bg-[#121212] px-7 py-3.5 font-mono-code text-xs font-bold uppercase tracking-wider text-[#F3F0E8] transition-colors hover:border-[#B83B24] hover:bg-[#B83B24]"
           >
             Đọc tin hôm nay →
           </a>
           <a
             href="/category/technology"
-            class="rounded-full border border-zinc-900/15 bg-white/85 px-6 py-3.5 text-sm font-semibold text-zinc-900 shadow-xs backdrop-blur transition-colors hover:border-amber-600 hover:text-amber-800"
+            class="rounded-none border border-[#121212]/30 bg-[#FAF8F3] px-6 py-3.5 font-mono-code text-xs font-semibold uppercase tracking-wider text-[#121212] transition-colors hover:border-[#121212]"
           >
             Khám phá Công nghệ
           </a>
         </div>
 
-        <div class="mt-10 flex flex-wrap items-center gap-6 text-xs text-zinc-600">
+        <div
+          data-ui-panel
+          class="pointer-events-auto mt-10 flex w-fit flex-wrap items-center gap-6 border-t border-[#121212]/20 pt-5 text-xs text-[#52504A]"
+        >
           <div>
-            <span class="block font-editorial text-2xl font-bold text-zinc-950">
+            <span class="block font-editorial text-3xl font-bold text-[#121212]">
               {allArticles.length}
             </span>
-            <span>Bài viết đã chọn lọc</span>
+            <span class="font-mono-code text-[11px] uppercase tracking-wider">Bài viết chọn lọc</span>
           </div>
-          <div class="h-8 w-px bg-zinc-900/15"></div>
+          <div class="h-9 w-px bg-[#121212]/20"></div>
           <div>
-            <span class="block font-editorial text-2xl font-bold text-amber-700">
+            <span class="block font-editorial text-3xl font-bold text-[#B83B24]">
               {CATEGORIES.length}
             </span>
-            <span>Chuyên mục chính</span>
+            <span class="font-mono-code text-[11px] uppercase tracking-wider">Chuyên mục chính</span>
           </div>
-          <div class="h-8 w-px bg-zinc-900/15"></div>
+          <div class="h-9 w-px bg-[#121212]/20"></div>
           <div>
-            <span class="block font-editorial text-2xl font-bold text-sky-700">6h / lần</span>
-            <span>Cập nhật liên tục</span>
+            <span class="block font-editorial text-3xl font-bold text-[#121212]">6h / lần</span>
+            <span class="font-mono-code text-[11px] uppercase tracking-wider">Cập nhật liên tục</span>
           </div>
         </div>
       </section>
@@ -154,38 +299,39 @@ const chapterRail = [
       <!-- Chapter 2: Categories & Multi-source Perspectives -->
       <section
         id="chapter-pulse"
-        class="flex min-h-[88vh] flex-col justify-center py-20 lg:ml-auto lg:max-w-xl"
+        class="pointer-events-none flex min-h-[88vh] flex-col justify-center py-20 lg:ml-auto lg:max-w-xl"
       >
         <div
           data-reveal
-          class="rounded-3xl border border-zinc-900/10 bg-white/82 p-7 shadow-xl backdrop-blur-xl sm:p-9"
+          data-ui-panel
+          class="pointer-events-auto rounded-none border border-[#121212] bg-[#FAF8F3]/92 p-7 sm:p-9"
         >
-          <p class="text-xs font-bold uppercase tracking-widest text-sky-700">
+          <p class="font-mono-code text-xs font-bold uppercase tracking-widest text-[#B83B24]">
             02 · Góc nhìn Đa chiều
           </p>
-          <h2 class="mt-2 font-editorial text-3xl font-semibold text-zinc-950 sm:text-4xl">
+          <h2 class="mt-2 font-editorial text-3xl font-semibold text-[#121212] sm:text-4xl">
             Tổng hợp dòng chảy Việt Nam &amp; Quốc tế
           </h2>
-          <p class="mt-3 text-sm leading-relaxed text-zinc-600 sm:text-base">
+          <p class="mt-3 text-sm leading-relaxed text-[#52504A] sm:text-base">
             Từ tin nóng công nghệ, chuyển động kinh tế xã hội trong nước tới những phát hiện khoa học
             mới nhất — chọn nhanh chuyên mục bạn quan tâm.
           </p>
 
-          <div class="mt-6 grid grid-cols-2 gap-3 text-xs">
+          <div class="mt-6 grid grid-cols-2 gap-2.5 text-xs">
             {
               CATEGORIES.map((cat) => (
                 <a
                   href={`/category/${cat.slug}`}
-                  class="flex items-center justify-between rounded-xl border border-zinc-900/10 bg-white px-3.5 py-3 font-medium text-zinc-800 shadow-2xs transition-colors hover:border-amber-600 hover:bg-amber-50 hover:text-amber-900"
+                  class="flex items-center justify-between rounded-none border border-[#121212]/20 bg-[#F3F0E8] px-3.5 py-3 font-mono-code font-semibold uppercase tracking-wider text-[#121212] transition-colors hover:border-[#121212] hover:bg-[#121212] hover:text-[#F3F0E8]"
                 >
-                  <span>{cat.label}</span>
-                  <span class="font-bold text-amber-700">{categoryCounts[cat.slug] ?? 0}</span>
+                  <span>{cat.slug === 'culture' ? 'Văn hóa' : cat.label}</span>
+                  <span class="text-[#B83B24]">{categoryCounts[cat.slug] ?? 0}</span>
                 </a>
               ))
             }
             <a
               href="/search"
-              class="flex items-center justify-between rounded-xl border border-sky-700/20 bg-sky-50 px-3.5 py-3 font-semibold text-sky-900 transition-colors hover:bg-sky-100"
+              class="flex items-center justify-between rounded-none border border-[#121212] bg-[#121212] px-3.5 py-3 font-mono-code font-semibold uppercase tracking-wider text-[#F3F0E8] transition-colors hover:border-[#B83B24] hover:bg-[#B83B24]"
             >
               <span>Tra cứu bài viết</span>
               <span>→</span>
@@ -194,18 +340,22 @@ const chapterRail = [
         </div>
       </section>
 
-      <!-- Chapter 3: Featured Stories -->
-      <section id="chapter-featured" class="flex min-h-[90vh] flex-col justify-center py-20">
-        <div data-reveal class="mb-8 max-w-2xl rounded-2xl border border-zinc-900/10 bg-white/75 p-5 shadow-xs backdrop-blur-md">
-          <p class="text-xs font-bold uppercase tracking-widest text-amber-700">
+      <!-- Chapter 3: Featured Stories (synced with Camera Preset HUD) -->
+      <section id="chapter-featured" class="pointer-events-none flex min-h-[90vh] flex-col justify-center py-20">
+        <div
+          data-reveal
+          data-ui-panel
+          class="pointer-events-auto mb-8 max-w-2xl rounded-none border-l-2 border-[#121212] bg-[#FAF8F3]/92 p-5"
+        >
+          <p class="font-mono-code text-xs font-bold uppercase tracking-widest text-[#B83B24]">
             03 · Tiêu điểm Hôm nay
           </p>
-          <h2 class="mt-2 font-editorial text-3xl font-semibold text-zinc-950 sm:text-4xl">
+          <h2 class="mt-2 font-editorial text-3xl font-semibold text-[#121212] sm:text-4xl">
             Những câu chuyện đáng đọc nhất
           </h2>
-          <p class="mt-2 text-sm text-zinc-600 sm:text-base">
-            Nhấn vào bất kỳ bài viết nào bên dưới để đọc trọn vẹn nội dung với chế độ tùy chỉnh cỡ chữ,
-            nền giấy dịu mắt và nghe đọc tự động.
+          <p class="mt-2 text-sm text-[#52504A] sm:text-base">
+            Nhấn vào bất kỳ bài viết nào bên dưới — hoặc chọn chuyên mục ở thanh góc nhìn phía dưới
+            để lọc đồng bộ cùng không gian 3D.
           </p>
         </div>
 
@@ -213,38 +363,44 @@ const chapterRail = [
           {
             spotlightStories.map((story) => {
               const cat = getCategoryMeta(story.category);
+              const isRecent = recentSlugSet.has(story.slug) || nowMs - story.publishedAt.getTime() <= ONE_DAY_MS;
               return (
                 <a
                   data-reveal
+                  data-ui-panel
+                  data-spotlight-card
+                  data-category={story.category}
+                  data-recent={isRecent ? '1' : '0'}
                   href={`/article/${story.slug}`}
-                  class="group flex flex-col overflow-hidden rounded-2xl border border-zinc-900/10 bg-white/88 shadow-lg backdrop-blur-xl transition-all hover:-translate-y-1 hover:border-amber-500/70"
+                  class="group pointer-events-auto flex flex-col rounded-none border border-[#121212]/20 bg-[#FAF8F3]/94 transition-colors hover:border-[#121212]"
                 >
-                  <div class="aspect-16/10 overflow-hidden bg-zinc-100">
+                  <div class="flex items-center justify-between border-b border-[#121212]/15 px-4 py-2 font-mono-code text-[11px] uppercase tracking-wider text-[#52504A]">
+                    <span class="font-bold text-[#B83B24]">{cat.label}</span>
+                    <span>{formatDateVi(story.publishedAt)}</span>
+                  </div>
+                  <div class="aspect-16/10 overflow-hidden border-b border-[#121212]/15 bg-[#EAE6DC]">
                     <img
                       src={story.image || '/editorial-covers/fallback-news.svg'}
                       alt={story.title}
                       loading="lazy"
                       decoding="async"
                       referrerpolicy="no-referrer"
-                      class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                     />
                   </div>
                   <div class="flex flex-1 flex-col justify-between p-5">
                     <div>
-                      <div class="flex items-center justify-between text-[11px] text-zinc-500">
-                        <span class="rounded-full bg-amber-500/15 px-2.5 py-0.5 font-semibold text-amber-800">
-                          {cat.label}
-                        </span>
-                        <span>{formatDateVi(story.publishedAt)}</span>
-                      </div>
-                      <h3 class="mt-3 font-editorial text-xl font-semibold leading-snug text-zinc-950 group-hover:text-amber-700">
+                      <p class="font-mono-code text-[11px] uppercase tracking-wider text-[#52504A]">
+                        {story.source}
+                      </p>
+                      <h3 class="mt-2 font-editorial text-xl font-semibold leading-snug text-[#121212] group-hover:text-[#B83B24]">
                         {story.title}
                       </h3>
-                      <p class="mt-2 line-clamp-2 text-sm text-zinc-600">{story.excerpt}</p>
+                      <p class="mt-2 line-clamp-2 text-sm text-[#52504A]">{story.excerpt}</p>
                     </div>
-                    <div class="mt-4 flex items-center justify-between border-t border-zinc-200/80 pt-3 text-xs text-zinc-500">
-                      <span class="font-medium text-zinc-700">{story.source}</span>
-                      <span class="font-semibold text-amber-700 transition-transform group-hover:translate-x-1">
+                    <div class="mt-4 flex items-center justify-between border-t border-[#121212]/12 pt-3 font-mono-code text-[11px] uppercase tracking-wider text-[#52504A]">
+                      <span>{story.readingTime} phút đọc</span>
+                      <span class="font-bold text-[#121212] group-hover:text-[#B83B24]">
                         Đọc ngay →
                       </span>
                     </div>
@@ -259,32 +415,33 @@ const chapterRail = [
       <!-- Chapter 4: Enter the Newsroom -->
       <section
         id="chapter-enter"
-        class="flex min-h-[72vh] flex-col items-center justify-center py-24 text-center"
+        class="pointer-events-none flex min-h-[72vh] flex-col items-center justify-center py-24 text-center"
       >
         <div
           data-reveal
-          class="max-w-2xl rounded-3xl border border-zinc-900/10 bg-white/85 p-8 shadow-2xl backdrop-blur-xl sm:p-12"
+          data-ui-panel
+          class="pointer-events-auto max-w-2xl rounded-none border-2 border-[#121212] bg-[#FAF8F3]/95 p-8 sm:p-12"
         >
-          <p class="text-xs font-bold uppercase tracking-widest text-amber-700">
+          <p class="font-mono-code text-xs font-bold uppercase tracking-widest text-[#B83B24]">
             04 · Phòng Đọc Không Xao Nhãng
           </p>
-          <h2 class="mt-3 font-editorial text-3xl font-semibold text-zinc-950 sm:text-5xl">
+          <h2 class="mt-3 font-editorial text-3xl font-semibold text-[#121212] sm:text-5xl">
             Bắt đầu bản tin sáng của bạn
           </h2>
-          <p class="mt-4 text-sm leading-relaxed text-zinc-600 sm:text-base">
+          <p class="mt-4 text-sm leading-relaxed text-[#52504A] sm:text-base">
             Lưu lại những bài viết hay để đọc sau, nghe đọc báo rảnh tay và tìm kiếm nhanh theo bất
             kỳ chủ đề nào bạn đang theo dõi.
           </p>
           <div class="mt-7 flex flex-wrap justify-center gap-3">
             <a
               href="/news"
-              class="rounded-full bg-zinc-950 px-7 py-3 text-sm font-bold text-amber-300 transition-colors hover:bg-amber-500 hover:text-zinc-950"
+              class="rounded-none border border-[#121212] bg-[#121212] px-7 py-3 font-mono-code text-xs font-bold uppercase tracking-wider text-[#F3F0E8] transition-colors hover:border-[#B83B24] hover:bg-[#B83B24]"
             >
               Mở Tòa soạn Tin tức
             </a>
             <a
               href="/search"
-              class="rounded-full border border-zinc-900/15 bg-white px-6 py-3 text-sm font-semibold text-zinc-800 hover:border-amber-600 hover:text-amber-800"
+              class="rounded-none border border-[#121212]/30 bg-[#F3F0E8] px-6 py-3 font-mono-code text-xs font-semibold uppercase tracking-wider text-[#121212] transition-colors hover:border-[#121212]"
             >
               Tìm kiếm bài viết
             </a>

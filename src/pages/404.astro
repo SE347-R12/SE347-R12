@@ -4,21 +4,21 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <BaseLayout title="404 · Không tìm thấy trang">
   <div class="mx-auto max-w-xl py-20 text-center">
-    <p class="font-mono-code text-sm font-bold text-amber-700">HTTP 404</p>
-    <h1 class="mt-2 font-editorial text-5xl font-semibold text-zinc-950">Trang không tồn tại</h1>
-    <p class="mt-4 text-zinc-600">
+    <p class="font-mono-code text-sm font-bold uppercase tracking-widest text-[#B83B24]">HTTP 404</p>
+    <h1 class="mt-2 font-editorial text-5xl font-semibold text-[#121212]">Trang không tồn tại</h1>
+    <p class="mt-4 text-[#52504A]">
       Bài viết bạn tìm có thể đã đổi đường dẫn hoặc chưa được đồng bộ trong lần build gần nhất.
     </p>
     <div class="mt-8 flex justify-center gap-3">
       <a
         href="/news"
-        class="rounded-full bg-zinc-900 px-6 py-2.5 text-sm font-semibold text-white hover:bg-amber-500 hover:text-zinc-950"
+        class="rounded-none bg-[#121212] px-6 py-2.5 font-mono-code text-xs font-semibold uppercase tracking-wider text-[#F3F0E8] hover:bg-[#B83B24]"
       >
         Về Tòa soạn
       </a>
       <a
         href="/"
-        class="rounded-full border border-zinc-300 bg-white px-6 py-2.5 text-sm font-semibold text-zinc-800 hover:border-amber-500"
+        class="rounded-none border border-[#121212]/25 bg-[#FAF8F3] px-6 py-2.5 font-mono-code text-xs font-semibold uppercase tracking-wider text-[#121212] hover:border-[#121212]"
       >
         Trang bìa 3D
       </a>
