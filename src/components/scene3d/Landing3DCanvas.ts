@@ -4,7 +4,8 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { navigate } from 'astro:transitions/client';
 import { createEditorialGlobeTextures } from './globeTextures';
-import { createLandmarkModel, type LandmarkId } from './globeLandmarks';
+import { createLandmarkModel, resetSharedLandmarkCache, type LandmarkId } from './globeLandmarks';
+import { WORLD_LANDMARKS_CATALOG, type WorldLandmarkItem } from './worldLandmarksCatalog';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -38,6 +39,8 @@ const VERMILION_HEX = 0xb83b24;
 const BRASS_HEX = 0xb68d40;
 const MUTED_RING_HEX = 0x8c877c;
 const GLOBE_RADIUS = 2.02;
+const PRIMARY_SCALE = 0.7;
+const WORLD_SCALE = 0.46;
 
 const ATMOSPHERE_VERTEX = `
   varying vec3 vNormalView;
@@ -59,7 +62,7 @@ const ATMOSPHERE_FRAGMENT = `
   void main() {
     float ndv = clamp(dot(normalize(vNormalView), normalize(vViewDir)), 0.0, 1.0);
     float rim = pow(1.0 - ndv, 2.8);
-    float alpha = rim * 0.34;
+    float alpha = rim * 0.30;
     if (alpha < 0.005) discard;
 
     gl_FragColor = vec4(uRimColor, alpha);
@@ -90,7 +93,7 @@ const ARC_FRAGMENT = `
     float pulse = smoothstep(0.16, 0.0, wrapDist);
 
     vec3 linearCol = mix(uBaseColor, uPulseColor, pulse);
-    float alpha = 0.26 + pulse * 0.72;
+    float alpha = 0.24 + pulse * 0.74;
 
     gl_FragColor = vec4(linearCol, alpha);
     #include <tonemapping_fragment>
@@ -150,9 +153,9 @@ function createContactShadowTexture(): THREE.CanvasTexture {
   const ctx = canvas.getContext('2d');
   if (ctx) {
     const grad = ctx.createRadialGradient(64, 64, 8, 64, 64, 62);
-    grad.addColorStop(0, 'rgba(20, 18, 15, 0.24)');
-    grad.addColorStop(0.55, 'rgba(20, 18, 15, 0.08)');
-    grad.addColorStop(1, 'rgba(20, 18, 15, 0.0)');
+    grad.addColorStop(0, 'rgba(18, 22, 28, 0.24)');
+    grad.addColorStop(0.55, 'rgba(18, 22, 28, 0.08)');
+    grad.addColorStop(1, 'rgba(18, 22, 28, 0.0)');
     ctx.fillStyle = grad;
     ctx.fillRect(0, 0, 128, 128);
   }
@@ -210,15 +213,22 @@ function disposeSceneResources(
   textures: THREE.Texture[],
   disposeGlobeMaps: () => void
 ) {
+  const geos = new Set<THREE.BufferGeometry>();
+  const mats = new Set<THREE.Material>();
+
   scene.traverse((obj) => {
     if (obj instanceof THREE.Mesh || obj instanceof THREE.Points || obj instanceof THREE.Line) {
-      obj.geometry?.dispose();
-      const materials = Array.isArray(obj.material) ? obj.material : [obj.material];
-      for (const mat of materials) {
-        mat?.dispose();
+      if (obj.geometry) geos.add(obj.geometry);
+      const list = Array.isArray(obj.material) ? obj.material : [obj.material];
+      for (const mat of list) {
+        if (mat) mats.add(mat);
       }
     }
   });
+
+  geos.forEach((g) => g.dispose());
+  mats.forEach((m) => m.dispose());
+  resetSharedLandmarkCache();
   textures.forEach((tex) => tex.dispose());
   disposeGlobeMaps();
   envRT.dispose();
@@ -261,13 +271,13 @@ function mountLandingScene(): SceneCleanupHandle | null {
   const initialSize = measureStage();
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.NeutralToneMapping;
-  renderer.toneMappingExposure = 1.02;
+  renderer.toneMappingExposure = 1.04;
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.setSize(initialSize.width, initialSize.height, false);
 
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(PAPER_HEX);
-  scene.fog = new THREE.FogExp2(PAPER_HEX, 0.025);
+  scene.fog = new THREE.FogExp2(PAPER_HEX, 0.022);
 
   const pmremGenerator = new THREE.PMREMGenerator(renderer);
   const roomEnv = new RoomEnvironment();
@@ -275,14 +285,14 @@ function mountLandingScene(): SceneCleanupHandle | null {
   scene.environment = envRT.texture;
   scene.environmentIntensity = 0.72;
 
-  const hemiLight = new THREE.HemisphereLight(0xfffdf8, 0xc8c0b2, 0.75);
+  const hemiLight = new THREE.HemisphereLight(0xfffdf8, 0xa8b8c4, 0.78);
   scene.add(hemiLight);
 
-  const studioKey = new THREE.DirectionalLight(0xfffaf0, 1.55);
+  const studioKey = new THREE.DirectionalLight(0xfffaf0, 1.6);
   studioKey.position.set(6, 7, 8);
   scene.add(studioKey);
 
-  const coolRim = new THREE.DirectionalLight(0xbcd8e8, 0.65);
+  const coolRim = new THREE.DirectionalLight(0x9bc8e8, 0.72);
   coolRim.position.set(-6, 3, -5);
   scene.add(coolRim);
 
@@ -292,8 +302,8 @@ function mountLandingScene(): SceneCleanupHandle | null {
     0.1,
     80
   );
-  let baseCamZ = initialSize.width / Math.max(1, initialSize.height) < 1.05 ? 7.45 : 6.45;
-  const baseCamY = 0.42;
+  let baseCamZ = initialSize.width / Math.max(1, initialSize.height) < 1.05 ? 6.6 : 5.75;
+  const baseCamY = 0.4;
   const baseLookAt = new THREE.Vector3(0, 0.02, 0);
   camera.position.set(0, baseCamY, baseCamZ);
   camera.lookAt(baseLookAt);
@@ -305,27 +315,39 @@ function mountLandingScene(): SceneCleanupHandle | null {
   const globePivot = new THREE.Group();
   globeRoot.add(globePivot);
 
-  // 1. Editorial PBR Cartographic Sphere (Natural Earth countries + bathymetry + bump relief)
+  // 1. Physical Natural Earth Sphere (Deep Sapphire Ocean + Green/Ochre/Alpine Biomes)
   const globeMaps = createEditorialGlobeTextures();
   const sphereGeo = new THREE.SphereGeometry(GLOBE_RADIUS, 72, 72);
   const sphereMat = new THREE.MeshStandardMaterial({
     map: globeMaps.albedoMap,
     roughnessMap: globeMaps.roughnessMap,
     bumpMap: globeMaps.bumpMap,
-    bumpScale: 0.032,
+    bumpScale: 0.042,
     roughness: 1.0,
     metalness: 0.04,
   });
-  const coreSphere = new THREE.Mesh(sphereGeo, sphereMat);
-  globePivot.add(coreSphere);
+  globePivot.add(new THREE.Mesh(sphereGeo, sphereMat));
 
-  // 2. Subtle Fresnel Atmospheric Rim Shell
+  // 2. Sheer Drifting Cloud Layer
+  const cloudGeo = new THREE.SphereGeometry(GLOBE_RADIUS * 1.012, 56, 56);
+  const cloudMat = new THREE.MeshStandardMaterial({
+    map: globeMaps.cloudMap,
+    transparent: true,
+    opacity: 0.72,
+    depthWrite: false,
+    roughness: 0.9,
+    metalness: 0.0,
+  });
+  const cloudMesh = new THREE.Mesh(cloudGeo, cloudMat);
+  globePivot.add(cloudMesh);
+
+  // 3. Luminous Sky-Azure Fresnel Atmospheric Rim Shell (zero obstructing outer rings)
   const atmoGeo = new THREE.SphereGeometry(GLOBE_RADIUS * 1.032, 48, 48);
   const atmoMat = new THREE.ShaderMaterial({
     vertexShader: ATMOSPHERE_VERTEX,
     fragmentShader: ATMOSPHERE_FRAGMENT,
     uniforms: {
-      uRimColor: { value: new THREE.Color(0x8fc0d6) },
+      uRimColor: { value: new THREE.Color(0x72b2dc) },
     },
     transparent: true,
     depthWrite: false,
@@ -333,58 +355,41 @@ function mountLandingScene(): SceneCleanupHandle | null {
   });
   globeRoot.add(new THREE.Mesh(atmoGeo, atmoMat));
 
-  // 3. Architectural Brushed Brass Meridian & Compass Rings
-  const ringBrassMat = new THREE.MeshStandardMaterial({
-    color: BRASS_HEX,
-    roughness: 0.38,
-    metalness: 0.6,
-  });
-  const ringBrass = new THREE.Mesh(new THREE.TorusGeometry(2.58, 0.011, 12, 128), ringBrassMat);
-  ringBrass.rotation.set(Math.PI * 0.43, -0.24, 0);
-  globeRoot.add(ringBrass);
-
-  const ringInkMat = new THREE.MeshStandardMaterial({
-    color: 0x2c2925,
-    roughness: 0.55,
-    metalness: 0.3,
-    transparent: true,
-    opacity: 0.45,
-  });
-  const ringInk = new THREE.Mesh(new THREE.TorusGeometry(2.74, 0.007, 10, 128), ringInkMat);
-  ringInk.rotation.set(Math.PI * 0.54, 0.3, 0);
-  globeRoot.add(ringInk);
-
-  // 4. Soft Studio Contact Shadow below Globe
+  // 4. Soft Studio Contact Shadow right beneath the Globe
   const createdTextures: THREE.Texture[] = [];
   const shadowTex = createContactShadowTexture();
   createdTextures.push(shadowTex);
   const shadowMat = new THREE.MeshBasicMaterial({
     map: shadowTex,
     transparent: true,
-    opacity: 0.82,
+    opacity: 0.8,
     depthWrite: false,
   });
-  const shadowPlane = new THREE.Mesh(new THREE.PlaneGeometry(4.4, 4.4), shadowMat);
+  const shadowPlane = new THREE.Mesh(new THREE.PlaneGeometry(4.2, 4.2), shadowMat);
   shadowPlane.rotation.x = -Math.PI / 2;
-  shadowPlane.position.y = -2.42;
+  shadowPlane.position.y = -2.32;
   globeRoot.add(shadowPlane);
 
-  // 5. Iconic 3D Landmarks Mounted on Country Coordinates + Signal Arcs
+  // 5. 12 Primary News Landmarks + 88 World Exploration Landmarks = 100 Landmarks
   const stories = parseSceneStories();
-  const hitGeo = new THREE.SphereGeometry(0.28, 10, 10);
-  const radarGeo = new THREE.PlaneGeometry(0.48, 0.48);
+  const sharedPrimaryHitGeo = new THREE.SphereGeometry(0.26, 8, 8);
+  const sharedWorldHitGeo = new THREE.SphereGeometry(0.16, 8, 8);
+  const sharedHitMat = new THREE.MeshBasicMaterial({ visible: false });
+  const sharedRadarGeo = new THREE.PlaneGeometry(0.46, 0.46);
+  const upVec = new THREE.Vector3(0, 1, 0);
 
-  const hitMeshes: THREE.Mesh[] = [];
+  const primaryHitMeshes: THREE.Mesh[] = [];
+  const worldHitMeshes: THREE.Mesh[] = [];
   const arcUniformsList: Array<{ uTime: { value: number } }> = [];
 
   interface PinEntry {
     index: number;
     story: SceneStory;
+    surfacePos: THREE.Vector3;
     surfaceDir: THREE.Vector3;
     holder: THREE.Group;
     landmarkGroup: THREE.Group;
     ringMat: THREE.MeshStandardMaterial;
-    hitMesh: THREE.Mesh;
     tipHeight: number;
     radarUniforms: {
       uTime: { value: number };
@@ -394,7 +399,18 @@ function mountLandingScene(): SceneCleanupHandle | null {
     } | null;
   }
 
+  interface WorldPinEntry {
+    index: number;
+    item: WorldLandmarkItem;
+    surfaceDir: THREE.Vector3;
+    holder: THREE.Group;
+    landmarkGroup: THREE.Group;
+    tipHeight: number;
+  }
+
   const pinEntries: PinEntry[] = [];
+  const worldEntries: WorldPinEntry[] = [];
+
   const hubStory = stories.find((s) => s.cityLabel === 'HÀ NỘI') ?? stories[0];
   const hubPos = latLonToVec3(hubStory?.lat ?? 21.03, hubStory?.lon ?? 105.85, GLOBE_RADIUS + 0.02);
 
@@ -406,20 +422,20 @@ function mountLandingScene(): SceneCleanupHandle | null {
 
     const holder = new THREE.Group();
     holder.position.copy(surfacePos);
-    holder.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), surfaceDir);
+    holder.quaternion.setFromUnitVectors(upVec, surfaceDir);
     globePivot.add(holder);
 
-    const model = createLandmarkModel(story.landmarkId ?? 'turtle-tower');
+    const model = createLandmarkModel(story.landmarkId ?? 'turtle-tower', true);
     const scaler = new THREE.Group();
-    scaler.scale.setScalar(0.78);
+    scaler.scale.setScalar(PRIMARY_SCALE);
     scaler.add(model.root);
     holder.add(scaler);
 
-    const hitMesh = new THREE.Mesh(hitGeo, new THREE.MeshBasicMaterial({ visible: false }));
-    hitMesh.position.y = model.tipHeight * 0.55;
+    const hitMesh = new THREE.Mesh(sharedPrimaryHitGeo, sharedHitMat);
+    hitMesh.position.y = model.tipHeight * PRIMARY_SCALE * 0.55;
     hitMesh.userData.pinIndex = idx;
     holder.add(hitMesh);
-    hitMeshes.push(hitMesh);
+    primaryHitMeshes.push(hitMesh);
 
     let radarUniforms: PinEntry['radarUniforms'] = null;
     if (story.isRecent || idx === 0) {
@@ -438,25 +454,24 @@ function mountLandingScene(): SceneCleanupHandle | null {
         side: THREE.DoubleSide,
         toneMapped: true,
       });
-      const radarMesh = new THREE.Mesh(radarGeo, radarMat);
+      const radarMesh = new THREE.Mesh(sharedRadarGeo, radarMat);
       radarMesh.rotation.x = -Math.PI / 2;
-      radarMesh.position.y = 0.025;
+      radarMesh.position.y = 0.022;
       holder.add(radarMesh);
     }
 
-    // Curved signal arc from Hà Nội newsroom anchor to distant global cities
     if (idx < 8 && surfacePos.distanceTo(hubPos) > 0.75) {
       const mid = hubPos
         .clone()
         .lerp(surfacePos, 0.5)
         .normalize()
-        .multiplyScalar(GLOBE_RADIUS + 0.62 + (idx % 2) * 0.22);
+        .multiplyScalar(GLOBE_RADIUS + 0.56 + (idx % 2) * 0.2);
       const curve = new THREE.QuadraticBezierCurve3(hubPos, mid, surfacePos);
-      const tubeGeo = new THREE.TubeGeometry(curve, 40, 0.009, 6, false);
+      const tubeGeo = new THREE.TubeGeometry(curve, 36, 0.0085, 6, false);
       const arcU = {
         uTime: { value: 0 },
         uOffset: { value: idx * 0.17 },
-        uBaseColor: { value: new THREE.Color(0x2e4a58) },
+        uBaseColor: { value: new THREE.Color(0x5288a8) },
         uPulseColor: { value: new THREE.Color(VERMILION_HEX) },
       };
       arcUniformsList.push(arcU);
@@ -474,15 +489,53 @@ function mountLandingScene(): SceneCleanupHandle | null {
     pinEntries.push({
       index: idx,
       story,
+      surfacePos,
       surfaceDir,
       holder,
       landmarkGroup: model.root,
       ringMat: model.ringMat,
-      hitMesh,
-      tipHeight: model.tipHeight * 0.78,
+      tipHeight: model.tipHeight * PRIMARY_SCALE,
       radarUniforms,
     });
   });
+
+  // Mount 88 World Exploration Landmarks across all continents
+  WORLD_LANDMARKS_CATALOG.forEach((item) => {
+    const surfacePos = latLonToVec3(item.lat, item.lon, GLOBE_RADIUS);
+    // Guard against landing directly inside an existing primary hub plinth
+    if (pinEntries.some((p) => p.surfacePos.distanceTo(surfacePos) < 0.075)) {
+      return;
+    }
+    const surfaceDir = surfacePos.clone().normalize();
+    const holder = new THREE.Group();
+    holder.position.copy(surfacePos);
+    holder.quaternion.setFromUnitVectors(upVec, surfaceDir);
+    globePivot.add(holder);
+
+    const model = createLandmarkModel(item.landmarkId, false);
+    const scaler = new THREE.Group();
+    scaler.scale.setScalar(WORLD_SCALE);
+    scaler.add(model.root);
+    holder.add(scaler);
+
+    const wIdx = worldEntries.length;
+    const hitMesh = new THREE.Mesh(sharedWorldHitGeo, sharedHitMat);
+    hitMesh.position.y = model.tipHeight * WORLD_SCALE * 0.55;
+    hitMesh.userData.worldLandmarkIndex = wIdx;
+    holder.add(hitMesh);
+    worldHitMeshes.push(hitMesh);
+
+    worldEntries.push({
+      index: wIdx,
+      item,
+      surfaceDir,
+      holder,
+      landmarkGroup: model.root,
+      tipHeight: model.tipHeight * WORLD_SCALE,
+    });
+  });
+
+  const allHitMeshes: THREE.Mesh[] = [...primaryHitMeshes, ...worldHitMeshes];
 
   // Initial globe orientation cleanly facing pin 0
   const firstDir = pinEntries[0]?.surfaceDir || new THREE.Vector3(0, 0, 1);
@@ -519,11 +572,12 @@ function mountLandingScene(): SceneCleanupHandle | null {
   let visiblePins: PinEntry[] = [...pinEntries];
   let activePinRank = 0;
   let hoveredPinIndex: number | null = null;
+  let hoveredWorldIndex: number | null = null;
+  let focusedWorldIndex: number | null = null;
   let autoRotateEnabled = !prefersReducedMotion;
   let isFlying = false;
   let lastFocusClock = performance.now();
-  let lastCalloutIdx = -1;
-  let lastCalloutHintKey = '';
+  let lastCalloutKey = '';
 
   const updatePinListUI = () => {
     const activeGlobalIdx = visiblePins[activePinRank]?.index ?? 0;
@@ -531,7 +585,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
 
     pinSelectButtons.forEach((btn) => {
       const idx = Number(btn.dataset.pinSelect);
-      const isSelected = idx === activeGlobalIdx;
+      const isSelected = focusedWorldIndex === null && idx === activeGlobalIdx;
       const inCat = visibleSet.has(idx);
 
       btn.classList.toggle('bg-[#121212]', isSelected);
@@ -579,7 +633,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
 
     pinEntries.forEach((p) => {
       const inCat = visibleSet.has(p.index);
-      const isFocused = p.index === activeGlobalIndex;
+      const isFocused = focusedWorldIndex === null && p.index === activeGlobalIndex;
       const isHovered = p.index === hoveredPinIndex;
 
       const targetScale = isHovered ? 1.24 : isFocused ? 1.18 : inCat ? 1.0 : 0.55;
@@ -587,7 +641,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
         x: targetScale,
         y: targetScale,
         z: targetScale,
-        duration: 0.35,
+        duration: 0.32,
         ease: 'power2.out',
         overwrite: 'auto',
       });
@@ -599,10 +653,43 @@ function mountLandingScene(): SceneCleanupHandle | null {
         p.radarUniforms.uIntensity.value = isFocused ? 1.15 : inCat ? 0.7 : 0.1;
       }
     });
+
+    worldEntries.forEach((w) => {
+      const isHov = w.index === hoveredWorldIndex;
+      const isFoc = w.index === focusedWorldIndex;
+      const targetScale = isHov ? 1.28 : isFoc ? 1.22 : 1.0;
+      if (Math.abs(w.landmarkGroup.scale.x - targetScale) > 0.01) {
+        gsap.to(w.landmarkGroup.scale, {
+          x: targetScale,
+          y: targetScale,
+          z: targetScale,
+          duration: 0.25,
+          ease: 'power2.out',
+          overwrite: 'auto',
+        });
+      }
+    });
+  };
+
+  const rotateToDirection = (d: THREE.Vector3) => {
+    const desiredY = shortestAngleTarget(rotState.y, -Math.atan2(d.x, d.z));
+    const desiredX = THREE.MathUtils.clamp(
+      Math.asin(THREE.MathUtils.clamp(d.y, -1, 1)) * 0.62,
+      -0.68,
+      0.68
+    );
+    gsap.to(rotState, {
+      x: desiredX,
+      y: desiredY,
+      duration: 0.78,
+      ease: 'power3.out',
+      overwrite: 'auto',
+    });
   };
 
   const focusPinByRank = (rank: number, animateSpin = true) => {
     if (visiblePins.length === 0) return;
+    focusedWorldIndex = null;
     lastFocusClock = performance.now();
     activePinRank = ((rank % visiblePins.length) + visiblePins.length) % visiblePins.length;
     const targetEntry = visiblePins[activePinRank];
@@ -610,21 +697,25 @@ function mountLandingScene(): SceneCleanupHandle | null {
     refreshPinHighlights();
 
     if (animateSpin) {
-      const d = targetEntry.surfaceDir;
-      const desiredY = shortestAngleTarget(rotState.y, -Math.atan2(d.x, d.z));
-      const desiredX = THREE.MathUtils.clamp(
-        Math.asin(THREE.MathUtils.clamp(d.y, -1, 1)) * 0.62,
-        -0.55,
-        0.55
-      );
-      gsap.to(rotState, {
-        x: desiredX,
-        y: desiredY,
-        duration: 0.78,
-        ease: 'power3.out',
-        overwrite: 'auto',
-      });
+      rotateToDirection(targetEntry.surfaceDir);
     }
+  };
+
+  const focusWorldLandmark = (wIdx: number) => {
+    const wEntry = worldEntries[wIdx];
+    if (!wEntry) return;
+    focusedWorldIndex = wIdx;
+    lastFocusClock = performance.now() + 1000; // Extra grace pause when exploring
+    if (hudCoordsEl) {
+      hudCoordsEl.textContent = formatCoordTelemetry(
+        wEntry.item.lat,
+        wEntry.item.lon,
+        wEntry.item.city
+      );
+    }
+    updatePinListUI();
+    refreshPinHighlights();
+    rotateToDirection(wEntry.surfaceDir);
   };
 
   const syncFilterButtons = (catSlug: string) => {
@@ -646,6 +737,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
 
   const applyCategoryFilter = (catSlug: string, shouldFocus = true) => {
     activeCategory = catSlug;
+    focusedWorldIndex = null;
     visiblePins =
       catSlug === 'all'
         ? [...pinEntries]
@@ -722,7 +814,6 @@ function mountLandingScene(): SceneCleanupHandle | null {
   };
   window.addEventListener('keydown', onKeyDown);
 
-  // Subtle entrance reveal on below-the-fold solid sections
   const revealTweens: gsap.core.Tween[] = [];
   if (!prefersReducedMotion) {
     document.querySelectorAll<HTMLElement>('[data-reveal]').forEach((el) => {
@@ -818,7 +909,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
       dragMoved = Math.max(dragMoved, Math.hypot(e.clientX - dragStartX, e.clientY - dragStartY));
 
       rotState.y += dx * 0.0065;
-      rotState.x = THREE.MathUtils.clamp(rotState.x + dy * 0.0055, -0.58, 0.58);
+      rotState.x = THREE.MathUtils.clamp(rotState.x + dy * 0.0055, -0.68, 0.68);
       inertiaVelY = dx * 0.0065;
       inertiaVelX = dy * 0.0055;
       return;
@@ -826,8 +917,9 @@ function mountLandingScene(): SceneCleanupHandle | null {
 
     if (!insideRect || isUiTarget(e.target) || isFlying) {
       pointerInsideStage = false;
-      if (hoveredPinIndex !== null) {
+      if (hoveredPinIndex !== null || hoveredWorldIndex !== null) {
         hoveredPinIndex = null;
+        hoveredWorldIndex = null;
         canvas.style.cursor = 'grab';
         refreshPinHighlights();
       }
@@ -841,7 +933,8 @@ function mountLandingScene(): SceneCleanupHandle | null {
     if (!isDragging) return;
     isDragging = false;
     lastFocusClock = performance.now();
-    canvas.style.cursor = hoveredPinIndex !== null ? 'pointer' : 'grab';
+    canvas.style.cursor =
+      hoveredPinIndex !== null || hoveredWorldIndex !== null ? 'pointer' : 'grab';
   };
 
   const handleClick = (e: MouseEvent) => {
@@ -849,60 +942,68 @@ function mountLandingScene(): SceneCleanupHandle | null {
 
     const clickNdc = getStageNdc(e.clientX, e.clientY);
     raycaster.setFromCamera(clickNdc, camera);
-    const hits = raycaster.intersectObjects(hitMeshes, false);
+    const hits = raycaster.intersectObjects(allHitMeshes, false);
     if (hits.length === 0) return;
 
-    const hitGlobalIdx = hits[0].object.userData.pinIndex as number;
-    let rankInVisible = visiblePins.findIndex((p) => p.index === hitGlobalIdx);
-    if (rankInVisible === -1) {
-      applyCategoryFilter('all', false);
-      rankInVisible = visiblePins.findIndex((p) => p.index === hitGlobalIdx);
-    }
-    if (rankInVisible === -1) return;
+    const hitData = hits[0].object.userData;
+    if (typeof hitData.pinIndex === 'number') {
+      const hitGlobalIdx = hitData.pinIndex;
+      let rankInVisible = visiblePins.findIndex((p) => p.index === hitGlobalIdx);
+      if (rankInVisible === -1) {
+        applyCategoryFilter('all', false);
+        rankInVisible = visiblePins.findIndex((p) => p.index === hitGlobalIdx);
+      }
+      if (rankInVisible === -1) return;
 
-    const chosen = visiblePins[rankInVisible];
-    if (rankInVisible !== activePinRank) {
-      focusPinByRank(rankInVisible, true);
+      const chosen = visiblePins[rankInVisible];
+      if (focusedWorldIndex !== null || rankInVisible !== activePinRank) {
+        focusPinByRank(rankInVisible, true);
+        return;
+      }
+
+      // Clicked already focused news landmark -> fly in + View Transition to full article
+      isFlying = true;
+      canvas.style.cursor = 'wait';
+      calloutEl?.classList.add('hidden');
+
+      const tipWorld = new THREE.Vector3(0, chosen.tipHeight, 0);
+      chosen.holder.localToWorld(tipWorld);
+      const globeWorld = new THREE.Vector3();
+      globeRoot.getWorldPosition(globeWorld);
+      const outward = tipWorld.clone().sub(globeWorld).normalize();
+      const destCam = tipWorld.clone().addScaledVector(outward, 1.45);
+
+      flightState.camX = camera.position.x;
+      flightState.camY = camera.position.y;
+      flightState.camZ = camera.position.z;
+      flightState.targetX = lookAtCurrent.x;
+      flightState.targetY = lookAtCurrent.y;
+      flightState.targetZ = lookAtCurrent.z;
+
+      gsap.to(flightState, {
+        camX: destCam.x,
+        camY: destCam.y,
+        camZ: destCam.z,
+        targetX: tipWorld.x,
+        targetY: tipWorld.y,
+        targetZ: tipWorld.z,
+        duration: 0.65,
+        ease: 'power3.inOut',
+        onComplete: () => {
+          const destUrl = `/article/${chosen.story.slug}`;
+          try {
+            void navigate(destUrl);
+          } catch {
+            window.location.href = destUrl;
+          }
+        },
+      });
       return;
     }
 
-    // Clicked already focused landmark -> smooth camera fly-in & View Transition to full article
-    isFlying = true;
-    canvas.style.cursor = 'wait';
-    calloutEl?.classList.add('hidden');
-
-    const tipWorld = new THREE.Vector3(0, chosen.tipHeight, 0);
-    chosen.holder.localToWorld(tipWorld);
-    const globeWorld = new THREE.Vector3();
-    globeRoot.getWorldPosition(globeWorld);
-    const outward = tipWorld.clone().sub(globeWorld).normalize();
-    const destCam = tipWorld.clone().addScaledVector(outward, 1.45);
-
-    flightState.camX = camera.position.x;
-    flightState.camY = camera.position.y;
-    flightState.camZ = camera.position.z;
-    flightState.targetX = lookAtCurrent.x;
-    flightState.targetY = lookAtCurrent.y;
-    flightState.targetZ = lookAtCurrent.z;
-
-    gsap.to(flightState, {
-      camX: destCam.x,
-      camY: destCam.y,
-      camZ: destCam.z,
-      targetX: tipWorld.x,
-      targetY: tipWorld.y,
-      targetZ: tipWorld.z,
-      duration: 0.65,
-      ease: 'power3.inOut',
-      onComplete: () => {
-        const destUrl = `/article/${chosen.story.slug}`;
-        try {
-          void navigate(destUrl);
-        } catch {
-          window.location.href = destUrl;
-        }
-      },
-    });
+    if (typeof hitData.worldLandmarkIndex === 'number') {
+      focusWorldLandmark(hitData.worldLandmarkIndex);
+    }
   };
 
   canvas.addEventListener('pointerdown', handlePointerDown);
@@ -916,7 +1017,7 @@ function mountLandingScene(): SceneCleanupHandle | null {
     const aspect = width / Math.max(1, height);
     camera.aspect = aspect;
     camera.updateProjectionMatrix();
-    baseCamZ = aspect < 1.05 ? 7.45 : 6.45;
+    baseCamZ = aspect < 1.05 ? 6.6 : 5.75;
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.setSize(width, height, false);
   };
@@ -935,7 +1036,6 @@ function mountLandingScene(): SceneCleanupHandle | null {
   const projVec = new THREE.Vector3();
   const camDirVec = new THREE.Vector3();
 
-  // Initialize dock & landmark highlights cleanly on mount
   focusPinByRank(0, false);
 
   const animate = (now: number) => {
@@ -949,12 +1049,13 @@ function mountLandingScene(): SceneCleanupHandle | null {
     if (!isDragging && !isFlying) {
       if (Math.abs(inertiaVelY) > 0.0005 || Math.abs(inertiaVelX) > 0.0005) {
         rotState.y += inertiaVelY;
-        rotState.x = THREE.MathUtils.clamp(rotState.x + inertiaVelX, -0.58, 0.58);
+        rotState.x = THREE.MathUtils.clamp(rotState.x + inertiaVelX, -0.68, 0.68);
         inertiaVelY *= 0.92;
         inertiaVelX *= 0.92;
       } else if (
         autoRotateEnabled &&
         hoveredPinIndex === null &&
+        hoveredWorldIndex === null &&
         now - lastHoverClock > 1200 &&
         now - lastFocusClock > 3500 &&
         activeCategory === 'all'
@@ -965,30 +1066,42 @@ function mountLandingScene(): SceneCleanupHandle | null {
 
     globePivot.rotation.x = THREE.MathUtils.lerp(globePivot.rotation.x, rotState.x, 0.14);
     globePivot.rotation.y = THREE.MathUtils.lerp(globePivot.rotation.y, rotState.y, 0.14);
+    cloudMesh.rotation.y = elapsed * 0.012;
 
-    // Subtle counter-rotation of brass & ink meridian rings
-    ringBrass.rotation.z = elapsed * 0.1;
-    ringInk.rotation.z = -elapsed * 0.07;
-
-    // Raycast 3D landmarks when pointer hovers inside stage
+    // Raycast all 100 landmarks inside stage
     if (pointerInsideStage && !isDragging && !isFlying) {
       raycaster.setFromCamera(pointerNdc, camera);
-      const pinHits = raycaster.intersectObjects(hitMeshes, false);
-      if (pinHits.length > 0) {
-        const hitIdx = pinHits[0].object.userData.pinIndex as number;
+      const hits = raycaster.intersectObjects(allHitMeshes, false);
+
+      if (hits.length > 0) {
         lastHoverClock = now;
         canvas.style.cursor = 'pointer';
-        if (hoveredPinIndex !== hitIdx) {
-          hoveredPinIndex = hitIdx;
-          const rankInVis = visiblePins.findIndex((p) => p.index === hitIdx);
-          if (rankInVis !== -1) {
-            activePinRank = rankInVis;
-            updateDock(visiblePins[rankInVis], rankInVis, visiblePins.length);
+        const data = hits[0].object.userData;
+
+        if (typeof data.pinIndex === 'number') {
+          const hitIdx = data.pinIndex;
+          if (hoveredPinIndex !== hitIdx || hoveredWorldIndex !== null) {
+            hoveredPinIndex = hitIdx;
+            hoveredWorldIndex = null;
+            focusedWorldIndex = null;
+            const rankInVis = visiblePins.findIndex((p) => p.index === hitIdx);
+            if (rankInVis !== -1) {
+              activePinRank = rankInVis;
+              updateDock(visiblePins[rankInVis], rankInVis, visiblePins.length);
+            }
+            refreshPinHighlights();
           }
-          refreshPinHighlights();
+        } else if (typeof data.worldLandmarkIndex === 'number') {
+          const wIdx = data.worldLandmarkIndex;
+          if (hoveredWorldIndex !== wIdx || hoveredPinIndex !== null) {
+            hoveredWorldIndex = wIdx;
+            hoveredPinIndex = null;
+            refreshPinHighlights();
+          }
         }
-      } else if (hoveredPinIndex !== null) {
+      } else if (hoveredPinIndex !== null || hoveredWorldIndex !== null) {
         hoveredPinIndex = null;
+        hoveredWorldIndex = null;
         canvas.style.cursor = 'grab';
         refreshPinHighlights();
       } else {
@@ -1008,8 +1121,8 @@ function mountLandingScene(): SceneCleanupHandle | null {
       lookAtCurrent.set(flightState.targetX, flightState.targetY, flightState.targetZ);
       camera.lookAt(lookAtCurrent);
     } else {
-      const desiredCamX = smoothParallaxX * 0.28;
-      const desiredCamY = baseCamY + smoothParallaxY * 0.18;
+      const desiredCamX = smoothParallaxX * 0.25;
+      const desiredCamY = baseCamY + smoothParallaxY * 0.16;
       camera.position.x = THREE.MathUtils.lerp(camera.position.x, desiredCamX, 0.08);
       camera.position.y = THREE.MathUtils.lerp(camera.position.y, desiredCamY, 0.08);
       camera.position.z = THREE.MathUtils.lerp(camera.position.z, baseCamZ, 0.08);
@@ -1021,44 +1134,63 @@ function mountLandingScene(): SceneCleanupHandle | null {
 
     renderer.render(scene, camera);
 
-    // Update 3D-to-2D Projected Landmark Callout
+    // Update 3D-to-2D Projected Landmark Callout (supports both 12 news hubs & 88 world landmarks)
     if (calloutEl && !isFlying) {
-      const targetPinIdx = hoveredPinIndex ?? visiblePins[activePinRank]?.index ?? -1;
-      const targetEntry = pinEntries[targetPinIdx];
-      if (targetEntry) {
+      let targetHolder: THREE.Group | null = null;
+      let targetTipH = 0;
+      let cityText = '';
+      let landmarkText = '';
+      let hintText = '';
+      let calloutId = '';
+
+      const primaryIdx = hoveredPinIndex ?? (focusedWorldIndex === null ? (visiblePins[activePinRank]?.index ?? -1) : -1);
+      if (primaryIdx !== -1 && pinEntries[primaryIdx]) {
+        const pEntry = pinEntries[primaryIdx];
+        targetHolder = pEntry.holder;
+        targetTipH = pEntry.tipHeight;
+        cityText = pEntry.story.cityLabel || 'TOÀN CẦU';
+        landmarkText = pEntry.story.landmarkName || '';
+        const isFocused = primaryIdx === (visiblePins[activePinRank]?.index ?? -1);
+        hintText = isFocused ? 'Nhấn lần nữa để mở bài ↗' : 'Nhấn để xoay tới đây';
+        calloutId = `p:${primaryIdx}:${isFocused ? '1' : '0'}`;
+      } else {
+        const wIdx = hoveredWorldIndex ?? focusedWorldIndex ?? -1;
+        const wEntry = worldEntries[wIdx];
+        if (wEntry) {
+          targetHolder = wEntry.holder;
+          targetTipH = wEntry.tipHeight;
+          cityText = `${wEntry.item.country.toUpperCase()} · ${wEntry.item.city}`;
+          landmarkText = wEntry.item.name;
+          hintText = wIdx === focusedWorldIndex ? 'Địa danh biểu tượng thế giới' : 'Địa danh 3D · Nhấn để phóng tới';
+          calloutId = `w:${wIdx}:${wIdx === focusedWorldIndex ? '1' : '0'}`;
+        }
+      }
+
+      if (targetHolder) {
         const rect = stageWrap.getBoundingClientRect();
-        tipWorldVec.set(0, targetEntry.tipHeight + 0.08, 0);
-        targetEntry.holder.localToWorld(tipWorldVec);
+        tipWorldVec.set(0, targetTipH + 0.07, 0);
+        targetHolder.localToWorld(tipWorldVec);
         globeRoot.getWorldPosition(globeWorldVec);
 
         const surfaceWorldDir = tipWorldVec.clone().sub(globeWorldVec).normalize();
         camDirVec.copy(camera.position).sub(globeWorldVec).normalize();
 
-        if (surfaceWorldDir.dot(camDirVec) > 0.12) {
+        if (surfaceWorldDir.dot(camDirVec) > 0.14) {
           projVec.copy(tipWorldVec).project(camera);
           const px = (projVec.x * 0.5 + 0.5) * rect.width;
           const py = (-projVec.y * 0.5 + 0.5) * rect.height;
 
-          const left = THREE.MathUtils.clamp(px, 115, Math.max(115, rect.width - 115));
-          const top = THREE.MathUtils.clamp(py - 18, 68, Math.max(68, rect.height - 62));
+          const left = THREE.MathUtils.clamp(px, 118, Math.max(118, rect.width - 118));
+          const top = THREE.MathUtils.clamp(py - 16, 68, Math.max(68, rect.height - 62));
 
           calloutEl.style.transform = `translate3d(${Math.round(left)}px, ${Math.round(top)}px, 0) translate(-50%, -100%)`;
           calloutEl.classList.remove('hidden');
 
-          const activeGlobalIdx = visiblePins[activePinRank]?.index ?? -1;
-          const isFocused = targetPinIdx === activeGlobalIdx;
-          const hintKey = isFocused ? 'open' : 'focus';
-
-          if (lastCalloutIdx !== targetPinIdx || lastCalloutHintKey !== hintKey) {
-            lastCalloutIdx = targetPinIdx;
-            lastCalloutHintKey = hintKey;
-            if (calloutCityEl) calloutCityEl.textContent = targetEntry.story.cityLabel || 'TOÀN CẦU';
-            if (calloutLandmarkEl) calloutLandmarkEl.textContent = targetEntry.story.landmarkName || '';
-            if (calloutHintEl) {
-              calloutHintEl.textContent = isFocused
-                ? 'Nhấn lần nữa để mở bài ↗'
-                : 'Nhấn để xoay tới đây';
-            }
+          if (lastCalloutKey !== calloutId) {
+            lastCalloutKey = calloutId;
+            if (calloutCityEl) calloutCityEl.textContent = cityText;
+            if (calloutLandmarkEl) calloutLandmarkEl.textContent = landmarkText;
+            if (calloutHintEl) calloutHintEl.textContent = hintText;
           }
         } else {
           calloutEl.classList.add('hidden');
