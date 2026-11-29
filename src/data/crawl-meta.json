@@ -1,35 +1,35 @@
 {
-  "lastCrawledAt": "2026-11-29T14:45:33.959Z",
+  "lastCrawledAt": "2026-11-29T23:29:46.718Z",
   "totalArticles": 180,
   "fullTextArticles": 131,
   "bySource": {
-    "Al Jazeera": 12,
-    "VnExpress International": 14,
-    "Space.com": 10,
-    "BBC News": 6,
     "NYT World": 8,
-    "ScienceDaily": 5,
-    "NPR Culture": 10,
-    "The Verge": 10,
+    "Al Jazeera": 12,
+    "Space.com": 10,
     "NPR World": 10,
-    "BBC Culture": 11,
-    "NYT Science": 1,
-    "NYT Arts": 5,
-    "VnExpress Travel": 10,
+    "The Verge": 10,
+    "BBC News": 6,
     "NASA": 10,
-    "VnExpress Life": 3,
+    "BBC Culture": 10,
+    "NYT Arts": 6,
     "Ars Technica": 14,
+    "BBC Science": 1,
     "VnExpress Business": 9,
+    "VnExpress International": 14,
+    "ScienceDaily": 4,
+    "The Verge Culture": 10,
+    "NPR Culture": 10,
+    "NYT Science": 1,
+    "VnExpress Travel": 10,
+    "VnExpress Life": 3,
     "DEV Community": 12,
-    "Smithsonian Magazine": 1,
-    "NPR Science": 10,
-    "The Verge Culture": 9
+    "NPR Science": 10
   },
   "byCategory": {
     "world": 36,
-    "vietnam": 36,
     "science": 36,
+    "technology": 36,
     "culture": 36,
-    "technology": 36
+    "vietnam": 36
   }
 }
