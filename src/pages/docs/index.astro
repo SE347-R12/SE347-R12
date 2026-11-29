@@ -1,14 +1,11 @@
 ---
-import { getCollection } from 'astro:content';
+import { getHandbookChapters } from '../../lib/handbook';
 import DevLayout from '../../layouts/DevLayout.astro';
 
-const rawChapters = await getCollection('handbook');
-const chapters = rawChapters
-  .map((entry) => ({
-    slug: entry.id.replace(/\.md$/i, ''),
-    ...entry.data,
-  }))
-  .sort((a, b) => a.order - b.order);
+const chapters = (await getHandbookChapters()).map(({ slug, entry }) => ({
+  slug,
+  ...entry.data,
+}));
 
 const sectionOrder = [
   'Nền tảng Web',
