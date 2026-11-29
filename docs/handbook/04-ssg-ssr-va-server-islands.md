@@ -18,7 +18,9 @@ Chương này sẽ trả lời thẳng từng câu và chỉ đúng chỗ bấm 
 ## 1. Trả lời ngắn gọn: Mặc định là Web Tĩnh (SSG), nhưng bật được SSR từng phần!
 
 - **Mặc định (`output: 'static'`)**: Khi build xong, Astro xuất ra toàn bộ các file HTML tĩnh (**SSG**). Ai vào đọc cũng nhận thẳng từ CDN, **không cần server chạy liên tục**.
-- **Khi gắn Adapter (như `@astrojs/netlify`)**: Astro cho phép bạn giữ nguyên 99% trang là web tĩnh, nhưng **đục một lỗ nhỏ** trên trang để riêng khối đó chạy trực tiếp trên server mỗi khi có người mở (**On-Demand SSR**).
+- **Khi gắn Adapter**: Astro cho phép giữ trang tĩnh nhưng render riêng một khối trên server khi có yêu cầu. Dự án chọn `@astrojs/netlify` mặc định hoặc `@astrojs/node` khi build với `DEPLOY_TARGET=node`.
+
+Trong `src/` hiện không có route dùng `export const prerender = false`: tùy chọn đó dùng để render động cả route, còn `server:defer` chỉ render động component.
 
 ---
 
@@ -27,7 +29,7 @@ Chương này sẽ trả lời thẳng từng câu và chỉ đúng chỗ bấm 
 | Cách lấy dữ liệu | Ai đi lấy? | Khi nào xảy ra? | Dùng ở đâu trong AstraPress? |
 |---|---|---|---|
 | **Build-time Fetch** | Robot / Astro lúc build | Mỗi 6 giờ khi build lại web | 48 bài báo chính trong `/news` và `/article/[slug]` |
-| **Server-side Fetch (`server:defer`)** | Máy chủ **Netlify Functions** | Ngay khoảnh khắc bạn bấm F5 mở trang | Ô **Live Wire** xanh lá ở đầu trang `/news` |
+| **Server-side Fetch (`server:defer`)** | Netlify Functions hoặc server Node.js | Khi trình duyệt yêu cầu island | Ô **Live Wire** ở đầu trang `/news` |
 | **Client-side Fetch** | Trình duyệt của người đọc | Sau khi trang tải xong | Chỉ dùng cho **Pagefind** tải mảnh chỉ mục lúc bạn gõ tìm kiếm tại `/search` |
 
 ---

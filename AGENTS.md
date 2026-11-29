@@ -25,6 +25,7 @@ this file and `docs/AGENTS.md` in sync.
 ├── docs/                # Project documentation and site handbook
 ├── tests/               # Vitest tests, primarily for crawler utilities
 ├── .github/workflows/   # CI and scheduled news crawling
+├── Dockerfile           # Node.js container build and runtime
 ├── astro.config.mjs     # Astro build configuration
 ├── netlify.toml         # Deployment configuration
 └── vitest.config.mjs    # Test configuration

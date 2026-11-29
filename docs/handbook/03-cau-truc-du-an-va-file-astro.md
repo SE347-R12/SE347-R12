@@ -18,6 +18,7 @@ SE347-R12/
 ├── .github/workflows/       <-- Phòng Tự động hóa (Robot cào báo + kiểm tra code)
 ├── scripts/                 <-- Bàn làm việc của Robot (script tải RSS/API & lọc sạch)
 ├── docs/                    <-- Thư viện tài liệu & Cẩm nang này
+├── Dockerfile               <-- Build và chạy bản Node.js trong container
 ├── public/                  <-- Kho ảnh bìa SVG, icon tab trình duyệt, robots.txt
 └── src/                     <-- Khu vực sản xuất chính của website
     ├── content.config.ts    <-- "Thủ kho" định nghĩa luật kiểm tra dữ liệu bài báo

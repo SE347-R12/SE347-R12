@@ -3,7 +3,7 @@
 - **Repository**: `https://github.com/SE347-R12/SE347-R12`
 - **Live Production (Netlify)**: `https://astrapress-se347.netlify.app`
 - **Netlify Project Dashboard**: `https://app.netlify.com/projects/astrapress-se347`
-- **Core Stack**: Astro 7 (`output: 'static'` + `@astrojs/netlify`), Tailwind CSS v4, Three.js + GSAP + Lenis, React 19, Svelte 5, Pagefind, GitHub Actions
+- **Core Stack**: Astro 7 (`output: 'static'` + adapter Netlify mặc định hoặc Node.js cho container), Tailwind CSS v4, Three.js + GSAP + Lenis, React 19, Svelte 5, Pagefind, GitHub Actions
 
 ---
 
@@ -16,7 +16,7 @@
 3. **Đa UI Framework & Server Island trên cùng 1 trang**:
    - **React 19 (`client:idle`)**: Bộ lọc tin tức + danh sách bài đã lưu (`localStorage`).
    - **Svelte 5 (`client:visible`)**: Thanh đọc bài (tiến độ cuộn, cỡ chữ, chế độ Sáng/Giấy/Tối, lưu bài).
-   - **Server Island (`server:defer`)**: `LiveBreakingWidget.astro` render động mỗi lần tải trang trên Netlify Functions (có fallback an toàn nếu API ngoài chậm/lỗi).
+   - **Server Island (`server:defer`)**: `LiveBreakingWidget.astro` render động trên Netlify Functions hoặc server Node.js (có dữ liệu dự phòng nếu API ngoài chậm/lỗi).
 4. **X-Ray Islands Mode**: Nút bật/tắt trên header giúp tô viền phân biệt ranh giới giữa Static HTML (0KB JS), Client Islands (Three.js / React / Svelte) và Server Island ngay lúc thuyết trình trước giảng viên.
 
 ---
