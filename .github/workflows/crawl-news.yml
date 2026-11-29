@@ -3,13 +3,13 @@ name: Crawl News Data
 on:
   schedule:
     # Tự động cào tin mới mỗi 6 giờ (UTC)
-    - cron: '0 */6 * * *'
+    - cron: "0 */6 * * *"
   workflow_dispatch:
     inputs:
       reason:
-        description: 'Lý do chạy cào tin thủ công (VD: Demo Seminar SE347)'
+        description: "Lý do chạy cào tin thủ công (VD: Demo Seminar SE347)"
         required: false
-        default: 'Manual trigger'
+        default: "Manual trigger"
 
 permissions:
   contents: write
@@ -19,19 +19,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
+        with:
+          cache: true
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: '24'
-          cache: 'pnpm'
+          node-version-file: mise.toml
 
       - name: Install dependencies
-        run: pnpm install --frozen-lockfile
+        run: pnpm install
 
       - name: Run news crawler
         env:
