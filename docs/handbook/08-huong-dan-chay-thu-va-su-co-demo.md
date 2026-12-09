@@ -59,4 +59,6 @@ pnpm run preview   # Mở bản đã đóng gói hoàn chỉnh
 | **Máy chiếu / laptop giật khi xoay 3D** | Laptop không có GPU rời hoặc mở quá nhiều tab | Kéo xuống nhẹ nhàng hoặc bấm **`Skip to Newsroom →`** để trình diễn tốc độ các trang đọc báo; phần 3D giải thích là có tự hạ độ phân giải cho máy yếu. |
 | **Ô Live Wire báo "Fallback Local Snapshot"** | API HackerNews bên ngoài phản hồi chậm quá 2.2 giây | Tuyệt vời! Chỉ luôn cho thầy xem cơ chế *Graceful Fallback* (timeout + tự lấy snapshot cục bộ) để web không bao giờ lỗi trắng 500. |
 | **Tìm kiếm `/search` không ra kết quả khi chạy `pnpm run dev`** | `astro dev` chưa chạy bước `pagefind` | Trên bản **Netlify live** hoặc khi chạy `pnpm run build && pnpm run preview`, Pagefind luôn hoạt động đầy đủ. |
+| **Ảnh gốc từ báo ngoài bị chặn / chết link** | Hotlink bên thứ ba hết hạn hoặc chặn referrer | Trình duyệt tự chuyển sang ảnh dự phòng cục bộ một lần (`fallback-news.svg`), không lặp request và giữ nguyên khung thẻ để không vỡ bố cục. |
+| **Chuyển trang hơi chậm khi mạng yếu** | Tải route mới qua View Transitions | Thanh tiến trình mảnh 2px đầu trang chỉ hiện sau 150ms và tự đặt lại tối đa sau 10 giây nếu điều hướng bị hủy. |
 | **`git push` bị từ chối ở máy mới** | Trên GitHub vừa có commit tự động của Bot cào tin | Chạy `git pull --rebase origin main` rồi `git push` lại là xong. |

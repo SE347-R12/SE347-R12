@@ -76,6 +76,7 @@ const readerNavLinks = [
     <ClientRouter />
   </head>
   <body class="bg-[#F3F0E8] text-[#121212] antialiased">
+    <div id="navigation-progress" class="navigation-progress" aria-hidden="true" data-state="idle"></div>
     <div class="paper-grain" aria-hidden="true"></div>
 
     <header
@@ -302,7 +303,7 @@ const readerNavLinks = [
               Reader Tools
             </p>
             <a href="/news" class="hover:text-[#B83B24] hover:underline">The Newsroom</a>
-            <a href="/search" class="hover:text-[#B83B24] hover:underline">Search Articles</a>
+            <a href="/search" class="hover:text-[#B83B24] hover:underline">Search</a>
             <a href="/rss.xml" class="hover:text-[#B83B24] hover:underline">RSS Feed</a>
           </div>
 
@@ -460,8 +461,10 @@ const readerNavLinks = [
 
     <script>
       import { installNewsImageFallback } from '../lib/imageFallback';
+      import { installNavigationProgress } from '../lib/navigationProgress';
 
       let cleanupImageFallback: (() => void) | undefined;
+      installNavigationProgress();
 
       const mountSharedUiBehaviors = () => {
         cleanupImageFallback?.();

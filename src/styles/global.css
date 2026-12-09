@@ -11,8 +11,14 @@
   html {
     font-family: var(--font-body);
     scroll-behavior: auto;
+    scroll-padding-top: 5.5rem;
     background-color: #f3f0e8;
     color: #121212;
+  }
+
+  :focus-visible {
+    outline: 2px solid #b83b24;
+    outline-offset: 2px;
   }
 
   body {
@@ -38,6 +44,47 @@
 
 .font-mono-code {
   font-family: var(--font-code);
+}
+
+/* Nonblocking ClientRouter top progress bar */
+.navigation-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 60;
+  height: 2px;
+  pointer-events: none;
+  background-color: #b83b24;
+  transform-origin: left center;
+  transform: scaleX(0);
+  opacity: 0;
+  transition: transform 0.25s ease-out, opacity 0.16s ease-out;
+}
+
+.navigation-progress[data-state='loading'] {
+  opacity: 1;
+  transform: scaleX(0.72);
+  transition: transform 1.8s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.12s ease-out;
+}
+
+.navigation-progress[data-state='finishing'] {
+  opacity: 1;
+  transform: scaleX(1);
+  transition: transform 0.16s ease-out, opacity 0.16s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navigation-progress,
+  .navigation-progress[data-state='loading'],
+  .navigation-progress[data-state='finishing'] {
+    transition: none;
+  }
+
+  .navigation-progress[data-state='loading'] {
+    opacity: 1;
+    transform: scaleX(1);
+  }
 }
 
 /* Resilient fallback frame when both primary and fallback images fail */
