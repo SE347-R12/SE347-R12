@@ -457,5 +457,22 @@ const readerNavLinks = [
         applyDemoOverlay();
       })();
     </script>
+
+    <script>
+      import { installNewsImageFallback } from '../lib/imageFallback';
+
+      let cleanupImageFallback: (() => void) | undefined;
+
+      const mountSharedUiBehaviors = () => {
+        cleanupImageFallback?.();
+        cleanupImageFallback = installNewsImageFallback(document);
+      };
+
+      document.addEventListener('astro:page-load', mountSharedUiBehaviors);
+      document.addEventListener('astro:before-swap', () => {
+        cleanupImageFallback?.();
+        cleanupImageFallback = undefined;
+      });
+    </script>
   </body>
 </html>

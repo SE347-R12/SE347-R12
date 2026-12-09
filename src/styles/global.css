@@ -40,6 +40,31 @@
   font-family: var(--font-code);
 }
 
+/* Resilient fallback frame when both primary and fallback images fail */
+.news-image-frame {
+  position: relative;
+}
+
+.news-image-frame[data-fallback-failed='1'] img {
+  opacity: 0;
+}
+
+.news-image-frame[data-fallback-failed='1']::after {
+  content: attr(data-fallback-label);
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: #52504a;
+  background-color: #eae6dc;
+}
+
 /* Reading room surface themes controlled by Svelte ReadingToolbar island */
 .reading-surface {
   background-color: #f3f0e8;

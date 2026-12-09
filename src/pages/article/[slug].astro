@@ -96,13 +96,19 @@ const tocHeadings = renderedEditorial
           </p>
         </header>
 
-        <figure class="my-8 overflow-hidden rounded-none border border-[#121212]/15 bg-[#EAE6DC]">
+        <figure
+          data-fallback-label={article.title}
+          class="news-image-frame my-8 aspect-16/9 max-h-[540px] w-full overflow-hidden rounded-none border border-[#121212]/15 bg-[#EAE6DC]"
+        >
           <img
             src={coverImage}
             alt={article.title}
+            width="1200"
+            height="675"
             referrerpolicy="no-referrer"
+            data-news-image
             transition:name={`cover-${article.slug}`}
-            class="max-h-[540px] w-full object-cover"
+            class="h-full w-full object-cover"
           />
         </figure>
 

@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { applyNewsImageFallback } from '../../lib/imageFallback';
 
 export interface ExplorerArticle {
   id: string;
@@ -305,14 +306,19 @@ export default function NewsExplorer({ articles }: Props) {
 
                   <a
                     href={`/article/${article.slug}`}
-                    className="block aspect-16/10 overflow-hidden border-b border-[#121212]/15 bg-[#EAE6DC]"
+                    data-fallback-label={article.title}
+                    className="news-image-frame block aspect-16/10 overflow-hidden border-b border-[#121212]/15 bg-[#EAE6DC]"
                   >
                     <img
                       src={article.image || '/editorial-covers/fallback-news.svg'}
                       alt={article.title}
+                      width={640}
+                      height={400}
                       loading="lazy"
                       decoding="async"
                       referrerPolicy="no-referrer"
+                      data-news-image=""
+                      onError={(e) => applyNewsImageFallback(e.currentTarget)}
                       className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                     />
                   </a>
@@ -320,7 +326,7 @@ export default function NewsExplorer({ articles }: Props) {
                   <div className="flex flex-1 flex-col justify-between p-4">
                     <div>
                       <p className="mb-1.5 truncate font-mono-code text-[11px] uppercase tracking-wider text-[#52504A]">
-                        {article.source}
+                        {article.source} · {article.readingTime} min read
                       </p>
                       <h3 className="font-editorial text-lg font-semibold leading-snug text-[#121212] transition-colors group-hover:text-[#B83B24]">
                         <a href={`/article/${article.slug}`}>{article.title}</a>
@@ -330,12 +336,18 @@ export default function NewsExplorer({ articles }: Props) {
                       </p>
                     </div>
 
-                    <div className="mt-4 flex items-center justify-between border-t border-[#121212]/12 pt-3 font-mono-code text-[11px] uppercase tracking-wider text-[#52504A]">
-                      <span>{article.readingTime} min read</span>
+                    <div className="mt-4 flex items-center justify-between gap-2 border-t border-[#121212]/12 pt-2 font-mono-code text-[11px] uppercase tracking-wider text-[#52504A]">
+                      <a
+                        href={`/article/${article.slug}`}
+                        className="inline-flex min-h-11 items-center gap-1 pr-2 font-bold text-[#121212] transition-colors hover:text-[#B83B24]"
+                      >
+                        <span>Read story</span>
+                        <span aria-hidden="true">→</span>
+                      </a>
                       <button
                         type="button"
                         onClick={() => toggleBookmark(article)}
-                        className={`cursor-pointer rounded-none border px-2.5 py-1 font-semibold transition-colors ${
+                        className={`inline-flex min-h-11 cursor-pointer items-center rounded-none border px-3 py-1 font-semibold transition-colors ${
                           isSaved
                             ? 'border-[#B83B24] bg-[#B83B24] text-[#F3F0E8]'
                             : 'border-[#121212]/25 bg-[#FAF8F3] text-[#121212] hover:border-[#121212] hover:bg-[#121212] hover:text-[#F3F0E8]'
