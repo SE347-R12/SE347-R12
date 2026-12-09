@@ -39,6 +39,7 @@ Trong `src/pages/`, **tên file chính là địa chỉ URL**:
 - `src/pages/search.astro` → `/search`
 - `src/pages/architecture.astro` → `/architecture`
 - `src/pages/docs/index.astro` → `/docs`
+- `src/pages/category/[slug]/[...page].astro` → `/category/world`, `/category/world/2`... (phân trang tĩnh không cần JS)
 - `src/pages/article/[slug].astro` → `[slug]` giống như ô điền khuyết, tự động sinh hàng chục trang `/article/ten-bai-bao`!
 
 ---

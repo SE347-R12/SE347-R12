@@ -1,0 +1,115 @@
+---
+interface Props {
+  currentPage: number;
+  lastPage: number;
+  basePath: string;
+  prevUrl?: string;
+  nextUrl?: string;
+  label?: string;
+}
+
+const {
+  currentPage,
+  lastPage,
+  basePath,
+  prevUrl,
+  nextUrl,
+  label = 'Pagination',
+} = Astro.props;
+
+const pageHref = (pageNum: number) => (pageNum <= 1 ? basePath : `${basePath}/${pageNum}`);
+
+const pageItems: Array<number | 'ellipsis'> = (() => {
+  if (lastPage <= 7) {
+    return Array.from({ length: lastPage }, (_, i) => i + 1);
+  }
+  const items: Array<number | 'ellipsis'> = [1];
+  const left = Math.max(2, currentPage - 1);
+  const right = Math.min(lastPage - 1, currentPage + 1);
+  if (left > 2) items.push('ellipsis');
+  for (let p = left; p <= right; p++) items.push(p);
+  if (right < lastPage - 1) items.push('ellipsis');
+  items.push(lastPage);
+  return items;
+})();
+---
+
+{
+  lastPage > 1 && (
+    <nav
+      aria-label={label}
+      data-island="static"
+      data-island-label="Static Pagination · 0KB JS"
+      class="flex flex-wrap items-center justify-between gap-3 border-t border-[#121212]/20 pt-6 font-mono-code text-xs uppercase tracking-wider"
+    >
+      <span class="text-[#52504A]">
+        Page <strong class="text-[#121212]">{currentPage}</strong> of{' '}
+        <strong class="text-[#121212]">{lastPage}</strong>
+      </span>
+
+      <div class="flex flex-wrap items-center gap-1.5">
+        {
+          prevUrl ? (
+            <a
+              href={prevUrl}
+              rel="prev"
+              class="inline-flex min-h-11 items-center rounded-none border border-[#121212]/25 bg-[#FAF8F3] px-3.5 font-semibold text-[#121212] transition-colors hover:border-[#121212] hover:bg-[#121212] hover:text-[#F3F0E8]"
+            >
+              ← Prev
+            </a>
+          ) : (
+            <span
+              aria-disabled="true"
+              class="inline-flex min-h-11 items-center rounded-none border border-[#121212]/15 bg-[#F3F0E8] px-3.5 font-semibold text-[#52504A]/50"
+            >
+              ← Prev
+            </span>
+          )
+        }
+
+        {
+          pageItems.map((entry) =>
+            entry === 'ellipsis' ? (
+              <span class="px-2 text-[#52504A]" aria-hidden="true">
+                …
+              </span>
+            ) : entry === currentPage ? (
+              <span
+                aria-current="page"
+                class="inline-flex min-h-11 min-w-11 items-center justify-center rounded-none border border-[#121212] bg-[#121212] px-3 font-semibold text-[#F3F0E8]"
+              >
+                {entry}
+              </span>
+            ) : (
+              <a
+                href={pageHref(entry)}
+                class="inline-flex min-h-11 min-w-11 items-center justify-center rounded-none border border-[#121212]/20 bg-[#FAF8F3] px-3 font-semibold text-[#121212] transition-colors hover:border-[#121212] hover:bg-[#121212] hover:text-[#F3F0E8]"
+              >
+                {entry}
+              </a>
+            )
+          )
+        }
+
+        {
+          nextUrl ? (
+            <a
+              href={nextUrl}
+              rel="next"
+              class="inline-flex min-h-11 items-center rounded-none border border-[#121212]/25 bg-[#FAF8F3] px-3.5 font-semibold text-[#121212] transition-colors hover:border-[#121212] hover:bg-[#121212] hover:text-[#F3F0E8]"
+            >
+              Next →
+            </a>
+          ) : (
+            <span
+              aria-disabled="true"
+              class="inline-flex min-h-11 items-center rounded-none border border-[#121212]/15 bg-[#F3F0E8] px-3.5 font-semibold text-[#52504A]/50"
+            >
+              Next →
+            </span>
+          )
+        }
+      </div>
+    </nav>
+  )
+}
