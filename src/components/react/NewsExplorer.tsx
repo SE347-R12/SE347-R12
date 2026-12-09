@@ -1,5 +1,13 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { applyNewsImageFallback } from '../../lib/imageFallback';
+import {
+  DEFAULT_EXPLORER_STATE,
+  DEFAULT_PAGE_SIZE,
+  paginateArticles,
+  parseExplorerState,
+  serializeExplorerState,
+  type ExplorerState,
+} from '../../lib/newsExplorerState';
 
 export interface ExplorerArticle {
   id: string;
@@ -28,7 +36,6 @@ interface Props {
 }
 
 const BOOKMARK_STORAGE_KEY = 'astrapress_bookmarks';
-const PAGE_SIZE = 18;
 
 const CATEGORY_TABS = [
   { value: 'all', label: 'All' },
@@ -40,13 +47,38 @@ const CATEGORY_TABS = [
   { value: 'culture', label: 'Culture' },
 ];
 
+function buildPageWindow(current: number, total: number): Array<number | 'ellipsis'> {
+  if (total <= 7) {
+    return Array.from({ length: total }, (_, idx) => idx + 1);
+  }
+  const pages: Array<number | 'ellipsis'> = [1];
+  const left = Math.max(2, current - 1);
+  const right = Math.min(total - 1, current + 1);
+
+  if (left > 2) pages.push('ellipsis');
+  for (let p = left; p <= right; p++) {
+    pages.push(p);
+  }
+  if (right < total - 1) pages.push('ellipsis');
+  pages.push(total);
+  return pages;
+}
+
+function buildUrlWithParams(params: URLSearchParams): string {
+  const qs = params.toString();
+  const hash = window.location.hash || '';
+  return qs ? `${window.location.pathname}?${qs}${hash}` : `${window.location.pathname}${hash}`;
+}
+
 export default function NewsExplorer({ articles }: Props) {
-  const [selectedCategory, setSelectedCategory] = useState<string>('all');
-  const [selectedSource, setSelectedSource] = useState<string>('all');
-  const [query, setQuery] = useState<string>('');
-  const [visibleCount, setVisibleCount] = useState<number>(PAGE_SIZE);
+  const [explorerState, setExplorerState] = useState<ExplorerState>(DEFAULT_EXPLORER_STATE);
   const [bookmarks, setBookmarks] = useState<BookmarkEntry[]>([]);
-  const [showBookmarks, setShowBookmarks] = useState<boolean>(false);
+  const hydratedRef = useRef(false);
+  const searchTimerRef = useRef<number | undefined>(undefined);
+  const sectionRef = useRef<HTMLElement | null>(null);
+  const headingRef = useRef<HTMLHeadingElement | null>(null);
+  const sourceSelectId = useId();
+  const queryInputId = useId();
 
   const categoryCounts = useMemo(() => {
     const counts: Record<string, number> = {
@@ -92,8 +124,23 @@ export default function NewsExplorer({ articles }: Props) {
   }, []);
 
   useEffect(() => {
-    setVisibleCount(PAGE_SIZE);
-  }, [selectedCategory, selectedSource, query]);
+    const syncFromLocation = () => {
+      const parsed = parseExplorerState(
+        new URLSearchParams(window.location.search),
+        sourceOptions
+      );
+      setExplorerState(parsed);
+    };
+
+    syncFromLocation();
+    hydratedRef.current = true;
+
+    window.addEventListener('popstate', syncFromLocation);
+    return () => {
+      window.removeEventListener('popstate', syncFromLocation);
+      window.clearTimeout(searchTimerRef.current);
+    };
+  }, [sourceOptions]);
 
   const bookmarkedSlugs = useMemo(
     () => new Set(bookmarks.map((b) => b.slug)),
@@ -118,22 +165,55 @@ export default function NewsExplorer({ articles }: Props) {
     persistBookmarks(updated);
   };
 
-  const removeBookmark = (slug: string) => {
-    persistBookmarks(bookmarks.filter((b) => b.slug !== slug));
+  const commitUrl = (nextState: ExplorerState, mode: 'push' | 'replace') => {
+    if (!hydratedRef.current || typeof window === 'undefined') return;
+    const nextUrl = buildUrlWithParams(serializeExplorerState(nextState));
+    const currentUrl = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+    if (nextUrl === currentUrl) return;
+    if (mode === 'push') {
+      window.history.pushState(null, '', nextUrl);
+    } else {
+      window.history.replaceState(null, '', nextUrl);
+    }
+  };
+
+  const updateFilterState = (patch: Partial<ExplorerState>) => {
+    window.clearTimeout(searchTimerRef.current);
+    const next: ExplorerState = {
+      ...explorerState,
+      ...patch,
+      page: 1,
+    };
+    setExplorerState(next);
+    commitUrl(next, 'push');
+  };
+
+  const handleQueryChange = (nextQuery: string) => {
+    const next: ExplorerState = {
+      ...explorerState,
+      query: nextQuery,
+      page: 1,
+    };
+    setExplorerState(next);
+    window.clearTimeout(searchTimerRef.current);
+    searchTimerRef.current = window.setTimeout(() => {
+      commitUrl(next, 'replace');
+    }, 250);
   };
 
   const filteredArticles = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = explorerState.query.trim().toLowerCase();
     return articles.filter((item) => {
-      if (selectedCategory === 'editorial' && item.kind !== 'editorial') return false;
+      if (explorerState.saved && !bookmarkedSlugs.has(item.slug)) return false;
+      if (explorerState.category === 'editorial' && item.kind !== 'editorial') return false;
       if (
-        selectedCategory !== 'all' &&
-        selectedCategory !== 'editorial' &&
-        item.category !== selectedCategory
+        explorerState.category !== 'all' &&
+        explorerState.category !== 'editorial' &&
+        item.category !== explorerState.category
       ) {
         return false;
       }
-      if (selectedSource !== 'all' && item.source !== selectedSource) return false;
+      if (explorerState.source !== 'all' && item.source !== explorerState.source) return false;
       if (
         q &&
         !item.title.toLowerCase().includes(q) &&
@@ -144,34 +224,92 @@ export default function NewsExplorer({ articles }: Props) {
       }
       return true;
     });
-  }, [articles, selectedCategory, selectedSource, query]);
+  }, [articles, explorerState, bookmarkedSlugs]);
 
-  const visibleArticles = filteredArticles.slice(0, visibleCount);
-  const remainingCount = Math.max(0, filteredArticles.length - visibleArticles.length);
+  const paginated = useMemo(
+    () => paginateArticles(filteredArticles, explorerState.page, DEFAULT_PAGE_SIZE),
+    [filteredArticles, explorerState.page]
+  );
+
+  // Keep URL aligned if filtering or unbookmarking clamped the requested page
+  useEffect(() => {
+    if (!hydratedRef.current) return;
+    if (explorerState.page !== paginated.page) {
+      const clampedState = { ...explorerState, page: paginated.page };
+      setExplorerState(clampedState);
+      commitUrl(clampedState, 'replace');
+    }
+  }, [explorerState, paginated.page]);
+
+  const goToPage = (targetPage: number) => {
+    const bounded = Math.min(Math.max(1, targetPage), Math.max(1, paginated.pageCount));
+    if (bounded === paginated.page) return;
+    window.clearTimeout(searchTimerRef.current);
+    const next: ExplorerState = { ...explorerState, page: bounded };
+    setExplorerState(next);
+    commitUrl(next, 'push');
+
+    headingRef.current?.focus({ preventScroll: true });
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    sectionRef.current?.scrollIntoView({
+      behavior: reduced ? 'auto' : 'smooth',
+      block: 'start',
+    });
+  };
+
+  const clearAllFilters = () => {
+    window.clearTimeout(searchTimerRef.current);
+    setExplorerState(DEFAULT_EXPLORER_STATE);
+    commitUrl(DEFAULT_EXPLORER_STATE, 'push');
+  };
+
+  const hasActiveFilters =
+    explorerState.category !== 'all' ||
+    explorerState.source !== 'all' ||
+    explorerState.query.trim().length > 0 ||
+    explorerState.saved;
+
+  const pageWindow = buildPageWindow(paginated.page, paginated.pageCount);
 
   return (
     <section
+      ref={sectionRef}
       data-island="react"
       data-island-label="React 19 Island · client:idle"
-      className="rounded-none border border-[#121212]/15 bg-[#FAF8F3] p-5 sm:p-6"
+      className="scroll-mt-24 rounded-none border border-[#121212]/15 bg-[#FAF8F3] p-4 sm:p-6"
     >
       <div className="flex flex-col gap-4 border-b border-[#121212]/20 pb-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <p className="font-mono-code text-xs font-semibold uppercase tracking-widest text-[#B83B24]">
-              Browse by Desk
+              Browse &amp; Filter Dispatches
             </p>
-            <h2 className="mt-1 font-editorial text-2xl font-semibold text-[#121212] sm:text-3xl">
-              Latest Dispatches ({filteredArticles.length} stories)
+            <h2
+              ref={headingRef}
+              tabIndex={-1}
+              className="mt-1 font-editorial text-2xl font-semibold text-[#121212] outline-none sm:text-3xl"
+            >
+              {explorerState.saved ? 'Saved Reading List' : 'Latest Dispatches'} (
+              {paginated.total} {paginated.total === 1 ? 'story' : 'stories'})
             </h2>
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
+            {explorerState.saved && bookmarks.length > 0 && (
+              <button
+                type="button"
+                onClick={() => persistBookmarks([])}
+                className="inline-flex min-h-11 cursor-pointer items-center rounded-none border border-[#B83B24]/40 bg-[#F3F0E8] px-3 py-1.5 font-mono-code text-xs font-semibold uppercase tracking-wider text-[#B83B24] transition-colors hover:bg-[#B83B24] hover:text-[#F3F0E8]"
+              >
+                Clear Saved
+              </button>
+            )}
             <button
               type="button"
-              onClick={() => setShowBookmarks((v) => !v)}
-              className={`cursor-pointer rounded-none border px-3.5 py-1.5 font-mono-code text-xs font-semibold uppercase tracking-wider transition-colors ${
-                showBookmarks
+              aria-pressed={explorerState.saved}
+              onClick={() => updateFilterState({ saved: !explorerState.saved })}
+              className={`inline-flex min-h-11 cursor-pointer items-center rounded-none border px-3.5 py-1.5 font-mono-code text-xs font-semibold uppercase tracking-wider transition-colors ${
+                explorerState.saved
                   ? 'border-[#121212] bg-[#121212] text-[#F3F0E8]'
                   : 'border-[#121212]/25 bg-[#F3F0E8] text-[#121212] hover:border-[#B83B24] hover:text-[#B83B24]'
               }`}
@@ -181,118 +319,107 @@ export default function NewsExplorer({ articles }: Props) {
           </div>
         </div>
 
-        <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
-          <div className="flex flex-wrap gap-1.5">
-            {CATEGORY_TABS.map((tab) => (
-              <button
-                key={tab.value}
-                type="button"
-                onClick={() => setSelectedCategory(tab.value)}
-                className={`cursor-pointer rounded-none border px-3 py-1.5 font-mono-code text-xs font-semibold uppercase tracking-wider transition-colors ${
-                  selectedCategory === tab.value
-                    ? 'border-[#121212] bg-[#121212] text-[#F3F0E8]'
-                    : 'border-[#121212]/15 bg-[#F3F0E8] text-[#52504A] hover:border-[#121212] hover:text-[#121212]'
-                }`}
-              >
-                {tab.label} ({categoryCounts[tab.value] ?? 0})
-              </button>
-            ))}
+        <div className="flex flex-col gap-3">
+          <div
+            role="tablist"
+            aria-label="Filter dispatches by desk"
+            className="flex items-center gap-1.5 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible sm:pb-0"
+          >
+            {CATEGORY_TABS.map((tab) => {
+              const isSelected = explorerState.category === tab.value;
+              return (
+                <button
+                  key={tab.value}
+                  type="button"
+                  role="tab"
+                  aria-selected={isSelected}
+                  onClick={() => updateFilterState({ category: tab.value })}
+                  className={`inline-flex min-h-11 shrink-0 cursor-pointer items-center rounded-none border px-3 py-1.5 font-mono-code text-xs font-semibold uppercase tracking-wider transition-colors ${
+                    isSelected
+                      ? 'border-[#121212] bg-[#121212] text-[#F3F0E8]'
+                      : 'border-[#121212]/20 bg-[#F3F0E8] text-[#52504A] hover:border-[#121212] hover:text-[#121212]'
+                  }`}
+                >
+                  {tab.label} ({categoryCounts[tab.value] ?? 0})
+                </button>
+              );
+            })}
           </div>
 
-          <div className="flex flex-col gap-2 sm:flex-row sm:items-center">
-            <select
-              aria-label="Filter by source"
-              value={selectedSource}
-              onChange={(e) => setSelectedSource(e.target.value)}
-              className="rounded-none border border-[#121212]/25 bg-[#F3F0E8] px-3.5 py-2 font-mono-code text-xs font-medium text-[#121212] outline-none focus:border-[#B83B24]"
-            >
-              <option value="all">All Sources ({sourceOptions.length})</option>
-              {sourceOptions.map((src) => (
-                <option key={src} value={src}>
-                  {src}
-                </option>
-              ))}
-            </select>
+          <div className="grid gap-2.5 sm:grid-cols-2 lg:flex lg:items-end lg:justify-between">
+            <div className="flex flex-col gap-1 lg:w-64">
+              <label
+                htmlFor={sourceSelectId}
+                className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[#52504A]"
+              >
+                Publication Source
+              </label>
+              <select
+                id={sourceSelectId}
+                value={explorerState.source}
+                onChange={(e) => updateFilterState({ source: e.target.value })}
+                className="min-h-11 w-full rounded-none border border-[#121212]/25 bg-[#F3F0E8] px-3.5 py-2 font-mono-code text-xs font-medium text-[#121212] focus-visible:outline-2 focus-visible:outline-[#B83B24]"
+              >
+                <option value="all">All Sources ({sourceOptions.length})</option>
+                {sourceOptions.map((src) => (
+                  <option key={src} value={src}>
+                    {src}
+                  </option>
+                ))}
+              </select>
+            </div>
 
-            <input
-              type="search"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Filter by headline or source..."
-              className="w-full rounded-none border border-[#121212]/25 bg-[#F3F0E8] px-4 py-2 text-sm text-[#121212] outline-none focus:border-[#B83B24] sm:w-64"
-            />
+            <div className="flex flex-1 flex-col gap-1 lg:max-w-sm">
+              <label
+                htmlFor={queryInputId}
+                className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[#52504A]"
+              >
+                Filter Headlines
+              </label>
+              <input
+                id={queryInputId}
+                type="search"
+                value={explorerState.query}
+                onChange={(e) => handleQueryChange(e.target.value)}
+                placeholder="Keyword, topic, or source..."
+                className="min-h-11 w-full rounded-none border border-[#121212]/25 bg-[#F3F0E8] px-4 py-2 text-sm text-[#121212] focus-visible:outline-2 focus-visible:outline-[#B83B24]"
+              />
+            </div>
+
+            {hasActiveFilters && (
+              <button
+                type="button"
+                onClick={clearAllFilters}
+                className="inline-flex min-h-11 cursor-pointer items-center justify-center rounded-none border border-[#121212]/25 bg-[#F3F0E8] px-4 py-2 font-mono-code text-xs font-semibold uppercase tracking-wider text-[#121212] transition-colors hover:border-[#B83B24] hover:text-[#B83B24]"
+              >
+                Reset Filters
+              </button>
+            )}
           </div>
         </div>
       </div>
 
-      {showBookmarks && (
-        <div className="mt-4 rounded-none border border-[#121212]/25 bg-[#EAE6DC] p-4">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <h3 className="font-mono-code text-xs font-bold uppercase tracking-widest text-[#121212]">
-              Saved Stories
-            </h3>
-            <div className="flex items-center gap-3 font-mono-code text-xs">
-              {bookmarks.length > 0 && (
-                <button
-                  type="button"
-                  onClick={() => persistBookmarks([])}
-                  className="cursor-pointer uppercase text-[#B83B24] hover:underline"
-                >
-                  Clear All
-                </button>
-              )}
-              <button
-                type="button"
-                onClick={() => setShowBookmarks(false)}
-                className="cursor-pointer uppercase text-[#121212] hover:underline"
-              >
-                Close
-              </button>
-            </div>
-          </div>
-          {bookmarks.length === 0 ? (
-            <p className="mt-2 text-sm text-[#52504A]">
-              No saved articles yet. Click “+ SAVE” on any dispatch card below.
-            </p>
-          ) : (
-            <ul className="mt-3 grid gap-2 sm:grid-cols-2">
-              {bookmarks.map((b) => (
-                <li
-                  key={b.slug}
-                  className="flex items-center justify-between gap-2 rounded-none border border-[#121212]/15 bg-[#FAF8F3] px-3 py-2 text-sm"
-                >
-                  <a
-                    href={`/article/${b.slug}`}
-                    className="truncate font-medium text-[#121212] hover:text-[#B83B24]"
-                  >
-                    {b.title}
-                  </a>
-                  <div className="flex shrink-0 items-center gap-2">
-                    <span className="font-mono-code text-[11px] text-[#52504A]">{b.source}</span>
-                    <button
-                      type="button"
-                      aria-label={`Remove bookmark ${b.title}`}
-                      onClick={() => removeBookmark(b.slug)}
-                      className="cursor-pointer rounded-none px-1.5 py-0.5 font-mono-code text-xs text-[#52504A] hover:bg-[#121212] hover:text-[#F3F0E8]"
-                    >
-                      ×
-                    </button>
-                  </div>
-                </li>
-              ))}
-            </ul>
+      {paginated.items.length === 0 ? (
+        <div className="py-12 text-center">
+          <p className="font-mono-code text-xs uppercase tracking-wider text-[#52504A]">
+            {explorerState.saved && bookmarks.length === 0
+              ? 'No saved articles yet. Click “+ SAVE” on any dispatch card to keep it here.'
+              : 'No articles match the current filters.'}
+          </p>
+          {hasActiveFilters && (
+            <button
+              type="button"
+              onClick={clearAllFilters}
+              className="mt-4 inline-flex min-h-11 cursor-pointer items-center rounded-none border border-[#121212] bg-[#121212] px-5 py-2 font-mono-code text-xs font-semibold uppercase tracking-wider text-[#F3F0E8] transition-colors hover:border-[#B83B24] hover:bg-[#B83B24]"
+            >
+              Show All Dispatches
+            </button>
           )}
-        </div>
-      )}
-
-      {visibleArticles.length === 0 ? (
-        <div className="py-12 text-center font-mono-code text-xs uppercase tracking-wider text-[#52504A]">
-          No articles match the current filters.
         </div>
       ) : (
         <>
           <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {visibleArticles.map((article) => {
+            {paginated.items.map((article) => {
               const isSaved = bookmarkedSlugs.has(article.slug);
               return (
                 <article
@@ -362,16 +489,58 @@ export default function NewsExplorer({ articles }: Props) {
             })}
           </div>
 
-          {remainingCount > 0 && (
-            <div className="mt-8 flex justify-center">
-              <button
-                type="button"
-                onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}
-                className="cursor-pointer rounded-none border border-[#121212] bg-[#121212] px-6 py-2.5 font-mono-code text-xs font-semibold uppercase tracking-wider text-[#F3F0E8] transition-colors hover:bg-[#B83B24] hover:border-[#B83B24]"
-              >
-                Load More (+{Math.min(PAGE_SIZE, remainingCount)} / {remainingCount} remaining)
-              </button>
-            </div>
+          {paginated.pageCount > 1 && (
+            <nav
+              aria-label="Newsroom pagination"
+              className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-[#121212]/15 pt-5 font-mono-code text-xs uppercase tracking-wider"
+            >
+              <span className="text-[#52504A]">
+                Page <strong className="text-[#121212]">{paginated.page}</strong> of{' '}
+                <strong className="text-[#121212]">{paginated.pageCount}</strong>
+              </span>
+
+              <div className="flex flex-wrap items-center gap-1.5">
+                <button
+                  type="button"
+                  disabled={paginated.page <= 1}
+                  onClick={() => goToPage(paginated.page - 1)}
+                  className="inline-flex min-h-11 cursor-pointer items-center rounded-none border border-[#121212]/25 bg-[#F3F0E8] px-3.5 font-semibold text-[#121212] transition-colors hover:border-[#121212] disabled:cursor-not-allowed disabled:opacity-40"
+                >
+                  ← Prev
+                </button>
+
+                {pageWindow.map((entry, idx) =>
+                  entry === 'ellipsis' ? (
+                    <span key={`ellipsis-${idx}`} className="px-2 text-[#52504A]" aria-hidden="true">
+                      …
+                    </span>
+                  ) : (
+                    <button
+                      key={entry}
+                      type="button"
+                      aria-current={entry === paginated.page ? 'page' : undefined}
+                      onClick={() => goToPage(entry)}
+                      className={`inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-none border px-3 font-semibold transition-colors ${
+                        entry === paginated.page
+                          ? 'border-[#121212] bg-[#121212] text-[#F3F0E8]'
+                          : 'border-[#121212]/20 bg-[#F3F0E8] text-[#121212] hover:border-[#121212]'
+                      }`}
+                    >
+                      {entry}
+                    </button>
+                  )
+                )}
+
+                <button
+                  type="button"
+                  disabled={paginated.page >= paginated.pageCount}
+                  onClick={() => goToPage(paginated.page + 1)}
+                  className="inline-flex min-h-11 cursor-pointer items-center rounded-none border border-[#121212]/25 bg-[#F3F0E8] px-3.5 font-semibold text-[#121212] transition-colors hover:border-[#121212] disabled:cursor-not-allowed disabled:opacity-40"
+                >
+                  Next →
+                </button>
+              </div>
+            </nav>
           )}
         </>
       )}

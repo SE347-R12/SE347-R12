@@ -4,7 +4,6 @@ import NewsCard from '../../components/astro/NewsCard.astro';
 import LiveBreakingWidget from '../../components/server/LiveBreakingWidget.astro';
 import NewsExplorer, { type ExplorerArticle } from '../../components/react/NewsExplorer';
 import {
-  CATEGORIES,
   formatDateVi,
   getAllUnifiedArticles,
   getCategoryMeta,
@@ -65,35 +64,29 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
   title="The Newsroom"
   description="Daily synthesized coverage across Technology, World, Science, Vietnam, and Culture on AstraPress."
 >
-  <div class="space-y-10">
-    <!-- Clean Newspaper Masthead -->
+  <div class="space-y-8 sm:space-y-10">
+    <!-- Compact Newspaper Masthead (no duplicate category bar) -->
     <div
       data-island="static"
       data-island-label="Static Masthead · 0KB JS"
-      class="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[#121212] pb-5"
+      class="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[#121212] pb-4"
     >
       <div>
         <p class="font-mono-code text-xs font-semibold uppercase tracking-widest text-[#B83B24]">
           {todayFormatted} · {allArticles.length} stories · {totalSourcesCount} sources
         </p>
-        <h1 class="mt-1 font-editorial text-4xl font-semibold tracking-tight text-[#121212] sm:text-5xl">
+        <h1 class="mt-1 font-editorial text-3xl font-semibold tracking-tight text-[#121212] sm:text-5xl">
           The Newsroom
         </h1>
       </div>
 
-      <div class="flex flex-wrap gap-2">
-        {
-          CATEGORIES.map((cat) => (
-            <a
-              href={`/category/${cat.slug}`}
-              class="rounded-none border border-[#121212]/20 bg-[#FAF8F3] px-3 py-1.5 font-mono-code text-xs font-semibold uppercase tracking-wider text-[#121212] transition-colors hover:border-[#121212] hover:bg-[#121212] hover:text-[#F3F0E8]"
-            >
-              {cat.label}
-            </a>
-          ))
-        }
-      </div>
+      <p class="max-w-md text-xs leading-relaxed text-[#52504A] sm:text-right sm:text-sm">
+        Filter dispatches by desk, source, or keyword, then open any story or save it for later reading.
+      </p>
     </div>
+
+    <!-- Interactive News Explorer (positioned immediately below masthead for mobile-first lookup) -->
+    <NewsExplorer client:idle articles={explorerPayload} />
 
     <!-- Live International Wire -->
     <LiveBreakingWidget server:defer>
@@ -167,7 +160,7 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
               <span class="font-semibold text-[#121212]">{leadArticle.source}</span>
               <a
                 href={`/article/${leadArticle.slug}`}
-                class="font-bold text-[#B83B24] hover:underline"
+                class="inline-flex min-h-11 items-center font-bold text-[#B83B24] hover:underline"
               >
                 Read full story ({leadArticle.readingTime} min) →
               </a>
@@ -218,23 +211,20 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
       )
     }
 
-    <!-- Interactive News Explorer -->
-    <NewsExplorer client:idle articles={explorerPayload} />
-
-    <!-- Editorial Features -->
+    <!-- Editorial Features (aligned in consistent surface container) -->
     {
       secondaryEditorial.length > 0 && (
         <section
           data-island="static"
           data-island-label="Static Editorial Archive · 0KB JS"
-          class="space-y-5"
+          class="space-y-5 rounded-none border border-[#121212]/15 bg-[#FAF8F3] p-5 sm:p-6"
         >
-          <div class="flex items-end justify-between border-b-2 border-[#121212] pb-3">
+          <div class="flex items-end justify-between border-b border-[#121212]/20 pb-3">
             <div>
               <p class="font-mono-code text-xs font-semibold uppercase tracking-widest text-[#B83B24]">
                 Editorial Desk
               </p>
-              <h2 class="font-editorial text-2xl font-semibold text-[#121212] sm:text-3xl">
+              <h2 class="mt-1 font-editorial text-2xl font-semibold text-[#121212] sm:text-3xl">
                 Features &amp; In-Depth Analysis
               </h2>
             </div>
