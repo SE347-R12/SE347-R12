@@ -1,4 +1,14 @@
 <script lang="ts">
+  import {
+    DEFAULT_READING_PREFERENCES,
+    MAX_READING_FONT_SIZE,
+    MIN_READING_FONT_SIZE,
+    clampReadingFontSize,
+    loadReadingPreferences,
+    saveReadingPreferences,
+    type ReadingTheme,
+  } from '../../lib/readingPreferences';
+
   interface Props {
     slug: string;
     title: string;
@@ -10,13 +20,34 @@
 
   const BOOKMARK_KEY = 'astrapress_bookmarks';
 
-  let fontSize = $state(18);
-  let theme = $state<'light' | 'sepia' | 'dark'>('light');
+  let fontSize = $state(DEFAULT_READING_PREFERENCES.fontSize);
+  let theme = $state<ReadingTheme>(DEFAULT_READING_PREFERENCES.theme);
+  let prefsReady = $state(false);
   let progress = $state(0);
   let isSaved = $state(false);
   let canSpeak = $state(false);
   let isSpeaking = $state(false);
   let copied = $state(false);
+
+  function applySurfaceStyles(nextTheme: ReadingTheme, nextSize: number) {
+    const surface = document.getElementById('article-reading-surface');
+    if (surface) {
+      surface.setAttribute('data-reading-theme', nextTheme);
+      surface.style.setProperty('--article-font-size', `${nextSize}px`);
+    }
+  }
+
+  function setTheme(nextTheme: ReadingTheme) {
+    theme = nextTheme;
+    applySurfaceStyles(theme, fontSize);
+    saveReadingPreferences({ version: 1, theme, fontSize });
+  }
+
+  function adjustFontSize(delta: number) {
+    fontSize = clampReadingFontSize(fontSize + delta);
+    applySurfaceStyles(theme, fontSize);
+    saveReadingPreferences({ version: 1, theme, fontSize });
+  }
 
   function syncBookmarkState() {
     try {
@@ -91,11 +122,16 @@
   }
 
   $effect(() => {
-    const surface = document.getElementById('article-reading-surface');
-    if (surface) {
-      surface.setAttribute('data-reading-theme', theme);
-      surface.style.setProperty('--article-font-size', `${fontSize}px`);
-    }
+    const loaded = loadReadingPreferences();
+    theme = loaded.theme;
+    fontSize = loaded.fontSize;
+    prefsReady = true;
+    applySurfaceStyles(theme, fontSize);
+  });
+
+  $effect(() => {
+    if (!prefsReady) return;
+    applySurfaceStyles(theme, fontSize);
   });
 
   $effect(() => {
@@ -130,61 +166,73 @@
 <aside
   data-island="svelte"
   data-island-label="Svelte 5 Island · client:visible"
-  class="sticky top-16 z-30 rounded-none border border-[#121212]/25 bg-[#F3F0E8]/95 p-3.5 text-[#121212] backdrop-blur"
+  class="reading-toolbar sticky top-16 z-30 rounded-none p-3.5 backdrop-blur"
 >
   <div class="flex flex-wrap items-center justify-between gap-3">
     <div class="flex items-center gap-2 font-mono-code text-xs uppercase tracking-wider">
-      <span class="border border-[#121212] bg-[#121212] px-2.5 py-1 font-semibold text-[#F3F0E8]">
+      <span
+        class="border px-2.5 py-1 font-semibold"
+        style="background-color: var(--reading-active-bg); color: var(--reading-active-fg); border-color: var(--reading-active-bg);"
+      >
         Reading · {progress}%
       </span>
     </div>
 
     <div class="flex flex-wrap items-center gap-2 font-mono-code text-xs">
-      <div class="inline-flex items-center rounded-none border border-[#121212]/20 bg-[#FAF8F3]">
+      <div class="reading-toolbar-group inline-flex items-center rounded-none">
         <button
           type="button"
-          onclick={() => (fontSize = Math.max(15, fontSize - 1))}
-          class="cursor-pointer rounded-none px-2.5 py-1 font-semibold hover:bg-[#121212] hover:text-[#F3F0E8]"
+          onclick={() => adjustFontSize(-1)}
+          disabled={fontSize <= MIN_READING_FONT_SIZE}
+          class="reading-toolbar-btn cursor-pointer rounded-none px-2.5 py-1.5 font-semibold disabled:cursor-not-allowed disabled:opacity-45"
           title="Decrease font size"
+          aria-label="Decrease font size"
         >
           A-
         </button>
-        <span class="border-x border-[#121212]/15 px-2 py-1 text-[#52504A]">{fontSize}px</span>
+        <span
+          class="reading-muted border-x px-2 py-1.5"
+          style="border-color: var(--reading-border);"
+        >
+          {fontSize}px
+        </span>
         <button
           type="button"
-          onclick={() => (fontSize = Math.min(23, fontSize + 1))}
-          class="cursor-pointer rounded-none px-2.5 py-1 font-semibold hover:bg-[#121212] hover:text-[#F3F0E8]"
+          onclick={() => adjustFontSize(1)}
+          disabled={fontSize >= MAX_READING_FONT_SIZE}
+          class="reading-toolbar-btn cursor-pointer rounded-none px-2.5 py-1.5 font-semibold disabled:cursor-not-allowed disabled:opacity-45"
           title="Increase font size"
+          aria-label="Increase font size"
         >
           A+
         </button>
       </div>
 
-      <div class="inline-flex items-center rounded-none border border-[#121212]/20 bg-[#FAF8F3]">
+      <div class="reading-toolbar-group inline-flex items-center rounded-none" role="group" aria-label="Reading theme">
         <button
           type="button"
-          onclick={() => (theme = 'light')}
-          class={`cursor-pointer rounded-none px-2.5 py-1 font-semibold uppercase tracking-wider ${
-            theme === 'light' ? 'bg-[#121212] text-[#F3F0E8]' : 'text-[#52504A] hover:text-[#121212]'
-          }`}
+          data-active={theme === 'light'}
+          aria-pressed={theme === 'light'}
+          onclick={() => setTheme('light')}
+          class="reading-toolbar-btn cursor-pointer rounded-none px-2.5 py-1.5 font-semibold uppercase tracking-wider"
         >
           Light
         </button>
         <button
           type="button"
-          onclick={() => (theme = 'sepia')}
-          class={`cursor-pointer rounded-none border-x border-[#121212]/15 px-2.5 py-1 font-semibold uppercase tracking-wider ${
-            theme === 'sepia' ? 'bg-[#121212] text-[#F3F0E8]' : 'text-[#52504A] hover:text-[#121212]'
-          }`}
+          data-active={theme === 'sepia'}
+          aria-pressed={theme === 'sepia'}
+          onclick={() => setTheme('sepia')}
+          class="reading-toolbar-btn cursor-pointer rounded-none border-x px-2.5 py-1.5 font-semibold uppercase tracking-wider"
         >
           Sepia
         </button>
         <button
           type="button"
-          onclick={() => (theme = 'dark')}
-          class={`cursor-pointer rounded-none px-2.5 py-1 font-semibold uppercase tracking-wider ${
-            theme === 'dark' ? 'bg-[#121212] text-[#F3F0E8]' : 'text-[#52504A] hover:text-[#121212]'
-          }`}
+          data-active={theme === 'dark'}
+          aria-pressed={theme === 'dark'}
+          onclick={() => setTheme('dark')}
+          class="reading-toolbar-btn cursor-pointer rounded-none px-2.5 py-1.5 font-semibold uppercase tracking-wider"
         >
           Dark
         </button>
@@ -194,10 +242,8 @@
         <button
           type="button"
           onclick={toggleSpeech}
-          class={`inline-flex cursor-pointer items-center gap-1.5 rounded-none border px-3 py-1 font-semibold uppercase tracking-wider transition-colors ${
-            isSpeaking
-              ? 'border-[#B83B24] bg-[#B83B24] text-[#F3F0E8]'
-              : 'border-[#121212]/25 bg-[#FAF8F3] text-[#121212] hover:border-[#121212]'
+          class={`inline-flex cursor-pointer items-center gap-1.5 rounded-none border px-3 py-1.5 font-semibold uppercase tracking-wider transition-colors ${
+            isSpeaking ? 'border-[#B83B24] bg-[#B83B24] text-[#F3F0E8]' : 'reading-toolbar-btn'
           }`}
         >
           {#if isSpeaking}
@@ -217,7 +263,7 @@
       <button
         type="button"
         onclick={copyShareLink}
-        class="inline-flex cursor-pointer items-center gap-1.5 rounded-none border border-[#121212]/25 bg-[#FAF8F3] px-3 py-1 font-semibold uppercase tracking-wider text-[#121212] transition-colors hover:border-[#B83B24] hover:text-[#B83B24]"
+        class="reading-toolbar-btn inline-flex cursor-pointer items-center gap-1.5 rounded-none border px-3 py-1.5 font-semibold uppercase tracking-wider transition-colors"
       >
         {#if copied}
           <svg
@@ -250,10 +296,8 @@
       <button
         type="button"
         onclick={toggleBookmark}
-        class={`inline-flex cursor-pointer items-center gap-1.5 rounded-none border px-3 py-1 font-semibold uppercase tracking-wider transition-colors ${
-          isSaved
-            ? 'border-[#B83B24] bg-[#B83B24] text-[#F3F0E8]'
-            : 'border-[#121212]/25 bg-[#FAF8F3] text-[#121212] hover:border-[#121212] hover:bg-[#121212] hover:text-[#F3F0E8]'
+        class={`inline-flex cursor-pointer items-center gap-1.5 rounded-none border px-3 py-1.5 font-semibold uppercase tracking-wider transition-colors ${
+          isSaved ? 'border-[#B83B24] bg-[#B83B24] text-[#F3F0E8]' : 'reading-toolbar-btn'
         }`}
       >
         <svg
@@ -271,10 +315,10 @@
     </div>
   </div>
 
-  <div class="mt-3 h-[2px] w-full overflow-hidden bg-[#121212]/12">
+  <div class="mt-3 h-[2px] w-full overflow-hidden" style="background-color: var(--reading-border);">
     <div
-      class="h-full bg-[#B83B24] transition-[width] duration-150"
-      style={`width: ${progress}%`}
+      class="h-full transition-[width] duration-150"
+      style={`width: ${progress}%; background-color: var(--reading-accent);`}
     ></div>
   </div>
 </aside>
