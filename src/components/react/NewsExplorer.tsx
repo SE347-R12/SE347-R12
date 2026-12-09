@@ -1,5 +1,4 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
-import { applyNewsImageFallback } from '../../lib/imageFallback';
 import {
   DEFAULT_EXPLORER_STATE,
   DEFAULT_PAGE_SIZE,
@@ -445,7 +444,6 @@ export default function NewsExplorer({ articles }: Props) {
                       decoding="async"
                       referrerPolicy="no-referrer"
                       data-news-image=""
-                      onError={(e) => applyNewsImageFallback(e.currentTarget)}
                       className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                     />
                   </a>

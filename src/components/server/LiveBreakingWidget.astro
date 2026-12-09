@@ -17,7 +17,7 @@ const serverRenderedAt =
   }).format(new Date()) + ' UTC';
 
 let stories: LiveStory[] = [];
-let wireBadge = 'International Wire';
+let fromArchive = false;
 
 try {
   const idsRes = await fetch('https://hacker-news.firebaseio.com/v0/topstories.json', {
@@ -50,8 +50,9 @@ try {
 
   if (stories.length === 0) throw new Error('Empty live stories');
 } catch {
-  wireBadge = "Today's Top Stories";
-  stories = (articlesData as Array<{ title: string; slug: string; source: string }>)
+  fromArchive = true;
+  stories = articlesData
+    .filter(article => article.category === 'technology')
     .slice(0, 3)
     .map((a) => ({
       title: a.title,
@@ -68,20 +69,20 @@ try {
 >
   <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#121212]/15 pb-3">
     <div class="flex items-center gap-2.5">
-      <span class="relative flex h-2 w-2">
+      {!fromArchive && <span class="relative flex h-2 w-2">
         <span class="absolute inline-flex h-full w-full animate-ping rounded-none bg-[#B83B24] opacity-75"></span>
         <span class="relative inline-flex h-2 w-2 rounded-none bg-[#B83B24]"></span>
-      </span>
+      </span>}
       <h2 class="font-mono-code text-xs font-bold uppercase tracking-widest text-[#121212]">
-        Global Wire · Live
+        Tech Wire
       </h2>
     </div>
 
     <div class="flex flex-wrap items-center gap-3 font-mono-code text-xs text-[#52504A]">
       <span class="border border-[#B83B24]/40 bg-[#F3F0E8] px-2 py-0.5 font-semibold uppercase tracking-wider text-[#B83B24]">
-        {wireBadge}
+        {fromArchive ? 'From the archive' : 'Hacker News'}
       </span>
-      <span>Updated: <strong class="text-[#121212]">{serverRenderedAt}</strong></span>
+      {!fromArchive && <span>Fetched: <strong class="text-[#121212]">{serverRenderedAt}</strong></span>}
     </div>
   </div>
 

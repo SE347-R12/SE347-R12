@@ -92,7 +92,8 @@
     }
 
     const proseEl = document.getElementById('article-prose-body');
-    const rawText = `${title}. ${proseEl?.textContent || ''}`.replace(/\s+/g, ' ').trim();
+    const deck = document.getElementById('article-deck')?.textContent || '';
+    const rawText = `${title}. ${deck} ${proseEl?.textContent || ''}`.replace(/\s+/g, ' ').trim();
     if (!rawText) return;
 
     window.speechSynthesis.cancel();
@@ -166,7 +167,7 @@
 <aside
   data-island="svelte"
   data-island-label="Svelte 5 Island · client:visible"
-  class="reading-toolbar sticky top-16 z-30 rounded-none p-3.5 backdrop-blur"
+  class="reading-toolbar rounded-none px-3 py-2 backdrop-blur"
 >
   <div class="flex flex-wrap items-center justify-between gap-3">
     <div class="flex items-center gap-2 font-mono-code text-xs uppercase tracking-wider">

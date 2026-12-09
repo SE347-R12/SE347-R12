@@ -3,6 +3,8 @@ import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import NewsCard from '../../components/astro/NewsCard.astro';
 import ReadingToolbar from '../../components/svelte/ReadingToolbar.svelte';
+import covers from '../../data/covers-3d-manifest.json';
+import { prepareArticleBody } from '../../lib/articlePresentation';
 import {
   formatDateVi,
   getAllUnifiedArticles,
@@ -30,7 +32,8 @@ interface Props {
 
 const { article, related } = Astro.props;
 const category = getCategoryMeta(article.category);
-const coverImage = article.image || '/editorial-covers/fallback-news.svg';
+const coverImage = (covers as Record<string, string>)[article.slug] || article.image || '/editorial-covers/fallback-news.svg';
+const { html, captionHtml } = prepareArticleBody(article);
 
 const renderedEditorial = article.editorialEntry ? await render(article.editorialEntry) : null;
 const EditorialContent = renderedEditorial ? renderedEditorial.Content : null;
@@ -51,17 +54,6 @@ const tocHeadings = renderedEditorial
         <span>/</span>
         <span class="truncate font-semibold">{article.source}</span>
       </nav>
-
-      <!-- Reader Controls -->
-      <div class="mb-8">
-        <ReadingToolbar
-          client:visible
-          slug={article.slug}
-          title={article.title}
-          source={article.source}
-          lang={article.sourceLang}
-        />
-      </div>
 
       <!-- Article Header & Full Body -->
       <article
@@ -89,17 +81,20 @@ const tocHeadings = renderedEditorial
             {article.title}
           </h1>
 
-          <p class="reading-muted text-lg leading-relaxed sm:text-xl">{article.excerpt}</p>
+          <p id="article-deck" class="reading-muted text-lg leading-relaxed sm:text-xl">{article.excerpt}</p>
 
           <p class="reading-muted font-mono-code text-xs uppercase tracking-wider">
             Author / Desk: <strong class="text-[var(--reading-fg)]">{article.author}</strong>
           </p>
         </header>
 
-        <figure
-          data-fallback-label={article.title}
-          class="news-image-frame my-8 aspect-16/9 max-h-[540px] w-full overflow-hidden rounded-none border border-[var(--reading-border)] bg-[var(--reading-panel)]"
-        >
+        <div class="sticky top-[99px] z-30 mt-3 lg:top-[57px]" data-pagefind-ignore>
+          <ReadingToolbar client:visible slug={article.slug} title={article.title} source={article.source} lang={article.sourceLang} />
+        </div>
+
+        <figure class="my-8">
+          <div data-fallback-label={article.title}
+            class="news-image-frame aspect-16/9 max-h-[540px] w-full overflow-hidden border border-[var(--reading-border)] bg-[var(--reading-panel)]">
           <img
             src={coverImage}
             alt={article.title}
@@ -110,6 +105,8 @@ const tocHeadings = renderedEditorial
             transition:name={`cover-${article.slug}`}
             class="h-full w-full object-cover"
           />
+          </div>
+          {captionHtml && <figcaption class="reading-muted mt-2 text-sm leading-relaxed" set:html={captionHtml} />}
         </figure>
 
         {
@@ -135,7 +132,7 @@ const tocHeadings = renderedEditorial
         }
 
         <div id="article-prose-body" class="article-prose mx-auto">
-          {EditorialContent ? <EditorialContent /> : <div set:html={article.bodyHtml || ''} />}
+          {EditorialContent ? <EditorialContent /> : <div set:html={html} />}
         </div>
 
         {

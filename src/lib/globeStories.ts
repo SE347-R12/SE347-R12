@@ -30,7 +30,7 @@ export function buildGlobeLocations(articles: UnifiedArticle[], covers: Record<s
       group = { id, location, stories: [] };
       groups.set(id, group);
     }
-    if (group.stories.length >= 3 || group.stories.some(story => story.slug === article.slug)) continue;
+    if (group.stories.some(story => story.slug === article.slug)) continue;
     group.stories.push({
       slug: article.slug, title: article.title, excerpt: article.excerpt, source: article.source,
       publishedAt: article.publishedAt.toISOString(), readingTime: article.readingTime,

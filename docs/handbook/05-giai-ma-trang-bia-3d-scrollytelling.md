@@ -7,7 +7,7 @@ readTime: 6
 audience: "Người mới hoàn toàn (0 nền tảng code)"
 ---
 
-Khi mới mở `https://astrapress-se347.netlify.app/`, bạn sẽ thấy **quả địa cầu Trái Đất điện ảnh (`CinematicGlobe`)** trên nền sân khấu tối `#080e15` nối trực tiếp xuống phần báo nền giấy `#F3F0E8`. Người đọc có thể xoay quả cầu, chọn một địa điểm có căn cứ trong bản tin (như Stockholm, Tokyo, Hà Nội, TP.HCM, Sydney, Washington D.C., Kyiv, London…), để camera tự xoay và tiến nhẹ về điểm đó đồng thời hiển thị đúng bài viết kèm trích dẫn bằng chứng.
+Khi mới mở `https://astrapress-se347.netlify.app/`, bạn sẽ thấy **trang nhất World Edition với quả địa cầu Trái Đất điện ảnh (`CinematicGlobe`)** trên nền sân khấu tối `#080f16` nối trực tiếp xuống phần báo nền giấy `#F3F0E8` (*Elsewhere in the edition* gồm 1 bài dẫn lớn, 2 bài phụ và dải *In brief*). Ngay khung hình đầu tiên, cột trái đã hiển thị sẵn bản tin thực tại **Tokyo** (tiêu đề, ảnh đại diện và nút `Read dispatch ↗` dựng trực tiếp từ HTML tĩnh), còn bên phải là Trái Đất xoay mượt với đường dẫn mảnh nối từ điểm pin sang ảnh bài báo. Người đọc có thể xoay quả cầu hoặc chọn địa điểm khác (Stockholm, Hà Nội, TP.HCM, Sydney, Washington D.C., Kyiv, London…) để quả cầu tự xoay mượt tới điểm đó, đồng bộ URL `?dispatch=` và nối thẳng ảnh bìa vào trang đọc qua View Transitions.
 
 ---
 
@@ -26,10 +26,10 @@ Các tòa soạn tương tác lớn (*NYTimes Interactive*, *The Pudding*, *Wash
 
 | Thành phần | File nguồn | Vai trò chính |
 |---|---|---|
-| **Component Astro + Fallback HTML** | `src/components/astro/CinematicGlobe.astro` | Render sẵn danh sách địa điểm, bài viết, trích dẫn *"Why here?"* và ảnh Trái Đất tĩnh (`earth-fallback`) ngay trong HTML; không cần JS vẫn đọc đủ nội dung. |
-| **Adapter dữ liệu địa lý** | `src/lib/globeStories.ts` | Lọc các bài có `StoryLocation` hợp lệ từ `article-metadata.json`, gom nhóm theo tọa độ `(lat, lon)` (tối đa 3 bài/điểm). |
-| **Bootstrap vòng đời Astro** | `src/components/scene3d/cinematicGlobeBootstrap.ts` | Dynamic `import('./CinematicGlobe')`, gắn `astro:page-load`, `astro:before-swap`, `pagehide`/`pageshow` (bfcache) và chống race condition bằng `revision` token. |
-| **Three.js + GLSL Shaders** | `src/components/scene3d/CinematicGlobe.ts` | Dựng Trái Đất 3 lớp shader (ngày/đêm có đèn đô thị + ocean specular + Fresnel, lớp mây riêng, viền khí quyển `BackSide` Additive), render theo nhu cầu (*render on demand*). |
+| **Component Astro + Fallback HTML** | `src/components/astro/CinematicGlobe.astro` | Render sẵn khung trang nhất World Edition (mặc định Tokyo), ảnh đại diện có `view-transition-name` theo slug, `<noscript>` liệt kê đủ địa điểm và ảnh Trái Đất tĩnh (`earth-fallback`); tắt JS vẫn đọc đủ nội dung. |
+| **Adapter dữ liệu địa lý** | `src/lib/globeStories.ts` | Lọc các bài có `StoryLocation` hợp lệ từ `article-metadata.json`, gom nhóm theo tọa độ `(lat, lon)`. |
+| **Bootstrap vòng đời Astro** | `src/components/scene3d/cinematicGlobeBootstrap.ts` | Đồng bộ lựa chọn địa điểm với `?dispatch=<slug>` (giữ nguyên địa điểm khi Back), dynamic `import('./CinematicGlobe')`, gắn `astro:page-load`, `astro:before-swap`, `pagehide`/`pageshow` (bfcache) và dọn sạch bằng `AbortController`. |
+| **Three.js + GLSL Shaders** | `src/components/scene3d/CinematicGlobe.ts` | Dựng Trái Đất 3 lớp shader (ngày/đêm có đèn đô thị + ocean specular + Fresnel, lớp mây riêng, viền khí quyển `BackSide` Additive), xoay mượt bằng quaternion `slerp`, vẽ đường dẫn SVG mở màn và render theo nhu cầu (*render on demand*). |
 
 ---
 

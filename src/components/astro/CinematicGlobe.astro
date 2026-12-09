@@ -1,56 +1,62 @@
 ---
 import type { GlobeLocation } from '../../lib/globeStories';
 import '../../styles/cinematic-globe.css';
+
 interface Props { locations: GlobeLocation[] }
 const { locations } = Astro.props;
-const date = (value: string) => new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(value));
-const coords = (lat: number, lon: number) => `${Math.abs(lat).toFixed(2)}° ${lat < 0 ? 'S' : 'N'} · ${Math.abs(lon).toFixed(2)}° ${lon < 0 ? 'W' : 'E'}`;
+const city = (label: string) => {
+  if (label === 'Riddarholmen Church, Stockholm') return 'Stockholm';
+  if (label.startsWith('Washington, D.C.')) return 'Washington DC';
+  return label.split(',')[0];
+};
+const initial = Math.max(0, locations.findIndex(group => city(group.location.label) === 'Tokyo'));
+const date = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 ---
-<div class="cinematic-globe" id="cinematic-globe" data-state="loading" data-island="webgl" data-island-label="Three.js · render on demand · verified story locations">
+<div class="cinematic-globe" id="cinematic-globe" data-state="loading" data-initial={initial} data-selected={initial} data-island="webgl" data-island-label="Three.js · verified reporting locations">
+  <link rel="preload" as="image" href="/globe-lab/earth-day.jpg" fetchpriority="high" />
+  <link rel="preload" as="image" href="/globe-lab/earth-night.jpg" />
   <script type="application/json" data-globe-data set:html={JSON.stringify(locations).replace(/</g, '\\u003c')} />
-  <section class="globe-hero" aria-labelledby="globe-title">
+  <section class="globe-hero" aria-label="World Edition">
     <div class="scene-stage" id="scene-stage">
-      <div class="earth-fallback" aria-hidden="true"><div></div></div>
-      <canvas id="globe-canvas" tabindex="0" aria-label="Interactive Earth. Drag or use arrow keys to rotate. Choose a location below to explore its stories."></canvas>
-      {locations.map((group, index) => <button class="map-location" data-map-location={index} data-globe-control type="button" tabindex="-1" aria-hidden="true" aria-label={`Explore ${group.location.label}`} disabled><span class="map-dot"></span><span>{group.location.label}<span class="map-country">{group.stories.length} {group.stories.length === 1 ? 'dispatch' : 'dispatches'}</span></span></button>)}
-    </div>
-    <div class="hero-copy">
-      <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>A world of stories</p>
-      <h1 id="globe-title">The world,<br />in perspective.</h1>
-      <p class="hero-description">Every story starts somewhere.<br />Look closer at the places that connect us.</p>
-      <a class="primary-action" href="#globe-dispatches">Explore the dispatches <span aria-hidden="true">↘</span></a>
-      <a class="quiet-link" href="/news">Enter the newsroom <span aria-hidden="true">→</span></a>
-      <p id="scene-status" class="scene-status" role="status">Enable JavaScript to explore the Earth. All dispatches remain readable below.</p>
-    </div>
-    <div class="hero-bottom">
-      <div class="location-readout"><span class="crosshair" aria-hidden="true">⌖</span><div><strong>{locations.length} places in the current edition</strong><span>Follow the reporting, around the world.</span></div></div>
-      <div class="scene-controls" aria-label="Globe controls">
-        <button id="rotate-toggle" data-globe-control type="button" aria-pressed="false" disabled>↻ Auto-rotate</button>
+      <div class="earth-fallback" aria-hidden="true"></div>
+      <div class="globe-loader" aria-hidden="true"><span class="globe-loader-ring"></span><span class="globe-loader-text">Loading the Earth</span></div>
+      <canvas id="globe-canvas" tabindex="-1" aria-label="Interactive Earth. Drag or use arrow keys to rotate."></canvas>
+      {locations.map((group, index) => <button class="map-location" data-map-location={index} data-globe-control type="button" tabindex="-1" aria-hidden="true" disabled>{city(group.location.label)}</button>)}
+      <div class="scene-controls">
+        <button id="rotate-toggle" data-globe-control type="button" aria-pressed="false" disabled>↻ Rotate</button>
         <button id="reset-view" data-globe-control type="button" disabled>Reset view</button>
       </div>
-      {locations.length > 0 && (
-      <div class="location-selector" role="group" aria-label="Choose a reporting location">
-        {locations.map((group, index) => <button type="button" data-select-location={index} aria-pressed="false" disabled><span class="location-number">{String(index + 1).padStart(2, '0')}</span>{group.location.label}<span class="location-count">{group.stories.length}</span></button>)}
-      </div>
-      )}
+      <span id="scene-status" class="scene-status" role="status"></span>
+    </div>
+    <svg class="dispatch-trace" aria-hidden="true"><path data-trace pathLength="1" /></svg>
+    <div class="hero-copy">
+      <p class="edition-kicker">World Edition</p>
+      {locations.map((group, index) => <div data-location-panel={index} hidden={index !== initial}>
+        <h1>{city(group.location.label)}<span>.</span></h1>
+        {group.stories.map((story, storyIndex) => <article data-dispatch={story.slug} hidden={index !== initial || storyIndex !== 0}>
+          <h2><a href={`/article/${story.slug}`}>{story.title}</a></h2>
+          <a class="read-dispatch" href={`/article/${story.slug}`}>Read dispatch <span aria-hidden="true">↗</span></a>
+          <figure>
+            <a class="dispatch-image news-image-frame" data-fallback-label={story.title} href={`/article/${story.slug}`} aria-label={`Read ${story.title}`}>
+              <img src={story.cover} alt="" width="640" height="320" referrerpolicy="no-referrer" data-news-image loading={index === initial && !storyIndex ? 'eager' : 'lazy'} style={index === initial && !storyIndex ? `view-transition-name:cover-${story.slug}` : undefined} />
+            </a>
+            <figcaption>{story.source} · <time datetime={story.publishedAt}>{date.format(new Date(story.publishedAt))}</time> · {story.readingTime} min read</figcaption>
+          </figure>
+        </article>)}
+        {group.stories.length > 1 && <nav class="story-switch" aria-label={`Dispatches from ${city(group.location.label)}`}>
+          {group.stories.map((story, i) => <button type="button" data-story={story.slug} aria-label={`Select ${story.title}`} aria-pressed={i === 0}>Dispatch {i + 1}</button>)}
+        </nav>}
+      </div>)}
+      {!locations.length && <><h1>World Edition.</h1><a class="read-dispatch" href="/news">Read the newsroom ↗</a></>}
     </div>
   </section>
-  <section class="globe-dispatches" id="globe-dispatches" aria-labelledby="dispatch-heading">
-    <div class="dispatch-heading"><div><p class="eyebrow">01 · Places behind the headlines</p><h2 id="dispatch-heading">A closer look.</h2></div><span class="edition-note">From the current archive</span></div>
-    {locations.length ? <>
-      {locations.map((group, index) => <div class="location-panel" data-location-panel={index}>
-        <div class="place-context"><div><h3>{group.location.label}</h3><p>{coords(group.location.lat, group.location.lon)} <span>· {group.location.precision === 'city' ? 'City-level location' : group.location.precision === 'country' ? 'Country-level location' : 'Named landmark'}</span></p></div><button type="button" class="focus-location" data-focus-location={index} data-globe-control disabled>Locate on Earth <span aria-hidden="true">↗</span></button></div>
-        <div class="place-stories">
-          {group.stories.map((story, storyIndex) => <article class="globe-story">
-            <a class="dispatch-image news-image-frame" href={`/article/${story.slug}`} aria-label={`Read: ${story.title}`} data-fallback-label={story.title}><img src={story.cover} alt={story.title} width="680" height="453" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-news-image /></a>
-            <div class="dispatch-copy"><div class="article-meta"><span>{story.source}</span><time datetime={story.publishedAt}>{date(story.publishedAt)}</time></div><h3><a href={`/article/${story.slug}`}>{story.title}</a></h3><p>{story.excerpt}</p><div class="article-footer"><span>{story.readingTime} min read</span><a class="read-story" href={`/article/${story.slug}`}>Read story <span aria-hidden="true">↗</span></a></div></div>
-            <aside class="location-note"><h4>Why here?</h4><p>{storyIndex === 0 ? 'The report identifies this place:' : 'Another dispatch from this location:'}</p><blockquote>{story.evidence.text}</blockquote><a href={story.evidence.sourceUrl} target="_blank" rel="noopener noreferrer">View source ↗</a></aside>
-          </article>)}
-        </div>
-      </div>)}
-    </> : <div class="empty-dispatches"><p>No located dispatches are available in this edition.</p><a href="/news">Browse all stories →</a></div>}
-    <p class="globe-credits">Earth maps: <a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener noreferrer">Solar System Scope</a> / <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Lighting is illustrative.</p>
-  </section>
+  {locations.length > 0 && <nav class="location-selector" aria-label="Choose a reporting location">
+    {locations.map((group, index) => <button type="button" data-select-location={index} aria-pressed={index === initial}>{city(group.location.label)}</button>)}
+  </nav>}
+  <noscript><style is:inline>.cinematic-globe .location-selector,.cinematic-globe .story-switch,.cinematic-globe .globe-loader{display:none}.cinematic-globe .earth-fallback{display:block}</style><details><summary>All reporting locations</summary>
+    {locations.map(group => <section><strong>{city(group.location.label)}</strong><ul>{group.stories.map(story => <li><a href={`/article/${story.slug}`}>{story.title}</a></li>)}</ul></section>)}
+  </details></noscript>
+  <p class="globe-credits">Earth imagery: <a href="https://www.solarsystemscope.com/textures/">Solar System Scope</a> / <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Illustrative lighting.</p>
 </div>
 <script>
   import { initCinematicGlobe } from '../scene3d/cinematicGlobeBootstrap';

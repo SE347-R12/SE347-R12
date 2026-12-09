@@ -1,204 +1,90 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import covers3dManifest from '../data/covers-3d-manifest.json';
-import { getAllUnifiedArticles, getCategoryMeta, formatDateVi, CATEGORIES } from '../lib/news';
 import CinematicGlobe from '../components/astro/CinematicGlobe.astro';
+import covers from '../data/covers-3d-manifest.json';
+import { formatDateVi, getAllUnifiedArticles, getCategoryMeta } from '../lib/news';
 import { buildGlobeLocations } from '../lib/globeStories';
+import { selectFrontPage } from '../lib/frontPage';
 
-const allArticles = await getAllUnifiedArticles();
-const manifestMap = covers3dManifest as Record<string, string>;
-
-const isReliableImage = (url?: string | null) => Boolean(url && !url.includes('dantri.com.vn'));
-const globeLocations = buildGlobeLocations(allArticles, manifestMap);
-
-// Select 9 balanced spotlight cards across all 5 categories for Chapter 3
-const spotlightSlugs = new Set<string>();
-const spotlightStories = [];
-for (let round = 0; round < 2 && spotlightStories.length < 9; round++) {
-  for (const cat of CATEGORIES) {
-    if (spotlightStories.length >= 9) break;
-    const pool = allArticles.filter(
-      (a) => a.category === cat.slug && isReliableImage(a.image) && !spotlightSlugs.has(a.slug)
-    );
-    const best =
-      pool.find((a) => a.kind === 'crawled' && a.hasFullContent) ||
-      pool.find((a) => a.hasFullContent) ||
-      pool[0];
-    if (best) {
-      spotlightSlugs.add(best.slug);
-      spotlightStories.push(best);
-    }
-  }
-}
-for (const item of allArticles) {
-  if (spotlightStories.length >= 9) break;
-  if (!spotlightSlugs.has(item.slug) && isReliableImage(item.image)) {
-    spotlightSlugs.add(item.slug);
-    spotlightStories.push(item);
-  }
-}
-
-const categoryCounts = Object.fromEntries(
-  CATEGORIES.map((cat) => [
-    cat.slug,
-    allArticles.filter((a) => a.category === cat.slug).length,
-  ])
-);
-
-
+const articles = await getAllUnifiedArticles();
+const locations = buildGlobeLocations(articles, covers);
+const heroSlugs = new Set(locations.flatMap(group => group.stories.map(story => story.slug)));
+const { features, briefs } = selectFrontPage(articles, heroSlugs);
+const cached = covers as Record<string, string>;
 ---
 
-<BaseLayout
-  title="Front Page"
-  description="AstraPress — Explore the places behind the headlines on an interactive Earth, then read curated international dispatches."
-  transparentHeader={false}
-  fullBleed={true}
->
-
-  <div class="bg-[#F3F0E8] text-[#121212]">
-    <CinematicGlobe locations={globeLocations} />
-
-    <!-- Below-the-Fold Clean Solid Editorial Sections -->
-    <div class="mx-auto max-w-7xl px-4 sm:px-6">
-      <!-- Section 02: Categories & Multi-source Perspectives -->
-      <section id="chapter-pulse" class="border-b border-[#121212]/15 py-16 sm:py-20">
-        <div
-          class="grid items-center gap-8 rounded-none border border-[#121212] bg-[#FAF8F3] p-7 sm:p-10 lg:grid-cols-12"
-        >
-          <div class="lg:col-span-5">
-            <p class="font-mono-code text-xs font-bold uppercase tracking-widest text-[#B83B24]">
-              02 · Global Perspectives
-            </p>
-            <h2 class="mt-2 font-editorial text-3xl font-semibold text-[#121212] sm:text-4xl">
-              Vietnam &amp; International Dispatches
-            </h2>
-            <p class="mt-3 text-sm leading-relaxed text-[#52504A] sm:text-base">
-              From breaking AI engineering and orbital breakthroughs to Vietnam's evolving economy —
-              jump directly to the desk you follow.
-            </p>
-          </div>
-
-          <div class="grid grid-cols-2 gap-2.5 text-xs lg:col-span-7 sm:grid-cols-3">
-            {
-              CATEGORIES.map((cat) => (
-                <a
-                  href={`/category/${cat.slug}`}
-                  class="flex items-center justify-between rounded-none border border-[#121212]/20 bg-[#F3F0E8] px-3.5 py-3.5 font-mono-code font-semibold uppercase tracking-wider text-[#121212] transition-colors hover:border-[#121212] hover:bg-[#121212] hover:text-[#F3F0E8]"
-                >
-                  <span>{cat.label}</span>
-                  <span class="text-[#B83B24]">{categoryCounts[cat.slug] ?? 0}</span>
-                </a>
-              ))
-            }
-            <a
-              href="/news"
-              class="flex items-center justify-between rounded-none border border-[#121212] bg-[#121212] px-3.5 py-3.5 font-mono-code font-semibold uppercase tracking-wider text-[#F3F0E8] transition-colors hover:border-[#B83B24] hover:bg-[#B83B24]"
-            >
-              <span>All dispatches</span>
-              <span>→</span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- Section 03: Featured Dispatches -->
-      <section id="chapter-featured" class="border-b border-[#121212]/15 py-16 sm:py-20">
-        <div
-          class="mb-8 rounded-none border-l-2 border-[#121212] bg-[#FAF8F3] p-5"
-        >
-          <p class="font-mono-code text-xs font-bold uppercase tracking-widest text-[#B83B24]">
-            03 · Featured Dispatches
-          </p>
-          <h2 class="mt-2 font-editorial text-3xl font-semibold text-[#121212] sm:text-4xl">
-            Stories Worth Reading
-          </h2>
-          <p class="mt-2 text-sm text-[#52504A] sm:text-base">
-            Selected stories across our desks, with their original publication dates and sources.
-          </p>
-        </div>
-
-        <div class="grid gap-5 md:grid-cols-3">
-          {
-            spotlightStories.map((story) => {
-              const cat = getCategoryMeta(story.category);
-              return (
-                <a
-                  data-spotlight-card
-                  data-category={story.category}
-                  href={`/article/${story.slug}`}
-                  class="group flex flex-col rounded-none border border-[#121212]/20 bg-[#FAF8F3] transition-colors hover:border-[#121212]"
-                >
-                  <div class="flex items-center justify-between border-b border-[#121212]/15 px-4 py-2 font-mono-code text-[11px] uppercase tracking-wider text-[#52504A]">
-                    <span class="font-bold text-[#B83B24]">{cat.label}</span>
-                    <span>{formatDateVi(story.publishedAt)}</span>
-                  </div>
-                  <div
-                    data-fallback-label={story.title}
-                    class="news-image-frame aspect-16/10 overflow-hidden border-b border-[#121212]/15 bg-[#EAE6DC]"
-                  >
-                    <img
-                      src={manifestMap[story.slug] || story.image || '/editorial-covers/fallback-news.svg'}
-                      width="640"
-                      height="400"
-                      data-news-image
-                      alt={story.title}
-                      loading="lazy"
-                      decoding="async"
-                      referrerpolicy="no-referrer"
-                      class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                    />
-                  </div>
-                  <div class="flex flex-1 flex-col justify-between p-5">
-                    <div>
-                      <p class="font-mono-code text-[11px] uppercase tracking-wider text-[#52504A]">
-                        {story.source}
-                      </p>
-                      <h3 class="mt-2 font-editorial text-xl font-semibold leading-snug text-[#121212] group-hover:text-[#B83B24]">
-                        {story.title}
-                      </h3>
-                      <p class="mt-2 line-clamp-2 text-sm text-[#52504A]">{story.excerpt}</p>
-                    </div>
-                    <div class="mt-4 flex items-center justify-between border-t border-[#121212]/12 pt-3 font-mono-code text-[11px] uppercase tracking-wider text-[#52504A]">
-                      <span>{story.readingTime} min read</span>
-                      <span class="font-bold text-[#121212] group-hover:text-[#B83B24]">
-                        Read Story →
-                      </span>
-                    </div>
-                  </div>
-                </a>
-              );
-            })
-          }
-        </div>
-      </section>
-
-      <!-- Section 04: Enter the Newsroom -->
-      <section id="chapter-enter" class="flex flex-col items-center py-16 text-center sm:py-20">
-        <div
-          class="max-w-2xl rounded-none border-2 border-[#121212] bg-[#FAF8F3] p-8 sm:p-12"
-        >
-          <p class="font-mono-code text-xs font-bold uppercase tracking-widest text-[#B83B24]">
-            04 · Distraction-Free Reading Room
-          </p>
-          <h2 class="mt-3 font-editorial text-3xl font-semibold text-[#121212] sm:text-5xl">
-            Start Your Morning Edition
-          </h2>
-          <p class="mt-4 text-sm leading-relaxed text-[#52504A] sm:text-base">
-            Save dispatches for later reading, listen hands-free with browser speech synthesis, and
-            search the complete archive.
-          </p>
-          <div class="mt-7 flex flex-wrap justify-center gap-3">
-            <a
-              href="/news"
-              class="rounded-none border border-[#121212] bg-[#121212] px-7 py-3 font-mono-code text-xs font-bold uppercase tracking-wider text-[#F3F0E8] transition-colors hover:border-[#B83B24] hover:bg-[#B83B24]"
-            >
-              Open Newsroom
-            </a>
-
-          </div>
-        </div>
-      </section>
+<BaseLayout title="Front Page" description="Explore the places behind the headlines, then read the world edition of AstraPress." fullBleed>
+  <CinematicGlobe locations={locations} />
+  <div class="paper-edition">
+    <div class="edition-heading">
+      <h2>Elsewhere in the edition</h2>
+      <a href="/news">Open newsroom <span aria-hidden="true">↗</span></a>
     </div>
+    <section class="edition-features" aria-label="Lead and featured stories">
+      {features.map((story, index) => (
+        <article class:list={['edition-story', { lead: index === 0 }]}>
+          <a href={`/article/${story.slug}/`} class="feature-link">
+            <div class="feature-image news-image-frame" data-fallback-label={story.title}>
+              <img src={cached[story.slug] || story.image || '/editorial-covers/fallback-news.svg'}
+                width="960" height="540" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="" data-news-image />
+            </div>
+            <div class="feature-copy">
+              <p class="desk">{getCategoryMeta(story.category).label}</p>
+              <h3>{story.title}</h3>
+              {index === 0 && <p class="deck">{story.excerpt}</p>}
+              <p class="source">{story.source} · {formatDateVi(story.publishedAt)}</p>
+            </div>
+          </a>
+        </article>
+      ))}
+    </section>
+    {briefs.length > 0 && <section class="briefs" aria-label="News in brief">
+      <h2>In brief</h2>
+      <div class="brief-list">
+        {briefs.map(story => <a href={`/article/${story.slug}/`}>
+          <span class="desk">{getCategoryMeta(story.category).label}</span>
+          <h3>{story.title}</h3>
+          <span class="source">{story.readingTime} min read</span>
+        </a>)}
+      </div>
+    </section>}
   </div>
-
 </BaseLayout>
+
+<style>
+  .paper-edition { max-width: 80rem; padding: clamp(2.5rem, 6vw, 5.5rem) 5% 4rem; margin: auto; }
+  .edition-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; border-bottom: 2px solid; padding-bottom: 1rem; }
+  h2, h3 { font-family: var(--font-display); text-wrap: pretty; }
+  .edition-heading h2 { font-size: clamp(2rem, 4vw, 3.6rem); letter-spacing: -.045em; line-height: 1; }
+  .edition-heading a, .desk, .source { font-family: var(--font-code); font-size: .72rem; }
+  .edition-heading a { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; }
+  .edition-features { display: grid; grid-template-columns: 1.7fr 1fr; gap: 1.5rem 2rem; margin: 1.5rem 0 3rem; }
+  .lead { grid-row: span 2; border-right: 1px solid #c3c0b7; padding-right: 2rem; }
+  .feature-link, .feature-copy { display: block; }
+  .feature-image { overflow: hidden; aspect-ratio: 3.6; background: #e5e2da; }
+  .lead .feature-image { aspect-ratio: 1.85; }
+  .feature-image img { width: 100%; height: 100%; object-fit: cover; }
+  .desk { display: block; color: #993620; margin: .85rem 0 .4rem; }
+  h3 { font-size: clamp(1.25rem, 2vw, 2rem); line-height: 1.08; letter-spacing: -.023em; }
+  .lead h3 { font-size: clamp(2.2rem, 3.7vw, 3.6rem); }
+  .deck { margin: .9rem 0; line-height: 1.6; max-width: 62ch; }
+  .source { display: block; color: #5b5850; margin-top: .7rem; }
+  a:hover h3, .edition-heading a:hover { color: #963b24; }
+  .briefs { border-top: 2px solid; padding-top: 1rem; }
+  .briefs h2 { font-size: 2rem; }
+  .brief-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: .75rem; }
+  .brief-list a { border-left: 1px solid #c3c0b7; padding: 0 1.1rem; }
+  .brief-list a:first-child { border-left: 0; padding-left: 0; }
+  .brief-list .desk { margin-top: 0; }
+  .brief-list h3 { font-size: 1.3rem; line-height: 1.17; }
+  @media (max-width: 700px) {
+    .edition-heading { flex-wrap: wrap; gap: 0 .75rem; }
+    .edition-features, .brief-list { grid-template-columns: 1fr; }
+    .lead { grid-row: auto; border: 0; padding: 0; }
+    .edition-story:not(.lead) { border-top: 1px solid #c3c0b7; padding-top: 1rem; }
+    .edition-story:not(.lead) .feature-link { display: grid; grid-template-columns: 30% 1fr; gap: 1rem; }
+    .edition-story:not(.lead) .feature-image { aspect-ratio: 1; }
+    .edition-story:not(.lead) .desk { margin-top: 0; }
+    .brief-list a, .brief-list a:first-child { border: 0; border-top: 1px solid #c3c0b7; padding: 1rem 0; }
+  }
+</style>

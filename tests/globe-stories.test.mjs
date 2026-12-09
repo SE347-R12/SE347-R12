@@ -9,9 +9,9 @@ describe('globe editorial adapter', () => {
     expect(buildGlobeLocations([article('no-place', { location: undefined, category: 'vietnam' }), article('invalid', { location: { ...location, lat: 91 } })])).toEqual([]);
   });
   it('groups a place into one marker with independent readable stories', () => {
-    const groups = buildGlobeLocations([article('one'), article('two')]);
+    const groups = buildGlobeLocations(['one', 'two', 'three', 'four', 'one'].map(slug => article(slug)));
     expect(groups).toHaveLength(1);
-    expect(groups[0].stories.map(s => s.slug)).toEqual(['one', 'two']);
+    expect(groups[0].stories.map(s => s.slug)).toEqual(['one', 'two', 'three', 'four']);
     expect(groups[0].location).toEqual(location);
   });
   it('does not fill an empty archive with stale demo stories', () => {

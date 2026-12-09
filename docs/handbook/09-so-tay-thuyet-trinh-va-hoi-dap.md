@@ -15,9 +15,9 @@ audience: "Người mới hoàn toàn (0 nền tảng code)"
 
 Dùng khi giảng viên muốn xem nhanh toàn bộ trải nghiệm người dùng trên một mạch liền:
 
-1. **00–15s · Trang chủ (`/`):** Giới thiệu quả địa cầu **Cinematic Earth** trên nền tối nối xuống nền giấy; kéo xoay nhẹ Trái Đất và chỉ ra các điểm tin được gắn theo bằng chứng thực (10 địa điểm từ kho tin hiện tại).
-2. **15–30s · Chọn địa điểm & bằng chứng:** Bấm vào **Stockholm** (hoặc **Ho Chi Minh City** có 2 bài gom chung 1 pin) → quả cầu tự xoay và tiến nhẹ camera tới đúng điểm, khung dưới hiện đúng bài kèm trích dẫn *"Why here?"*.
-3. **30–50s · Đọc bài, đổi Theme & Lưu bài:** Bấm **`Read story ↗`** → trên trang bài viết (`/article/...`), thử bật theme **Dark**, tăng cỡ chữ `A+` (lưu bền qua `localStorage`), và bấm **`Save`**.
+1. **00–15s · Trang chủ (`/`):** Ngay khung hình đầu **World Edition** đã hiện bản tin thực tại **Tokyo** bên cạnh Trái Đất điện ảnh (dữ liệu từ 10 địa điểm có bằng chứng trong kho tin), kèm đường dẫn mảnh nối từ pin sang ảnh bài báo và bố cục báo chí *Elsewhere in the edition* (1 bài dẫn + 2 bài phụ + 4 tin vắn không trùng bài trên globe).
+2. **15–30s · Chọn địa điểm & chuyển cảnh:** Bấm vào **Stockholm** (hoặc **Ho Chi Minh City** có 2 bài gom chung 1 pin) → cột tin đổi tức thì, Trái Đất xoay mượt tới đúng vị trí và URL cập nhật `?dispatch=...`.
+3. **30–50s · Đọc bài, giữ ngữ cảnh khi Back & tùy chọn đọc:** Bấm **`Read dispatch ↗`** → ảnh bìa nối sang trang bài viết (`/article/...`), tiêu đề và sapo đứng trước thanh công cụ Svelte (`Dark`, `A+`, `Save`), caption tác giả ảnh (`Reuters/Dylan Martinez`) gộp gọn không lặp ảnh/đoạn mở đầu. Bấm **Back** sẽ quay về đúng Stockholm.
 4. **50–70s · Newsroom & Phân trang URL:** Bấm vào **`Newsroom`** → trên desktop lẫn mobile 390px, bộ lọc xuất hiện ngay đầu trang; bật **`Saved`** thấy bài vừa lưu, tắt `Saved`, chọn chuyên mục `World` → chuyển **trang 2** (chỉ URL `?category=world&page=2`) rồi bấm **F5 / Back** chứng minh trạng thái không mất.
 5. **70–90s · Category tĩnh & Tìm kiếm:** Mở **`/category/world/2`** (phân trang tĩnh 0KB JS hoạt động cả khi tắt JavaScript) và gõ thử từ khóa ở **`/search`** (Pagefind tìm kiếm tức thì không cần backend).
 
@@ -40,7 +40,7 @@ Dùng khi giảng viên muốn xem nhanh toàn bộ trải nghiệm người dù
 ### Phần 3 (10:30 – 16:30) · Cú pháp `.astro`, SSG vs SSR, Crawler & Deploy Netlify
 - **Nói**: Giải thích cấu trúc 2 tầng của file `.astro` (`---` Frontmatter chạy build/server, Template HTML + Scoped CSS bên dưới), `src/content.config.ts` (Content Layer + Zod) và cách tách **desk biên tập** khỏi **địa điểm bài báo** (`article-metadata.json` + `getVerifiedStoryLocation`).
 - **Demo**:
-  1. Ở `/news`, chỉ đồng hồ **Live Wire Updated lúc...** (Server Island nhảy giây theo request) đối lập với khung tĩnh build sẵn.
+  1. Ở `/news`, chỉ khối **Tech Wire** (Server Island phân biệt rõ nguồn `Hacker News` kèm giờ `Fetched:` và fallback `From the archive` khi ngoại tuyến) đối lập với khung tĩnh build sẵn.
   2. Mở tab **GitHub Actions → `Crawl News Data`** cho thấy pipeline cào RSS/API tự động mỗi 6 tiếng và bộ test Vitest bảo vệ dữ liệu.
   3. Giải thích cách deploy lên **Netlify** (`@astrojs/netlify`) và phương án bàn giao cho khách non-tech bằng **Decap CMS / Keystatic + Build Hook**.
 
@@ -64,8 +64,8 @@ Dùng khi giảng viên muốn xem nhanh toàn bộ trải nghiệm người dù
    → *"Crawler lấy tin định kỳ mỗi 6 giờ từ các RSS/API uy tín và kiểm định bằng Zod. Nhóm tách rõ **chuyên mục (desk)** và **địa điểm sự kiện (`StoryLocation`)**: không gán tất cả tin từ VnExpress International vào Việt Nam, và chỉ tạo pin trên quả cầu khi có tọa độ hợp lệ cùng trích dẫn bằng chứng (`getVerifiedStoryLocation`)."*
 5. **Nếu một nguồn tin khu vực tạm thời lỗi khi GitHub Actions chạy thì sao?**  
    → *"Hàm `mergeAndBalanceArticles` (có unit test Vitest kiểm chứng) sẽ giữ lại các bài hợp lệ từ nguồn đó ở lần cào trước trước khi cân bằng hạn ngạch 5 chuyên mục."*
-6. **Không có Backend thì làm sao có mục "Live Wire" cập nhật theo thời gian thực?**  
-   → *"Nhờ **Server Island (`server:defer`)** của Astro kết hợp adapter `@astrojs/netlify`. Khung trang tĩnh xuất hiện ngay từ CDN, còn riêng khối Live Wire được Netlify Function render nóng tại thời điểm request."*
+6. **Không có Backend thì làm sao có mục "Tech Wire" cập nhật theo thời gian thực?**  
+   → *"Nhờ **Server Island (`server:defer`)** của Astro kết hợp adapter `@astrojs/netlify`. Khung trang tĩnh xuất hiện ngay từ CDN, còn riêng khối Tech Wire được Netlify Function render nóng từ Hacker News tại thời điểm request (và tự gắn nhãn `From the archive` khi dùng kho lưu cục bộ)."*
 7. **Nếu API HackerNews trong Server Island bị sập lúc đang demo thì web có lỗi 500 không?**  
    → *"Không ạ. Trong `LiveBreakingWidget.astro` có đặt timeout 2.2 giây và `try/catch`: nếu API ngoài lỗi, nó tự rơi về dữ liệu cục bộ trong `articles.json` để giao diện vẫn hiển thị bình thường."*
 8. **Không có Database thì chức năng Tìm kiếm `/search` hoạt động kiểu gì?**  
@@ -87,7 +87,7 @@ Dùng khi giảng viên muốn xem nhanh toàn bộ trải nghiệm người dù
 16. **Astro 7 trong đồ án có điểm gì mới đáng chú ý?**  
     → *"Content Layer API thống nhất ở `src/content.config.ts` (dùng `astro/zod`), Built-in Fonts API tự tải font về self-host chống giật layout (CLS), phân trang tĩnh `paginate()`, và Server Islands ổn định."*
 17. **Đồ án có dùng công cụ kiểm thử tự động nào không?**  
-    → *"Có ạ: **Vitest** kiểm thử logic crawler, metadata địa điểm, reading preferences, URL pagination và globe adapter (`pnpm test` — 31 tests), `astro check` kiểm tra kiểu dữ liệu toàn bộ `.astro`/`.tsx`/`.svelte`, và **GitHub Actions CI** tự chạy kèm build kiểm chứng."*
+    → *"Có ạ: **Vitest** kiểm thử logic crawler, metadata địa điểm, reading preferences, URL pagination, globe adapter, front page và làm sạch nội dung trang đọc (`pnpm test` — 36 tests), `astro check` kiểm tra kiểu dữ liệu toàn bộ `.astro`/`.tsx`/`.svelte`, và **GitHub Actions CI** tự chạy kèm build kiểm chứng."*
 18. **Tại sao deploy lên Netlify mà không dùng GitHub Pages?**  
     → *"GitHub Pages chỉ phục vụ file tĩnh thuần nên không chạy được **Server Island (`server:defer`)**. Netlify vừa phát static siêu nhanh qua CDN, vừa cấp sẵn Netlify Functions cho phần Server Island mà vẫn miễn phí."*
 19. **Nếu ảnh gốc từ báo ngoài bị lỗi hoặc hết hạn link thì sao?**  
