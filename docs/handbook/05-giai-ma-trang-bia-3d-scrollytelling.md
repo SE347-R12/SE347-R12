@@ -1,50 +1,55 @@
 ---
-title: "Chương 05 · Giải mã Trang bìa 3D Scrollytelling (Three.js + GLSL + GSAP + Lenis)"
+title: "Chương 05 · Giải mã Trang bìa 3D Quả địa cầu Điện ảnh (Three.js + GLSL)"
 order: 5
 section: "3D & Tự động hóa"
-summary: "Hiểu cách trang chủ tạo hiệu ứng kể chuyện 3D theo cuộn chuột giống Organimo & Cula, vai trò của Shader GLSL và bí quyết chống rò rỉ bộ nhớ GPU."
+summary: "Cách trang chủ dựng quả địa cầu Trái Đất điện ảnh bằng Three.js + GLSL, nối các điểm tin theo tọa độ có bằng chứng và quản lý vòng đời GPU không rò rỉ bộ nhớ."
 readTime: 6
 audience: "Người mới hoàn toàn (0 nền tảng code)"
 ---
 
-Khi mới mở `https://astrapress-se347.netlify.app/`, bạn sẽ bước vào một quần đảo băng tuyết sáng sủa (Light Editorial phong cách *Cula*) với khối **Meridian Astrolabe** ba vòng quay ngược chiều, mặt nước ngọc lam lấp lánh, 12 trang báo 3D xoay vòng và những vòm tia sáng nối từ các ngọn núi về trung tâm. Kiểu thiết kế này được gọi là **3D Scrollytelling** (kể chuyện bằng đồ họa 3D theo thao tác cuộn).
+Khi mới mở `https://astrapress-se347.netlify.app/`, bạn sẽ thấy **quả địa cầu Trái Đất điện ảnh (`CinematicGlobe`)** trên nền sân khấu tối `#080e15` nối trực tiếp xuống phần báo nền giấy `#F3F0E8`. Người đọc có thể xoay quả cầu, chọn một địa điểm có căn cứ trong bản tin (như Stockholm, Tokyo, Hà Nội, TP.HCM, Sydney, Washington D.C., Kyiv, London…), để camera tự xoay và tiến nhẹ về điểm đó đồng thời hiển thị đúng bài viết kèm trích dẫn bằng chứng.
 
 ---
 
 ## 1. Tại sao báo chí lại có Trang bìa 3D?
 
-Bạn có nhớ lo lắng ban đầu trong nhóm là *"báo không có lý do để làm màu như portfolio"*?
-Thực tế, các tòa soạn hàng đầu thế giới (*NYTimes Interactive*, *The Pudding*, *Washington Post*) đều làm những trang bìa tương tác hoành tráng cho các chuyên đề lớn.
+Các tòa soạn tương tác lớn (*NYTimes Interactive*, *The Pudding*, *Washington Post*) thường dùng bản đồ/đồ họa 3D làm **trang bìa ấn phẩm** giúp người đọc hình dung ngay phạm vi địa lý của tin tức.
 
-Ở **AstraPress**, trang bìa `/` giống như **bìa tạp chí số** đón người đọc qua 4 chương (có thanh 4 chấm điều hướng ở mép phải và nút **`Skip to Newsroom →`** ở góc dưới để người đọc vội đi thẳng vào báo). Nhờ Astro cô lập đảo WebGL chỉ tại `/`, sự hào nhoáng ở trang bìa **không làm chậm** hàng chục trang đọc tin ở bên trong.
+Ở **AstraPress**:
+- Trang bìa `/` đặt đảo WebGL độc lập (`CinematicGlobe.astro` + `CinematicGlobe.ts`), chỉ nạp Three.js tại trang chủ (và trang nghiên cứu `/globe-lab`).
+- Toàn bộ bài viết ở `/news`, `/category/...` và `/article/...` **không tải Three.js**, giữ trải nghiệm đọc báo siêu nhẹ.
+- **Không gán tọa độ giả theo chuyên mục:** Dữ liệu pin đi qua `buildGlobeLocations()` (`src/lib/globeStories.ts`) và `getVerifiedStoryLocation()` (`src/lib/storyLocation.ts`). Bài thiếu bằng chứng địa điểm không tạo pin; nhiều bài cùng một thành phố (ví dụ TP.HCM) được gom chung một điểm để tránh chồng chéo.
 
 ---
 
-## 2. Bốn công nghệ làm nên cảnh 3D (`src/components/scene3d/Landing3DCanvas.ts`)
+## 2. Kiến trúc kỹ thuật của `CinematicGlobe`
 
-| Công nghệ | Vai trò giống như đoàn làm phim | Nó đang vẽ cái gì ở Trang chủ? |
+| Thành phần | File nguồn | Vai trò chính |
 |---|---|---|
-| **Three.js (WebGL)** | **Đạo diễn trường quay 3D** | Dựng địa hình quần đảo Low-Poly, cụm thông & mây bay (`InstancedMesh`), **Meridian Astrolabe** bằng kính mờ & đồng thau, cùng 12 phiến báo 3D lơ lửng. |
-| **GLSL Shaders** | **Chuyên gia hiệu ứng ánh sáng chạy thẳng trên Card đồ họa (GPU)** | Vẽ **mặt biển ngọc lam** gợn sóng lấp lánh dưới chân núi và **5 đường cung phát sáng** truyền tín hiệu về trung tâm mà không cần tải file 3D nặng hàng chục MB. |
-| **Lenis** | **Hệ thống chống rung tay cầm** | Biến từng nấc lăn chuột máy tính khô khốc thành chuyển động trôi mượt có quán tính. |
-| **GSAP + ScrollTrigger** | **Người điều khiển ray máy quay (Camera)** | Theo dõi bạn đang cuộn tới Chương 1, 2, 3 hay 4 để di chuyển camera, phóng to, xoay góc và đổi độ sáng nhịp nhàng. |
+| **Component Astro + Fallback HTML** | `src/components/astro/CinematicGlobe.astro` | Render sẵn danh sách địa điểm, bài viết, trích dẫn *"Why here?"* và ảnh Trái Đất tĩnh (`earth-fallback`) ngay trong HTML; không cần JS vẫn đọc đủ nội dung. |
+| **Adapter dữ liệu địa lý** | `src/lib/globeStories.ts` | Lọc các bài có `StoryLocation` hợp lệ từ `article-metadata.json`, gom nhóm theo tọa độ `(lat, lon)` (tối đa 3 bài/điểm). |
+| **Bootstrap vòng đời Astro** | `src/components/scene3d/cinematicGlobeBootstrap.ts` | Dynamic `import('./CinematicGlobe')`, gắn `astro:page-load`, `astro:before-swap`, `pagehide`/`pageshow` (bfcache) và chống race condition bằng `revision` token. |
+| **Three.js + GLSL Shaders** | `src/components/scene3d/CinematicGlobe.ts` | Dựng Trái Đất 3 lớp shader (ngày/đêm có đèn đô thị + ocean specular + Fresnel, lớp mây riêng, viền khí quyển `BackSide` Additive), render theo nhu cầu (*render on demand*). |
 
 ---
 
-## 3. Bí quyết kỹ thuật: Tại sao chuyển qua lại 20 lần mà không bị giật hay đơ máy?
+## 3. Bí quyết chống rò rỉ bộ nhớ GPU & tiết kiệm pin
 
-Astro dùng `<ClientRouter />` để chuyển trang mượt mà (không chớp trắng tải lại trình duyệt). Tuy nhiên, đồ họa 3D WebGL có một "căn bệnh nguy hiểm": nếu bạn rời trang `/` sang `/news` mà không **dọn dẹp card đồ họa**, bộ nhớ GPU sẽ bị rò rỉ và trình duyệt có thể sập WebGL sau 5–8 lần chuyển trang.
+Khi kết hợp WebGL với `<ClientRouter />` (View Transitions), nếu không dọn tài nguyên GPU khi đổi trang, trình duyệt có thể chạm giới hạn WebGL context sau nhiều lần chuyển qua lại.
 
-Trong `Landing3DCanvas.ts`, nhóm đã cài sẵn chu trình sinh – diệt chuẩn mực:
+`CinematicGlobe` áp dụng 4 lớp bảo vệ:
 
 ```text
-Người dùng mở `/`  ──(astro:page-load)──► Khởi tạo Three.js + Shader + Lenis + ScrollTrigger
-Người dùng bấm sang `/news` ──(astro:before-swap)──► Dừng vòng lặp vẽ, hủy GSAP, hủy Lenis, giải phóng GPU (.dispose)
+Mở `/` ──(astro:page-load)──► Dynamic import CinematicGlobe.ts → nạp texture 2K cục bộ → render on demand
+Đứng yên / cuộn khuất / ẩn tab ──► Dừng hẳn requestAnimationFrame (không đốt CPU/GPU khi nghỉ)
+Rời `/` ──(astro:before-swap / pagehide)──► Abort listeners, cancel RAF, dispose geometry/material/texture + renderer.forceContextLoss()
 ```
 
 ---
 
-## 4. Nếu máy chiếu yếu hoặc người dùng tắt hiệu ứng chuyển động?
+## 4. Khả năng chống lỗi & hỗ trợ truy cập (Accessibility)
 
-- Code giới hạn độ phân giải vẽ (`pixelRatio <= 2`) để laptop văn phòng không có card đồ họa rời vẫn chạy mượt.
-- Nếu trình duyệt không hỗ trợ WebGL hoặc người dùng bật chế độ *Giảm chuyển động* (`prefers-reduced-motion`), hệ thống tự động giảm số hạt, giảm tốc độ xoay hoặc chuyển sang nền ánh sáng CSS êm dịu.
+- **Giới hạn DPR `<= 1.65`** và lưu cục bộ 3 texture 2K từ Solar System Scope (CC BY 4.0) trong `public/globe-lab/` để không phụ thuộc CDN bên ngoài.
+- **Điều khiển bàn phím:** Focus vào canvas và dùng 4 phím mũi tên để xoay Trái Đất; các nút chọn địa điểm và `Auto-rotate` / `Reset view` đều dùng chuẩn bàn phím.
+- **`prefers-reduced-motion`:** Tắt tự xoay và chuyển góc máy tức thì thay vì chạy hoạt ảnh kéo dài.
+- **WebGL lỗi / mất context / tắt JS:** Tự động chuyển sang nền Trái Đất tĩnh (`data-state="fallback"`) và toàn bộ danh sách bài báo phía dưới vẫn mở đọc bình thường.

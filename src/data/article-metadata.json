@@ -20,7 +20,18 @@
     "category": "world"
   },
   "central-tokyo-logs-record-annual-rainfall-5f27e6": {
-    "category": "world"
+    "category": "world",
+    "location": {
+      "label": "Tokyo, Japan",
+      "countryCode": "JP",
+      "lat": 35.68,
+      "lon": 139.76,
+      "precision": "city",
+      "evidence": {
+        "text": "A record amount of rainfall has pounded central Tokyo in 2026, Japan's weather agency said on Tuesday, surpassing the previous high set in 1938.",
+        "sourceUrl": "https://e.vnexpress.net/news/news/environment/central-tokyo-logs-record-annual-rainfall-5153777.html"
+      }
+    }
   },
   "japan-s-first-female-pm-takaichi-named-world-s-most-powerful-woman-8424fc": {
     "category": "world"
@@ -38,13 +49,46 @@
     "category": "vietnam"
   },
   "vietnamese-folk-hero-rides-iron-horse-at-defense-expo-rehearsal-d2739a": {
-    "category": "vietnam"
+    "category": "vietnam",
+    "location": {
+      "label": "Hanoi, Vietnam",
+      "countryCode": "VN",
+      "lat": 21.03,
+      "lon": 105.85,
+      "precision": "city",
+      "evidence": {
+        "text": "Vietnamese folk hero rides iron horse at defense expo rehearsal. A figure of a legendary Vietnamese warrior riding an iron horse stole the spotlight at a rehearsal for the Vietnam International Defense Expo in Hanoi on Tuesday.",
+        "sourceUrl": "https://e.vnexpress.net/photo/news/vietnamese-folk-hero-rides-iron-horse-at-defense-expo-rehearsal-5153826.html"
+      }
+    }
   },
   "ho-chi-minh-city-to-host-asean-learning-cities-conference-0671da": {
-    "category": "vietnam"
+    "category": "vietnam",
+    "location": {
+      "label": "Ho Chi Minh City, Vietnam",
+      "countryCode": "VN",
+      "lat": 10.82,
+      "lon": 106.63,
+      "precision": "city",
+      "evidence": {
+        "text": "More than 1,000 delegates will gather in Ho Chi Minh City on Dec. 10-11 to discuss how digital transformation and artificial intelligence can expand lifelong learning opportunities.",
+        "sourceUrl": "https://e.vnexpress.net/news/news/ho-chi-minh-city-to-host-asean-learning-cities-conference-5153670.html"
+      }
+    }
   },
   "hcmc-mulls-over-extending-free-public-bus-rides-through-2027-83531f": {
-    "category": "vietnam"
+    "category": "vietnam",
+    "location": {
+      "label": "Ho Chi Minh City, Vietnam",
+      "countryCode": "VN",
+      "lat": 10.82,
+      "lon": 106.63,
+      "precision": "city",
+      "evidence": {
+        "text": "Ho Chi Minh City authorities are considering covering 100% of bus fares for all passengers on intra-city routes throughout 2027, extending a fare-free program that has been in place since July this year.",
+        "sourceUrl": "https://e.vnexpress.net/news/news/traffic/hcmc-mulls-over-extending-free-public-bus-rides-through-2027-5153613.html"
+      }
+    }
   },
   "vietnamese-student-set-to-sue-after-restaurant-management-internship-in--0adeb1": {
     "category": "vietnam"
@@ -53,7 +97,18 @@
     "category": "vietnam"
   },
   "japanese-sushi-chain-hama-sushi-opens-first-singapore-outlet-with-two-mo-762b05": {
-    "category": "world"
+    "category": "world",
+    "location": {
+      "label": "Singapore",
+      "countryCode": "SG",
+      "lat": 1.35,
+      "lon": 103.82,
+      "precision": "city",
+      "evidence": {
+        "text": "Japanese sushi chain Hama-Sushi opens first Singapore outlet, with two more planned. Hama-Sushi, Japan’s largest sushi chain, is launching its first store in Singapore at the Pasir Ris Mall.",
+        "sourceUrl": "https://e.vnexpress.net/news/business/companies/japanese-sushi-chain-hama-sushi-opens-first-singapore-outlet-with-two-more-planned-5153705.html"
+      }
+    }
   },
   "malaysian-billionaire-lee-yeow-seng-s-ioi-properties-reportedly-eyes-50--45158b": {
     "category": "world"
@@ -113,9 +168,72 @@
     "category": "world"
   },
   "tvb-actress-apologizes-for-letting-her-dog-lick-plate-at-hong-kong-resta-91d0c3": {
-    "category": "culture"
+    "category": "culture",
+    "location": {
+      "label": "Hong Kong",
+      "countryCode": "HK",
+      "lat": 22.32,
+      "lon": 114.17,
+      "precision": "city",
+      "evidence": {
+        "text": "TVB actress apologizes for letting her dog lick plate at Hong Kong restaurant. Hong Kong actress Kelly Cheung has apologized after drawing criticism for allowing her pet dog to lick a plate at a local restaurant, prompting the eatery to discard 60 plates.",
+        "sourceUrl": "https://e.vnexpress.net/news/life/trend/tvb-actress-apologizes-for-letting-her-dog-lick-plate-at-hong-kong-restaurant-5152380.html"
+      }
+    }
   },
   "malaysian-couple-killed-in-motorcycle-crash-while-returning-home-from-si-c447bf": {
     "category": "world"
+  },
+  "australian-arrested-on-suspicion-of-collecting-information-for-china-ecf476": {
+    "location": {
+      "label": "Sydney, Australia",
+      "countryCode": "AU",
+      "lat": -33.86,
+      "lon": 151.21,
+      "precision": "city",
+      "evidence": {
+        "text": "The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.",
+        "sourceUrl": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html"
+      }
+    }
+  },
+  "trump-celebrates-kennedy-center-honors-that-was-moved-across-town-81e5d1": {
+    "location": {
+      "label": "Washington, D.C., United States",
+      "countryCode": "US",
+      "lat": 38.91,
+      "lon": -77.04,
+      "precision": "city",
+      "evidence": {
+        "text": "Trump celebrates Kennedy Center Honors that was moved across town. President Donald Trump was in the audience Monday to help celebrate five recipients of the 49th annual Kennedy Center Honors, held at Capital One Arena in Washington.",
+        "sourceUrl": "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors"
+      }
+    }
+  },
+  "new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-b86c29": {
+    "location": {
+      "label": "Kyiv, Ukraine",
+      "countryCode": "UA",
+      "lat": 50.45,
+      "lon": 30.52,
+      "precision": "city",
+      "evidence": {
+        "text": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv. Before this year, Russians attacked at night with drones that were easier to intercept. Now, they are using fast-moving, jet-powered drones and missiles, hitting Kyiv day and night.",
+        "sourceUrl": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv"
+      }
+    }
+  },
+  "be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-9b4e49": {
+    "location": {
+      "label": "London, United Kingdom",
+      "countryCode": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "precision": "city",
+      "evidence": {
+        "text": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First). Last week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half...",
+        "sourceUrl": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1"
+      }
+    }
   }
 }

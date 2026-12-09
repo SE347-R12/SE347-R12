@@ -13,16 +13,16 @@ this file and `docs/AGENTS.md` in sync.
 ```text
 .
 ├── src/
-│   ├── pages/           # Astro routes and RSS endpoint
-│   ├── components/      # Astro, React, Svelte, 3D, and server components
+│   ├── pages/           # Astro routes (incl. paginated categories), RSS, và /globe-lab
+│   ├── components/      # Astro, React, Svelte, 3D (CinematicGlobe), and server components
 │   ├── layouts/         # Shared page layouts
-│   ├── styles/          # Global styles
-│   ├── lib/             # Shared utilities
-│   ├── data/            # Crawled news and editorial Markdown/MDX
+│   ├── styles/          # Global styles & cinematic-globe.css
+│   ├── lib/             # Shared utilities (news, storyLocation, globeStories, fallbacks, state)
+│   ├── data/            # Crawled news, article-metadata.json, and editorial Markdown/MDX
 │   └── content.config.ts # Content collections and schemas
-├── public/              # Static assets and cover images
-├── scripts/             # News crawler and asset-caching utilities
-├── docs/                # Project documentation and site handbook
+├── public/              # Static assets, cover images, globe-lab/ Earth textures & credit
+├── scripts/             # News crawler, editorial metadata normalization, and search indexing
+├── docs/                # GLOBE_LAB.md, superpowers/{specs,plans}/ và site handbook
 ├── tests/               # Vitest tests, primarily for crawler utilities
 ├── .github/workflows/   # CI and scheduled news crawling
 ├── Dockerfile           # Node.js container build and runtime

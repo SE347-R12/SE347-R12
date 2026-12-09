@@ -10,6 +10,10 @@ Khi cấu trúc thư mục thay đổi, hãy cập nhật sơ đồ tương ứn
 docs/
 ├── README.md                 # Mục lục, lộ trình đọc và liên kết tài liệu
 ├── IMPLEMENTATION_PLAN.md    # Kiến trúc, triển khai, demo và kịch bản bảo vệ
+├── GLOBE_LAB.md              # Ghi chú thiết kế CinematicGlobe, dữ liệu địa điểm và cách chạy
+├── superpowers/
+│   ├── specs/               # Hướng FE, phạm vi và quyết định thiết kế
+│   └── plans/               # Kế hoạch triển khai và bàn giao agy
 └── handbook/                 # Cẩm nang 10 chương
     ├── 00-bat-dau-tu-con-so-0.md                 # Cách website hoạt động
     ├── 01-astro-la-gi-va-vi-sao-nhanh.md         # Giới thiệu Astro

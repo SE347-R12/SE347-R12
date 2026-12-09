@@ -1,0 +1,12 @@
+---
+import { Font } from 'astro:assets';
+import CinematicGlobe from '../components/astro/CinematicGlobe.astro';
+import { getAllUnifiedArticles } from '../lib/news';
+import { buildGlobeLocations } from '../lib/globeStories';
+import covers from '../data/covers-3d-manifest.json';
+import '../styles/global.css';
+const locations = buildGlobeLocations(await getAllUnifiedArticles(), covers);
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="robots" content="noindex, nofollow" /><title>Earth study · AstraPress</title><Font cssVariable="--font-serif" preload /><Font cssVariable="--font-sans" preload /></head>
+<body><div data-pagefind-ignore><header class="bg-[#080e15] text-[#edece7] px-[5%] py-5 flex justify-between"><a href="/" class="font-editorial text-2xl">AstraPress</a><a href="/">Back to the front page →</a></header><main><CinematicGlobe locations={locations} /></main></div></body></html>

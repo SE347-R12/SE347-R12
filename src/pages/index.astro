@@ -2,214 +2,14 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import covers3dManifest from '../data/covers-3d-manifest.json';
 import { getAllUnifiedArticles, getCategoryMeta, formatDateVi, CATEGORIES } from '../lib/news';
-import type { LandmarkId } from '../components/scene3d/globeLandmarks';
+import CinematicGlobe from '../components/astro/CinematicGlobe.astro';
+import { buildGlobeLocations } from '../lib/globeStories';
 
 const allArticles = await getAllUnifiedArticles();
 const manifestMap = covers3dManifest as Record<string, string>;
 
-// Lead with Vietnam & cycle balanced across all 5 categories up to 12 globe stories
-const STAGE_CATEGORY_ORDER = ['vietnam', 'technology', 'world', 'science', 'culture'];
-const orderedCats = STAGE_CATEGORY_ORDER.map((slug) => CATEGORIES.find((c) => c.slug === slug)).filter(
-  (c): c is (typeof CATEGORIES)[number] => Boolean(c)
-);
-
 const isReliableImage = (url?: string | null) => Boolean(url && !url.includes('dantri.com.vn'));
-
-const chosenSlugs = new Set<string>();
-const scenePool = [];
-
-for (let round = 0; round < 3 && scenePool.length < 12; round++) {
-  for (const cat of orderedCats) {
-    if (scenePool.length >= 12) break;
-    const pool = allArticles.filter(
-      (a) => a.category === cat.slug && isReliableImage(a.image) && !chosenSlugs.has(a.slug)
-    );
-    const cachedNewsFirst = pool.filter((a) => a.kind === 'crawled' && Boolean(manifestMap[a.slug]));
-    const sameOriginFirst =
-      cachedNewsFirst.length > 0
-        ? cachedNewsFirst
-        : pool.filter((a) => Boolean(manifestMap[a.slug]) || Boolean(a.image?.startsWith('/')));
-    const fullFirst = sameOriginFirst.filter((a) => a.hasFullContent);
-    const pick = fullFirst[0] || sameOriginFirst[0] || pool[0];
-    if (pick) {
-      chosenSlugs.add(pick.slug);
-      scenePool.push(pick);
-    }
-  }
-}
-
-for (const item of allArticles) {
-  if (scenePool.length >= 12) break;
-  if (!chosenSlugs.has(item.slug) && isReliableImage(item.image)) {
-    chosenSlugs.add(item.slug);
-    scenePool.push(item);
-  }
-}
-
-const nowMs = Date.now();
-const ONE_DAY_MS = 24 * 60 * 60 * 1000;
-
-interface GeoLandmarkSlot {
-  lat: number;
-  lon: number;
-  city: string;
-  landmarkId: LandmarkId;
-  landmarkName: string;
-}
-
-const GEO_SLOTS: Record<string, GeoLandmarkSlot[]> = {
-  vietnam: [
-    {
-      lat: 21.03,
-      lon: 105.85,
-      city: 'HANOI',
-      landmarkId: 'turtle-tower',
-      landmarkName: 'Turtle Tower · Hoan Kiem',
-    },
-    {
-      lat: 10.82,
-      lon: 106.63,
-      city: 'HO CHI MINH CITY',
-      landmarkId: 'landmark-81',
-      landmarkName: 'Landmark 81',
-    },
-    {
-      lat: 16.05,
-      lon: 108.2,
-      city: 'DA NANG',
-      landmarkId: 'golden-bridge',
-      landmarkName: 'Golden Bridge · Ba Na Hills',
-    },
-  ],
-  technology: [
-    {
-      lat: 37.77,
-      lon: -122.42,
-      city: 'SAN FRANCISCO',
-      landmarkId: 'golden-gate',
-      landmarkName: 'Golden Gate Bridge',
-    },
-    {
-      lat: 35.68,
-      lon: 139.76,
-      city: 'TOKYO',
-      landmarkId: 'tokyo-tower',
-      landmarkName: 'Tokyo Tower',
-    },
-    {
-      lat: 37.57,
-      lon: 126.98,
-      city: 'SEOUL',
-      landmarkId: 'namsan-tower',
-      landmarkName: 'N Seoul Tower',
-    },
-  ],
-  world: [
-    {
-      lat: 30.04,
-      lon: 31.24,
-      city: 'CAIRO',
-      landmarkId: 'giza-pyramids',
-      landmarkName: 'Great Pyramids of Giza',
-    },
-    {
-      lat: 40.71,
-      lon: -74.01,
-      city: 'NEW YORK',
-      landmarkId: 'statue-liberty',
-      landmarkName: 'Statue of Liberty',
-    },
-    {
-      lat: 51.51,
-      lon: -0.13,
-      city: 'LONDON',
-      landmarkId: 'big-ben',
-      landmarkName: 'Big Ben Clock Tower',
-    },
-  ],
-  science: [
-    {
-      lat: 29.76,
-      lon: -95.37,
-      city: 'HOUSTON',
-      landmarkId: 'saturn-rocket',
-      landmarkName: 'NASA Space Center',
-    },
-    {
-      lat: -33.86,
-      lon: 151.21,
-      city: 'SYDNEY',
-      landmarkId: 'sydney-opera',
-      landmarkName: 'Sydney Opera House',
-    },
-    {
-      lat: 46.2,
-      lon: 6.14,
-      city: 'GENEVA',
-      landmarkId: 'cern-ring',
-      landmarkName: 'CERN Globe & Ring',
-    },
-  ],
-  culture: [
-    {
-      lat: 48.86,
-      lon: 2.35,
-      city: 'PARIS',
-      landmarkId: 'eiffel-tower',
-      landmarkName: 'Eiffel Tower',
-    },
-    {
-      lat: -22.91,
-      lon: -43.17,
-      city: 'RIO DE JANEIRO',
-      landmarkId: 'christ-redeemer',
-      landmarkName: 'Christ the Redeemer',
-    },
-    {
-      lat: 35.01,
-      lon: 135.77,
-      city: 'KYOTO',
-      landmarkId: 'torii-gate',
-      landmarkName: 'Fushimi Torii Gate',
-    },
-  ],
-};
-
-function formatCoordPill(lat: number, lon: number, city: string): string {
-  const latStr = `${Math.abs(lat).toFixed(2)}°${lat >= 0 ? 'N' : 'S'}`;
-  const lonStr = `${Math.abs(lon).toFixed(2)}°${lon >= 0 ? 'E' : 'W'}`;
-  return `${latStr} · ${lonStr} · ${city}`;
-}
-
-const geoCounters: Record<string, number> = {};
-
-const sceneStories = scenePool.slice(0, 12).map((story, idx) => {
-  const rank = geoCounters[story.category] || 0;
-  geoCounters[story.category] = rank + 1;
-  const slots = GEO_SLOTS[story.category] || GEO_SLOTS.world;
-  const geo = slots[rank % slots.length];
-  return {
-    slug: story.slug,
-    title: story.title,
-    excerpt: story.excerpt,
-    category: story.category,
-    categoryLabel: getCategoryMeta(story.category).label,
-    source: story.source,
-    publishedLabel: formatDateVi(story.publishedAt),
-    localCover:
-      manifestMap[story.slug] ||
-      (isReliableImage(story.image) ? story.image! : '/editorial-covers/fallback-news.svg'),
-    readingTime: story.readingTime,
-    isRecent: idx < 5 || nowMs - story.publishedAt.getTime() <= ONE_DAY_MS,
-    lat: geo.lat,
-    lon: geo.lon,
-    cityLabel: geo.city,
-    landmarkId: geo.landmarkId,
-    landmarkName: geo.landmarkName,
-  };
-});
-
-const firstStory = sceneStories[0];
+const globeLocations = buildGlobeLocations(allArticles, manifestMap);
 
 // Select 9 balanced spotlight cards across all 5 categories for Chapter 3
 const spotlightSlugs = new Set<string>();
@@ -245,347 +45,24 @@ const categoryCounts = Object.fromEntries(
   ])
 );
 
-const serializedSceneStories = JSON.stringify(sceneStories).replace(/<\//g, '<\\/');
+
 ---
 
 <BaseLayout
   title="Front Page"
-  description="AstraPress — Swiss editorial digital newspaper with an interactive obsidian-bronze 3D globe and 100 global architectural landmarks."
+  description="AstraPress — Explore the places behind the headlines on an interactive Earth, then read curated international dispatches."
   transparentHeader={false}
   fullBleed={true}
 >
-  <script id="landing-3d-stories" type="application/json" set:html={serializedSceneStories} />
 
   <div class="bg-[#F3F0E8] text-[#121212]">
-    <!-- Dedicated Split-View Interactive 3D Sculptural Globe Stage -->
-    <section id="globe-stage" class="border-b border-[#121212] bg-[#F3F0E8]">
-      <div class="mx-auto grid max-w-[1440px] grid-cols-1 lg:grid-cols-12">
-        <!-- Left Stage: Unobstructed Interactive 3D Globe -->
-        <div
-          id="globe-stage-wrap"
-          data-island="webgl"
-          data-island-label="Three.js Interactive Obsidian Globe · 100 Landmarks · Zoom & Side-View Tilt"
-          class="relative h-[470px] overflow-hidden bg-[#F3F0E8] sm:h-[540px] lg:col-span-7 lg:h-[calc(100svh-57px)] lg:min-h-[600px] lg:max-h-[780px] xl:col-span-8"
-        >
-          <canvas
-            id="landing-3d-canvas"
-            class="block h-full w-full cursor-grab touch-none select-none"
-          ></canvas>
-          <div
-            id="webgl-fallback-glow"
-            class="hidden h-full w-full bg-[radial-gradient(circle_at_50%_46%,rgba(166,94,62,0.22),rgba(25,23,21,0.35)_38%,transparent_72%)]"
-          ></div>
-
-          <!-- Top-Left Corner HUD: Synced Category Filters -->
-          <div
-            data-ui-panel
-            class="pointer-events-auto absolute top-3.5 left-3.5 right-3.5 z-20 flex flex-wrap items-center justify-between gap-2 sm:right-auto"
-          >
-            <div class="flex flex-wrap gap-1 font-mono-code text-[10px] uppercase tracking-wider">
-              <button
-                type="button"
-                data-gallery-filter="all"
-                class="cursor-pointer rounded-none border border-[#121212] bg-[#121212] px-2.5 py-1 font-semibold text-[#F3F0E8] transition-colors"
-              >
-                All
-              </button>
-              {
-                CATEGORIES.map((cat) => (
-                  <button
-                    type="button"
-                    data-gallery-filter={cat.slug}
-                    class="cursor-pointer rounded-none border border-[#121212]/25 bg-[#FAF8F3]/92 px-2.5 py-1 font-semibold text-[#52504A] backdrop-blur-xs transition-colors hover:border-[#121212] hover:text-[#121212]"
-                  >
-                    {cat.label}
-                  </button>
-                ))
-              }
-            </div>
-          </div>
-
-          <!-- Top-Right Corner HUD: Live Coordinates Telemetry Pill -->
-          {
-            firstStory && (
-              <div
-                id="hud-coords"
-                data-ui-panel
-                class="pointer-events-none absolute top-3.5 right-3.5 z-20 hidden rounded-none border border-[#121212]/25 bg-[#FAF8F3]/92 px-2.5 py-1 font-mono-code text-[10px] font-semibold uppercase tracking-wider text-[#121212] backdrop-blur-xs sm:block"
-              >
-                {formatCoordPill(firstStory.lat, firstStory.lon, firstStory.cityLabel)}
-              </div>
-            )
-          }
-
-          <!-- Bottom-Left Corner HUD: Zoom, Tilt Angle, Side View & Playback -->
-          <div
-            data-ui-panel
-            class="pointer-events-auto absolute bottom-3.5 left-3.5 z-20 flex flex-wrap items-center gap-1.5 font-mono-code text-[10px] uppercase tracking-wider"
-          >
-            <div class="inline-flex items-center rounded-none border border-[#121212]/30 bg-[#FAF8F3]/95 backdrop-blur-xs">
-              <button
-                id="globe-zoom-out"
-                type="button"
-                aria-label="Zoom out"
-                title="Zoom out"
-                class="cursor-pointer px-2 py-1 font-bold text-[#121212] transition-colors hover:bg-[#121212] hover:text-[#F3F0E8]"
-              >
-                −
-              </button>
-              <span
-                id="globe-zoom-level"
-                class="border-x border-[#121212]/20 px-2 py-1 font-semibold text-[#121212]"
-              >
-                1.0×
-              </span>
-              <button
-                id="globe-zoom-in"
-                type="button"
-                aria-label="Zoom in"
-                title="Zoom in"
-                class="cursor-pointer px-2 py-1 font-bold text-[#121212] transition-colors hover:bg-[#121212] hover:text-[#F3F0E8]"
-              >
-                +
-              </button>
-            </div>
-
-            <div class="inline-flex items-center rounded-none border border-[#121212]/30 bg-[#FAF8F3]/95 backdrop-blur-xs">
-              <button
-                id="globe-tilt-down"
-                type="button"
-                aria-label="Tilt toward top-down"
-                title="Tilt toward top-down"
-                class="cursor-pointer px-2 py-1 font-bold text-[#121212] transition-colors hover:bg-[#121212] hover:text-[#F3F0E8]"
-              >
-                −
-              </button>
-              <span
-                id="globe-tilt-level"
-                title="Camera pitch angle (0° top-down to 74° side view)"
-                class="border-x border-[#121212]/20 px-2 py-1 font-semibold text-[#121212]"
-              >
-                0°
-              </span>
-              <button
-                id="globe-tilt-up"
-                type="button"
-                aria-label="Tilt toward side view"
-                title="Tilt toward side view"
-                class="cursor-pointer px-2 py-1 font-bold text-[#121212] transition-colors hover:bg-[#121212] hover:text-[#F3F0E8]"
-              >
-                +
-              </button>
-            </div>
-
-            <button
-              id="globe-side-btn"
-              type="button"
-              aria-pressed="false"
-              class="cursor-pointer rounded-none border border-[#121212] bg-[#FAF8F3]/95 px-2.5 py-1 font-semibold text-[#121212] transition-colors hover:bg-[#121212] hover:text-[#F3F0E8]"
-            >
-              Side View
-            </button>
-
-            <button
-              id="globe-autorotate-btn"
-              type="button"
-              aria-pressed="true"
-              class="cursor-pointer rounded-none border border-[#121212]/30 bg-[#FAF8F3]/95 px-2.5 py-1 font-semibold text-[#121212] transition-colors hover:border-[#121212] hover:bg-[#121212] hover:text-[#F3F0E8]"
-            >
-              Auto-Spin: On
-            </button>
-            <button
-              id="globe-reset-btn"
-              type="button"
-              class="cursor-pointer rounded-none border border-[#121212]/30 bg-[#FAF8F3]/95 px-2.5 py-1 font-semibold text-[#52504A] transition-colors hover:border-[#121212] hover:text-[#121212]"
-            >
-              Reset
-            </button>
-          </div>
-
-          <div
-            data-ui-panel
-            class="pointer-events-none absolute right-3.5 bottom-3.5 z-20 hidden rounded-none border border-[#121212]/20 bg-[#FAF8F3]/92 px-2.5 py-1 font-mono-code text-[10px] uppercase tracking-wider text-[#52504A] backdrop-blur-xs xl:block"
-          >
-            Drag: Rotate · Scroll: Zoom · Right-Drag: Tilt &amp; Orbit
-          </div>
-
-          <!-- Dynamic 3D-Projected Landmark Callout -->
-          <div
-            id="globe-pin-callout"
-            class="pointer-events-none absolute top-0 left-0 z-20 hidden max-w-[240px] rounded-none border border-[#121212] bg-[#FAF8F3]/95 px-2.5 py-1.5 shadow-sm transition-opacity duration-150"
-          >
-            <p
-              id="callout-city"
-              class="font-mono-code text-[10px] font-bold uppercase tracking-wider text-[#B83B24]"
-            >
-              {firstStory?.cityLabel}
-            </p>
-            <p id="callout-landmark" class="font-editorial text-sm font-semibold leading-tight text-[#121212]">
-              {firstStory?.landmarkName}
-            </p>
-            <p
-              id="callout-hint"
-              class="mt-0.5 font-mono-code text-[9px] uppercase tracking-wider text-[#52504A]"
-            >
-              Click again to open ↗
-            </p>
-          </div>
-        </div>
-
-        <!-- Right Inspector Rail: Synchronized Story Dock & Global Landmark Index -->
-        <aside class="flex flex-col border-t border-[#121212] bg-[#FAF8F3] lg:col-span-5 lg:h-[calc(100svh-57px)] lg:min-h-[600px] lg:max-h-[780px] lg:border-t-0 lg:border-l xl:col-span-4">
-          <!-- Compact Editorial Masthead Strip -->
-          <div class="border-b border-[#121212]/15 px-5 py-3.5">
-            <div class="inline-flex items-center gap-2 rounded-none border border-[#121212] bg-[#F3F0E8] px-2.5 py-0.5 font-mono-code text-[10px] font-semibold uppercase tracking-widest text-[#121212]">
-              <span class="h-1.5 w-1.5 bg-[#B83B24]"></span>
-              <span>DIGITAL EDITION · {allArticles.length} STORIES</span>
-            </div>
-            <h1 class="mt-2 font-editorial text-2xl leading-[1.12] font-semibold tracking-tight text-[#121212] sm:text-[26px]">
-              Global Pulse, <span class="italic text-[#B83B24]">in every dispatch.</span>
-            </h1>
-          </div>
-
-          <!-- Synchronized Story Inspector & Global Pin List -->
-          {
-            firstStory && (
-              <div id="active-story-dock" class="flex-1 overflow-y-auto px-5 py-4">
-                <div class="flex items-center justify-between gap-2 border-b border-[#121212]/15 pb-1.5 font-mono-code text-[10px] uppercase tracking-wider">
-                  <div class="flex items-center gap-1.5 truncate">
-                    <span id="dock-index" class="font-bold text-[#121212]">
-                      01 / {String(sceneStories.length).padStart(2, '0')}
-                    </span>
-                    <span class="text-[#121212]/25">·</span>
-                    <span id="dock-location" class="truncate font-bold text-[#121212]">
-                      {firstStory.cityLabel}
-                    </span>
-                    <span class="text-[#121212]/25">·</span>
-                    <span id="dock-category" class="truncate font-bold text-[#B83B24]">
-                      {firstStory.categoryLabel}
-                    </span>
-                  </div>
-                  <span id="dock-date" class="shrink-0 text-[#52504A]">
-                    {firstStory.publishedLabel}
-                  </span>
-                </div>
-
-                <p class="mt-1.5 font-mono-code text-[10px] uppercase tracking-wider text-[#52504A]">
-                  Landmark: <span id="dock-landmark" class="font-semibold text-[#121212]">{firstStory.landmarkName}</span>
-                </p>
-
-                <div class="mt-2 aspect-16/9 max-h-32 w-full overflow-hidden border border-[#121212]/15 bg-[#EAE6DC]">
-                  <img
-                    id="dock-image"
-                    src={firstStory.localCover}
-                    alt={firstStory.title}
-                    referrerpolicy="no-referrer"
-                    class="h-full w-full object-cover"
-                  />
-                </div>
-
-                <h2
-                  id="dock-title"
-                  class="mt-2.5 line-clamp-2 font-editorial text-lg font-semibold leading-snug text-[#121212]"
-                >
-                  {firstStory.title}
-                </h2>
-
-                <p id="dock-excerpt" class="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#52504A]">
-                  {firstStory.excerpt}
-                </p>
-
-                <p class="mt-2 font-mono-code text-[10px] uppercase tracking-wider text-[#52504A]">
-                  <span id="dock-source">{firstStory.source}</span> ·{' '}
-                  <span id="dock-reading-time">{firstStory.readingTime} min read</span>
-                </p>
-
-                <div class="mt-3 flex flex-wrap items-center justify-between gap-2 border-y border-[#121212]/15 py-2.5 font-mono-code text-[11px] uppercase tracking-wider">
-                  <a
-                    id="dock-link"
-                    href={`/article/${firstStory.slug}`}
-                    class="rounded-none border border-[#121212] bg-[#121212] px-3 py-1.5 font-bold text-[#F3F0E8] transition-colors hover:border-[#B83B24] hover:bg-[#B83B24]"
-                  >
-                    Read Full Story ↗
-                  </a>
-
-                  <div class="flex items-center gap-1.5">
-                    <button
-                      id="gallery-prev"
-                      type="button"
-                      aria-label="Previous landmark"
-                      class="cursor-pointer rounded-none border border-[#121212]/30 bg-[#F3F0E8] px-2.5 py-1.5 font-bold text-[#121212] transition-colors hover:border-[#121212] hover:bg-[#121212] hover:text-[#F3F0E8]"
-                    >
-                      ←
-                    </button>
-                    <button
-                      id="gallery-next"
-                      type="button"
-                      aria-label="Next landmark"
-                      class="cursor-pointer rounded-none border border-[#121212]/30 bg-[#F3F0E8] px-2.5 py-1.5 font-bold text-[#121212] transition-colors hover:border-[#121212] hover:bg-[#121212] hover:text-[#F3F0E8]"
-                    >
-                      →
-                    </button>
-                  </div>
-                </div>
-
-                <!-- Quick-Jump Global Landmark Index -->
-                <div class="mt-3">
-                  <p class="font-mono-code text-[10px] font-bold uppercase tracking-widest text-[#52504A]">
-                    Global Landmarks · Click to fly
-                  </p>
-                  <div id="globe-pin-list" class="mt-2 grid grid-cols-2 gap-1.5">
-                    {
-                      sceneStories.map((story, idx) => (
-                        <button
-                          type="button"
-                          data-pin-select={String(idx)}
-                          data-pin-category={story.category}
-                          class:list={[
-                            'flex cursor-pointer flex-col items-start rounded-none border px-2 py-1 text-left transition-colors',
-                            idx === 0
-                              ? 'border-[#121212] bg-[#121212] text-[#F3F0E8]'
-                              : 'border-[#121212]/20 bg-[#F3F0E8] text-[#121212] hover:border-[#121212]',
-                          ]}
-                        >
-                          <span class="font-mono-code text-[9px] font-bold uppercase tracking-wider">
-                            {story.cityLabel}
-                          </span>
-                          <span class="mt-0.5 w-full truncate font-editorial text-xs leading-tight opacity-85">
-                            {story.landmarkName}
-                          </span>
-                        </button>
-                      ))
-                    }
-                  </div>
-                </div>
-              </div>
-            )
-          }
-
-          <!-- Bottom Newsroom Action Bar -->
-          <div class="flex items-center justify-between gap-2 border-t border-[#121212]/15 bg-[#F3F0E8] px-5 py-3">
-            <a
-              href="/news"
-              class="rounded-none border border-[#121212] bg-[#FAF8F3] px-4 py-2 font-mono-code text-[11px] font-bold uppercase tracking-wider text-[#121212] transition-colors hover:bg-[#121212] hover:text-[#F3F0E8]"
-            >
-              Enter Newsroom →
-            </a>
-            <a
-              href="/search"
-              class="rounded-none border border-[#121212]/25 bg-[#FAF8F3] px-3.5 py-2 font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[#52504A] transition-colors hover:border-[#121212] hover:text-[#121212]"
-            >
-              Search
-            </a>
-          </div>
-        </aside>
-      </div>
-    </section>
+    <CinematicGlobe locations={globeLocations} />
 
     <!-- Below-the-Fold Clean Solid Editorial Sections -->
     <div class="mx-auto max-w-7xl px-4 sm:px-6">
       <!-- Section 02: Categories & Multi-source Perspectives -->
       <section id="chapter-pulse" class="border-b border-[#121212]/15 py-16 sm:py-20">
         <div
-          data-reveal
           class="grid items-center gap-8 rounded-none border border-[#121212] bg-[#FAF8F3] p-7 sm:p-10 lg:grid-cols-12"
         >
           <div class="lg:col-span-5">
@@ -614,31 +91,29 @@ const serializedSceneStories = JSON.stringify(sceneStories).replace(/<\//g, '<\\
               ))
             }
             <a
-              href="/search"
+              href="/news"
               class="flex items-center justify-between rounded-none border border-[#121212] bg-[#121212] px-3.5 py-3.5 font-mono-code font-semibold uppercase tracking-wider text-[#F3F0E8] transition-colors hover:border-[#B83B24] hover:bg-[#B83B24]"
             >
-              <span>Search Archive</span>
+              <span>All dispatches</span>
               <span>→</span>
             </a>
           </div>
         </div>
       </section>
 
-      <!-- Section 03: Featured Stories (synced with stage category filter) -->
+      <!-- Section 03: Featured Dispatches -->
       <section id="chapter-featured" class="border-b border-[#121212]/15 py-16 sm:py-20">
         <div
-          data-reveal
-          class="mb-8 max-w-2xl rounded-none border-l-2 border-[#121212] bg-[#FAF8F3] p-5"
+          class="mb-8 rounded-none border-l-2 border-[#121212] bg-[#FAF8F3] p-5"
         >
           <p class="font-mono-code text-xs font-bold uppercase tracking-widest text-[#B83B24]">
-            03 · Today's Dispatches
+            03 · Featured Dispatches
           </p>
           <h2 class="mt-2 font-editorial text-3xl font-semibold text-[#121212] sm:text-4xl">
             Stories Worth Reading
           </h2>
           <p class="mt-2 text-sm text-[#52504A] sm:text-base">
-            Open any dispatch below, or switch desks on the interactive globe above to filter these
-            featured highlights dynamically.
+            Selected stories across our desks, with their original publication dates and sources.
           </p>
         </div>
 
@@ -648,7 +123,6 @@ const serializedSceneStories = JSON.stringify(sceneStories).replace(/<\//g, '<\\
               const cat = getCategoryMeta(story.category);
               return (
                 <a
-                  data-reveal
                   data-spotlight-card
                   data-category={story.category}
                   href={`/article/${story.slug}`}
@@ -658,9 +132,15 @@ const serializedSceneStories = JSON.stringify(sceneStories).replace(/<\//g, '<\\
                     <span class="font-bold text-[#B83B24]">{cat.label}</span>
                     <span>{formatDateVi(story.publishedAt)}</span>
                   </div>
-                  <div class="aspect-16/10 overflow-hidden border-b border-[#121212]/15 bg-[#EAE6DC]">
+                  <div
+                    data-fallback-label={story.title}
+                    class="news-image-frame aspect-16/10 overflow-hidden border-b border-[#121212]/15 bg-[#EAE6DC]"
+                  >
                     <img
                       src={manifestMap[story.slug] || story.image || '/editorial-covers/fallback-news.svg'}
+                      width="640"
+                      height="400"
+                      data-news-image
                       alt={story.title}
                       loading="lazy"
                       decoding="async"
@@ -695,7 +175,6 @@ const serializedSceneStories = JSON.stringify(sceneStories).replace(/<\//g, '<\\
       <!-- Section 04: Enter the Newsroom -->
       <section id="chapter-enter" class="flex flex-col items-center py-16 text-center sm:py-20">
         <div
-          data-reveal
           class="max-w-2xl rounded-none border-2 border-[#121212] bg-[#FAF8F3] p-8 sm:p-12"
         >
           <p class="font-mono-code text-xs font-bold uppercase tracking-widest text-[#B83B24]">
@@ -706,7 +185,7 @@ const serializedSceneStories = JSON.stringify(sceneStories).replace(/<\//g, '<\\
           </h2>
           <p class="mt-4 text-sm leading-relaxed text-[#52504A] sm:text-base">
             Save dispatches for later reading, listen hands-free with browser speech synthesis, and
-            search across every indexed story in milliseconds.
+            search the complete archive.
           </p>
           <div class="mt-7 flex flex-wrap justify-center gap-3">
             <a
@@ -715,20 +194,11 @@ const serializedSceneStories = JSON.stringify(sceneStories).replace(/<\//g, '<\\
             >
               Open Newsroom
             </a>
-            <a
-              href="/search"
-              class="rounded-none border border-[#121212]/30 bg-[#F3F0E8] px-6 py-3 font-mono-code text-xs font-semibold uppercase tracking-wider text-[#121212] transition-colors hover:border-[#121212]"
-            >
-              Search Articles
-            </a>
+
           </div>
         </div>
       </section>
     </div>
   </div>
 
-  <script>
-    import { initLanding3DBootstrap } from '../components/scene3d/Landing3DCanvas';
-    initLanding3DBootstrap();
-  </script>
 </BaseLayout>
