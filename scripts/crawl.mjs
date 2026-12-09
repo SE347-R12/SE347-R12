@@ -17,6 +17,7 @@ import {
   upgradeImageUrl,
 } from './crawl-utils.mjs';
 import { cache3DCovers } from './cache-3d-covers.mjs';
+import { applyEditorialMetadata, loadArticleMetadata } from './editorial-metadata.mjs';
 import { httpGetJson, httpGetText } from './http-client.mjs';
 
 const ROOT_DIR = process.cwd();
@@ -297,14 +298,14 @@ async function crawlNyTimes() {
 
 async function run() {
   const tasks = [
-    // Vietnam (English edition)
+    // VnExpress English Edition (desk defaults separated from verified story locations)
     {
       label: 'VnExpress International News',
       fn: () =>
         crawlRssFeed({
           url: 'https://e.vnexpress.net/rss/news.rss',
           source: 'VnExpress International',
-          category: 'vietnam',
+          category: 'world',
           sourceLang: 'en',
           limit: 14,
         }),
@@ -315,7 +316,7 @@ async function run() {
         crawlRssFeed({
           url: 'https://e.vnexpress.net/rss/business.rss',
           source: 'VnExpress Business',
-          category: 'vietnam',
+          category: 'world',
           sourceLang: 'en',
           limit: 12,
         }),
@@ -326,7 +327,7 @@ async function run() {
         crawlRssFeed({
           url: 'https://e.vnexpress.net/rss/life.rss',
           source: 'VnExpress Life',
-          category: 'vietnam',
+          category: 'culture',
           sourceLang: 'en',
           limit: 10,
         }),
@@ -337,7 +338,7 @@ async function run() {
         crawlRssFeed({
           url: 'https://e.vnexpress.net/rss/travel.rss',
           source: 'VnExpress Travel',
-          category: 'vietnam',
+          category: 'culture',
           sourceLang: 'en',
           limit: 10,
         }),
@@ -618,7 +619,11 @@ async function run() {
     }
   });
 
-  const freshValidated = rawCollected.filter((c) => ArticleSchema.safeParse(c).success);
+  const metadataMap = loadArticleMetadata(path.join(DATA_DIR, 'article-metadata.json'));
+  const normalizedCollected = rawCollected.map((item) =>
+    applyEditorialMetadata(item, metadataMap)
+  );
+  const freshValidated = normalizedCollected.filter((c) => ArticleSchema.safeParse(c).success);
 
   if (freshValidated.length === 0) {
     console.warn('[crawler] No new articles fetched; keeping existing articles.json intact.');
@@ -634,7 +639,9 @@ async function run() {
     // No previous articles file
   }
 
-  const englishPrev = previousList.filter((a) => a.sourceLang === 'en');
+  const englishPrev = previousList
+    .filter((a) => a.sourceLang === 'en')
+    .map((item) => applyEditorialMetadata(item, metadataMap));
   const capped = mergeAndBalanceArticles(freshValidated, englishPrev, 180, 0);
 
   const bySource = {};

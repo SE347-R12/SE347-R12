@@ -4,6 +4,18 @@ import { z } from 'astro/zod';
 
 const categorySchema = z.enum(['technology', 'world', 'science', 'vietnam', 'culture']);
 
+const storyLocationSchema = z.object({
+  label: z.string(),
+  countryCode: z.string(),
+  lat: z.number(),
+  lon: z.number(),
+  precision: z.enum(['country', 'city', 'landmark']),
+  evidence: z.object({
+    text: z.string(),
+    sourceUrl: z.string(),
+  }),
+});
+
 const articles = defineCollection({
   loader: file('src/data/articles.json'),
   schema: z.object({
@@ -22,6 +34,7 @@ const articles = defineCollection({
     originalUrl: z.string(),
     readingTime: z.number(),
     featured: z.boolean(),
+    location: storyLocationSchema.optional(),
   }),
 });
 
@@ -38,6 +51,7 @@ const editorial = defineCollection({
     image: z.string().nullable().default(null),
     readingTime: z.number().default(5),
     featured: z.boolean().default(true),
+    location: storyLocationSchema.optional(),
   }),
 });
 

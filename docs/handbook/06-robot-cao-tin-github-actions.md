@@ -21,8 +21,11 @@ Mỗi **6 giờ một lần** (hoặc bất cứ lúc nào bạn bấm nút ch�
    - *(Tùy chọn mở rộng)* Nếu nhóm gắn thêm khóa API miễn phí của **The Guardian** hoặc **New York Times** vào GitHub Secrets, robot tự động lấy thêm tin từ hai tờ báo này.
 2. **Dọn sạch mã độc (Sanitize HTML)**: Tự động tước bỏ các thẻ nguy hiểm (`<script>`, `<iframe>`, thuộc tính click lén) trước khi lưu.
 3. **Kiểm tra chất lượng bằng Zod**: Bài nào thiếu tiêu đề, sai định dạng ngày hoặc link hỏng đều bị loại bỏ ngay.
-4. **Cơ chế thông minh "Bảo toàn tin Việt Nam"**: Một số trang báo Việt Nam chặn máy chủ đặt tại Mỹ (như runner của GitHub Actions). Vì vậy `mergeAndBalanceArticles` tự động giữ lại các bản tin Việt Nam từ lần cào trước nếu nguồn đó tạm thời báo lỗi 404/chặn IP — giúp chuyên mục `/category/vietnam` không bao giờ bị trống!
-5. **Tự động lưu & đóng gói**: Ghi đè ra `src/data/articles.json` + `src/data/crawl-meta.json` và tự động tạo một `commit` đẩy lên nhánh `main`.
+4. **Tách bạch Desk biên tập & Địa điểm sự kiện (`scripts/editorial-metadata.mjs`)**:
+   - Không gán mặc định toàn bộ tin từ nguồn `VnExpress International` vào chuyên mục `vietnam` chỉ vì tên tòa soạn. Các feed tiếng Anh của VnExpress được phân loại mặc định theo tính chất nội dung (`News` & `Business` → `world`, `Travel` & `Life` → `culture`) rồi mới dùng `src/data/article-metadata.json` để ghim các bài thực sự viết về Việt Nam vào desk `vietnam` sau khi rà nội dung.
+   - Tọa độ địa lý (`StoryLocation`) chỉ xuất hiện khi có bằng chứng trích dẫn trực tiếp và `sourceUrl` hợp lệ (`getVerifiedStoryLocation`), không suy diễn tọa độ từ chuyên mục hay quốc gia của tòa soạn.
+5. **Cơ chế thông minh "Bảo toàn dữ liệu cũ"**: Nếu một nguồn tạm thời lỗi kết nối khi GitHub Actions chạy, `mergeAndBalanceArticles` giữ lại bài hợp lệ từ lần cào trước trước khi cân bằng hạn ngạch giữa 5 chuyên mục.
+6. **Tự động lưu & đóng gói**: Ghi đè ra `src/data/articles.json` + `src/data/crawl-meta.json` và tự động tạo một `commit` đẩy lên nhánh `main`.
 
 ---
 

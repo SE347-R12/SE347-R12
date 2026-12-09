@@ -2,6 +2,7 @@ import crypto from 'node:crypto';
 import { Readability } from '@mozilla/readability';
 import { parseHTML } from 'linkedom';
 import { z } from 'zod';
+import { StoryLocationSchema } from './editorial-metadata.mjs';
 
 export const CategoryEnum = z.enum(['technology', 'world', 'science', 'vietnam', 'culture']);
 
@@ -21,6 +22,7 @@ export const ArticleSchema = z.object({
   originalUrl: z.url(),
   readingTime: z.number().int().min(1),
   featured: z.boolean(),
+  location: StoryLocationSchema.optional(),
 });
 
 const NAMED_HTML_ENTITIES = {
