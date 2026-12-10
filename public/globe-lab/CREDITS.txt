@@ -1,0 +1,22 @@
+Earth texture maps
+Creator: Solar System Scope / INOVE
+Source: https://www.solarsystemscope.com/textures/
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+earth-day.jpg: 2k_earth_daymap.jpg
+earth-night.jpg: 2k_earth_nightmap.jpg
+earth-clouds.jpg: 2k_earth_clouds.jpg
+Downloaded 2026-12-09. Original texture files are unchanged.
+The interactive view applies illustrative lighting and color grading.
+Cloud cover and sunlight do not represent current conditions.
+
+milky-way.jpg: The Milky Way panorama (eso0932a), ESO/S. Brunier.
+Source: https://www.eso.org/public/images/eso0932a/
+Usage: https://www.eso.org/public/outreach/copyright/
+The background displays a dimmed, rotated crop of the screensize photograph.
+
+Riddarholmen architectural study
+Original procedural geometry created for AstraPress.
+An artistic interpretation of the nave, chapels, tower and lattice spire;
+not a survey-accurate reconstruction or a depiction of current restoration work.

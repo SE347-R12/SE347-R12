@@ -17,3 +17,8 @@ dist/
 .DS_Store
 Thumbs.db
 *.log
+
+# Local AI agent skills
+.agent/
+.agents/
+skills-lock.json

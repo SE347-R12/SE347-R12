@@ -1,4 +1,6 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import articleMetadataJson from '../data/article-metadata.json';
+import { getVerifiedStoryLocation, type StoryLocation } from './storyLocation';
 
 export type CategorySlug = 'technology' | 'world' | 'science' | 'vietnam' | 'culture';
 
@@ -16,35 +18,35 @@ export const CATEGORIES: CategoryMeta[] = [
     label: 'Technology',
     labelEn: 'Technology',
     description: 'Web architecture, AI engineering, semiconductors, and global digital shifts.',
-    accent: 'text-[#121212] border-[#121212]/25 bg-[#EAE6DC]',
+    accent: 'text-ink border-ink/25 bg-paper-panel',
   },
   {
     slug: 'world',
     label: 'World',
     labelEn: 'World',
     description: 'International reporting curated from BBC, NPR, Al Jazeera, and The New York Times.',
-    accent: 'text-[#121212] border-[#121212]/25 bg-[#EAE6DC]',
+    accent: 'text-ink border-ink/25 bg-paper-panel',
   },
   {
     slug: 'science',
     label: 'Science',
     labelEn: 'Science',
     description: 'Space exploration, climate science, biotechnology, and open research.',
-    accent: 'text-[#121212] border-[#121212]/25 bg-[#EAE6DC]',
+    accent: 'text-ink border-ink/25 bg-paper-panel',
   },
   {
     slug: 'vietnam',
     label: 'Vietnam',
     labelEn: 'Vietnam',
     description: 'Economy, infrastructure, society, and daily dispatches across Vietnam.',
-    accent: 'text-[#B83B24] border-[#B83B24]/30 bg-[#FAF8F3]',
+    accent: 'text-print-accent border-print-accent/30 bg-sheet',
   },
   {
     slug: 'culture',
     label: 'Culture',
     labelEn: 'Culture',
     description: 'Interactive journalism, arts, cinema, creative coding, and global design.',
-    accent: 'text-[#121212] border-[#121212]/25 bg-[#EAE6DC]',
+    accent: 'text-ink border-ink/25 bg-paper-panel',
   },
 ];
 
@@ -66,6 +68,39 @@ export interface UnifiedArticle {
   hasFullContent?: boolean;
   bodyHtml?: string;
   editorialEntry?: CollectionEntry<'editorial'>;
+  location?: StoryLocation;
+}
+
+interface ArticleMetadataOverride {
+  category?: CategorySlug;
+  location?: StoryLocation;
+}
+
+const VALID_CATEGORY_SLUGS = new Set<CategorySlug>([
+  'technology',
+  'world',
+  'science',
+  'vietnam',
+  'culture',
+]);
+
+const metadataOverrides = articleMetadataJson as Record<string, ArticleMetadataOverride>;
+
+function applyMetadataOverride(article: UnifiedArticle): UnifiedArticle {
+  const override = metadataOverrides[article.slug];
+  const category =
+    override?.category && VALID_CATEGORY_SLUGS.has(override.category)
+      ? override.category
+      : article.category;
+
+  const rawLocation = override && 'location' in override ? override.location : article.location;
+  const verifiedLocation = getVerifiedStoryLocation({ location: rawLocation });
+
+  if (verifiedLocation) {
+    return { ...article, category, location: verifiedLocation };
+  }
+  const { location: _removed, ...rest } = article;
+  return { ...rest, category };
 }
 
 export function getCategoryMeta(slug: string): CategoryMeta {
@@ -95,6 +130,7 @@ export async function getAllUnifiedArticles(): Promise<UnifiedArticle[]> {
     featured: entry.data.featured,
     hasFullContent: true,
     editorialEntry: entry,
+    location: entry.data.location,
   }));
 
   const crawledMapped: UnifiedArticle[] = crawledEntries.map((entry) => ({
@@ -114,9 +150,10 @@ export async function getAllUnifiedArticles(): Promise<UnifiedArticle[]> {
     featured: entry.data.featured,
     hasFullContent: entry.data.hasFullContent,
     bodyHtml: entry.data.bodyHtml,
+    location: entry.data.location,
   }));
 
-  const combined = [...editorialMapped, ...crawledMapped];
+  const combined = [...editorialMapped, ...crawledMapped].map(applyMetadataOverride);
   combined.sort((a, b) => b.publishedAt.getTime() - a.publishedAt.getTime());
   return combined;
 }

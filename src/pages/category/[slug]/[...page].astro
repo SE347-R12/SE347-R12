@@ -1,0 +1,134 @@
+---
+import type { GetStaticPaths, Page } from 'astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import NewsCard from '../../../components/astro/NewsCard.astro';
+import SectionFront from '../../../components/astro/SectionFront.astro';
+import covers from '../../../data/covers-3d-manifest.json';
+import PaginationNav from '../../../components/astro/PaginationNav.astro';
+import { selectSectionStories } from '../../../lib/sectionStories';
+import {
+  CATEGORIES,
+  getAllUnifiedArticles,
+  type CategoryMeta,
+  type UnifiedArticle,
+} from '../../../lib/news';
+
+export const getStaticPaths: GetStaticPaths = async ({ paginate }) => {
+  const allArticles = await getAllUnifiedArticles();
+
+  return CATEGORIES.flatMap((cat) => {
+    const filtered = allArticles.filter((a) => a.category === cat.slug);
+    if (filtered.length === 0) {
+      return [
+        {
+          params: { slug: cat.slug, page: undefined },
+          props: {
+            category: cat,
+            page: {
+              data: [],
+              start: 0,
+              end: 0,
+              size: 18,
+              total: 0,
+              currentPage: 1,
+              lastPage: 1,
+              url: {
+                current: `/category/${cat.slug}`,
+                prev: undefined,
+                next: undefined,
+                first: undefined,
+                last: undefined,
+              },
+            } satisfies Page<UnifiedArticle>,
+          },
+        },
+      ];
+    }
+
+    return paginate(filtered, {
+      params: { slug: cat.slug },
+      pageSize: 18,
+      props: { category: cat },
+    });
+  });
+};
+
+interface Props {
+  category: CategoryMeta;
+  page: Page<UnifiedArticle>;
+}
+
+const { category, page } = Astro.props;
+const basePath = `/category/${category.slug}`;
+const pageTitle =
+  page.currentPage > 1
+    ? `${category.label} Desk · Page ${page.currentPage}`
+    : `${category.label} Desk`;
+const sectionFront = page.currentPage === 1 ? selectSectionStories(page.data, covers) : undefined;
+const archive = sectionFront?.archive ?? page.data;
+
+---
+
+<BaseLayout title={pageTitle} description={category.description}>
+  <div class="space-y-6 sm:space-y-8">
+    <header class="flex flex-wrap items-end justify-between gap-x-6 gap-y-2 border-b-2 border-ink pb-3 sm:pb-4">
+      <div class="min-w-0">
+        <p class="font-mono-code text-xs font-semibold uppercase tracking-widest text-print-accent">
+          {page.total} {page.total === 1 ? 'story' : 'stories'}
+          {page.lastPage > 1 && ` · Page ${page.currentPage} of ${page.lastPage}`}
+        </p>
+        <h1 class="mt-1 font-editorial text-4xl font-semibold tracking-tight text-ink sm:text-5xl">{category.label}</h1>
+        <p class="mt-2 max-w-2xl text-sm text-print-muted sm:text-base">{category.description}</p>
+      </div>
+      {sectionFront?.lead && archive.length > 0 && (
+        <a href="#desk-archive" class="inline-flex min-h-11 items-center gap-3 border-b border-current font-mono-code text-xs font-semibold uppercase tracking-wider hover:text-print-accent">
+          Browse dispatches <span aria-hidden="true">↓</span>
+        </a>
+      )}
+    </header>
+
+    {sectionFront?.lead && (
+      <SectionFront
+        deskLabel={category.label}
+        lead={sectionFront.lead}
+        photoBrief={sectionFront.photoBrief}
+        briefs={sectionFront.briefs}
+        archive={archive.length > 0 ? { href: '#desk-archive', label: `All ${category.label} stories` } : undefined}
+      />
+    )}
+
+    {
+      page.data.length === 0 ? (
+        <section class="rounded-none border border-ink/20 bg-sheet p-8 text-center">
+          <p class="font-mono-code text-xs uppercase tracking-wider text-print-muted">
+            No dispatches are currently assigned to {category.label}.
+          </p>
+          <a
+            href="/news"
+            class="mt-4 inline-flex min-h-11 items-center rounded-none border border-ink bg-ink px-5 py-2 font-mono-code text-xs font-semibold uppercase tracking-wider text-paper transition-colors hover:border-print-accent hover:bg-print-accent"
+          >
+            Browse The Newsroom →
+          </a>
+        </section>
+      ) : archive.length > 0 && (
+        <section id="desk-archive" tabindex="-1" class="scroll-mt-8" aria-labelledby="desk-archive-title">
+          <h2 id="desk-archive-title" class="mb-5 font-editorial text-2xl font-semibold">
+            {sectionFront?.lead ? 'More dispatches' : 'Dispatch archive'}
+          </h2>
+          <div class="grid auto-rows-fr gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {archive.map((article) => <NewsCard article={article} />)}
+          </div>
+        </section>
+      )
+    }
+
+    <PaginationNav
+      currentPage={page.currentPage}
+      lastPage={page.lastPage}
+      basePath={basePath}
+      prevUrl={page.url.prev}
+      nextUrl={page.url.next}
+      label={`${category.label} pagination`}
+    />
+  </div>
+</BaseLayout>

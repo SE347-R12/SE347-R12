@@ -1,8 +1,16 @@
 ---
 import { ClientRouter } from 'astro:transitions';
 import { Font } from 'astro:assets';
+import DisplaySettings from '../components/astro/DisplaySettings.astro';
 import crawlMeta from '../data/crawl-meta.json';
 import { CATEGORIES } from '../lib/news';
+import {
+  DEFAULT_READING_PREFERENCES,
+  MAX_READING_FONT_SIZE,
+  MIN_READING_FONT_SIZE,
+  READING_PREFERENCES_KEY,
+  READING_THEMES,
+} from '../lib/readingPreferences';
 import '../styles/global.css';
 
 interface Props {
@@ -53,6 +61,18 @@ const readerNavLinks = [
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <script is:inline define:vars={{ key: READING_PREFERENCES_KEY, allowed: READING_THEMES, min: MIN_READING_FONT_SIZE, max: MAX_READING_FONT_SIZE, base: DEFAULT_READING_PREFERENCES.fontSize }}>
+      try {
+        const saved = JSON.parse(localStorage.getItem(key));
+        if (saved?.version === 1) {
+          const theme = allowed.includes(saved.theme) ? saved.theme : 'light';
+          document.documentElement.dataset.displayTheme = theme === 'system' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme;
+          if (Number.isFinite(saved.fontSize)) {
+            document.documentElement.style.setProperty('--display-scale', Math.min(max, Math.max(min, Math.round(saved.fontSize))) / base);
+          }
+        }
+      } catch {}
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
@@ -75,39 +95,40 @@ const readerNavLinks = [
     <Font cssVariable="--font-mono" />
     <ClientRouter />
   </head>
-  <body class="bg-[#F3F0E8] text-[#121212] antialiased">
+  <body class="bg-paper text-ink antialiased">
+    <div id="navigation-progress" class="navigation-progress" aria-hidden="true" data-state="idle"></div>
     <div class="paper-grain" aria-hidden="true"></div>
 
     <header
       data-island="static"
       data-island-label="Static Header · 0KB JS"
       class:list={[
-        'sticky top-0 z-50 border-b border-[#121212]/20 backdrop-blur-md transition-colors',
+        'sticky top-0 z-50 border-b border-ink/20 backdrop-blur-md',
         transparentHeader
-          ? 'bg-[#F3F0E8]/82 text-[#121212]'
-          : 'bg-[#F3F0E8]/94 text-[#121212]',
+          ? 'bg-paper/82 text-ink'
+          : 'bg-paper/94 text-ink',
       ]}
     >
-      <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 py-3 sm:gap-4 sm:px-6">
         <div class="flex shrink-0 items-center gap-3">
           <a href="/" class="group flex items-center gap-2.5">
             <span
-              class="flex h-8 w-8 items-center justify-center rounded-none bg-[#121212] font-editorial text-lg font-bold text-[#F3F0E8] transition-colors group-hover:bg-[#B83B24]"
+              class="flex h-8 w-8 items-center justify-center rounded-none bg-ink font-editorial text-lg font-bold text-paper transition-colors group-hover:bg-print-accent"
             >
               A
             </span>
-            <span class="font-editorial text-2xl font-semibold tracking-tight text-[#121212]">
+            <span class="font-editorial text-2xl font-semibold tracking-tight text-ink">
               AstraPress
             </span>
           </a>
           <span
-            class="hidden border-l border-[#121212]/20 pl-3 font-mono-code text-[10px] uppercase tracking-widest text-[#52504A] xl:inline"
+            class="hidden border-l border-ink/20 pl-3 font-mono-code text-[10px] uppercase tracking-widest text-print-muted 2xl:inline"
           >
             Digital Edition · 2026
           </span>
         </div>
 
-        <nav class="hidden items-center gap-1 lg:flex" aria-label="Editorial Sections">
+        <nav class="hidden items-center gap-1 xl:flex" aria-label="Editorial Sections">
           {
             readerNavLinks.map((link) => {
               const isActive =
@@ -118,10 +139,10 @@ const readerNavLinks = [
                 <a
                   href={link.href}
                   class:list={[
-                    'rounded-none px-3 py-1.5 font-mono-code text-xs font-semibold uppercase tracking-wider transition-colors',
+                    'rounded-none px-3 py-1.5 font-mono-code text-[12px] font-semibold uppercase tracking-wider transition-colors',
                     isActive
-                      ? 'bg-[#121212] text-[#F3F0E8]'
-                      : 'text-[#52504A] hover:bg-[#121212]/5 hover:text-[#121212]',
+                      ? 'bg-ink text-paper'
+                      : 'text-print-muted hover:bg-ink/5 hover:text-ink',
                   ]}
                 >
                   {link.label}
@@ -131,15 +152,15 @@ const readerNavLinks = [
           }
         </nav>
 
-        <div class="flex items-center gap-2">
+        <div class="flex shrink-0 items-center gap-2">
           <a
             href="/search"
             aria-label="Search articles"
             class:list={[
-              'inline-flex items-center gap-2 rounded-none border px-3.5 py-1.5 font-mono-code text-xs font-semibold uppercase tracking-wider transition-colors',
+              'inline-flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-none border px-2.5 py-1.5 font-mono-code text-[12px] font-semibold uppercase tracking-wider sm:px-3.5',
               pathname.startsWith('/search')
-                ? 'border-[#121212] bg-[#121212] text-[#F3F0E8]'
-                : 'border-[#121212]/25 bg-[#FAF8F3] text-[#121212] hover:border-[#B83B24] hover:text-[#B83B24]',
+                ? 'border-ink bg-ink text-paper'
+                : 'border-ink/25 bg-sheet text-ink hover:border-print-accent hover:text-print-accent',
             ]}
           >
             <svg
@@ -153,19 +174,21 @@ const readerNavLinks = [
               <circle cx="11" cy="11" r="7"></circle>
               <path d="m20 20-3.5-3.5"></path>
             </svg>
-            <span>Search</span>
+            <span class="max-[419px]:sr-only">Search</span>
           </a>
+
+          <DisplaySettings />
 
           <a
             href="/news"
-            class="rounded-none bg-[#121212] px-3.5 py-1.5 font-mono-code text-xs font-semibold uppercase tracking-wider text-[#F3F0E8] hover:bg-[#B83B24] lg:hidden"
+            class="hidden rounded-none bg-ink px-3.5 py-1.5 font-mono-code text-[12px] font-semibold uppercase tracking-wider text-paper hover:bg-print-accent sm:inline-flex xl:hidden"
           >
             Read
           </a>
         </div>
       </div>
 
-      <div class="flex items-center gap-1.5 overflow-x-auto border-t border-[#121212]/15 px-4 py-2 font-mono-code text-[11px] lg:hidden">
+      <div class="flex items-center gap-1.5 overflow-x-auto border-t border-ink/15 px-4 py-2 font-mono-code text-[11px] xl:hidden">
         {
           readerNavLinks.map((link) => (
             <a
@@ -173,8 +196,8 @@ const readerNavLinks = [
               class:list={[
                 'shrink-0 rounded-none px-2.5 py-1 font-semibold uppercase tracking-wider',
                 pathname === link.href || (link.href !== '/' && pathname.startsWith(`${link.href}/`))
-                  ? 'bg-[#121212] text-[#F3F0E8]'
-                  : 'text-[#52504A]',
+                  ? 'bg-ink text-paper'
+                  : 'text-print-muted',
               ]}
             >
               {link.label}
@@ -182,6 +205,7 @@ const readerNavLinks = [
           ))
         }
       </div>
+      <slot name="reading-progress" />
     </header>
 
     <!-- X-Ray Legend (ONLY shown when Demo Overlay X-Ray is enabled) -->
@@ -264,30 +288,30 @@ const readerNavLinks = [
       data-island-label="Static Footer · 0KB JS"
       class:list={[
         fullBleed ? 'mt-0' : 'mt-16',
-        'relative z-20 border-t-2 border-[#121212] bg-[#EAE6DC] py-12 text-sm text-[#52504A]',
+        'relative z-20 border-t-2 border-ink bg-paper-panel py-12 text-sm text-print-muted',
       ]}
     >
       <div class="mx-auto grid max-w-7xl gap-8 px-4 sm:grid-cols-3 sm:px-6">
         <div>
-          <p class="font-editorial text-2xl font-semibold text-[#121212]">AstraPress</p>
+          <p class="font-editorial text-2xl font-semibold text-ink">AstraPress</p>
           <p class="mt-2 leading-relaxed">
             An interactive digital newspaper synthesizing global reporting across technology, world
             affairs, science, Vietnam, and culture.
           </p>
-          <p class="mt-3 font-mono-code text-xs text-[#52504A]">
+          <p class="mt-3 font-mono-code text-xs text-print-muted">
             Last updated: {updatedTimestamp}
           </p>
         </div>
 
         <div>
-          <p class="font-mono-code text-xs font-bold uppercase tracking-widest text-[#121212]">
+          <p class="font-mono-code text-xs font-bold uppercase tracking-widest text-ink">
             Categories
           </p>
           <ul class="mt-3 grid grid-cols-2 gap-2 text-xs">
             {
               CATEGORIES.map((cat) => (
                 <li>
-                  <a href={`/category/${cat.slug}`} class="hover:text-[#B83B24] hover:underline">
+                  <a href={`/category/${cat.slug}`} class="hover:text-print-accent hover:underline">
                     {cat.label}
                   </a>
                 </li>
@@ -298,17 +322,17 @@ const readerNavLinks = [
 
         <div class="flex flex-col justify-between gap-4 sm:items-end">
           <div class="flex flex-col gap-2 text-xs sm:items-end">
-            <p class="font-mono-code font-bold uppercase tracking-widest text-[#121212]">
+            <p class="font-mono-code font-bold uppercase tracking-widest text-ink">
               Reader Tools
             </p>
-            <a href="/news" class="hover:text-[#B83B24] hover:underline">The Newsroom</a>
-            <a href="/search" class="hover:text-[#B83B24] hover:underline">Search Articles</a>
-            <a href="/rss.xml" class="hover:text-[#B83B24] hover:underline">RSS Feed</a>
+            <a href="/news" class="hover:text-print-accent hover:underline">The Newsroom</a>
+            <a href="/search" class="hover:text-print-accent hover:underline">Search</a>
+            <a href="/rss.xml" class="hover:text-print-accent hover:underline">RSS Feed</a>
           </div>
 
           <a
             href="/demo"
-            class="border border-[#121212]/20 bg-[#FAF8F3] px-3 py-1 font-mono-code text-[11px] text-[#52504A] transition-colors hover:border-[#121212] hover:text-[#121212]"
+            class="border border-ink/20 bg-sheet px-3 py-1 font-mono-code text-[11px] text-print-muted transition-colors hover:border-ink hover:text-ink"
           >
             Dev &amp; Demo Studio →
           </a>
@@ -456,6 +480,25 @@ const readerNavLinks = [
 
         applyDemoOverlay();
       })();
+    </script>
+
+    <script>
+      import { installNewsImageFallback } from '../lib/imageFallback';
+      import { installNavigationProgress } from '../lib/navigationProgress';
+
+      let cleanupImageFallback: (() => void) | undefined;
+      installNavigationProgress();
+
+      const mountSharedUiBehaviors = () => {
+        cleanupImageFallback?.();
+        cleanupImageFallback = installNewsImageFallback(document);
+      };
+
+      document.addEventListener('astro:page-load', mountSharedUiBehaviors);
+      document.addEventListener('astro:before-swap', () => {
+        cleanupImageFallback?.();
+        cleanupImageFallback = undefined;
+      });
     </script>
   </body>
 </html>

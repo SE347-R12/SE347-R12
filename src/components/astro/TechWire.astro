@@ -1,0 +1,50 @@
+---
+import articles from '../../data/articles.json';
+import metadata from '../../data/article-metadata.json';
+
+interface Props {
+  liveStories?: { title: string; url: string; meta: string }[];
+  fetchedAt?: string;
+}
+
+const { liveStories, fetchedAt } = Astro.props;
+const isLive = Boolean(liveStories?.length);
+const overrides: Record<string, { category?: string; location?: unknown }> = metadata;
+const stories = liveStories?.length ? liveStories : articles
+  .filter(article => (overrides[article.slug]?.category ?? article.category) === 'technology')
+  .slice(0, 3)
+  .map(article => ({
+    title: article.title,
+    url: `/article/${article.slug}`,
+    meta: article.source,
+  }));
+---
+{stories.length > 0 && (
+  <section
+    data-tech-wire
+    data-wire-source={isLive ? 'live' : 'archive'}
+    data-island={isLive ? 'server' : 'static'}
+    data-island-label={isLive ? 'Server Island · server:defer' : 'Static Tech Wire'}
+    class="border-y-2 border-ink bg-sheet px-5 py-4 text-ink"
+  >
+    <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2 border-b border-ink/15 pb-3">
+      <h2 class="font-editorial text-2xl font-semibold">Tech Wire</h2>
+      <span class="font-mono-code text-[11px] uppercase tracking-wider text-print-muted">
+        {isLive ? `Hacker News · ${fetchedAt}` : 'From the archive'}
+      </span>
+    </div>
+    <div class="grid divide-y divide-ink/15 md:grid-cols-3 md:divide-x md:divide-y-0">
+      {stories.map(story => (
+        <a
+          href={story.url}
+          target={isLive ? '_blank' : undefined}
+          rel={isLive ? 'noopener noreferrer' : undefined}
+          class="group block min-w-0 py-3 md:px-4 md:first:pl-0 md:last:pr-0"
+        >
+          <p class="font-mono-code text-[10px] font-semibold uppercase tracking-wider text-print-accent">{story.meta}</p>
+          <p class="mt-1.5 font-editorial text-lg font-medium leading-snug group-hover:underline">{story.title}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+)}

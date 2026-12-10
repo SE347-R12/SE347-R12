@@ -56,7 +56,7 @@ Trong tài liệu phân công ghi chữ **"agnostic với các framework khác n
 Vì mỗi hòn đảo bị cô lập hoàn toàn trong một hộp riêng, bạn hoàn toàn có thể đặt:
 - **Hòn đảo Tím (WebGL 3D)**: `Three.js + GSAP + Lenis` chạy ở Trang bìa `/`.
 - **Hòn đảo Xanh dương (React 19)**: Bộ lọc & Danh sách bài đã lưu (`NewsExplorer.tsx`) ở `/news`.
-- **Hòn đảo Cam (Svelte 5)**: Thanh đọc bài chỉnh cỡ chữ, đổi màu giấy, nghe báo bằng giọng nói (`ReadingToolbar.svelte`) ở `/article/...`.
+- **Hiển thị và thao tác bài đọc**: Nút **Aa** cạnh **Search** dùng Astro và JavaScript nhẹ để chỉnh cỡ chữ và chọn **Light / Sepia / Dark / System** trên các trang báo. Tùy chọn lưu trong `localStorage`. Island Svelte ở `/article/…` xử lý nghe bài, lưu bài, sao chép liên kết và cập nhật tiến độ đọc.
 
 **Lợi ích thực tế**: Nếu một công ty có team cũ viết React, team mới thích Svelte, hoặc cần gắn đồ họa 3D thuần cho nhẹ — Astro đóng vai trò "sân bay trung chuyển" ghép tất cả lên cùng một website mà không bị đụng độ nhau.
 

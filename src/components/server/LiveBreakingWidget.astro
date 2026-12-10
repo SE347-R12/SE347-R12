@@ -1,5 +1,5 @@
 ---
-import articlesData from '../../data/articles.json';
+import TechWire from '../astro/TechWire.astro';
 
 interface LiveStory {
   title: string;
@@ -17,7 +17,6 @@ const serverRenderedAt =
   }).format(new Date()) + ' UTC';
 
 let stories: LiveStory[] = [];
-let wireBadge = 'International Wire';
 
 try {
   const idsRes = await fetch('https://hacker-news.firebaseio.com/v0/topstories.json', {
@@ -27,7 +26,7 @@ try {
   const ids = (await idsRes.json()) as number[];
   const topIds = ids.slice(0, 4);
 
-  const items = await Promise.all(
+  const items = await Promise.allSettled(
     topIds.map(async (id) => {
       const r = await fetch(`https://hacker-news.firebaseio.com/v0/item/${id}.json`, {
         signal: AbortSignal.timeout(2000),
@@ -38,6 +37,7 @@ try {
   );
 
   stories = items
+    .flatMap(result => result.status === 'fulfilled' ? [result.value] : [])
     .filter((item): item is { id: number; title?: string; url?: string; score?: number; by?: string } =>
       Boolean(item && item.title)
     )
@@ -47,61 +47,9 @@ try {
       url: item.url || `https://news.ycombinator.com/item?id=${item.id}`,
       meta: `${item.score ?? 0} points`,
     }));
-
-  if (stories.length === 0) throw new Error('Empty live stories');
 } catch {
-  wireBadge = "Today's Top Stories";
-  stories = (articlesData as Array<{ title: string; slug: string; source: string }>)
-    .slice(0, 3)
-    .map((a) => ({
-      title: a.title,
-      url: `/article/${a.slug}`,
-      meta: a.source,
-    }));
+  // Tech Wire renders the same archive as the initial HTML.
 }
 ---
 
-<section
-  data-island="server"
-  data-island-label="Server Island · server:defer (Netlify SSR)"
-  class="rounded-none border-y-2 border-[#121212] bg-[#FAF8F3] px-5 py-4 text-[#121212]"
->
-  <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#121212]/15 pb-3">
-    <div class="flex items-center gap-2.5">
-      <span class="relative flex h-2 w-2">
-        <span class="absolute inline-flex h-full w-full animate-ping rounded-none bg-[#B83B24] opacity-75"></span>
-        <span class="relative inline-flex h-2 w-2 rounded-none bg-[#B83B24]"></span>
-      </span>
-      <h2 class="font-mono-code text-xs font-bold uppercase tracking-widest text-[#121212]">
-        Global Wire · Live
-      </h2>
-    </div>
-
-    <div class="flex flex-wrap items-center gap-3 font-mono-code text-xs text-[#52504A]">
-      <span class="border border-[#B83B24]/40 bg-[#F3F0E8] px-2 py-0.5 font-semibold uppercase tracking-wider text-[#B83B24]">
-        {wireBadge}
-      </span>
-      <span>Updated: <strong class="text-[#121212]">{serverRenderedAt}</strong></span>
-    </div>
-  </div>
-
-  <div class="mt-3 grid divide-y divide-[#121212]/15 md:grid-cols-3 md:divide-x md:divide-y-0">
-    {
-      stories.map((story, idx) => (
-        <a
-          href={story.url}
-          target={story.url.startsWith('http') ? '_blank' : undefined}
-          rel={story.url.startsWith('http') ? 'noopener noreferrer' : undefined}
-          class="group block py-3 transition-colors hover:bg-[#F3F0E8] md:px-4 md:first:pl-0 md:last:pr-0"
-        >
-          <p class="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[#B83B24]">
-            Brief #{idx + 1} · {story.meta}
-          </p>
-          <p class="mt-1.5 line-clamp-2 font-editorial text-base font-medium leading-snug text-[#121212] group-hover:underline">
-            {story.title}
-          </p>
-        </a>
-      ))
-    }
-  </div>
-</section>
+<TechWire liveStories={stories} fetchedAt={serverRenderedAt} />

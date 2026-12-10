@@ -49,3 +49,5 @@ Kiểm tra mã 200, nội dung và `Content-Type` thực tế; host phục vụ 
 
 ## Tài liệu kỹ thuật liên quan
 - [Kế hoạch Triển khai & Kịch bản Tổng thể](./IMPLEMENTATION_PLAN.md)
+- [Globe Lab — Ghi chú thiết kế CinematicGlobe, dữ liệu và cách chạy](./GLOBE_LAB.md)
+- [Kế hoạch FE và bàn giao](./superpowers/plans/2026-12-09-astrapress-fe-handoff.md)

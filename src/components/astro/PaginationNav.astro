@@ -1,0 +1,115 @@
+---
+interface Props {
+  currentPage: number;
+  lastPage: number;
+  basePath: string;
+  prevUrl?: string;
+  nextUrl?: string;
+  label?: string;
+}
+
+const {
+  currentPage,
+  lastPage,
+  basePath,
+  prevUrl,
+  nextUrl,
+  label = 'Pagination',
+} = Astro.props;
+
+const pageHref = (pageNum: number) => (pageNum <= 1 ? basePath : `${basePath}/${pageNum}`);
+
+const pageItems: Array<number | 'ellipsis'> = (() => {
+  if (lastPage <= 7) {
+    return Array.from({ length: lastPage }, (_, i) => i + 1);
+  }
+  const items: Array<number | 'ellipsis'> = [1];
+  const left = Math.max(2, currentPage - 1);
+  const right = Math.min(lastPage - 1, currentPage + 1);
+  if (left > 2) items.push('ellipsis');
+  for (let p = left; p <= right; p++) items.push(p);
+  if (right < lastPage - 1) items.push('ellipsis');
+  items.push(lastPage);
+  return items;
+})();
+---
+
+{
+  lastPage > 1 && (
+    <nav
+      aria-label={label}
+      data-island="static"
+      data-island-label="Static Pagination · 0KB JS"
+      class="flex flex-wrap items-center justify-between gap-3 border-t border-ink/20 pt-6 font-mono-code text-xs uppercase tracking-wider"
+    >
+      <span class="text-print-muted">
+        Page <strong class="text-ink">{currentPage}</strong> of{' '}
+        <strong class="text-ink">{lastPage}</strong>
+      </span>
+
+      <div class="flex flex-wrap items-center gap-1.5">
+        {
+          prevUrl ? (
+            <a
+              href={prevUrl}
+              rel="prev"
+              class="inline-flex min-h-11 items-center rounded-none border border-ink/25 bg-sheet px-3.5 font-semibold text-ink transition-colors hover:border-ink hover:bg-ink hover:text-paper"
+            >
+              ← Prev
+            </a>
+          ) : (
+            <span
+              aria-disabled="true"
+              class="inline-flex min-h-11 items-center rounded-none border border-ink/15 bg-paper px-3.5 font-semibold text-print-muted/50"
+            >
+              ← Prev
+            </span>
+          )
+        }
+
+        {
+          pageItems.map((entry) =>
+            entry === 'ellipsis' ? (
+              <span class="px-2 text-print-muted" aria-hidden="true">
+                …
+              </span>
+            ) : entry === currentPage ? (
+              <span
+                aria-current="page"
+                class="inline-flex min-h-11 min-w-11 items-center justify-center rounded-none border border-ink bg-ink px-3 font-semibold text-paper"
+              >
+                {entry}
+              </span>
+            ) : (
+              <a
+                href={pageHref(entry)}
+                class="inline-flex min-h-11 min-w-11 items-center justify-center rounded-none border border-ink/20 bg-sheet px-3 font-semibold text-ink transition-colors hover:border-ink hover:bg-ink hover:text-paper"
+              >
+                {entry}
+              </a>
+            )
+          )
+        }
+
+        {
+          nextUrl ? (
+            <a
+              href={nextUrl}
+              rel="next"
+              class="inline-flex min-h-11 items-center rounded-none border border-ink/25 bg-sheet px-3.5 font-semibold text-ink transition-colors hover:border-ink hover:bg-ink hover:text-paper"
+            >
+              Next →
+            </a>
+          ) : (
+            <span
+              aria-disabled="true"
+              class="inline-flex min-h-11 items-center rounded-none border border-ink/15 bg-paper px-3.5 font-semibold text-print-muted/50"
+            >
+              Next →
+            </span>
+          )
+        }
+      </div>
+    </nav>
+  )
+}
