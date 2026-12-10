@@ -25,7 +25,7 @@ const longTitle = lead.title.length > 90;
 <section
   aria-label={`${deskLabel} highlights`}
   data-section-front
-  class:list={['grid gap-6 border-b-2 border-[#121212] pb-6 md:gap-8 md:pb-8', hasRail && 'md:grid-cols-12']}
+  class:list={['grid gap-6 border-b-2 border-ink pb-6 md:gap-8 md:pb-8', hasRail && 'md:grid-cols-12']}
 >
   <article
     data-edition-lead
@@ -33,35 +33,35 @@ const longTitle = lead.title.length > 90;
   >
     <header class="lead-heading">
       <div class="flex flex-wrap items-baseline gap-2 font-mono-code text-xs uppercase tracking-wider">
-        <span class="bg-[#B83B24] px-2.5 py-0.5 font-bold text-[#F3F0E8]">Lead Story</span>
+        <span class="bg-print-accent px-2.5 py-0.5 font-bold text-paper">Lead Story</span>
         {showDesk && <span class="font-semibold">{getCategoryMeta(lead.category).label}</span>}
-        <time datetime={lead.publishedAt.toISOString()} class="text-[#52504A]">{formatDateVi(lead.publishedAt)}</time>
+        <time datetime={lead.publishedAt.toISOString()} class="text-print-muted">{formatDateVi(lead.publishedAt)}</time>
       </div>
       <h2 transition:name={`title-${lead.slug}`} data-long-title={String(longTitle)} class="lead-title mt-2 font-editorial font-semibold">
-        <a href={leadHref} class="hover:text-[#B83B24]">{lead.title}</a>
+        <a href={leadHref} class="hover:text-print-accent">{lead.title}</a>
       </h2>
     </header>
 
     {leadCover ? (
       <a href={leadHref} aria-label={`Read ${lead.title}`} data-fallback-label={lead.title}
-        class="lead-visual news-image-frame block aspect-16/10 overflow-hidden bg-[#EAE6DC] md:aspect-3/2">
+        class="lead-visual news-image-frame block aspect-16/10 overflow-hidden bg-paper-panel md:aspect-3/2">
         <img src={leadCover} alt="" width="960" height="640" referrerpolicy="no-referrer" data-news-image
           transition:name={`cover-${lead.slug}`} class="h-full w-full object-cover" />
       </a>
     ) : (
-      <div class="lead-visual grid min-h-24 place-items-center border-y border-[#121212]/15 bg-[#EAE6DC] px-4 py-5 font-editorial text-3xl font-semibold text-[#52504A]" aria-hidden="true">
+      <div class="lead-visual grid min-h-24 place-items-center border-y border-ink/15 bg-paper-panel px-4 py-5 font-editorial text-3xl font-semibold text-print-muted" aria-hidden="true">
         {deskLabel}
       </div>
     )}
 
     <div class="lead-copy">
       <p class:list={[
-        'max-w-[65ch] text-sm leading-relaxed text-[#52504A] sm:text-base',
+        'max-w-[65ch] text-sm leading-relaxed text-print-muted sm:text-base',
         leadCover ? 'line-clamp-2 md:line-clamp-3' : 'line-clamp-5',
       ]}>{lead.excerpt}</p>
-      <div class="mt-1 flex flex-wrap items-center justify-between gap-x-4 font-mono-code text-xs uppercase tracking-wider text-[#52504A]">
+      <div class="mt-1 flex flex-wrap items-center justify-between gap-x-4 font-mono-code text-xs uppercase tracking-wider text-print-muted">
         <span>{lead.source} · {lead.readingTime} min read</span>
-        <a href={leadHref} class="inline-flex min-h-11 shrink-0 items-center gap-2 font-bold text-[#B83B24] hover:underline">
+        <a href={leadHref} class="inline-flex min-h-11 shrink-0 items-center gap-2 font-bold text-print-accent hover:underline">
           Read story <span aria-hidden="true">→</span>
         </a>
       </div>
@@ -69,29 +69,29 @@ const longTitle = lead.title.length > 90;
   </article>
 
   {hasRail && (
-    <aside data-edition-rail class="flex min-w-0 flex-col border-t border-[#121212]/20 pt-4 md:col-span-5 md:border-t-0 md:border-l md:pt-0 md:pl-6 lg:col-span-4 lg:pl-8">
-      <h2 class="border-b border-[#121212]/20 pb-2 font-editorial text-xl font-semibold">{railHeading}</h2>
+    <aside data-edition-rail class="flex min-w-0 flex-col border-t border-ink/20 pt-4 md:col-span-5 md:border-t-0 md:border-l md:pt-0 md:pl-6 lg:col-span-4 lg:pl-8">
+      <h2 class="border-b border-ink/20 pb-2 font-editorial text-xl font-semibold">{railHeading}</h2>
       {photoBrief && photoBriefCover && (
-        <article data-edition-brief data-photo-brief class="border-b border-[#121212]/20 py-3.5">
+        <article data-edition-brief data-photo-brief class="border-b border-ink/20 py-3.5">
           <a href={`/article/${photoBrief.slug}`} class="group grid min-w-0 grid-cols-[96px_minmax(0,1fr)] items-start gap-3 lg:grid-cols-1">
-            <div data-fallback-label={photoBrief.title} class="news-image-frame aspect-video overflow-hidden bg-[#EAE6DC]">
+            <div data-fallback-label={photoBrief.title} class="news-image-frame aspect-video overflow-hidden bg-paper-panel">
               <img src={photoBriefCover} alt="" width="480" height="270" loading="lazy" decoding="async"
                 referrerpolicy="no-referrer" data-news-image class="h-full w-full object-cover" />
             </div>
             <div>
-              <h3 class="line-clamp-3 font-editorial text-[19px] leading-tight font-semibold group-hover:text-[#B83B24]">{photoBrief.title}</h3>
+              <h3 class="line-clamp-3 font-editorial text-[19px] leading-tight font-semibold group-hover:text-print-accent">{photoBrief.title}</h3>
               <p class="brief-meta mt-2">{photoBrief.source} · <time datetime={photoBrief.publishedAt.toISOString()}>{formatDateVi(photoBrief.publishedAt)}</time></p>
             </div>
           </a>
         </article>
       )}
-      <ol class:list={['grid divide-y divide-[#121212]/20', photoBrief && 'md:flex-1 md:auto-rows-fr']}>
+      <ol class:list={['grid divide-y divide-ink/20', photoBrief && 'md:flex-1 md:auto-rows-fr']}>
         {briefs.map((brief, index) => (
           <li data-edition-brief>
             <a href={`/article/${brief.slug}`} class="group grid h-full grid-cols-[2ch_minmax(0,1fr)] items-center gap-3 py-2.5 md:py-2">
-              <span aria-hidden="true" class="font-mono-code text-[11px] font-semibold text-[#B83B24]">{String(index + 1).padStart(2, '0')}</span>
+              <span aria-hidden="true" class="font-mono-code text-[11px] font-semibold text-print-accent">{String(index + 1).padStart(2, '0')}</span>
               <div class="min-w-0">
-                <h3 class="line-clamp-3 font-editorial text-[18px] leading-tight font-semibold group-hover:text-[#B83B24]">{brief.title}</h3>
+                <h3 class="line-clamp-3 font-editorial text-[18px] leading-tight font-semibold group-hover:text-print-accent">{brief.title}</h3>
                 <p class="brief-meta mt-1">{brief.source} · <time datetime={brief.publishedAt.toISOString()}>{formatDateVi(brief.publishedAt)}</time></p>
               </div>
             </a>
@@ -99,7 +99,7 @@ const longTitle = lead.title.length > 90;
         ))}
       </ol>
       {archive && (
-        <a href={archive.href} class="mt-auto inline-flex min-h-11 items-center justify-between gap-3 border-t border-[#121212]/20 font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[#B83B24] hover:underline">
+        <a href={archive.href} class="mt-auto inline-flex min-h-11 items-center justify-between gap-3 border-t border-ink/20 font-mono-code text-[11px] font-semibold uppercase tracking-wider text-print-accent hover:underline">
           {archive.label} <span aria-hidden="true">→</span>
         </a>
       )}
@@ -109,7 +109,7 @@ const longTitle = lead.title.length > 90;
 
 <style>
   .lead-title {
-    font-size: clamp(28px, 7vw, 36px);
+    font-size: calc(clamp(28px, 7vw, 36px) * var(--display-scale));
     line-height: 1.08;
     letter-spacing: -0.025em;
     overflow-wrap: anywhere;
@@ -123,13 +123,13 @@ const longTitle = lead.title.length > 90;
     font-size: 10px;
     letter-spacing: 0.025em;
     text-transform: uppercase;
-    color: #52504a;
+    color: var(--site-muted);
   }
 
   @media (min-width: 768px) {
     .lead-copy { margin-top: 0.75rem; }
-    .lead-title { font-size: clamp(32px, 3.4vw, 48px); }
-    .lead-title[data-long-title="true"] { font-size: clamp(32px, 3vw, 36px); }
+    .lead-title { font-size: calc(clamp(32px, 3.4vw, 48px) * var(--display-scale)); }
+    .lead-title[data-long-title="true"] { font-size: calc(clamp(32px, 3vw, 36px) * var(--display-scale)); }
     .single-lead {
       display: grid;
       grid-template-columns: repeat(12, minmax(0, 1fr));

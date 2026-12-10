@@ -2,7 +2,8 @@ export const READING_PREFERENCES_KEY = 'astrapress_reading_preferences_v1';
 export const MIN_READING_FONT_SIZE = 15;
 export const MAX_READING_FONT_SIZE = 23;
 
-export type ReadingTheme = 'light' | 'sepia' | 'dark';
+export const READING_THEMES = ['light', 'sepia', 'dark', 'system'] as const;
+export type ReadingTheme = (typeof READING_THEMES)[number];
 
 export interface ReadingPreferences {
   version: 1;
@@ -16,7 +17,7 @@ export const DEFAULT_READING_PREFERENCES: ReadingPreferences = {
   fontSize: 18,
 };
 
-const VALID_THEMES = new Set<ReadingTheme>(['light', 'sepia', 'dark']);
+const VALID_THEMES = new Set<ReadingTheme>(READING_THEMES);
 
 export function clampReadingFontSize(size: number): number {
   if (typeof size !== 'number' || !Number.isFinite(size)) {

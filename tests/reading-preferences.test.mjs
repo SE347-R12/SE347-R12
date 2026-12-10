@@ -7,6 +7,13 @@ import {
 } from '../src/lib/readingPreferences.ts';
 
 describe('readingPreferences', () => {
+  it('preserves both the new device mode and settings from the old article toolbar', () => {
+    expect(parseReadingPreferences('{"version":1,"theme":"system","fontSize":22}'))
+      .toEqual({ version: 1, theme: 'system', fontSize: 22 });
+    expect(parseReadingPreferences('{"version":1,"theme":"sepia","fontSize":17}'))
+      .toEqual({ version: 1, theme: 'sepia', fontSize: 17 });
+  });
+
   it('returns defaults for null, empty string, malformed JSON, and wrong version', () => {
     expect(parseReadingPreferences(null)).toEqual(DEFAULT_READING_PREFERENCES);
     expect(parseReadingPreferences('')).toEqual(DEFAULT_READING_PREFERENCES);

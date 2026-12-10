@@ -13,14 +13,14 @@ const coverImage = article.image || '/editorial-covers/fallback-news.svg';
 ---
 
 <article
-  class="group flex flex-col rounded-none border border-[#121212]/15 bg-[#FAF8F3] transition-colors hover:border-[#121212]"
+  class="group flex flex-col rounded-none border border-ink/15 bg-sheet transition-colors hover:border-ink"
 >
-  <div class="flex items-center justify-between gap-2 border-b border-[#121212]/15 px-4 py-2.5 font-mono-code text-[11px] uppercase tracking-wider text-[#52504A]">
+  <div class="flex items-center justify-between gap-2 border-b border-ink/15 px-4 py-2.5 font-mono-code text-[11px] uppercase tracking-wider text-print-muted">
     <div class="flex items-center gap-2 truncate">
-      <span class="font-bold text-[#B83B24]">{cat.label}</span>
+      <span class="font-bold text-print-accent">{cat.label}</span>
       {
         article.kind === 'editorial' && (
-          <span class="border border-[#121212] bg-[#121212] px-1.5 py-0.5 text-[10px] font-bold text-[#F3F0E8]">
+          <span class="border border-ink bg-ink px-1.5 py-0.5 text-[10px] font-bold text-paper">
             FEATURE
           </span>
         )
@@ -32,7 +32,7 @@ const coverImage = article.image || '/editorial-covers/fallback-news.svg';
   <a
     href={`/article/${article.slug}`}
     data-fallback-label={article.title}
-    class="news-image-frame block aspect-16/10 overflow-hidden border-b border-[#121212]/15 bg-[#EAE6DC]"
+    class="news-image-frame block aspect-16/10 overflow-hidden border-b border-ink/15 bg-paper-panel"
   >
     <img
       src={coverImage}
@@ -50,14 +50,14 @@ const coverImage = article.image || '/editorial-covers/fallback-news.svg';
 
   <div class="flex flex-1 flex-col justify-between p-5">
     <div>
-      <p class="mb-2 font-mono-code text-[11px] uppercase tracking-wider text-[#52504A]">
+      <p class="mb-2 font-mono-code text-[11px] uppercase tracking-wider text-print-muted">
         {article.source}
       </p>
 
       <h3
         transition:name={`title-${article.slug}`}
         class:list={[
-          'font-editorial font-semibold leading-snug text-[#121212] transition-colors group-hover:text-[#B83B24]',
+          'font-editorial font-semibold leading-snug text-ink transition-colors group-hover:text-print-accent',
           compact ? 'text-lg' : 'text-xl',
         ]}
       >
@@ -66,16 +66,16 @@ const coverImage = article.image || '/editorial-covers/fallback-news.svg';
 
       {
         !compact && (
-          <p class="mt-2.5 line-clamp-3 text-sm leading-relaxed text-[#52504A]">{article.excerpt}</p>
+          <p class="mt-2.5 line-clamp-3 text-sm leading-relaxed text-print-muted">{article.excerpt}</p>
         )
       }
     </div>
 
-    <div class="mt-4 flex items-center justify-between border-t border-[#121212]/12 pt-2 font-mono-code text-[11px] uppercase tracking-wider text-[#52504A]">
+    <div class="mt-4 flex items-center justify-between border-t border-ink/12 pt-2 font-mono-code text-[11px] uppercase tracking-wider text-print-muted">
       <span>{article.readingTime} min read</span>
       <a
         href={`/article/${article.slug}`}
-        class="inline-flex min-h-11 items-center font-semibold text-[#121212] transition-colors hover:text-[#B83B24]"
+        class="inline-flex min-h-11 items-center font-semibold text-ink transition-colors hover:text-print-accent"
       >
         Read →
       </a>

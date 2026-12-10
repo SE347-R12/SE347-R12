@@ -40,11 +40,11 @@ const pageItems: Array<number | 'ellipsis'> = (() => {
       aria-label={label}
       data-island="static"
       data-island-label="Static Pagination · 0KB JS"
-      class="flex flex-wrap items-center justify-between gap-3 border-t border-[#121212]/20 pt-6 font-mono-code text-xs uppercase tracking-wider"
+      class="flex flex-wrap items-center justify-between gap-3 border-t border-ink/20 pt-6 font-mono-code text-xs uppercase tracking-wider"
     >
-      <span class="text-[#52504A]">
-        Page <strong class="text-[#121212]">{currentPage}</strong> of{' '}
-        <strong class="text-[#121212]">{lastPage}</strong>
+      <span class="text-print-muted">
+        Page <strong class="text-ink">{currentPage}</strong> of{' '}
+        <strong class="text-ink">{lastPage}</strong>
       </span>
 
       <div class="flex flex-wrap items-center gap-1.5">
@@ -53,14 +53,14 @@ const pageItems: Array<number | 'ellipsis'> = (() => {
             <a
               href={prevUrl}
               rel="prev"
-              class="inline-flex min-h-11 items-center rounded-none border border-[#121212]/25 bg-[#FAF8F3] px-3.5 font-semibold text-[#121212] transition-colors hover:border-[#121212] hover:bg-[#121212] hover:text-[#F3F0E8]"
+              class="inline-flex min-h-11 items-center rounded-none border border-ink/25 bg-sheet px-3.5 font-semibold text-ink transition-colors hover:border-ink hover:bg-ink hover:text-paper"
             >
               ← Prev
             </a>
           ) : (
             <span
               aria-disabled="true"
-              class="inline-flex min-h-11 items-center rounded-none border border-[#121212]/15 bg-[#F3F0E8] px-3.5 font-semibold text-[#52504A]/50"
+              class="inline-flex min-h-11 items-center rounded-none border border-ink/15 bg-paper px-3.5 font-semibold text-print-muted/50"
             >
               ← Prev
             </span>
@@ -70,20 +70,20 @@ const pageItems: Array<number | 'ellipsis'> = (() => {
         {
           pageItems.map((entry) =>
             entry === 'ellipsis' ? (
-              <span class="px-2 text-[#52504A]" aria-hidden="true">
+              <span class="px-2 text-print-muted" aria-hidden="true">
                 …
               </span>
             ) : entry === currentPage ? (
               <span
                 aria-current="page"
-                class="inline-flex min-h-11 min-w-11 items-center justify-center rounded-none border border-[#121212] bg-[#121212] px-3 font-semibold text-[#F3F0E8]"
+                class="inline-flex min-h-11 min-w-11 items-center justify-center rounded-none border border-ink bg-ink px-3 font-semibold text-paper"
               >
                 {entry}
               </span>
             ) : (
               <a
                 href={pageHref(entry)}
-                class="inline-flex min-h-11 min-w-11 items-center justify-center rounded-none border border-[#121212]/20 bg-[#FAF8F3] px-3 font-semibold text-[#121212] transition-colors hover:border-[#121212] hover:bg-[#121212] hover:text-[#F3F0E8]"
+                class="inline-flex min-h-11 min-w-11 items-center justify-center rounded-none border border-ink/20 bg-sheet px-3 font-semibold text-ink transition-colors hover:border-ink hover:bg-ink hover:text-paper"
               >
                 {entry}
               </a>
@@ -96,14 +96,14 @@ const pageItems: Array<number | 'ellipsis'> = (() => {
             <a
               href={nextUrl}
               rel="next"
-              class="inline-flex min-h-11 items-center rounded-none border border-[#121212]/25 bg-[#FAF8F3] px-3.5 font-semibold text-[#121212] transition-colors hover:border-[#121212] hover:bg-[#121212] hover:text-[#F3F0E8]"
+              class="inline-flex min-h-11 items-center rounded-none border border-ink/25 bg-sheet px-3.5 font-semibold text-ink transition-colors hover:border-ink hover:bg-ink hover:text-paper"
             >
               Next →
             </a>
           ) : (
             <span
               aria-disabled="true"
-              class="inline-flex min-h-11 items-center rounded-none border border-[#121212]/15 bg-[#F3F0E8] px-3.5 font-semibold text-[#52504A]/50"
+              class="inline-flex min-h-11 items-center rounded-none border border-ink/15 bg-paper px-3.5 font-semibold text-print-muted/50"
             >
               Next →
             </span>

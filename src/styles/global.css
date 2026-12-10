@@ -1,23 +1,73 @@
 @import "tailwindcss";
 
+@theme inline {
+  --color-paper: var(--site-paper);
+  --color-ink: var(--site-ink);
+  --color-print-muted: var(--site-muted);
+  --color-print-accent: var(--site-accent);
+  --color-print-accent-strong: var(--site-accent-strong);
+  --color-sheet: var(--site-sheet);
+  --color-paper-panel: var(--site-panel);
+  --text-xs: calc(.75rem * var(--display-scale));
+  --text-sm: calc(.875rem * var(--display-scale));
+  --text-base: calc(1rem * var(--display-scale));
+  --text-lg: calc(1.125rem * var(--display-scale));
+  --text-xl: calc(1.25rem * var(--display-scale));
+  --text-2xl: calc(1.5rem * var(--display-scale));
+  --text-3xl: calc(1.875rem * var(--display-scale));
+  --text-4xl: calc(2.25rem * var(--display-scale));
+  --text-5xl: calc(3rem * var(--display-scale));
+  --text-6xl: calc(3.75rem * var(--display-scale));
+}
+
 @layer base {
   :root {
     --font-display: var(--font-serif), Georgia, 'Times New Roman', serif;
     --font-body: var(--font-sans), system-ui, -apple-system, sans-serif;
     --font-code: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
-    --article-font-size: 1.125rem;
+    --display-scale: 1;
+    --article-font-size: calc(1.125rem * var(--display-scale));
+    --site-paper: #f3f0e8;
+    --site-ink: #121212;
+    --site-muted: #52504a;
+    --site-sheet: #faf8f3;
+    --site-panel: #eae6dc;
+    --site-accent: #b83b24;
+    --site-accent-strong: #962c19;
+    color-scheme: light;
+  }
+
+  :root[data-display-theme='sepia'] {
+    --site-paper: #eae2d0;
+    --site-ink: #261f17;
+    --site-muted: #52473a;
+    --site-sheet: #f1e9d8;
+    --site-panel: #dfd4be;
+    --site-accent: #9c2f1b;
+    --site-accent-strong: #7f2817;
+  }
+
+  :root[data-display-theme='dark'] {
+    --site-paper: #141413;
+    --site-ink: #ece9e2;
+    --site-muted: #b5b0a6;
+    --site-sheet: #1c1b19;
+    --site-panel: #25231f;
+    --site-accent: #f0826d;
+    --site-accent-strong: #ffa18c;
+    color-scheme: dark;
   }
 
   html {
     font-family: var(--font-body);
     scroll-behavior: auto;
     scroll-padding-top: 5.5rem;
-    background-color: #f3f0e8;
-    color: #121212;
+    background-color: var(--site-paper);
+    color: var(--site-ink);
   }
 
   :focus-visible {
-    outline: 2px solid #b83b24;
+    outline: 2px solid var(--site-accent);
     outline-offset: 2px;
   }
 
@@ -25,6 +75,7 @@
     margin: 0;
     min-height: 100vh;
     overflow-x: clip;
+    font-size: calc(1rem * var(--display-scale));
   }
 }
 
@@ -55,7 +106,7 @@
   z-index: 60;
   height: 2px;
   pointer-events: none;
-  background-color: #b83b24;
+  background-color: var(--site-accent);
   transform-origin: left center;
   transform: scaleX(0);
   opacity: 0;
@@ -108,48 +159,35 @@
   font-family: var(--font-display);
   font-size: 0.95rem;
   line-height: 1.4;
-  color: #52504a;
-  background-color: #eae6dc;
+  color: var(--site-muted);
+  background-color: var(--site-panel);
 }
 
-/* Reading room surface themes controlled by Svelte ReadingToolbar island */
+/* Article surfaces follow the same appearance as the rest of the edition. */
 .reading-surface {
-  --reading-bg: #f3f0e8;
-  --reading-fg: #121212;
-  --reading-muted: #4b4943;
-  --reading-panel: #eae6dc;
-  --reading-border: rgba(18, 18, 18, 0.22);
-  --reading-code-bg: rgba(18, 18, 18, 0.08);
-  --reading-accent: #b83b24;
-  --reading-active-bg: #121212;
-  --reading-active-fg: #f3f0e8;
+  --reading-bg: var(--site-paper);
+  --reading-fg: var(--site-ink);
+  --reading-muted: var(--site-muted);
+  --reading-panel: var(--site-panel);
+  --reading-border: color-mix(in srgb, var(--site-ink) 22%, transparent);
+  --reading-code-bg: color-mix(in srgb, var(--site-ink) 10%, transparent);
+  --reading-accent: var(--site-accent);
   background-color: var(--reading-bg);
   color: var(--reading-fg);
-  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
-.reading-surface[data-reading-theme='sepia'] {
-  --reading-bg: #eae2d0;
-  --reading-fg: #261f17;
-  --reading-muted: #52473a;
-  --reading-panel: #dfd4be;
-  --reading-border: rgba(38, 31, 23, 0.24);
-  --reading-code-bg: rgba(38, 31, 23, 0.09);
-  --reading-accent: #9c2f1b;
-  --reading-active-bg: #261f17;
-  --reading-active-fg: #eae2d0;
+.reading-progress {
+  pointer-events: none;
+  height: 2px;
+  background: color-mix(in srgb, var(--site-ink) 12%, transparent);
 }
-
-.reading-surface[data-reading-theme='dark'] {
-  --reading-bg: #141413;
-  --reading-fg: #ece9e2;
-  --reading-muted: #b5b0a6;
-  --reading-panel: #1f1e1c;
-  --reading-border: rgba(236, 233, 226, 0.24);
-  --reading-code-bg: rgba(236, 233, 226, 0.12);
-  --reading-accent: #f0826d;
-  --reading-active-bg: #ece9e2;
-  --reading-active-fg: #141413;
+.reading-progress > span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform: scaleX(var(--reading-progress, 0));
+  transform-origin: left center;
+  background: var(--site-accent);
 }
 
 .reading-toc,
@@ -165,33 +203,6 @@
 
 .reading-accent {
   color: var(--reading-accent);
-}
-
-.reading-toolbar {
-  background-color: var(--reading-panel);
-  color: var(--reading-fg);
-  border: 1px solid var(--reading-border);
-}
-
-.reading-toolbar-group {
-  background-color: var(--reading-bg);
-  border: 1px solid var(--reading-border);
-}
-
-.reading-toolbar-btn {
-  color: var(--reading-fg);
-  background-color: var(--reading-bg);
-  border-color: var(--reading-border);
-}
-
-.reading-toolbar-btn:hover {
-  border-color: var(--reading-fg);
-}
-
-.reading-toolbar-btn[data-active='true'] {
-  background-color: var(--reading-active-bg);
-  color: var(--reading-active-fg);
-  border-color: var(--reading-active-bg);
 }
 
 /* Editorial article prose styling */
@@ -214,7 +225,7 @@
 
 .article-prose h2 {
   font-family: var(--font-display);
-  font-size: 1.65rem;
+  font-size: calc(1.65rem * var(--display-scale));
   line-height: 1.3;
   font-weight: 600;
   margin-top: 2.25rem;
@@ -223,7 +234,7 @@
 
 .article-prose h3 {
   font-family: var(--font-display);
-  font-size: 1.3rem;
+  font-size: calc(1.3rem * var(--display-scale));
   font-weight: 600;
   margin-top: 1.75rem;
   margin-bottom: 0.65rem;

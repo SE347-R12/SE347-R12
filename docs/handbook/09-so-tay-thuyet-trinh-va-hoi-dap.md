@@ -17,7 +17,7 @@ Dùng khi giảng viên muốn xem nhanh toàn bộ trải nghiệm người dù
 
 1. **00–15s · Trang chủ (`/`):** Ngay khung hình đầu **World Edition** đã hiện bản tin thực tại **Tokyo** bên cạnh Trái Đất điện ảnh (dữ liệu từ 10 địa điểm có bằng chứng trong kho tin), kèm đường dẫn mảnh nối từ pin sang ảnh bài báo và bố cục báo chí *Elsewhere in the edition* (1 bài dẫn + 2 bài phụ + 4 tin vắn không trùng bài trên globe).
 2. **15–30s · Chọn địa điểm & chuyển cảnh:** Bấm vào **Stockholm** (hoặc **Ho Chi Minh City** có 2 bài gom chung 1 pin) → cột tin đổi tức thì, Trái Đất xoay mượt tới đúng vị trí và URL cập nhật `?dispatch=...`.
-3. **30–50s · Đọc bài:** Bấm **`Read dispatch ↗`**. Bài có địa điểm đã xác nhận mở bằng liên kết `World Edition` về đúng ghim; tiếp theo là tiêu đề, sapo, dòng tác giả/nguồn/ngày và ảnh bìa. Ngay dưới ảnh, mở **`Reading tools`** để thử `Dark`, `A+` hoặc `Save`.
+3. **30–50s · Đọc bài:** Bấm **`Read dispatch ↗`**. Bài có địa điểm đã xác nhận mở bằng liên kết `World Edition` về đúng ghim; tiếp theo là tiêu đề, sapo, dòng tác giả/nguồn/ngày và ảnh bìa. Mở **`Aa`** cạnh **`Search`** để thử **Dark** và **A+**. Nút **Save** nằm cạnh thông tin bài.
 4. **50–70s · Newsroom & phân trang:** Mở **`Newsroom`** để xem bài dẫn cạnh một tin ảnh và bốn tin chữ từ các chuyên mục. Chọn **`Filter dispatches ↓`** để tới kho tin, bật `Saved` để tìm bài vừa lưu. Tắt `Saved`, chọn `World`, chuyển sang trang 2 rồi tải lại để kiểm tra trạng thái bộ lọc trong URL.
 5. **70–90s · Category tĩnh & Tìm kiếm:** Mở **`/category/world`** để xem bài dẫn cạnh một tin ảnh và bốn tin chữ. Chọn `All World stories` để tới kho và sang **`/category/world/2`**. Sau đó thử tìm theo từ khóa ở **`/search`**.
 
@@ -34,7 +34,7 @@ Dùng khi giảng viên muốn xem nhanh toàn bộ trải nghiệm người dù
 - **Demo**: Mở `/demo` bật **Demo Overlay** (hoặc truy cập `?demo=1`), rồi bật **`X-Ray Islands`** trên thanh nổi góc dưới trái:
   - Ở `/`: Chỉ vào đảo Tím (**Three.js CinematicGlobe · render on demand · verified story locations**).
   - Bấm sang `/news`: Chỉ vào đảo Xanh dương (**React 19 `client:idle`** — đặt ngay đầu trang để mobile 390px lọc tin không cần cuộn xa) và đảo Xanh lá (**Server Island `server:defer`**). Thử bấm lọc chuyên mục, chuyển trang URL và lưu bài.
-  - Mở 1 bài viết `/article/astro-7-islands-architecture`: Chỉ vào đảo Cam (**Svelte 5 `client:visible`**), thử đổi theme **Sepia / Dark** (đồng bộ TOC, bảng, code và toolbar), tăng cỡ chữ `A+`, và bấm **`Listen`**.
+  - Mở 1 bài viết `/article/astro-7-islands-architecture`: Chỉ vào đảo Cam (**Svelte 5 `client:visible`**), bấm **`Listen`** để nghe bài. Nút **Aa** trên header đổi theme và cỡ chữ trên các trang báo, gồm cả mục lục, bảng và đoạn mã trong bài.
   - Lưu ý nhấn mạnh: *"Ở chế độ bạn đọc bình thường (`/news`), mọi thuật ngữ Dev/Astro đều được ẩn sạch sang `/demo` để người dùng cuối thấy đúng một tờ báo hoàn chỉnh."*
 
 ### Phần 3 (10:30 – 16:30) · Cú pháp `.astro`, SSG vs SSR, Crawler & Deploy Netlify

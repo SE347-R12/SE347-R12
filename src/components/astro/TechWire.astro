@@ -25,15 +25,15 @@ const stories = liveStories?.length ? liveStories : articles
     data-wire-source={isLive ? 'live' : 'archive'}
     data-island={isLive ? 'server' : 'static'}
     data-island-label={isLive ? 'Server Island · server:defer' : 'Static Tech Wire'}
-    class="border-y-2 border-[#121212] bg-[#FAF8F3] px-5 py-4 text-[#121212]"
+    class="border-y-2 border-ink bg-sheet px-5 py-4 text-ink"
   >
-    <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2 border-b border-[#121212]/15 pb-3">
+    <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2 border-b border-ink/15 pb-3">
       <h2 class="font-editorial text-2xl font-semibold">Tech Wire</h2>
-      <span class="font-mono-code text-[11px] uppercase tracking-wider text-[#52504A]">
+      <span class="font-mono-code text-[11px] uppercase tracking-wider text-print-muted">
         {isLive ? `Hacker News · ${fetchedAt}` : 'From the archive'}
       </span>
     </div>
-    <div class="grid divide-y divide-[#121212]/15 md:grid-cols-3 md:divide-x md:divide-y-0">
+    <div class="grid divide-y divide-ink/15 md:grid-cols-3 md:divide-x md:divide-y-0">
       {stories.map(story => (
         <a
           href={story.url}
@@ -41,7 +41,7 @@ const stories = liveStories?.length ? liveStories : articles
           rel={isLive ? 'noopener noreferrer' : undefined}
           class="group block min-w-0 py-3 md:px-4 md:first:pl-0 md:last:pr-0"
         >
-          <p class="font-mono-code text-[10px] font-semibold uppercase tracking-wider text-[#B83B24]">{story.meta}</p>
+          <p class="font-mono-code text-[10px] font-semibold uppercase tracking-wider text-print-accent">{story.meta}</p>
           <p class="mt-1.5 font-editorial text-lg font-medium leading-snug group-hover:underline">{story.title}</p>
         </a>
       ))}

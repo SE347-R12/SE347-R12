@@ -1,0 +1,187 @@
+---
+import { DEFAULT_READING_PREFERENCES, READING_THEMES } from '../../lib/readingPreferences';
+
+const labels = { light: 'Light', sepia: 'Sepia', dark: 'Dark', system: 'System' };
+---
+
+<details data-display-menu class="relative">
+  <summary aria-label="Display settings" title="Display settings" class="display-trigger">
+    <span aria-hidden="true">Aa</span>
+  </summary>
+  <div class="display-panel">
+    <fieldset>
+      <legend class="display-label">Theme</legend>
+      <div class="display-choices">
+        {READING_THEMES.map(theme => (
+          <label class="theme-choice">
+            <input class="sr-only" type="radio" name="display-theme" value={theme}
+              checked={theme === DEFAULT_READING_PREFERENCES.theme} />
+            <span aria-hidden="true" class="theme-swatch" data-swatch={theme}>Aa</span>
+            <span>{labels[theme]}</span>
+          </label>
+        ))}
+      </div>
+    </fieldset>
+    <div class="mt-4 flex items-center justify-between gap-2 border-t border-ink/15 pt-3">
+      <span class="display-label">Text size</span>
+      <div class="flex items-center gap-2" role="group" aria-label="Text size">
+        <button type="button" data-text-step="-1" class="size-button" aria-label="Decrease text size">A−</button>
+        <output class="size-value" data-text-size aria-label="Current text size">100%</output>
+        <button type="button" data-text-step="1" class="size-button" aria-label="Increase text size">A+</button>
+      </div>
+    </div>
+  </div>
+</details>
+
+<noscript><style is:inline>[data-display-menu] { display: none; }</style></noscript>
+
+<script>
+  import {
+    DEFAULT_READING_PREFERENCES,
+    MAX_READING_FONT_SIZE,
+    MIN_READING_FONT_SIZE,
+    READING_PREFERENCES_KEY,
+    READING_THEMES,
+    clampReadingFontSize,
+    loadReadingPreferences,
+    saveReadingPreferences,
+    type ReadingTheme,
+  } from '../../lib/readingPreferences';
+
+  const deviceTheme = matchMedia('(prefers-color-scheme: dark)');
+  let prefs = loadReadingPreferences();
+  const menuIn = (doc: Document = document) => doc.querySelector<HTMLDetailsElement>('[data-display-menu]');
+
+  function applyDisplay(doc: Document = document) {
+    const scale = prefs.fontSize / DEFAULT_READING_PREFERENCES.fontSize;
+    const appearance = prefs.theme === 'system' ? (deviceTheme.matches ? 'dark' : 'light') : prefs.theme;
+    doc.documentElement.dataset.displayTheme = appearance;
+    doc.documentElement.style.setProperty('--display-scale', String(scale));
+    doc.querySelector('meta[name="theme-color"]')?.setAttribute('content',
+      { light: '#f3f0e8', sepia: '#eae2d0', dark: '#141413' }[appearance]);
+
+    const menu = menuIn(doc);
+    if (!menu) return;
+    for (const radio of menu.querySelectorAll<HTMLInputElement>('input[name="display-theme"]')) {
+      radio.checked = radio.value === prefs.theme;
+    }
+    const size = menu.querySelector<HTMLOutputElement>('[data-text-size]');
+    if (size) size.value = `${Math.round(scale * 100)}%`;
+    for (const button of menu.querySelectorAll<HTMLButtonElement>('[data-text-step]')) {
+      button.disabled = button.dataset.textStep === '-1'
+        ? prefs.fontSize <= MIN_READING_FONT_SIZE
+        : prefs.fontSize >= MAX_READING_FONT_SIZE;
+    }
+  }
+
+  function saveDisplay() {
+    saveReadingPreferences(prefs);
+    applyDisplay();
+  }
+
+  document.addEventListener('change', event => {
+    const radio = event.target;
+    if (!(radio instanceof HTMLInputElement) || radio.name !== 'display-theme' || !menuIn()?.contains(radio)) return;
+    const theme = radio.value as ReadingTheme;
+    if (!READING_THEMES.includes(theme)) return;
+    prefs = { ...prefs, theme };
+    saveDisplay();
+  });
+
+  document.addEventListener('click', event => {
+    if (!(event.target instanceof Element)) return;
+    const button = event.target.closest<HTMLButtonElement>('[data-display-menu] [data-text-step]');
+    if (!button || button.disabled) return;
+    prefs = { ...prefs, fontSize: clampReadingFontSize(prefs.fontSize + Number(button.dataset.textStep)) };
+    saveDisplay();
+  });
+
+  document.addEventListener('pointerdown', event => {
+    const menu = menuIn();
+    if (menu?.open && event.target instanceof Node && !menu.contains(event.target)) menu.open = false;
+  });
+
+  document.addEventListener('keydown', event => {
+    const menu = menuIn();
+    if (event.key !== 'Escape' || !menu?.open || !menu.contains(document.activeElement)) return;
+    menu.open = false;
+    menu.querySelector('summary')?.focus();
+    event.preventDefault();
+  });
+
+  deviceTheme.addEventListener('change', () => {
+    if (prefs.theme === 'system') applyDisplay();
+  });
+  window.addEventListener('storage', event => {
+    if (event.key !== READING_PREFERENCES_KEY && event.key !== null) return;
+    prefs = loadReadingPreferences();
+    applyDisplay();
+  });
+  document.addEventListener('astro:before-swap', event => applyDisplay(event.newDocument));
+  document.addEventListener('astro:page-load', () => applyDisplay());
+  applyDisplay();
+</script>
+
+<style>
+  .display-trigger, .size-button {
+    display: grid;
+    place-items: center;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    border: 1px solid color-mix(in srgb, var(--site-ink) 25%, transparent);
+    background: var(--site-sheet);
+    color: var(--site-ink);
+    cursor: pointer;
+  }
+  .display-trigger {
+    list-style: none;
+    font: 600 1.15rem var(--font-display);
+  }
+  .display-trigger::-webkit-details-marker { display: none; }
+  details[open] .display-trigger { border-color: var(--site-accent); }
+  .display-panel {
+    position: absolute;
+    top: calc(100% + .5rem);
+    inset-inline-end: 0;
+    width: min(19rem, calc(100vw - 2rem));
+    max-height: calc(100dvh - 6rem);
+    overflow: auto;
+    padding: .9rem;
+    border: 1px solid color-mix(in srgb, var(--site-ink) 25%, transparent);
+    background: var(--site-sheet);
+    color: var(--site-ink);
+    box-shadow: 0 .5rem 1.4rem #0002;
+  }
+  .display-label { font: 600 .75rem var(--font-code); }
+  .display-choices {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: .4rem;
+    margin-top: .55rem;
+  }
+  .theme-choice {
+    display: grid;
+    justify-items: center;
+    gap: .25rem;
+    border: 1px solid transparent;
+    padding: .2rem .15rem .35rem;
+    cursor: pointer;
+    font: .69rem var(--font-code);
+  }
+  .theme-choice:has(input:checked) { border-color: var(--site-accent); }
+  .theme-choice:has(input:focus-visible) { outline: 2px solid var(--site-accent); outline-offset: 2px; }
+  .theme-swatch {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    min-height: 2rem;
+    border: 1px solid #7778;
+    font: 600 1rem var(--font-display);
+  }
+  [data-swatch='light'] { background: #f3f0e8; color: #121212; }
+  [data-swatch='sepia'] { background: #eae2d0; color: #261f17; }
+  [data-swatch='dark'] { background: #141413; color: #ece9e2; }
+  [data-swatch='system'] { background: linear-gradient(135deg, #f3f0e8 50%, #141413 50%); color: #fff; text-shadow: 0 0 3px #000, 0 0 3px #000; }
+  .size-button, .size-value { font: 600 .75rem var(--font-code); }
+  .size-button:disabled { opacity: .45; cursor: default; }
+</style>
