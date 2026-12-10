@@ -61,9 +61,10 @@ const cached = covers as Record<string, string>;
   .edition-features { display: grid; grid-template-columns: 1.7fr 1fr; gap: 1.5rem 2rem; margin: 1.5rem 0 3rem; }
   .lead { grid-row: span 2; border-right: 1px solid #c3c0b7; padding-right: 2rem; }
   .feature-link, .feature-copy { display: block; }
-  .feature-image { overflow: hidden; aspect-ratio: 3.6; background: #e5e2da; }
+  .feature-image { overflow: hidden; aspect-ratio: 16 / 9; background: #e5e2da; }
   .lead .feature-image { aspect-ratio: 1.85; }
-  .feature-image img { width: 100%; height: 100%; object-fit: cover; }
+  .feature-image img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
+  .lead .feature-image img { object-position: center; }
   .desk { display: block; color: #993620; margin: .85rem 0 .4rem; }
   h3 { font-size: clamp(1.25rem, 2vw, 2rem); line-height: 1.08; letter-spacing: -.023em; }
   .lead h3 { font-size: clamp(2.2rem, 3.7vw, 3.6rem); }
@@ -83,7 +84,6 @@ const cached = covers as Record<string, string>;
     .lead { grid-row: auto; border: 0; padding: 0; }
     .edition-story:not(.lead) { border-top: 1px solid #c3c0b7; padding-top: 1rem; }
     .edition-story:not(.lead) .feature-link { display: grid; grid-template-columns: 30% 1fr; gap: 1rem; }
-    .edition-story:not(.lead) .feature-image { aspect-ratio: 1; }
     .edition-story:not(.lead) .desk { margin-top: 0; }
     .brief-list a, .brief-list a:first-child { border: 0; border-top: 1px solid #c3c0b7; padding: 1rem 0; }
   }

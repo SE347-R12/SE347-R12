@@ -32,6 +32,10 @@ interface Props {
 
 const { article, related } = Astro.props;
 const category = getCategoryMeta(article.category);
+const author = article.author.trim();
+const credit = author && author.toLowerCase() !== article.source.trim().toLowerCase()
+  ? `${author} · ${article.source}`
+  : article.source;
 const coverImage = (covers as Record<string, string>)[article.slug] || article.image || '/editorial-covers/fallback-news.svg';
 const { html, captionHtml } = prepareArticleBody(article);
 
@@ -43,16 +47,14 @@ const tocHeadings = renderedEditorial
 ---
 
 <BaseLayout title={article.title} description={article.excerpt} image={coverImage} fullBleed={true}>
-  <div id="article-reading-surface" data-reading-theme="light" class="reading-surface py-8 sm:py-12">
+  <div id="article-reading-surface" data-reading-theme="light" class="reading-surface py-6 sm:py-9">
     <div class="mx-auto max-w-4xl px-4 sm:px-6">
-      <nav class="reading-muted mb-6 flex items-center gap-2 font-mono-code text-xs uppercase tracking-wider">
+      <nav aria-label="Breadcrumb" class="reading-muted mb-4 flex items-center gap-2 font-mono-code text-xs uppercase tracking-wider">
         <a href="/news" class="hover:underline">Newsroom</a>
         <span>/</span>
         <a href={`/category/${category.slug}`} class="hover:underline">
           {category.label}
         </a>
-        <span>/</span>
-        <span class="truncate font-semibold">{article.source}</span>
       </nav>
 
       <!-- Article Header & Full Body -->
@@ -62,39 +64,33 @@ const tocHeadings = renderedEditorial
         data-island="static"
         data-island-label="Static Article HTML · Zero Core JS"
       >
-        <header class="space-y-4 border-b border-[var(--reading-border)] pb-6">
-          <div class="flex flex-wrap items-center gap-2 font-mono-code text-xs uppercase tracking-wider">
-            <span class="bg-[#B83B24] px-2.5 py-1 font-bold text-[#F3F0E8]">
-              {category.label}
-            </span>
-            <span class="border border-[var(--reading-border)] px-2.5 py-1 font-medium">
-              {article.source}
-            </span>
-            <span class="reading-muted">{formatDateVi(article.publishedAt)}</span>
-            <span class="reading-muted">· {article.readingTime} min read</span>
-          </div>
+        <header class="space-y-3 sm:space-y-4">
+          {article.location && (
+            <a href={`/?dispatch=${article.slug}`} class="reading-accent inline-flex items-center gap-3 font-mono-code text-xs font-semibold uppercase tracking-widest hover:underline">
+              <span class="w-7 border-t" aria-hidden="true"></span>
+              World Edition · {article.location.label}
+            </a>
+          )}
 
           <h1
             transition:name={`title-${article.slug}`}
-            class="font-editorial text-3xl font-semibold leading-[1.12] sm:text-5xl"
+            class="max-w-[29ch] font-editorial text-[clamp(2rem,5vw,3.5rem)] font-semibold leading-[1.08] tracking-tight"
           >
             {article.title}
           </h1>
 
-          <p id="article-deck" class="reading-muted text-lg leading-relaxed sm:text-xl">{article.excerpt}</p>
+          <p id="article-deck" class="reading-muted max-w-[68ch] text-base leading-relaxed sm:text-xl">{article.excerpt}</p>
 
-          <p class="reading-muted font-mono-code text-xs uppercase tracking-wider">
-            Author / Desk: <strong class="text-[var(--reading-fg)]">{article.author}</strong>
+          <p class="reading-muted flex flex-wrap items-baseline gap-x-2 gap-y-1 border-t border-[var(--reading-border)] pt-3 font-mono-code text-xs">
+            <strong class="text-[var(--reading-fg)]">{credit}</strong>
+            <span>· <time datetime={article.publishedAt.toISOString()}>{formatDateVi(article.publishedAt)}</time></span>
+            <span>· {article.readingTime} min read</span>
           </p>
         </header>
 
-        <div class="sticky top-[99px] z-30 mt-3 lg:top-[57px]" data-pagefind-ignore>
-          <ReadingToolbar client:visible slug={article.slug} title={article.title} source={article.source} lang={article.sourceLang} />
-        </div>
-
-        <figure class="my-8">
+        <figure class="mt-4 mb-4 sm:mt-5">
           <div data-fallback-label={article.title}
-            class="news-image-frame aspect-16/9 max-h-[540px] w-full overflow-hidden border border-[var(--reading-border)] bg-[var(--reading-panel)]">
+            class="news-image-frame aspect-16/9 max-h-[26rem] w-full overflow-hidden border border-[var(--reading-border)] bg-[var(--reading-panel)]">
           <img
             src={coverImage}
             alt={article.title}
@@ -108,6 +104,10 @@ const tocHeadings = renderedEditorial
           </div>
           {captionHtml && <figcaption class="reading-muted mt-2 text-sm leading-relaxed" set:html={captionHtml} />}
         </figure>
+
+        <div class="sticky top-[99px] z-30 mx-auto mb-5 max-w-[68ch] lg:top-[57px]" data-pagefind-ignore>
+          <ReadingToolbar client:visible slug={article.slug} title={article.title} source={article.source} lang={article.sourceLang} />
+        </div>
 
         {
           tocHeadings.length > 0 && (

@@ -49,7 +49,12 @@ Rời `/` ──(astro:before-swap / pagehide)──► Abort listeners, cancel 
 
 ## 4. Khả năng chống lỗi & hỗ trợ truy cập (Accessibility)
 
+- Nền sau địa cầu dùng [ảnh toàn cảnh Ngân Hà của ESO/S. Brunier](https://www.eso.org/public/images/eso0932a/), xoay và giảm sáng để vẫn thấy các đường bụi tối giữa những cụm sao mà không lấn át bản tin.
+- Nền sao hiện dần từ mép bản tin: theo chiều ngang trên desktop và từ trên xuống khi hai phần xếp dọc trên điện thoại.
 - **Giới hạn DPR `<= 1.65`** và lưu cục bộ 3 texture 2K từ Solar System Scope (CC BY 4.0) trong `public/globe-lab/` để không phụ thuộc CDN bên ngoài.
 - **Điều khiển bàn phím:** Focus vào canvas và dùng 4 phím mũi tên để xoay Trái Đất; các nút chọn địa điểm và `Auto-rotate` / `Reset view` đều dùng chuẩn bàn phím.
-- **`prefers-reduced-motion`:** Tắt tự xoay và chuyển góc máy tức thì thay vì chạy hoạt ảnh kéo dài.
+- **`▶ News tour`:** Mỗi điểm dừng giữ bản tin 4 giây. Khi quả cầu bay tới thành phố kế tiếp, bản tin cũ mờ dần; lúc ghim tới nơi, tiêu đề và ảnh mới hiện lên. Nhấn `Pause tour`, kéo quả cầu hoặc chọn địa điểm để dừng chuyến.
+- **`Explore`:** Dừng tour để quan sát Trái Đất từ mọi phía. Kéo hoặc dùng các phím mũi tên để đổi góc nhìn mà vẫn giữ nguyên vùng đang là ban ngày. Thanh `Simulated UTC` thay đổi ánh sáng theo giờ mô phỏng (giả định ngày phân, không phải giờ thực hay ảnh vệ tinh trực tiếp) mà không di chuyển địa điểm đang nhìn. `Night side` đưa góc nhìn tới giữa bán cầu đêm ở giờ đang chọn. Bấm lại `Explore` để trở về bản tin.
+- **`prefers-reduced-motion`:** Ẩn nút tour tự động; khi chọn địa điểm, góc máy và bản tin đổi tức thì.
+- Khi kéo thanh UTC, đồng hồ hiển thị ngay từng phút. Thả thanh để áp dụng giờ đã chọn. Ranh giới ngày–đêm chuyển dần đến vị trí mới. Phím mũi tên chỉnh từng phút. Khi bật giảm chuyển động, ánh sáng đổi ngay lúc xác nhận.
 - **WebGL lỗi / mất context / tắt JS:** Tự động chuyển sang nền Trái Đất tĩnh (`data-state="fallback"`) và toàn bộ danh sách bài báo phía dưới vẫn mở đọc bình thường.

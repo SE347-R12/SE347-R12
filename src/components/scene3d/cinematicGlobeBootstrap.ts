@@ -61,12 +61,15 @@ export function initCinematicGlobe() {
     const { signal } = listeners;
     showDispatch(root, new URL(location.href).searchParams.get('dispatch'), false);
     root.dataset.state = 'loading';
-    const selectSlug = (slug: string) => {
+    const displaySlug = (slug: string) => {
       delete root.dataset.opening;
       showDispatch(root, slug, true);
       const url = new URL(location.href);
       url.searchParams.set('dispatch', slug);
       history.replaceState(history.state, '', url);
+    };
+    const selectSlug = (slug: string) => {
+      displaySlug(slug);
       root.dispatchEvent(new Event('dispatch-selected'));
     };
     root.addEventListener('click', event => {
@@ -85,7 +88,7 @@ export function initCinematicGlobe() {
       const { mountCinematicGlobe } = await import('./CinematicGlobe');
       if (signal.aborted || !root.isConnected) return;
       const data: GlobeLocation[] = JSON.parse(root.querySelector('[data-globe-data]')!.textContent!);
-      cleanup = mountCinematicGlobe(root, data);
+      cleanup = mountCinematicGlobe(root, data, displaySlug);
     } catch (error) {
       console.error('Failed to mount CinematicGlobe:', error);
       if (!signal.aborted) root.dataset.state = 'fallback';

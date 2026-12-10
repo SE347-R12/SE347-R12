@@ -8,6 +8,8 @@ const DRAG_SPEED = 0.0045;
 const LABEL_HALF_HEIGHT = 18;
 const LABEL_PIN_OFFSET = 18;
 const MAX_INERTIA = 7;
+const SUN_FOLLOW_RATE = 6;
+const MAX_SUN_DEGREES_PER_SECOND = 120;
 
 interface Flight {
   from: THREE.Quaternion;
@@ -30,11 +32,15 @@ interface PinScreen {
 const easeInOutCubic = (t: number) =>
   t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
 
-export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[]) {
+export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[], showTourStory: (slug: string) => void) {
   const canvas = root.querySelector<HTMLCanvasElement>('#globe-canvas')!;
   const stage = root.querySelector<HTMLElement>('#scene-stage')!;
   const status = root.querySelector<HTMLElement>('#scene-status')!;
-  const rotateButton = root.querySelector<HTMLButtonElement>('#rotate-toggle')!;
+  const tourButton = root.querySelector<HTMLButtonElement>('#tour-toggle')!;
+  const exploreButton = root.querySelector<HTMLButtonElement>('#explore-toggle')!;
+  const exploreTools = root.querySelector<HTMLElement>('#explore-tools')!;
+  const hourInput = root.querySelector<HTMLInputElement>('#solar-hour')!;
+  const timeOutput = root.querySelector<HTMLOutputElement>('#solar-time')!;
   const labels = [...root.querySelectorAll<HTMLButtonElement>('[data-map-location]')];
   const trace = root.querySelector<SVGPathElement>('[data-trace]')!;
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -86,7 +92,11 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
   scene.add(world);
   const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 40);
   const targetRotation = world.quaternion.clone();
-  const sun = new THREE.Vector3(-0.8, 0.55, 0.3).normalize();
+  const editionSun = new THREE.Vector3(-0.8, 0.55, 0.3).normalize();
+  const sun = editionSun.clone();
+  let exploring = false;
+  let targetSolarLongitude = 0;
+  let displayedSolarLongitude = 0;
   const sphere = new THREE.SphereGeometry(RADIUS, 96, 64);
   const textures: THREE.Texture[] = [];
   const textureLoader = new THREE.TextureLoader();
@@ -94,7 +104,17 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
   let ready = false;
   let contextLost = false;
   let inView = true;
-  let spinning = false;
+  let touring = false;
+  let tourTimer: ReturnType<typeof setTimeout> | undefined;
+  let tourTarget: number | null = null;
+  // Open the demo with Tokyo → Hanoi when available, then visit the rest of the edition.
+  const stops = locations.map((_, index) => index);
+  const hanoi = stops.find(index => locations[index].location.label === 'Hanoi, Vietnam');
+  const tokyo = stops.find(index => locations[index].location.label === 'Tokyo, Japan');
+  if (hanoi !== undefined && tokyo !== undefined) {
+    stops.splice(stops.indexOf(hanoi), 1);
+    stops.splice(stops.indexOf(tokyo) + 1, 0, hanoi);
+  }
   let raf = 0;
   let lastFrame = 0;
   let width = 1;
@@ -228,7 +248,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
   }
 
   function computeBaseDistance() {
-    if (mobile.matches) return 3.65;
+    if (mobile.matches && !exploring) return 3.65;
     // Keep the whole globe + atmosphere rim inside ~76% of the stage, with margin on every side.
     const effectiveRadius = RADIUS * 1.035;
     const vTan = Math.tan(THREE.MathUtils.degToRad(camera.fov * 0.5));
@@ -242,7 +262,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
     const place = locations[index]?.location;
     if (!place) return world.quaternion.clone();
     const vector = pins[index].normal;
-    const pitch = THREE.MathUtils.degToRad(place.lat - (mobile.matches ? 30 : 6));
+    const pitch = THREE.MathUtils.degToRad(place.lat - (mobile.matches && !exploring ? 30 : 6));
     const yaw = -Math.atan2(vector.x, vector.z);
     return new THREE.Quaternion().setFromEuler(new THREE.Euler(pitch, yaw, 0, 'XYZ'));
   }
@@ -285,7 +305,8 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
   function render(now: number) {
     raf = 0;
     if (disposed || !ready || contextLost || !inView || document.hidden) return;
-    const dt = lastFrame ? Math.min(Math.max((now - lastFrame) / 1000, 0.001), 0.05) : 1 / 60;
+    const elapsed = lastFrame ? (now - lastFrame) / 1000 : 1 / 60;
+    const dt = Math.min(Math.max(elapsed, 0.001), 0.05);
     lastFrame = now;
 
     let animating = false;
@@ -298,6 +319,12 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
       } else {
         if (flight.start < 0) flight.start = now;
         const t = Math.min(1, (now - flight.start) / flight.duration);
+        if (tourTarget !== null) {
+          // Fade out on approach; keep the outgoing story readable during takeoff.
+          const fade = easeInOutCubic(Math.min(1, Math.max(0, (t - 0.35) / 0.65)));
+          root.style.setProperty('--depart-opacity', String(1 - fade));
+          root.style.setProperty('--depart-y', `${-8 * fade}px`);
+        }
         world.quaternion.slerpQuaternions(flight.from, flight.to, easeInOutCubic(t));
         targetRotation.copy(world.quaternion);
         camera.position.z = baseDistance + Math.sin(Math.PI * t) * flight.arc;
@@ -307,6 +334,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
           targetRotation.copy(flight.to);
           camera.position.z = baseDistance;
           flight = null;
+          if (tourTarget !== null) arriveAtStop();
           if (shouldTrace) triggerTrace();
         } else {
           animating = true;
@@ -321,9 +349,6 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
           velocity.yaw *= decay;
           if (Math.hypot(velocity.pitch, velocity.yaw) < 0.04) inertia = false;
           else animating = true;
-        } else if (spinning && !motion.matches) {
-          queueRotation(0, dt * 0.055);
-          animating = true;
         }
       }
       const angle = world.quaternion.angleTo(targetRotation);
@@ -360,6 +385,22 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
       pin.mesh.scale.setScalar(isHovered ? 1.52 : isSelected ? 1.32 : 1);
     });
 
+    // Orbit in view coordinates: the observer moves relative to BOTH the Earth and the Sun.
+    // The light on a given city stays constant while dragging at a fixed simulated time.
+    if (exploring) {
+      // Follow the shorter arc, including across the midnight seam.
+      const remaining = ((targetSolarLongitude - displayedSolarLongitude + 540) % 360) - 180;
+      if (motion.matches || Math.abs(remaining) < 0.015) {
+        displayedSolarLongitude = targetSolarLongitude;
+      } else {
+        const step = Math.min(Math.abs(remaining) * (1 - Math.exp(-SUN_FOLLOW_RATE * dt)), MAX_SUN_DEGREES_PER_SECOND * dt);
+        displayedSolarLongitude += Math.sign(remaining) * step;
+        displayedSolarLongitude = ((displayedSolarLongitude + 540) % 360) - 180;
+        animating = true;
+      }
+      const longitude = THREE.MathUtils.degToRad(displayedSolarLongitude);
+      sun.set(Math.cos(longitude), 0, -Math.sin(longitude)).applyQuaternion(world.quaternion);
+    }
     renderer.render(scene, camera);
 
     // One batched layout read (only when needed), then compositor-only writes.
@@ -404,7 +445,6 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
       lastFrame = 0;
       root.dataset.frames = String(frameCount);
       root.dataset.drawCalls = String(renderer.info.render.calls);
-      root.dataset.spinning = String(spinning);
       root.dataset.cameraDistance = camera.position.z.toFixed(3);
     }
     if (animating) invalidate();
@@ -416,17 +456,55 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
     }
   };
 
-  const stopRotation = () => {
-    spinning = false;
-    rotateButton.setAttribute('aria-pressed', 'false');
-  };
+  function clearDeparture() {
+    tourTarget = null;
+    delete root.dataset.tourFlight;
+    root.style.removeProperty('--depart-opacity');
+    root.style.removeProperty('--depart-y');
+  }
 
-  function focusCamera(immediate = false, traceOnArrive = false) {
-    stopRotation();
+  function stopTour() {
+    clearTimeout(tourTimer);
+    if (tourTarget !== null) {
+      targetRotation.copy(world.quaternion);
+      flight = null;
+      clearDeparture();
+      invalidate();
+    }
+    touring = false;
+    tourButton.setAttribute('aria-pressed', 'false');
+    tourButton.textContent = '▶ News tour';
+  }
+
+  function scheduleStop() {
+    tourTimer = setTimeout(() => {
+      const next = stops[(stops.indexOf(selected) + 1) % stops.length];
+      const slug = locations[next].stories[0].slug;
+      const image = root.querySelector<HTMLImageElement>(`[data-dispatch="${CSS.escape(slug)}"] img`);
+      if (image) image.loading = 'eager';
+      clearTrace();
+      tourTarget = next;
+      root.dataset.tourFlight = 'true';
+      focusCamera(false, true, next);
+      if (!flight) arriveAtStop();
+    }, 4000);
+  }
+
+  function arriveAtStop() {
+    if (tourTarget === null) return;
+    selected = tourTarget;
+    clearDeparture();
+    showTourStory(locations[selected].stories[0].slug);
+    labelsDirty = true;
+    status.textContent = `${locations[selected].location.label} in focus.`;
+    scheduleStop();
+  }
+
+  function focusCamera(immediate = false, traceOnArrive = false, index = selected) {
     inertia = false;
-    const place = locations[selected]?.location;
+    const place = locations[index]?.location;
     if (!place) return;
-    const goal = goalQuaternion(selected);
+    const goal = goalQuaternion(index);
 
     if (immediate || motion.matches) {
       flight = null;
@@ -448,12 +526,12 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
         if (traceOnArrive) triggerTrace();
       } else {
         const ratio = Math.min(angle / Math.PI, 1);
-        const duration = Math.round(900 + ratio * 850);
+        const duration = tourTarget !== null ? Math.round(950 + ratio * 350) : Math.round(900 + ratio * 850);
         const arc = mobile.matches ? 0 : Math.sin(Math.min(angle * 0.5, Math.PI * 0.5)) * Math.min(angle * 0.42, 0.92);
         flight = { from, to: goal, start: -1, duration, arc, traceOnArrive };
       }
     }
-    status.textContent = `${place.label} in focus.`;
+    if (tourTarget === null) status.textContent = `${place.label} in focus.`;
     lastFrame = 0;
     invalidate();
   }
@@ -461,6 +539,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
   root.addEventListener(
     'dispatch-selected',
     () => {
+      stopTour();
       selected = Math.max(0, Number(root.dataset.selected) || 0);
       labelsDirty = true; // the selected label switches to a bolder weight
       clearTrace();
@@ -468,19 +547,19 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
     },
     { signal },
   );
+  root.querySelector('.hero-copy')?.addEventListener('focusin', stopTour, { signal });
 
   function resize() {
     const bounds = stage.getBoundingClientRect();
     const nextWidth = Math.max(1, Math.round(bounds.width));
     const nextHeight = Math.max(1, Math.round(bounds.height));
-    if (nextWidth === width && nextHeight === height && frameCount > 0) return;
     width = nextWidth;
     height = nextHeight;
     renderer.setSize(width, height, false);
     camera.aspect = width / height;
     baseDistance = computeBaseDistance();
     if (!flight) camera.position.z = baseDistance;
-    world.position.y = mobile.matches ? -1.12 : 0;
+    world.position.y = mobile.matches && !exploring ? -1.12 : 0;
     camera.updateProjectionMatrix();
     labelsDirty = true;
     invalidate();
@@ -490,6 +569,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
   mobile.addEventListener(
     'change',
     () => {
+      stopTour();
       clearTrace();
       resize();
       focusCamera(true, false);
@@ -507,6 +587,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
   const observer = new IntersectionObserver(
     ([entry]) => {
       inView = entry.isIntersecting;
+      if (!inView) stopTour();
       if (!inView && raf) {
         cancelAnimationFrame(raf);
         raf = 0;
@@ -519,17 +600,82 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
   );
   observer.observe(stage);
 
-  rotateButton.addEventListener(
+  function previewSolarTime() {
+    const minutes = hourInput.valueAsNumber;
+    const clock = [Math.floor(minutes / 60), minutes % 60].map(n => String(n).padStart(2, '0')).join(':');
+    timeOutput.value = clock;
+    hourInput.setAttribute('aria-valuetext', `${clock} UTC`);
+  }
+
+  function applySolarTime() {
+    // Equinox approximation: the subsolar meridian is Greenwich at noon UTC.
+    targetSolarLongitude = 180 - hourInput.valueAsNumber / 4;
+    invalidate();
+  }
+
+  function setExploring(active: boolean) {
+    stopTour();
+    clearTrace();
+    flight = null;
+    inertia = false;
+    targetRotation.copy(world.quaternion);
+    exploring = active;
+    root.toggleAttribute('data-exploring', active);
+    exploreTools.hidden = !active;
+    exploreButton.setAttribute('aria-pressed', String(active));
+    resize();
+    if (active) {
+      previewSolarTime();
+      applySolarTime();
+      displayedSolarLongitude = targetSolarLongitude;
+      status.textContent = 'Explore Earth. Drag to orbit, or change simulated UTC to move the sunlight.';
+    } else {
+      sun.copy(editionSun);
+      focusCamera(false);
+    }
+    invalidate();
+  }
+
+  exploreButton.addEventListener('click', () => setExploring(!exploring), { signal });
+  hourInput.addEventListener('input', previewSolarTime, { signal });
+  hourInput.addEventListener('change', () => {
+    flight = null;
+    inertia = false;
+    targetRotation.copy(world.quaternion);
+    applySolarTime();
+  }, { signal });
+  root.querySelector('#night-side')!.addEventListener('click', () => {
+    clearTrace();
+    inertia = false;
+    // Look straight at the anti-solar meridian, keeping north up and the clock unchanged.
+    const night = geographicVector(0, targetSolarLongitude + 180);
+    const to = new THREE.Quaternion().setFromAxisAngle(yAxis, -Math.atan2(night.x, night.z));
+    targetRotation.copy(to);
+    if (motion.matches) {
+      flight = null;
+      world.quaternion.copy(to);
+    } else {
+      flight = {from: world.quaternion.clone(), to, start: -1, duration: 1450, arc: 0.24, traceOnArrive: false};
+    }
+    status.textContent = `Night hemisphere at ${timeOutput.value} UTC.`;
+    invalidate();
+  }, { signal });
+
+  tourButton.addEventListener(
     'click',
     () => {
-      clearTrace();
-      flight = null;
-      inertia = false;
-      spinning = !spinning;
-      rotateButton.setAttribute('aria-pressed', String(spinning));
-      status.textContent = spinning ? 'Auto-rotation on. Drag to pause.' : 'Auto-rotation paused.';
-      lastFrame = 0;
-      invalidate();
+      if (touring) {
+        stopTour();
+        status.textContent = 'News tour paused.';
+      } else {
+        if (exploring) setExploring(false);
+        touring = true;
+        inertia = false;
+        tourButton.textContent = 'Ⅱ Pause tour';
+        tourButton.setAttribute('aria-pressed', 'true');
+        status.textContent = 'News tour playing.';
+        scheduleStop();
+      }
     },
     { signal },
   );
@@ -537,6 +683,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
   root.querySelector('#reset-view')!.addEventListener(
     'click',
     () => {
+      stopTour();
       clearTrace();
       focusCamera(false, false);
     },
@@ -580,7 +727,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
           targetRotation.copy(world.quaternion);
           flight = null;
         }
-        stopRotation();
+        stopTour();
         setHoveredPin(-1);
         canvas.style.cursor = 'grabbing';
         canvas.focus({ preventScroll: true });
@@ -659,7 +806,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
       clearTrace();
       flight = null;
       inertia = false;
-      stopRotation();
+      stopTour();
       const [x, y] = moves[event.key];
       targetRotation.premultiply(new THREE.Quaternion().setFromEuler(new THREE.Euler(x, y, 0)));
       lastFrame = 0;
@@ -671,7 +818,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
   motion.addEventListener(
     'change',
     () => {
-      stopRotation();
+      stopTour();
       inertia = false;
       if (motion.matches && flight) {
         world.quaternion.copy(flight.to);
@@ -679,7 +826,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
         camera.position.z = baseDistance;
         flight = null;
       }
-      rotateButton.disabled = motion.matches || !ready || contextLost;
+      tourButton.disabled = motion.matches || !ready || contextLost || stops.length < 2;
       invalidate();
     },
     { signal },
@@ -688,6 +835,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
   document.addEventListener(
     'visibilitychange',
     () => {
+      if (document.hidden) stopTour();
       if (document.hidden && raf) {
         cancelAnimationFrame(raf);
         raf = 0;
@@ -705,13 +853,15 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
     root.querySelectorAll<HTMLButtonElement>('[data-globe-control]').forEach(button => {
       button.disabled = false;
     });
-    rotateButton.disabled = motion.matches;
+    tourButton.disabled = motion.matches || stops.length < 2;
   };
 
   canvas.addEventListener(
     'webglcontextlost',
     event => {
       event.preventDefault();
+      stopTour();
+      if (exploring) setExploring(false);
       clearTrace();
       flight = null;
       inertia = false;
@@ -782,7 +932,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
           blending: THREE.AdditiveBlending,
         }),
       );
-      atmosphere.scale.setScalar(1.028);
+      atmosphere.scale.setScalar(1.012);
       world.add(atmosphere);
       renderer.initTexture(day);
       renderer.initTexture(night);
@@ -823,6 +973,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
   return () => {
     if (disposed) return;
     disposed = true;
+    stopTour();
     flight = null;
     inertia = false;
     clearTrace();
@@ -881,19 +1032,20 @@ const earthFragment = /* glsl */`
     vec3 viewDir = normalize(cameraPosition - vPositionWorld);
     float light = dot(normal, uSun);
     float daylight = smoothstep(-0.16, 0.28, light);
-    vec3 day = texture2D(uDay, vUv).rgb;
+    vec3 surface = texture2D(uDay, vUv).rgb;
+    vec3 day = surface;
     float luma = dot(day, vec3(0.2126, 0.7152, 0.0722));
     day = mix(vec3(luma), day, 0.65);
-    day *= vec3(0.79, 0.92, 1.04) * (0.08 + 1.2 * max(light, 0.0));
+    day *= vec3(0.94, 0.97, 1.0) * (0.08 + 1.15 * max(light, 0.0));
     vec3 nightMap = texture2D(uNight, vUv).rgb;
     vec3 night = nightMap * vec3(1.75, 1.3, 0.78) + vec3(0.003, 0.009, 0.018);
     vec3 result = mix(night, day, daylight);
-    float ocean = 1.0 - smoothstep(0.02, 0.12, texture2D(uDay, vUv).r);
+    float ocean = (1.0 - smoothstep(0.02, 0.12, surface.r)) * smoothstep(0.0, 0.04, surface.b - surface.r);
     vec3 halfDir = normalize(uSun + viewDir);
-    float specular = pow(max(dot(normal, halfDir), 0.0), 65.0) * ocean * daylight;
-    result += vec3(0.46, 0.6, 0.7) * specular * 0.35;
+    float specular = pow(max(dot(normal, halfDir), 0.0), 30.0) * ocean * daylight;
+    result += vec3(0.85, 0.88, 0.9) * specular * 0.085;
     float fresnel = pow(1.0 - max(dot(normal, viewDir), 0.0), 3.4);
-    result += vec3(0.12, 0.36, 0.57) * fresnel * smoothstep(-0.45, 0.65, light) * 0.65;
+    result += vec3(0.12, 0.28, 0.42) * fresnel * smoothstep(-0.25, 0.65, light) * 0.38;
     gl_FragColor = vec4(result, 1.0);
     #include <tonemapping_fragment>
     #include <colorspace_fragment>
@@ -909,7 +1061,7 @@ const cloudFragment = /* glsl */`
   void main() {
     float cloud = texture2D(uCloud, vUv).r;
     float light = max(dot(normalize(vNormalWorld), uSun), 0.0);
-    gl_FragColor = vec4(vec3(0.65, 0.76, 0.83) * (0.25 + light * 1.1), smoothstep(0.16, 0.86, cloud) * 0.52 * uOpacity);
+    gl_FragColor = vec4(vec3(0.83, 0.86, 0.88) * (0.055 + light), smoothstep(0.16, 0.86, cloud) * 0.52 * uOpacity);
     #include <tonemapping_fragment>
     #include <colorspace_fragment>
   }
@@ -923,7 +1075,7 @@ const atmosphereFragment = /* glsl */`
     vec3 viewDir = normalize(cameraPosition - vPositionWorld);
     float edge = pow(1.0 - abs(dot(n, viewDir)), 5.5);
     float sun = smoothstep(-0.7, 0.6, dot(n, uSun));
-    gl_FragColor = vec4(vec3(0.18, 0.46, 0.7), edge * sun * 0.47);
+    gl_FragColor = vec4(vec3(0.25, 0.44, 0.62), edge * sun * 0.30);
     #include <colorspace_fragment>
   }
 `;

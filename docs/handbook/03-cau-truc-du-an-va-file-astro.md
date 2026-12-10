@@ -39,7 +39,7 @@ Trong `src/pages/`, **tên file chính là địa chỉ URL**:
 - `src/pages/search.astro` → `/search`
 - `src/pages/architecture.astro` → `/architecture`
 - `src/pages/docs/index.astro` → `/docs`
-- `src/pages/category/[slug]/[...page].astro` → `/category/world`, `/category/world/2`... (phân trang tĩnh không cần JS)
+- `src/pages/category/[slug]/[...page].astro` → `/category/world`, `/category/world/2`... Trang đầu dùng `SectionFront.astro`. Trên desktop, bài dẫn chiếm 8 cột, tin phụ chiếm 4 cột. Từ sáu bài, cột phụ ưu tiên một tin có ảnh và bốn tin chữ. Với ba đến năm bài, cột phụ chỉ có tin chữ. Với một hoặc hai bài, bài dẫn chiếm toàn chiều ngang và bài còn lại nằm trong kho. Tablet chia 7/5, điện thoại xếp một cột. Kho tin loại các bài đã xuất hiện phía trên. Các trang sau hiển thị lưới bài và phân trang tĩnh theo số.
 - `src/pages/article/[slug].astro` → `[slug]` giống như ô điền khuyết, tự động sinh hàng chục trang `/article/ten-bai-bao`!
 
 ---

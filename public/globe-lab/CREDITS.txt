@@ -11,6 +11,11 @@ Downloaded 2026-12-09. Original texture files are unchanged.
 The interactive view applies illustrative lighting and color grading.
 Cloud cover and sunlight do not represent current conditions.
 
+milky-way.jpg: The Milky Way panorama (eso0932a), ESO/S. Brunier.
+Source: https://www.eso.org/public/images/eso0932a/
+Usage: https://www.eso.org/public/outreach/copyright/
+The background displays a dimmed, rotated crop of the screensize photograph.
+
 Riddarholmen architectural study
 Original procedural geometry created for AstraPress.
 An artistic interpretation of the nave, chapels, tower and lattice spire;

@@ -167,19 +167,18 @@
 <aside
   data-island="svelte"
   data-island-label="Svelte 5 Island · client:visible"
-  class="reading-toolbar rounded-none px-3 py-2 backdrop-blur"
+  class="reading-toolbar rounded-none px-3 pb-2 backdrop-blur"
 >
-  <div class="flex flex-wrap items-center justify-between gap-3">
-    <div class="flex items-center gap-2 font-mono-code text-xs uppercase tracking-wider">
-      <span
-        class="border px-2.5 py-1 font-semibold"
-        style="background-color: var(--reading-active-bg); color: var(--reading-active-fg); border-color: var(--reading-active-bg);"
-      >
-        Reading · {progress}%
-      </span>
-    </div>
+  <details class="group">
+    <summary class="flex min-h-11 cursor-pointer list-none items-center gap-2 font-mono-code text-xs font-semibold uppercase tracking-wider focus-visible:outline-2 focus-visible:-outline-offset-2 [&::-webkit-details-marker]:hidden">
+      <svg class="h-3 w-3 shrink-0 transition-transform group-open:rotate-180 motion-reduce:transition-none" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+        <path d="m2.5 4.5 3.5 3.5 3.5-3.5" stroke="currentColor" stroke-width="1.5" />
+      </svg>
+      Reading tools
+      <span class="reading-muted ml-auto whitespace-nowrap tabular-nums">{progress}% read</span>
+    </summary>
 
-    <div class="flex flex-wrap items-center gap-2 font-mono-code text-xs">
+    <div class="flex flex-wrap items-center gap-2 border-t border-[var(--reading-border)] py-2 font-mono-code text-xs">
       <div class="reading-toolbar-group inline-flex items-center rounded-none">
         <button
           type="button"
@@ -314,9 +313,9 @@
         <span>{isSaved ? 'Saved' : 'Save'}</span>
       </button>
     </div>
-  </div>
+  </details>
 
-  <div class="mt-3 h-[2px] w-full overflow-hidden" style="background-color: var(--reading-border);">
+  <div class="mt-1 h-[2px] w-full overflow-hidden" style="background-color: var(--reading-border);">
     <div
       class="h-full transition-[width] duration-150"
       style={`width: ${progress}%; background-color: var(--reading-accent);`}

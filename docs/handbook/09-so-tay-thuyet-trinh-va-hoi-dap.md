@@ -17,9 +17,9 @@ Dùng khi giảng viên muốn xem nhanh toàn bộ trải nghiệm người dù
 
 1. **00–15s · Trang chủ (`/`):** Ngay khung hình đầu **World Edition** đã hiện bản tin thực tại **Tokyo** bên cạnh Trái Đất điện ảnh (dữ liệu từ 10 địa điểm có bằng chứng trong kho tin), kèm đường dẫn mảnh nối từ pin sang ảnh bài báo và bố cục báo chí *Elsewhere in the edition* (1 bài dẫn + 2 bài phụ + 4 tin vắn không trùng bài trên globe).
 2. **15–30s · Chọn địa điểm & chuyển cảnh:** Bấm vào **Stockholm** (hoặc **Ho Chi Minh City** có 2 bài gom chung 1 pin) → cột tin đổi tức thì, Trái Đất xoay mượt tới đúng vị trí và URL cập nhật `?dispatch=...`.
-3. **30–50s · Đọc bài, giữ ngữ cảnh khi Back & tùy chọn đọc:** Bấm **`Read dispatch ↗`** → ảnh bìa nối sang trang bài viết (`/article/...`), tiêu đề và sapo đứng trước thanh công cụ Svelte (`Dark`, `A+`, `Save`), caption tác giả ảnh (`Reuters/Dylan Martinez`) gộp gọn không lặp ảnh/đoạn mở đầu. Bấm **Back** sẽ quay về đúng Stockholm.
-4. **50–70s · Newsroom & Phân trang URL:** Bấm vào **`Newsroom`** → trên desktop lẫn mobile 390px, bộ lọc xuất hiện ngay đầu trang; bật **`Saved`** thấy bài vừa lưu, tắt `Saved`, chọn chuyên mục `World` → chuyển **trang 2** (chỉ URL `?category=world&page=2`) rồi bấm **F5 / Back** chứng minh trạng thái không mất.
-5. **70–90s · Category tĩnh & Tìm kiếm:** Mở **`/category/world/2`** (phân trang tĩnh 0KB JS hoạt động cả khi tắt JavaScript) và gõ thử từ khóa ở **`/search`** (Pagefind tìm kiếm tức thì không cần backend).
+3. **30–50s · Đọc bài:** Bấm **`Read dispatch ↗`**. Bài có địa điểm đã xác nhận mở bằng liên kết `World Edition` về đúng ghim; tiếp theo là tiêu đề, sapo, dòng tác giả/nguồn/ngày và ảnh bìa. Ngay dưới ảnh, mở **`Reading tools`** để thử `Dark`, `A+` hoặc `Save`.
+4. **50–70s · Newsroom & phân trang:** Mở **`Newsroom`** để xem bài dẫn cạnh một tin ảnh và bốn tin chữ từ các chuyên mục. Chọn **`Filter dispatches ↓`** để tới kho tin, bật `Saved` để tìm bài vừa lưu. Tắt `Saved`, chọn `World`, chuyển sang trang 2 rồi tải lại để kiểm tra trạng thái bộ lọc trong URL.
+5. **70–90s · Category tĩnh & Tìm kiếm:** Mở **`/category/world`** để xem bài dẫn cạnh một tin ảnh và bốn tin chữ. Chọn `All World stories` để tới kho và sang **`/category/world/2`**. Sau đó thử tìm theo từ khóa ở **`/search`**.
 
 ---
 
@@ -40,7 +40,7 @@ Dùng khi giảng viên muốn xem nhanh toàn bộ trải nghiệm người dù
 ### Phần 3 (10:30 – 16:30) · Cú pháp `.astro`, SSG vs SSR, Crawler & Deploy Netlify
 - **Nói**: Giải thích cấu trúc 2 tầng của file `.astro` (`---` Frontmatter chạy build/server, Template HTML + Scoped CSS bên dưới), `src/content.config.ts` (Content Layer + Zod) và cách tách **desk biên tập** khỏi **địa điểm bài báo** (`article-metadata.json` + `getVerifiedStoryLocation`).
 - **Demo**:
-  1. Ở `/news`, chỉ khối **Tech Wire** (Server Island phân biệt rõ nguồn `Hacker News` kèm giờ `Fetched:` và fallback `From the archive` khi ngoại tuyến) đối lập với khung tĩnh build sẵn.
+  1. Ở `/news`, khối **Tech Wire** hiện tin công nghệ từ kho ngay trong HTML. Server Island thay bằng tin Hacker News kèm giờ UTC nếu lấy được dữ liệu.
   2. Mở tab **GitHub Actions → `Crawl News Data`** cho thấy pipeline cào RSS/API tự động mỗi 6 tiếng và bộ test Vitest bảo vệ dữ liệu.
   3. Giải thích cách deploy lên **Netlify** (`@astrojs/netlify`) và phương án bàn giao cho khách non-tech bằng **Decap CMS / Keystatic + Build Hook**.
 

@@ -36,6 +36,25 @@
   container-type: size;
   background: radial-gradient(ellipse at 52% 50%, #192e3e 0%, #0d1a26 42%, transparent 70%);
 }
+.cinematic-globe .scene-stage::before {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  inset: -55% -80% -10% -20%;
+  transform: rotate(-24deg);
+  background: url('/globe-lab/milky-way.jpg') center / cover no-repeat;
+  opacity: .36;
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+.cinematic-globe .scene-stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(to right, var(--night), transparent 32%);
+  pointer-events: none;
+}
 .cinematic-globe .earth-fallback {
   display: none;
   position: absolute;
@@ -204,6 +223,10 @@
   .cinematic-globe[data-opening] [data-trace] { animation: dispatch-trace 1.65s cubic-bezier(.22, 1, .36, 1) both; }
 }
 @media (prefers-reduced-motion: no-preference) {
+  .cinematic-globe[data-tour-flight] [data-location-panel]:not([hidden]) {
+    opacity: var(--depart-opacity, 1);
+    transform: translateY(var(--depart-y, 0));
+  }
   .cinematic-globe [data-panel-entering] h1 {
     animation: editorial-rise .52s cubic-bezier(.22, 1, .36, 1) both;
   }
@@ -237,6 +260,20 @@
 .cinematic-globe .scene-controls button:hover,
 .cinematic-globe .scene-controls button[aria-pressed="true"] { color: var(--signal); }
 .cinematic-globe .scene-controls button:disabled { display: none; }
+.cinematic-globe .explore-tools {
+  position: absolute; right: 3.5%; bottom: 56px;
+  display: grid; grid-template-columns: minmax(100px, 1fr) auto;
+  align-items: center; gap: 2px 16px;
+  width: min(290px, 93%); padding: 10px 14px;
+  border: 1px solid #53606c; border-radius: 6px;
+  background: #0b151eed; font-size: 12px;
+}
+.cinematic-globe .explore-tools[hidden] { display: none; }
+.cinematic-globe .explore-caption { display: flex; justify-content: space-between; gap: 8px; }
+.cinematic-globe .explore-caption output { color: var(--signal); font-variant-numeric: tabular-nums; }
+.cinematic-globe .explore-tools input { width: 100%; grid-column: 1; accent-color: var(--signal); }
+.cinematic-globe #night-side { grid-column: 2; grid-row: 1 / span 2; min-height: 40px; }
+.cinematic-globe #night-side:hover { color: var(--signal); }
 .cinematic-globe .scene-status { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
 .cinematic-globe .location-selector {
   display: flex;
@@ -261,6 +298,8 @@
   .cinematic-globe figure { width: min(100%, 360px); }
   .cinematic-globe .dispatch-image { aspect-ratio: 16 / 9; }
   .cinematic-globe .scene-stage { position: relative; inset: auto; height: clamp(180px, 28svh, 240px); }
+  .cinematic-globe .scene-stage::after { background: linear-gradient(to bottom, var(--night), transparent 28%); }
+  .cinematic-globe[data-exploring] .scene-stage { height: min(108vw, 480px); }
   .cinematic-globe .earth-fallback, .cinematic-globe .globe-loader { width: min(86%, 320px); top: 110%; }
   .cinematic-globe .globe-loader-text { transform: translateY(-58px); }
   .cinematic-globe .dispatch-trace { display: none; }

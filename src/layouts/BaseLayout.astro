@@ -154,7 +154,7 @@ const readerNavLinks = [
               <circle cx="11" cy="11" r="7"></circle>
               <path d="m20 20-3.5-3.5"></path>
             </svg>
-            <span>Search</span>
+            <span class:list={[pathname.startsWith('/category/') && 'max-[360px]:sr-only']}>Search</span>
           </a>
 
           <a
