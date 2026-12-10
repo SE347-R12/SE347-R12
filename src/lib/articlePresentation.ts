@@ -9,8 +9,9 @@ const stockholmPhoto = 'https://i1-english.vnecdn.net/2026/12/08/sweden-seraphim
 const stockholmCover = 'https://i1-english.vnecdn.net/2026/12/08/swedenseraphimtollthumb1500x90-5660-5347-1796719125.jpg';
 
 function photoIdentity(src: string) {
-  if (src.startsWith('https://i1-english.vnecdn.net/')) {
-    const path = src.split('?')[0];
+  const canonical = src.replace(/^https:\/\/vcdn1-english\.vnecdn\.net\//, 'https://i1-english.vnecdn.net/');
+  if (canonical.startsWith('https://i1-english.vnecdn.net/')) {
+    const path = canonical.split('?')[0];
     return path === stockholmPhoto ? stockholmCover : path;
   }
   return src;

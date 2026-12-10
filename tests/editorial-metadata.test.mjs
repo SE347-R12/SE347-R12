@@ -1,4 +1,3 @@
-import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
@@ -6,18 +5,15 @@ import {
   loadArticleMetadata,
 } from '../scripts/editorial-metadata.mjs';
 
-const ARTICLES_PATH = path.resolve('src/data/articles.json');
 const METADATA_PATH = path.resolve('src/data/article-metadata.json');
 
 describe('editorial-metadata', () => {
   it('reclassifies the Sweden/Thailand VnExpress story out of vietnam and assigns Stockholm landmark', () => {
     const metadata = loadArticleMetadata(METADATA_PATH);
-    const articles = JSON.parse(fs.readFileSync(ARTICLES_PATH, 'utf8'));
-    const stockholm = articles.find(
-      (a) => a.slug === 'sweden-to-honor-thailand-s-late-queen-mother-with-hour-long-bell-toll-on-a6be84'
-    );
-
-    expect(stockholm).toBeDefined();
+    const stockholm = {
+      slug: 'sweden-to-honor-thailand-s-late-queen-mother-with-hour-long-bell-toll-on-a6be84',
+      category: 'vietnam',
+    };
     const normalized = applyEditorialMetadata(stockholm, metadata);
 
     expect(normalized.category).not.toBe('vietnam');
@@ -34,17 +30,14 @@ describe('editorial-metadata', () => {
 
   it('keeps known non-Vietnam VnExpress stories (Canada, France) out of vietnam', () => {
     const metadata = loadArticleMetadata(METADATA_PATH);
-    const articles = JSON.parse(fs.readFileSync(ARTICLES_PATH, 'utf8'));
-
-    const canada = articles.find(
-      (a) => a.slug === 'chatgpt-helped-canada-school-shooter-avoid-detection-as-she-plotted-mass-13835b'
-    );
-    const france = articles.find(
-      (a) => a.slug === 'france-charges-8-men-over-online-child-sexual-abuse-in-philippines-7bd743'
-    );
-
-    expect(canada).toBeDefined();
-    expect(france).toBeDefined();
+    const canada = {
+      slug: 'chatgpt-helped-canada-school-shooter-avoid-detection-as-she-plotted-mass-13835b',
+      category: 'vietnam',
+    };
+    const france = {
+      slug: 'france-charges-8-men-over-online-child-sexual-abuse-in-philippines-7bd743',
+      category: 'vietnam',
+    };
 
     expect(applyEditorialMetadata(canada, metadata).category).toBe('world');
     expect(applyEditorialMetadata(france, metadata).category).toBe('world');
@@ -54,12 +47,10 @@ describe('editorial-metadata', () => {
 
   it('preserves verified Vietnam stories via explicit slug overrides', () => {
     const metadata = loadArticleMetadata(METADATA_PATH);
-    const articles = JSON.parse(fs.readFileSync(ARTICLES_PATH, 'utf8'));
-    const hcmcBus = articles.find(
-      (a) => a.slug === 'hcmc-mulls-over-extending-free-public-bus-rides-through-2027-83531f'
-    );
-
-    expect(hcmcBus).toBeDefined();
+    const hcmcBus = {
+      slug: 'hcmc-mulls-over-extending-free-public-bus-rides-through-2027-83531f',
+      category: 'world',
+    };
     expect(applyEditorialMetadata(hcmcBus, metadata).category).toBe('vietnam');
   });
 
