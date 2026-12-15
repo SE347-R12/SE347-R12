@@ -18,13 +18,15 @@ export interface GlobeLocation {
   stories: GlobeStory[];
 }
 
-/** Only curated evidence can create a marker. A desk or publisher is never a place. */
+/** Only located reporting can create a marker. A desk or publisher is never a place. */
 export function buildGlobeLocations(articles: UnifiedArticle[], covers: Record<string, string> = {}): GlobeLocation[] {
   const groups = new Map<string, GlobeLocation>();
   for (const article of articles) {
     const location = getVerifiedStoryLocation(article);
     if (!location) continue;
-    const id = `${location.lat.toFixed(4)},${location.lon.toFixed(4)}`;
+    // Editorial landmark coordinates and automatic city coordinates can describe the same city.
+    const place = location.label === 'Riddarholmen Church, Stockholm' ? 'Stockholm' : location.label.split(',')[0];
+    const id = `${location.countryCode}:${location.precision === 'country' ? 'country' : 'city'}:${place.trim().toLowerCase()}`;
     let group = groups.get(id);
     if (!group) {
       group = { id, location, stories: [] };

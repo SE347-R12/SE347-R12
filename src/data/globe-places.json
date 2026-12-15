@@ -1,0 +1,1545 @@
+[
+  {
+    "label": "Hanoi",
+    "countryCode": "VN",
+    "lat": 21.03,
+    "lon": 105.85,
+    "precision": "city",
+    "aliases": [
+      "Hanoi",
+      "Ha Noi",
+      "Hà Nội"
+    ]
+  },
+  {
+    "label": "Ho Chi Minh City",
+    "countryCode": "VN",
+    "lat": 10.82,
+    "lon": 106.63,
+    "precision": "city",
+    "aliases": [
+      "Ho Chi Minh City",
+      "HCMC",
+      "Saigon",
+      "TP.HCM"
+    ]
+  },
+  {
+    "label": "Da Nang",
+    "countryCode": "VN",
+    "lat": 16.05,
+    "lon": 108.2,
+    "precision": "city",
+    "aliases": [
+      "Da Nang",
+      "Đà Nẵng"
+    ]
+  },
+  {
+    "label": "Phu Quoc",
+    "countryCode": "VN",
+    "lat": 10.22,
+    "lon": 103.96,
+    "precision": "city",
+    "aliases": [
+      "Phu Quoc",
+      "Phú Quốc"
+    ]
+  },
+  {
+    "label": "Tokyo",
+    "countryCode": "JP",
+    "lat": 35.68,
+    "lon": 139.76,
+    "precision": "city",
+    "aliases": [
+      "Tokyo"
+    ]
+  },
+  {
+    "label": "Kyoto",
+    "countryCode": "JP",
+    "lat": 35.01,
+    "lon": 135.77,
+    "precision": "city",
+    "aliases": [
+      "Kyoto"
+    ]
+  },
+  {
+    "label": "Osaka",
+    "countryCode": "JP",
+    "lat": 34.69,
+    "lon": 135.5,
+    "precision": "city",
+    "aliases": [
+      "Osaka"
+    ]
+  },
+  {
+    "label": "Hiroshima",
+    "countryCode": "JP",
+    "lat": 34.39,
+    "lon": 132.46,
+    "precision": "city",
+    "aliases": [
+      "Hiroshima"
+    ]
+  },
+  {
+    "label": "London",
+    "countryCode": "GB",
+    "lat": 51.51,
+    "lon": -0.13,
+    "precision": "city",
+    "aliases": [
+      "London"
+    ]
+  },
+  {
+    "label": "Paris",
+    "countryCode": "FR",
+    "lat": 48.86,
+    "lon": 2.35,
+    "precision": "city",
+    "aliases": [
+      "Paris"
+    ]
+  },
+  {
+    "label": "Stockholm",
+    "countryCode": "SE",
+    "lat": 59.33,
+    "lon": 18.07,
+    "precision": "city",
+    "aliases": [
+      "Stockholm"
+    ]
+  },
+  {
+    "label": "Berlin",
+    "countryCode": "DE",
+    "lat": 52.52,
+    "lon": 13.41,
+    "precision": "city",
+    "aliases": [
+      "Berlin"
+    ]
+  },
+  {
+    "label": "Rome",
+    "countryCode": "IT",
+    "lat": 41.9,
+    "lon": 12.5,
+    "precision": "city",
+    "aliases": [
+      "Rome"
+    ]
+  },
+  {
+    "label": "Madrid",
+    "countryCode": "ES",
+    "lat": 40.42,
+    "lon": -3.7,
+    "precision": "city",
+    "aliases": [
+      "Madrid"
+    ]
+  },
+  {
+    "label": "Lisbon",
+    "countryCode": "PT",
+    "lat": 38.72,
+    "lon": -9.14,
+    "precision": "city",
+    "aliases": [
+      "Lisbon"
+    ]
+  },
+  {
+    "label": "Amsterdam",
+    "countryCode": "NL",
+    "lat": 52.37,
+    "lon": 4.9,
+    "precision": "city",
+    "aliases": [
+      "Amsterdam"
+    ]
+  },
+  {
+    "label": "Brussels",
+    "countryCode": "BE",
+    "lat": 50.85,
+    "lon": 4.35,
+    "precision": "city",
+    "aliases": [
+      "Brussels"
+    ]
+  },
+  {
+    "label": "Kyiv",
+    "countryCode": "UA",
+    "lat": 50.45,
+    "lon": 30.52,
+    "precision": "city",
+    "aliases": [
+      "Kyiv",
+      "Kiev"
+    ]
+  },
+  {
+    "label": "Moscow",
+    "countryCode": "RU",
+    "lat": 55.76,
+    "lon": 37.62,
+    "precision": "city",
+    "aliases": [
+      "Moscow"
+    ]
+  },
+  {
+    "label": "New York",
+    "countryCode": "US",
+    "lat": 40.71,
+    "lon": -74.01,
+    "precision": "city",
+    "aliases": [
+      "New York",
+      "NYC"
+    ]
+  },
+  {
+    "label": "Washington DC",
+    "countryCode": "US",
+    "lat": 38.91,
+    "lon": -77.04,
+    "precision": "city",
+    "aliases": [
+      "Washington DC",
+      "Washington, D.C.",
+      "Washington D.C."
+    ]
+  },
+  {
+    "label": "Los Angeles",
+    "countryCode": "US",
+    "lat": 34.05,
+    "lon": -118.24,
+    "precision": "city",
+    "aliases": [
+      "Los Angeles"
+    ]
+  },
+  {
+    "label": "San Francisco",
+    "countryCode": "US",
+    "lat": 37.77,
+    "lon": -122.42,
+    "precision": "city",
+    "aliases": [
+      "San Francisco"
+    ]
+  },
+  {
+    "label": "Chicago",
+    "countryCode": "US",
+    "lat": 41.88,
+    "lon": -87.63,
+    "precision": "city",
+    "aliases": [
+      "Chicago"
+    ]
+  },
+  {
+    "label": "Houston",
+    "countryCode": "US",
+    "lat": 29.76,
+    "lon": -95.37,
+    "precision": "city",
+    "aliases": [
+      "Houston"
+    ]
+  },
+  {
+    "label": "Austin",
+    "countryCode": "US",
+    "lat": 30.27,
+    "lon": -97.74,
+    "precision": "city",
+    "aliases": [
+      "Austin"
+    ]
+  },
+  {
+    "label": "Seattle",
+    "countryCode": "US",
+    "lat": 47.61,
+    "lon": -122.33,
+    "precision": "city",
+    "aliases": [
+      "Seattle"
+    ]
+  },
+  {
+    "label": "Boston",
+    "countryCode": "US",
+    "lat": 42.36,
+    "lon": -71.06,
+    "precision": "city",
+    "aliases": [
+      "Boston"
+    ]
+  },
+  {
+    "label": "Toronto",
+    "countryCode": "CA",
+    "lat": 43.65,
+    "lon": -79.38,
+    "precision": "city",
+    "aliases": [
+      "Toronto"
+    ]
+  },
+  {
+    "label": "Vancouver",
+    "countryCode": "CA",
+    "lat": 49.28,
+    "lon": -123.12,
+    "precision": "city",
+    "aliases": [
+      "Vancouver"
+    ]
+  },
+  {
+    "label": "Mexico City",
+    "countryCode": "MX",
+    "lat": 19.43,
+    "lon": -99.13,
+    "precision": "city",
+    "aliases": [
+      "Mexico City"
+    ]
+  },
+  {
+    "label": "Fortaleza",
+    "countryCode": "BR",
+    "lat": -3.73,
+    "lon": -38.52,
+    "precision": "city",
+    "aliases": [
+      "Fortaleza"
+    ]
+  },
+  {
+    "label": "Rio de Janeiro",
+    "countryCode": "BR",
+    "lat": -22.91,
+    "lon": -43.17,
+    "precision": "city",
+    "aliases": [
+      "Rio de Janeiro"
+    ]
+  },
+  {
+    "label": "Buenos Aires",
+    "countryCode": "AR",
+    "lat": -34.6,
+    "lon": -58.38,
+    "precision": "city",
+    "aliases": [
+      "Buenos Aires"
+    ]
+  },
+  {
+    "label": "Lima",
+    "countryCode": "PE",
+    "lat": -12.05,
+    "lon": -77.04,
+    "precision": "city",
+    "aliases": [
+      "Lima"
+    ]
+  },
+  {
+    "label": "Bogota",
+    "countryCode": "CO",
+    "lat": 4.71,
+    "lon": -74.07,
+    "precision": "city",
+    "aliases": [
+      "Bogota",
+      "Bogotá"
+    ]
+  },
+  {
+    "label": "Santiago",
+    "countryCode": "CL",
+    "lat": -33.45,
+    "lon": -70.67,
+    "precision": "city",
+    "aliases": [
+      "Santiago"
+    ]
+  },
+  {
+    "label": "Sydney",
+    "countryCode": "AU",
+    "lat": -33.87,
+    "lon": 151.21,
+    "precision": "city",
+    "aliases": [
+      "Sydney"
+    ]
+  },
+  {
+    "label": "Melbourne",
+    "countryCode": "AU",
+    "lat": -37.81,
+    "lon": 144.96,
+    "precision": "city",
+    "aliases": [
+      "Melbourne"
+    ]
+  },
+  {
+    "label": "Auckland",
+    "countryCode": "NZ",
+    "lat": -36.85,
+    "lon": 174.76,
+    "precision": "city",
+    "aliases": [
+      "Auckland"
+    ]
+  },
+  {
+    "label": "Wellington",
+    "countryCode": "NZ",
+    "lat": -41.29,
+    "lon": 174.78,
+    "precision": "city",
+    "aliases": [
+      "Wellington"
+    ]
+  },
+  {
+    "label": "Beijing",
+    "countryCode": "CN",
+    "lat": 39.9,
+    "lon": 116.41,
+    "precision": "city",
+    "aliases": [
+      "Beijing"
+    ]
+  },
+  {
+    "label": "Shanghai",
+    "countryCode": "CN",
+    "lat": 31.23,
+    "lon": 121.47,
+    "precision": "city",
+    "aliases": [
+      "Shanghai"
+    ]
+  },
+  {
+    "label": "Hong Kong",
+    "countryCode": "HK",
+    "lat": 22.32,
+    "lon": 114.17,
+    "precision": "city",
+    "aliases": [
+      "Hong Kong"
+    ]
+  },
+  {
+    "label": "Taipei",
+    "countryCode": "TW",
+    "lat": 25.03,
+    "lon": 121.57,
+    "precision": "city",
+    "aliases": [
+      "Taipei"
+    ]
+  },
+  {
+    "label": "Singapore",
+    "countryCode": "SG",
+    "lat": 1.35,
+    "lon": 103.82,
+    "precision": "city",
+    "aliases": [
+      "Singapore"
+    ]
+  },
+  {
+    "label": "Seoul",
+    "countryCode": "KR",
+    "lat": 37.57,
+    "lon": 126.98,
+    "precision": "city",
+    "aliases": [
+      "Seoul"
+    ]
+  },
+  {
+    "label": "Bangkok",
+    "countryCode": "TH",
+    "lat": 13.76,
+    "lon": 100.5,
+    "precision": "city",
+    "aliases": [
+      "Bangkok"
+    ]
+  },
+  {
+    "label": "Manila",
+    "countryCode": "PH",
+    "lat": 14.6,
+    "lon": 120.98,
+    "precision": "city",
+    "aliases": [
+      "Manila"
+    ]
+  },
+  {
+    "label": "Jakarta",
+    "countryCode": "ID",
+    "lat": -6.21,
+    "lon": 106.85,
+    "precision": "city",
+    "aliases": [
+      "Jakarta"
+    ]
+  },
+  {
+    "label": "Kuala Lumpur",
+    "countryCode": "MY",
+    "lat": 3.14,
+    "lon": 101.69,
+    "precision": "city",
+    "aliases": [
+      "Kuala Lumpur"
+    ]
+  },
+  {
+    "label": "New Delhi",
+    "countryCode": "IN",
+    "lat": 28.61,
+    "lon": 77.21,
+    "precision": "city",
+    "aliases": [
+      "New Delhi",
+      "Delhi"
+    ]
+  },
+  {
+    "label": "Mumbai",
+    "countryCode": "IN",
+    "lat": 19.08,
+    "lon": 72.88,
+    "precision": "city",
+    "aliases": [
+      "Mumbai"
+    ]
+  },
+  {
+    "label": "Dhaka",
+    "countryCode": "BD",
+    "lat": 23.81,
+    "lon": 90.41,
+    "precision": "city",
+    "aliases": [
+      "Dhaka"
+    ]
+  },
+  {
+    "label": "Kathmandu",
+    "countryCode": "NP",
+    "lat": 27.72,
+    "lon": 85.32,
+    "precision": "city",
+    "aliases": [
+      "Kathmandu"
+    ]
+  },
+  {
+    "label": "Karachi",
+    "countryCode": "PK",
+    "lat": 24.86,
+    "lon": 67.01,
+    "precision": "city",
+    "aliases": [
+      "Karachi"
+    ]
+  },
+  {
+    "label": "Islamabad",
+    "countryCode": "PK",
+    "lat": 33.69,
+    "lon": 73.05,
+    "precision": "city",
+    "aliases": [
+      "Islamabad"
+    ]
+  },
+  {
+    "label": "Tehran",
+    "countryCode": "IR",
+    "lat": 35.69,
+    "lon": 51.39,
+    "precision": "city",
+    "aliases": [
+      "Tehran"
+    ]
+  },
+  {
+    "label": "Baghdad",
+    "countryCode": "IQ",
+    "lat": 33.32,
+    "lon": 44.37,
+    "precision": "city",
+    "aliases": [
+      "Baghdad"
+    ]
+  },
+  {
+    "label": "Riyadh",
+    "countryCode": "SA",
+    "lat": 24.71,
+    "lon": 46.68,
+    "precision": "city",
+    "aliases": [
+      "Riyadh"
+    ]
+  },
+  {
+    "label": "Dubai",
+    "countryCode": "AE",
+    "lat": 25.2,
+    "lon": 55.27,
+    "precision": "city",
+    "aliases": [
+      "Dubai"
+    ]
+  },
+  {
+    "label": "Doha",
+    "countryCode": "QA",
+    "lat": 25.29,
+    "lon": 51.53,
+    "precision": "city",
+    "aliases": [
+      "Doha"
+    ]
+  },
+  {
+    "label": "Beirut",
+    "countryCode": "LB",
+    "lat": 33.89,
+    "lon": 35.5,
+    "precision": "city",
+    "aliases": [
+      "Beirut"
+    ]
+  },
+  {
+    "label": "Damascus",
+    "countryCode": "SY",
+    "lat": 33.51,
+    "lon": 36.28,
+    "precision": "city",
+    "aliases": [
+      "Damascus"
+    ]
+  },
+  {
+    "label": "Jerusalem",
+    "countryCode": "IL",
+    "lat": 31.77,
+    "lon": 35.21,
+    "precision": "city",
+    "aliases": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "label": "Gaza",
+    "countryCode": "PS",
+    "lat": 31.5,
+    "lon": 34.47,
+    "precision": "city",
+    "aliases": [
+      "Gaza"
+    ]
+  },
+  {
+    "label": "Istanbul",
+    "countryCode": "TR",
+    "lat": 41.01,
+    "lon": 28.98,
+    "precision": "city",
+    "aliases": [
+      "Istanbul"
+    ]
+  },
+  {
+    "label": "Cairo",
+    "countryCode": "EG",
+    "lat": 30.04,
+    "lon": 31.24,
+    "precision": "city",
+    "aliases": [
+      "Cairo"
+    ]
+  },
+  {
+    "label": "Nairobi",
+    "countryCode": "KE",
+    "lat": -1.29,
+    "lon": 36.82,
+    "precision": "city",
+    "aliases": [
+      "Nairobi"
+    ]
+  },
+  {
+    "label": "Lagos",
+    "countryCode": "NG",
+    "lat": 6.52,
+    "lon": 3.38,
+    "precision": "city",
+    "aliases": [
+      "Lagos"
+    ]
+  },
+  {
+    "label": "Cape Town",
+    "countryCode": "ZA",
+    "lat": -33.92,
+    "lon": 18.42,
+    "precision": "city",
+    "aliases": [
+      "Cape Town"
+    ]
+  },
+  {
+    "label": "Johannesburg",
+    "countryCode": "ZA",
+    "lat": -26.2,
+    "lon": 28.04,
+    "precision": "city",
+    "aliases": [
+      "Johannesburg"
+    ]
+  },
+  {
+    "label": "Khartoum",
+    "countryCode": "SD",
+    "lat": 15.5,
+    "lon": 32.56,
+    "precision": "city",
+    "aliases": [
+      "Khartoum"
+    ]
+  },
+  {
+    "label": "Addis Ababa",
+    "countryCode": "ET",
+    "lat": 9.03,
+    "lon": 38.75,
+    "precision": "city",
+    "aliases": [
+      "Addis Ababa"
+    ]
+  },
+  {
+    "label": "Accra",
+    "countryCode": "GH",
+    "lat": 5.6,
+    "lon": -0.19,
+    "precision": "city",
+    "aliases": [
+      "Accra"
+    ]
+  },
+  {
+    "label": "Vietnam",
+    "countryCode": "VN",
+    "lat": 14.06,
+    "lon": 108.28,
+    "precision": "country",
+    "aliases": [
+      "Vietnam",
+      "Viet Nam",
+      "Việt Nam"
+    ]
+  },
+  {
+    "label": "Japan",
+    "countryCode": "JP",
+    "lat": 36.2,
+    "lon": 138.25,
+    "precision": "country",
+    "aliases": [
+      "Japan"
+    ]
+  },
+  {
+    "label": "United Kingdom",
+    "countryCode": "GB",
+    "lat": 55.38,
+    "lon": -3.44,
+    "precision": "country",
+    "aliases": [
+      "United Kingdom",
+      "Britain"
+    ]
+  },
+  {
+    "label": "France",
+    "countryCode": "FR",
+    "lat": 46.23,
+    "lon": 2.21,
+    "precision": "country",
+    "aliases": [
+      "France"
+    ]
+  },
+  {
+    "label": "Germany",
+    "countryCode": "DE",
+    "lat": 51.17,
+    "lon": 10.45,
+    "precision": "country",
+    "aliases": [
+      "Germany"
+    ]
+  },
+  {
+    "label": "Italy",
+    "countryCode": "IT",
+    "lat": 41.87,
+    "lon": 12.57,
+    "precision": "country",
+    "aliases": [
+      "Italy"
+    ]
+  },
+  {
+    "label": "Spain",
+    "countryCode": "ES",
+    "lat": 40.46,
+    "lon": -3.75,
+    "precision": "country",
+    "aliases": [
+      "Spain"
+    ]
+  },
+  {
+    "label": "Ukraine",
+    "countryCode": "UA",
+    "lat": 48.38,
+    "lon": 31.17,
+    "precision": "country",
+    "aliases": [
+      "Ukraine"
+    ]
+  },
+  {
+    "label": "Russia",
+    "countryCode": "RU",
+    "lat": 61.52,
+    "lon": 105.32,
+    "precision": "country",
+    "aliases": [
+      "Russia"
+    ]
+  },
+  {
+    "label": "United States",
+    "countryCode": "US",
+    "lat": 39.83,
+    "lon": -98.58,
+    "precision": "country",
+    "aliases": [
+      "United States",
+      "USA",
+      "U.S.",
+      "US"
+    ]
+  },
+  {
+    "label": "Canada",
+    "countryCode": "CA",
+    "lat": 56.13,
+    "lon": -106.35,
+    "precision": "country",
+    "aliases": [
+      "Canada"
+    ]
+  },
+  {
+    "label": "Mexico",
+    "countryCode": "MX",
+    "lat": 23.63,
+    "lon": -102.55,
+    "precision": "country",
+    "aliases": [
+      "Mexico"
+    ]
+  },
+  {
+    "label": "Brazil",
+    "countryCode": "BR",
+    "lat": -14.24,
+    "lon": -51.93,
+    "precision": "country",
+    "aliases": [
+      "Brazil"
+    ]
+  },
+  {
+    "label": "Argentina",
+    "countryCode": "AR",
+    "lat": -38.42,
+    "lon": -63.62,
+    "precision": "country",
+    "aliases": [
+      "Argentina"
+    ]
+  },
+  {
+    "label": "Chile",
+    "countryCode": "CL",
+    "lat": -35.68,
+    "lon": -71.54,
+    "precision": "country",
+    "aliases": [
+      "Chile"
+    ]
+  },
+  {
+    "label": "Peru",
+    "countryCode": "PE",
+    "lat": -9.19,
+    "lon": -75.02,
+    "precision": "country",
+    "aliases": [
+      "Peru"
+    ]
+  },
+  {
+    "label": "Colombia",
+    "countryCode": "CO",
+    "lat": 4.57,
+    "lon": -74.3,
+    "precision": "country",
+    "aliases": [
+      "Colombia"
+    ]
+  },
+  {
+    "label": "Paraguay",
+    "countryCode": "PY",
+    "lat": -23.44,
+    "lon": -58.44,
+    "precision": "country",
+    "aliases": [
+      "Paraguay"
+    ]
+  },
+  {
+    "label": "Australia",
+    "countryCode": "AU",
+    "lat": -25.27,
+    "lon": 133.78,
+    "precision": "country",
+    "aliases": [
+      "Australia"
+    ]
+  },
+  {
+    "label": "New Zealand",
+    "countryCode": "NZ",
+    "lat": -40.9,
+    "lon": 174.89,
+    "precision": "country",
+    "aliases": [
+      "New Zealand"
+    ]
+  },
+  {
+    "label": "China",
+    "countryCode": "CN",
+    "lat": 35.86,
+    "lon": 104.2,
+    "precision": "country",
+    "aliases": [
+      "China"
+    ]
+  },
+  {
+    "label": "South Korea",
+    "countryCode": "KR",
+    "lat": 35.91,
+    "lon": 127.77,
+    "precision": "country",
+    "aliases": [
+      "South Korea"
+    ]
+  },
+  {
+    "label": "North Korea",
+    "countryCode": "KP",
+    "lat": 40.34,
+    "lon": 127.51,
+    "precision": "country",
+    "aliases": [
+      "North Korea"
+    ]
+  },
+  {
+    "label": "Taiwan",
+    "countryCode": "TW",
+    "lat": 23.7,
+    "lon": 120.96,
+    "precision": "country",
+    "aliases": [
+      "Taiwan"
+    ]
+  },
+  {
+    "label": "Thailand",
+    "countryCode": "TH",
+    "lat": 15.87,
+    "lon": 100.99,
+    "precision": "country",
+    "aliases": [
+      "Thailand"
+    ]
+  },
+  {
+    "label": "Malaysia",
+    "countryCode": "MY",
+    "lat": 4.21,
+    "lon": 101.98,
+    "precision": "country",
+    "aliases": [
+      "Malaysia"
+    ]
+  },
+  {
+    "label": "Indonesia",
+    "countryCode": "ID",
+    "lat": -0.79,
+    "lon": 113.92,
+    "precision": "country",
+    "aliases": [
+      "Indonesia"
+    ]
+  },
+  {
+    "label": "Philippines",
+    "countryCode": "PH",
+    "lat": 12.88,
+    "lon": 121.77,
+    "precision": "country",
+    "aliases": [
+      "Philippines"
+    ]
+  },
+  {
+    "label": "India",
+    "countryCode": "IN",
+    "lat": 20.59,
+    "lon": 78.96,
+    "precision": "country",
+    "aliases": [
+      "India"
+    ]
+  },
+  {
+    "label": "Pakistan",
+    "countryCode": "PK",
+    "lat": 30.38,
+    "lon": 69.35,
+    "precision": "country",
+    "aliases": [
+      "Pakistan"
+    ]
+  },
+  {
+    "label": "Bangladesh",
+    "countryCode": "BD",
+    "lat": 23.68,
+    "lon": 90.36,
+    "precision": "country",
+    "aliases": [
+      "Bangladesh"
+    ]
+  },
+  {
+    "label": "Nepal",
+    "countryCode": "NP",
+    "lat": 28.39,
+    "lon": 84.12,
+    "precision": "country",
+    "aliases": [
+      "Nepal"
+    ]
+  },
+  {
+    "label": "Iran",
+    "countryCode": "IR",
+    "lat": 32.43,
+    "lon": 53.69,
+    "precision": "country",
+    "aliases": [
+      "Iran"
+    ]
+  },
+  {
+    "label": "Iraq",
+    "countryCode": "IQ",
+    "lat": 33.22,
+    "lon": 43.68,
+    "precision": "country",
+    "aliases": [
+      "Iraq"
+    ]
+  },
+  {
+    "label": "Saudi Arabia",
+    "countryCode": "SA",
+    "lat": 23.89,
+    "lon": 45.08,
+    "precision": "country",
+    "aliases": [
+      "Saudi Arabia",
+      "Saudi"
+    ]
+  },
+  {
+    "label": "Syria",
+    "countryCode": "SY",
+    "lat": 34.8,
+    "lon": 38.99,
+    "precision": "country",
+    "aliases": [
+      "Syria"
+    ]
+  },
+  {
+    "label": "Lebanon",
+    "countryCode": "LB",
+    "lat": 33.85,
+    "lon": 35.86,
+    "precision": "country",
+    "aliases": [
+      "Lebanon"
+    ]
+  },
+  {
+    "label": "Israel",
+    "countryCode": "IL",
+    "lat": 31.05,
+    "lon": 34.85,
+    "precision": "country",
+    "aliases": [
+      "Israel"
+    ]
+  },
+  {
+    "label": "Palestine",
+    "countryCode": "PS",
+    "lat": 31.95,
+    "lon": 35.23,
+    "precision": "country",
+    "aliases": [
+      "Palestine"
+    ]
+  },
+  {
+    "label": "Yemen",
+    "countryCode": "YE",
+    "lat": 15.55,
+    "lon": 48.52,
+    "precision": "country",
+    "aliases": [
+      "Yemen"
+    ]
+  },
+  {
+    "label": "Turkey",
+    "countryCode": "TR",
+    "lat": 38.96,
+    "lon": 35.24,
+    "precision": "country",
+    "aliases": [
+      "Turkey",
+      "Türkiye"
+    ]
+  },
+  {
+    "label": "Egypt",
+    "countryCode": "EG",
+    "lat": 26.82,
+    "lon": 30.8,
+    "precision": "country",
+    "aliases": [
+      "Egypt"
+    ]
+  },
+  {
+    "label": "Kenya",
+    "countryCode": "KE",
+    "lat": -0.02,
+    "lon": 37.91,
+    "precision": "country",
+    "aliases": [
+      "Kenya"
+    ]
+  },
+  {
+    "label": "Nigeria",
+    "countryCode": "NG",
+    "lat": 9.08,
+    "lon": 8.68,
+    "precision": "country",
+    "aliases": [
+      "Nigeria"
+    ]
+  },
+  {
+    "label": "South Africa",
+    "countryCode": "ZA",
+    "lat": -30.56,
+    "lon": 22.94,
+    "precision": "country",
+    "aliases": [
+      "South Africa"
+    ]
+  },
+  {
+    "label": "Sudan",
+    "countryCode": "SD",
+    "lat": 12.86,
+    "lon": 30.22,
+    "precision": "country",
+    "aliases": [
+      "Sudan"
+    ]
+  },
+  {
+    "label": "Ethiopia",
+    "countryCode": "ET",
+    "lat": 9.15,
+    "lon": 40.49,
+    "precision": "country",
+    "aliases": [
+      "Ethiopia"
+    ]
+  },
+  {
+    "label": "Ghana",
+    "countryCode": "GH",
+    "lat": 7.95,
+    "lon": -1.02,
+    "precision": "country",
+    "aliases": [
+      "Ghana"
+    ]
+  },
+  {
+    "label": "Democratic Republic of the Congo",
+    "countryCode": "CD",
+    "lat": -4.04,
+    "lon": 21.76,
+    "precision": "country",
+    "aliases": [
+      "Democratic Republic of the Congo",
+      "DR Congo",
+      "DRC"
+    ]
+  },
+  {
+    "label": "Sweden",
+    "countryCode": "SE",
+    "lat": 60.13,
+    "lon": 18.64,
+    "precision": "country",
+    "aliases": [
+      "Sweden"
+    ]
+  },
+  {
+    "label": "Norway",
+    "countryCode": "NO",
+    "lat": 60.47,
+    "lon": 8.47,
+    "precision": "country",
+    "aliases": [
+      "Norway"
+    ]
+  },
+  {
+    "label": "Denmark",
+    "countryCode": "DK",
+    "lat": 56.26,
+    "lon": 9.5,
+    "precision": "country",
+    "aliases": [
+      "Denmark"
+    ]
+  },
+  {
+    "label": "Finland",
+    "countryCode": "FI",
+    "lat": 61.92,
+    "lon": 25.75,
+    "precision": "country",
+    "aliases": [
+      "Finland"
+    ]
+  },
+  {
+    "label": "Poland",
+    "countryCode": "PL",
+    "lat": 51.92,
+    "lon": 19.15,
+    "precision": "country",
+    "aliases": [
+      "Poland"
+    ]
+  },
+  {
+    "label": "Netherlands",
+    "countryCode": "NL",
+    "lat": 52.13,
+    "lon": 5.29,
+    "precision": "country",
+    "aliases": [
+      "Netherlands"
+    ]
+  },
+  {
+    "label": "Afghanistan",
+    "countryCode": "AF",
+    "lat": 33.9,
+    "lon": 67.7,
+    "precision": "country",
+    "aliases": [
+      "Afghanistan"
+    ]
+  },
+  {
+    "label": "Morocco",
+    "countryCode": "MA",
+    "lat": 31.8,
+    "lon": -7.1,
+    "precision": "country",
+    "aliases": [
+      "Morocco"
+    ]
+  },
+  {
+    "label": "Cambodia",
+    "countryCode": "KH",
+    "lat": 12.6,
+    "lon": 104.9,
+    "precision": "country",
+    "aliases": [
+      "Cambodia"
+    ]
+  },
+  {
+    "label": "Somalia",
+    "countryCode": "SO",
+    "lat": 5.2,
+    "lon": 46.2,
+    "precision": "country",
+    "aliases": [
+      "Somalia"
+    ]
+  },
+  {
+    "label": "United Arab Emirates",
+    "countryCode": "AE",
+    "lat": 23.4,
+    "lon": 53.8,
+    "precision": "country",
+    "aliases": [
+      "United Arab Emirates"
+    ]
+  },
+  {
+    "label": "Qatar",
+    "countryCode": "QA",
+    "lat": 25.4,
+    "lon": 51.2,
+    "precision": "country",
+    "aliases": [
+      "Qatar"
+    ]
+  },
+  {
+    "label": "Kuwait",
+    "countryCode": "KW",
+    "lat": 29.3,
+    "lon": 47.5,
+    "precision": "country",
+    "aliases": [
+      "Kuwait"
+    ]
+  },
+  {
+    "label": "Jordan",
+    "countryCode": "JO",
+    "lat": 30.6,
+    "lon": 36.2,
+    "precision": "country",
+    "aliases": [
+      "Jordan"
+    ]
+  },
+  {
+    "label": "Laos",
+    "countryCode": "LA",
+    "lat": 19.9,
+    "lon": 102.5,
+    "precision": "country",
+    "aliases": [
+      "Laos"
+    ]
+  },
+  {
+    "label": "Myanmar",
+    "countryCode": "MM",
+    "lat": 21.9,
+    "lon": 95.9,
+    "precision": "country",
+    "aliases": [
+      "Myanmar"
+    ]
+  },
+  {
+    "label": "Mongolia",
+    "countryCode": "MN",
+    "lat": 46.9,
+    "lon": 103.8,
+    "precision": "country",
+    "aliases": [
+      "Mongolia"
+    ]
+  },
+  {
+    "label": "Sri Lanka",
+    "countryCode": "LK",
+    "lat": 7.9,
+    "lon": 80.8,
+    "precision": "country",
+    "aliases": [
+      "Sri Lanka"
+    ]
+  },
+  {
+    "label": "Kazakhstan",
+    "countryCode": "KZ",
+    "lat": 48,
+    "lon": 68,
+    "precision": "country",
+    "aliases": [
+      "Kazakhstan"
+    ]
+  },
+  {
+    "label": "Romania",
+    "countryCode": "RO",
+    "lat": 45.9,
+    "lon": 24.9,
+    "precision": "country",
+    "aliases": [
+      "Romania"
+    ]
+  },
+  {
+    "label": "Bulgaria",
+    "countryCode": "BG",
+    "lat": 42.7,
+    "lon": 25.5,
+    "precision": "country",
+    "aliases": [
+      "Bulgaria"
+    ]
+  },
+  {
+    "label": "Serbia",
+    "countryCode": "RS",
+    "lat": 44,
+    "lon": 21,
+    "precision": "country",
+    "aliases": [
+      "Serbia"
+    ]
+  },
+  {
+    "label": "Croatia",
+    "countryCode": "HR",
+    "lat": 45.1,
+    "lon": 15.2,
+    "precision": "country",
+    "aliases": [
+      "Croatia"
+    ]
+  },
+  {
+    "label": "Portugal",
+    "countryCode": "PT",
+    "lat": 39.4,
+    "lon": -8.2,
+    "precision": "country",
+    "aliases": [
+      "Portugal"
+    ]
+  },
+  {
+    "label": "Bolivia",
+    "countryCode": "BO",
+    "lat": -16.3,
+    "lon": -63.6,
+    "precision": "country",
+    "aliases": [
+      "Bolivia"
+    ]
+  },
+  {
+    "label": "Ecuador",
+    "countryCode": "EC",
+    "lat": -1.8,
+    "lon": -78.2,
+    "precision": "country",
+    "aliases": [
+      "Ecuador"
+    ]
+  },
+  {
+    "label": "Uruguay",
+    "countryCode": "UY",
+    "lat": -32.5,
+    "lon": -55.8,
+    "precision": "country",
+    "aliases": [
+      "Uruguay"
+    ]
+  },
+  {
+    "label": "Venezuela",
+    "countryCode": "VE",
+    "lat": 6.4,
+    "lon": -66.6,
+    "precision": "country",
+    "aliases": [
+      "Venezuela"
+    ]
+  }
+]

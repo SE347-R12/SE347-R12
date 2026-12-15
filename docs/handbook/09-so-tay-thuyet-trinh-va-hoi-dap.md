@@ -15,10 +15,10 @@ audience: "Người mới hoàn toàn (0 nền tảng code)"
 
 Dùng khi giảng viên muốn xem nhanh toàn bộ trải nghiệm người dùng trên một mạch liền:
 
-1. **00–15s · Trang chủ (`/`):** Ngay khung hình đầu **World Edition** đã hiện bản tin thực tại **Tokyo** bên cạnh Trái Đất điện ảnh (dữ liệu từ 10 địa điểm có bằng chứng trong kho tin), kèm đường dẫn mảnh nối từ pin sang ảnh bài báo và bố cục báo chí *Elsewhere in the edition* (1 bài dẫn + 2 bài phụ + 4 tin vắn không trùng bài trên globe).
+1. **00–15s · Trang chủ (`/`):** Ngay khung hình đầu **World Edition** đã hiện bản tin thực tại **Tokyo** bên cạnh Trái Đất điện ảnh (dữ liệu từ các địa điểm có bằng chứng trong kho tin), kèm đường dẫn mảnh nối từ pin sang ảnh bài báo và bố cục báo chí *Elsewhere in the edition* (1 bài dẫn + 2 bài phụ + 4 tin vắn không trùng bài trên globe).
 2. **15–30s · Chọn địa điểm & chuyển cảnh:** Bấm vào **Stockholm** (hoặc **Ho Chi Minh City** có 2 bài gom chung 1 pin) → cột tin đổi tức thì, Trái Đất xoay mượt tới đúng vị trí và URL cập nhật `?dispatch=...`.
 3. **30–50s · Đọc bài:** Bấm **`Read dispatch ↗`**. Bài có địa điểm đã xác nhận mở bằng liên kết `World Edition` về đúng ghim; tiếp theo là tiêu đề, sapo, dòng tác giả/nguồn/ngày và ảnh bìa. Mở **`Aa`** cạnh **`Search`** để thử **Dark** và **A+**. Nút **Save** nằm cạnh thông tin bài.
-4. **50–70s · Newsroom & phân trang:** Mở **`Newsroom`** để xem bài dẫn cạnh một tin ảnh và bốn tin chữ từ các chuyên mục. Chọn **`Filter dispatches ↓`** để tới kho tin, bật `Saved` để tìm bài vừa lưu. Tắt `Saved`, chọn `World`, chuyển sang trang 2 rồi tải lại để kiểm tra trạng thái bộ lọc trong URL.
+4. **50–70s · Newsroom & phân trang:** Mở **`Newsroom`** để xem bài dẫn cạnh một tin ảnh và bốn tin chữ từ các chuyên mục. Chọn **`Filter dispatches ↓`** để tới kho tin, bật `Saved` để tìm bài vừa lưu. Tắt `Saved`, thử chọn **Vietnam** trong **Country / Territory**, rồi tải lại để kiểm tra trạng thái bộ lọc trong URL.
 5. **70–90s · Category tĩnh & Tìm kiếm:** Mở **`/category/world`** để xem bài dẫn cạnh một tin ảnh và bốn tin chữ. Chọn `All World stories` để tới kho và sang **`/category/world/2`**. Sau đó thử tìm theo từ khóa ở **`/search`**.
 
 ---

@@ -23,6 +23,7 @@ export const StoryLocationSchema = z.object({
   lat: z.number().min(-90).max(90).refine(Number.isFinite, 'Expected finite latitude'),
   lon: z.number().min(-180).max(180).refine(Number.isFinite, 'Expected finite longitude'),
   precision: z.enum(['country', 'city', 'landmark']),
+  method: z.enum(['text-match']).optional(),
   evidence: z.object({
     text: z.string().trim().min(1),
     sourceUrl: z

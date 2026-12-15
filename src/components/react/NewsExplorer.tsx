@@ -16,6 +16,9 @@ export interface ExplorerArticle {
   excerpt: string;
   category: string;
   categoryLabel: string;
+  countryCode?: string;
+  inHighlights: boolean;
+  hasFullContent: boolean;
   source: string;
   sourceLang: 'vi' | 'en';
   author: string;
@@ -77,6 +80,7 @@ export default function NewsExplorer({ articles }: Props) {
   const sectionRef = useRef<HTMLElement | null>(null);
   const headingRef = useRef<HTMLHeadingElement | null>(null);
   const sourceSelectId = useId();
+  const countrySelectId = useId();
   const queryInputId = useId();
 
   const categoryCounts = useMemo(() => {
@@ -102,12 +106,19 @@ export default function NewsExplorer({ articles }: Props) {
     );
   }, [articles]);
 
+  const countryOptions = useMemo(() => {
+    const regionNames = new Intl.DisplayNames(['en'], { type: 'region' });
+    return [...new Set(articles.flatMap(article => article.countryCode ? [article.countryCode] : []))]
+      .map(code => ({ code, name: regionNames.of(code) || code }))
+      .sort((a, b) => a.name.localeCompare(b.name, 'en'));
+  }, [articles]);
+
   useEffect(() => {
     const loadBookmarks = () => {
       try {
         const raw = localStorage.getItem(BOOKMARK_STORAGE_KEY);
         const parsed = raw ? (JSON.parse(raw) as BookmarkEntry[]) : [];
-        if (Array.isArray(parsed)) setBookmarks(parsed);
+        if (Array.isArray(parsed)) setBookmarks(parsed.filter(item => item && typeof item.slug === 'string'));
       } catch {
         setBookmarks([]);
       }
@@ -126,7 +137,8 @@ export default function NewsExplorer({ articles }: Props) {
     const syncFromLocation = () => {
       const parsed = parseExplorerState(
         new URLSearchParams(window.location.search),
-        sourceOptions
+        sourceOptions,
+        countryOptions.map(option => option.code)
       );
       setExplorerState(parsed);
     };
@@ -139,7 +151,7 @@ export default function NewsExplorer({ articles }: Props) {
       window.removeEventListener('popstate', syncFromLocation);
       window.clearTimeout(searchTimerRef.current);
     };
-  }, [sourceOptions]);
+  }, [sourceOptions, countryOptions]);
 
   const bookmarkedSlugs = useMemo(
     () => new Set(bookmarks.map((b) => b.slug)),
@@ -202,7 +214,10 @@ export default function NewsExplorer({ articles }: Props) {
 
   const filteredArticles = useMemo(() => {
     const q = explorerState.query.trim().toLowerCase();
+    const browsingLatest = explorerState.category === 'all' && explorerState.source === 'all'
+      && explorerState.country === 'all' && !q && !explorerState.saved;
     return articles.filter((item) => {
+      if (browsingLatest && item.inHighlights) return false;
       if (explorerState.saved && !bookmarkedSlugs.has(item.slug)) return false;
       if (explorerState.category === 'editorial' && item.kind !== 'editorial') return false;
       if (
@@ -213,6 +228,7 @@ export default function NewsExplorer({ articles }: Props) {
         return false;
       }
       if (explorerState.source !== 'all' && item.source !== explorerState.source) return false;
+      if (explorerState.country !== 'all' && item.countryCode !== explorerState.country) return false;
       if (
         q &&
         !item.title.toLowerCase().includes(q) &&
@@ -265,6 +281,7 @@ export default function NewsExplorer({ articles }: Props) {
   const hasActiveFilters =
     explorerState.category !== 'all' ||
     explorerState.source !== 'all' ||
+    explorerState.country !== 'all' ||
     explorerState.query.trim().length > 0 ||
     explorerState.saved;
 
@@ -368,7 +385,24 @@ export default function NewsExplorer({ articles }: Props) {
               </select>
             </div>
 
-            <div className="flex flex-1 flex-col gap-1 lg:max-w-sm">
+            {countryOptions.length > 0 && (
+              <div className="flex min-w-0 flex-col gap-1 lg:w-48">
+                <label htmlFor={countrySelectId} className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-print-muted">
+                  Country / Territory
+                </label>
+                <select
+                  id={countrySelectId}
+                  value={explorerState.country}
+                  onChange={(e) => updateFilterState({ country: e.target.value })}
+                  className="min-h-11 w-full rounded-none border border-ink/25 bg-paper px-3.5 py-2 font-mono-code text-xs font-medium text-ink focus-visible:outline-2 focus-visible:outline-print-accent"
+                >
+                  <option value="all">Any location</option>
+                  {countryOptions.map(({ code, name }) => <option key={code} value={code}>{name}</option>)}
+                </select>
+              </div>
+            )}
+
+            <div className="flex min-w-0 flex-1 flex-col gap-1 lg:max-w-sm">
               <label
                 htmlFor={queryInputId}
                 className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-print-muted"
@@ -451,7 +485,7 @@ export default function NewsExplorer({ articles }: Props) {
                   <div className="flex flex-1 flex-col justify-between p-4">
                     <div>
                       <p className="mb-1.5 truncate font-mono-code text-[11px] uppercase tracking-wider text-print-muted">
-                        {article.source} · {article.readingTime} min read
+                        {article.source} · {article.hasFullContent ? `${article.readingTime} min read` : 'Preview'}
                       </p>
                       <h3 className="font-editorial text-lg font-semibold leading-snug text-ink transition-colors group-hover:text-print-accent">
                         <a href={`/article/${article.slug}`}>{article.title}</a>

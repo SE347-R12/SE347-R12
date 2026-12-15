@@ -10,15 +10,14 @@ const storyLocationSchema = z.object({
   lat: z.number(),
   lon: z.number(),
   precision: z.enum(['country', 'city', 'landmark']),
+  method: z.enum(['text-match']).optional(),
   evidence: z.object({
     text: z.string(),
     sourceUrl: z.string(),
   }),
 });
 
-const articles = defineCollection({
-  loader: file('src/data/articles.json'),
-  schema: z.object({
+const articleSchema = z.object({
     id: z.string(),
     slug: z.string(),
     title: z.string(),
@@ -35,7 +34,16 @@ const articles = defineCollection({
     readingTime: z.number(),
     featured: z.boolean(),
     location: storyLocationSchema.optional(),
-  }),
+  });
+
+const articles = defineCollection({
+  loader: file('src/data/articles.json'),
+  schema: articleSchema,
+});
+
+const globeArchive = defineCollection({
+  loader: file('src/data/globe-archive.json'),
+  schema: articleSchema,
 });
 
 const editorial = defineCollection({
@@ -67,4 +75,4 @@ const handbook = defineCollection({
   }),
 });
 
-export const collections = { articles, editorial, handbook };
+export const collections = { articles, globeArchive, editorial, handbook };

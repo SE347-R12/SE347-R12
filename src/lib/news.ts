@@ -1,6 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import articleMetadataJson from '../data/article-metadata.json';
 import { getVerifiedStoryLocation, type StoryLocation } from './storyLocation';
+import { isPublisherPreview } from './articleAvailability.mjs';
 
 export type CategorySlug = 'technology' | 'world' | 'science' | 'vietnam' | 'culture';
 
@@ -108,10 +109,20 @@ export function getCategoryMeta(slug: string): CategoryMeta {
 }
 
 export async function getAllUnifiedArticles(): Promise<UnifiedArticle[]> {
-  const [editorialEntries, crawledEntries] = await Promise.all([
+  const [editorialEntries, currentEntries, archiveEntries] = await Promise.all([
     getCollection('editorial'),
     getCollection('articles'),
+    getCollection('globeArchive'),
   ]);
+  // Keep complete article routes for retained pins, while the fresh feed wins duplicates.
+  const retained = archiveEntries.filter(entry => entry.data.publishedAt.getTime() >= Date.now() - 14 * 86_400_000);
+  const bySlug = new Map<string, CollectionEntry<'articles'> | CollectionEntry<'globeArchive'>>(retained.map(entry => [entry.data.slug, entry]));
+  for (const entry of currentEntries) {
+    const archived = bySlug.get(entry.data.slug);
+    if (archived && archived.data.publishedAt > entry.data.publishedAt) continue;
+    bySlug.set(entry.data.slug, { ...entry, data: { ...entry.data, location: entry.data.location ?? archived?.data.location } });
+  }
+  const crawledEntries = [...bySlug.values()];
 
   const editorialMapped: UnifiedArticle[] = editorialEntries.map((entry) => ({
     id: `editorial-${entry.id}`,
@@ -148,14 +159,21 @@ export async function getAllUnifiedArticles(): Promise<UnifiedArticle[]> {
     originalUrl: entry.data.originalUrl,
     readingTime: entry.data.readingTime,
     featured: entry.data.featured,
-    hasFullContent: entry.data.hasFullContent,
+    hasFullContent: entry.data.hasFullContent && !isPublisherPreview(entry.data.bodyHtml),
     bodyHtml: entry.data.bodyHtml,
     location: entry.data.location,
   }));
 
   const combined = [...editorialMapped, ...crawledMapped].map(applyMetadataOverride);
   combined.sort((a, b) => b.publishedAt.getTime() - a.publishedAt.getTime());
-  return combined;
+  const seenSlugs = new Set<string>();
+  const seenUrls = new Set<string>();
+  return combined.filter(article => {
+    if (seenSlugs.has(article.slug) || (article.originalUrl && seenUrls.has(article.originalUrl))) return false;
+    seenSlugs.add(article.slug);
+    if (article.originalUrl) seenUrls.add(article.originalUrl);
+    return true;
+  });
 }
 
 export function formatDateVi(date: Date): string {

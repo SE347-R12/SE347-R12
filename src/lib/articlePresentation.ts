@@ -1,5 +1,6 @@
 import { parseHTML } from 'linkedom';
 import type { UnifiedArticle } from './news';
+import { findPublisherPreviewLink } from './articleAvailability.mjs';
 
 type Story = Pick<UnifiedArticle, 'slug' | 'excerpt' | 'image' | 'bodyHtml'>;
 const normalize = (text: string) => text.replace(/\s+/g, ' ').trim();
@@ -25,6 +26,16 @@ export function prepareArticleBody(story: Story) {
   const body = document.body;
   let changed = false;
   let captionHtml = '';
+  const publisherLink = findPublisherPreviewLink(body);
+  if (publisherLink) {
+    publisherLink.remove();
+    changed = true;
+  }
+  const lastParagraph = [...body.querySelectorAll('p')].at(-1);
+  if (lastParagraph && /^Brief dispatch from .+\. Open the original link below for the complete story\.$/.test(normalize(lastParagraph.textContent))) {
+    lastParagraph.remove();
+    changed = true;
+  }
   const intro = body.querySelector('p');
   if (intro && !intro.closest('table, figure, blockquote') && !intro.querySelector('img, video, audio')
     && normalize(intro.textContent) === normalize(story.excerpt) && story.excerpt.trim()) {

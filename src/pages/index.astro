@@ -7,7 +7,7 @@ import { buildGlobeLocations } from '../lib/globeStories';
 import { selectFrontPage } from '../lib/frontPage';
 
 const articles = await getAllUnifiedArticles();
-const locations = buildGlobeLocations(articles, covers);
+const locations = buildGlobeLocations(articles.filter(article => article.publishedAt.getTime() >= Date.now() - 14 * 86_400_000), covers);
 const heroSlugs = new Set(locations.flatMap(group => group.stories.map(story => story.slug)));
 const { features, briefs } = selectFrontPage(articles, heroSlugs);
 const cached = covers as Record<string, string>;

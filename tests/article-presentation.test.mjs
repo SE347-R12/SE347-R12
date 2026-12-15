@@ -1,7 +1,15 @@
 import { describe, expect, it } from 'vitest';
 import { prepareArticleBody } from '../src/lib/articlePresentation';
+import { isPublisherPreview } from '../src/lib/articleAvailability.mjs';
 
 describe('reader presentation', () => {
+  it('detects a publisher teaser and removes its extra call to action from the body', () => {
+    const html = '<p>The preview ends here …</p><p><a href="/source">Read the full story at The Verge.</a></p>';
+    expect(isPublisherPreview(html)).toBe(true);
+    expect(prepareArticleBody({ excerpt: 'A summary', bodyHtml: html, image: null }).html)
+      .toBe('<p>The preview ends here …</p>');
+    expect(isPublisherPreview(html + '<p>Article continues here.</p>')).toBe(false);
+  });
   it('moves the verified Stockholm photo credit to the cover and omits the repeated intro', () => {
     const story = {
       excerpt: 'Sweden will toll the great bell in Stockholm.',

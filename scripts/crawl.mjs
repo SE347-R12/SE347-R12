@@ -17,8 +17,10 @@ import {
   upgradeImageUrl,
 } from './crawl-utils.mjs';
 import { cache3DCovers } from './cache-3d-covers.mjs';
-import { applyEditorialMetadata, loadArticleMetadata } from './editorial-metadata.mjs';
+import { loadArticleMetadata } from './editorial-metadata.mjs';
+import { enrichGlobeStory, updateGlobeArchive } from './globe-archive.mjs';
 import { httpGetJson, httpGetText } from './http-client.mjs';
+import { isPublisherPreview } from '../src/lib/articleAvailability.mjs';
 
 const ROOT_DIR = process.cwd();
 const DATA_DIR = path.join(ROOT_DIR, 'src', 'data');
@@ -92,8 +94,10 @@ async function crawlRssFeed({
 
     const richRssHtml = item['content:encoded'] || item.content || '';
     const richPlain = stripHtml(richRssHtml);
+    const rssPreview = isPublisherPreview(richRssHtml);
     const isGenuineFullRss =
       richPlain.length >= 320 &&
+      !rssPreview &&
       !/^\s*<a[^>]*>\s*<img\b/i.test(richRssHtml) &&
       (/<p\b/i.test(richRssHtml) || richPlain.length >= 600);
 
@@ -103,11 +107,11 @@ async function crawlRssFeed({
     if (isGenuineFullRss) {
       bodyHtml = sanitizeHtml(richRssHtml);
       hasFullContent = true;
-    } else if (extractFullPage) {
+    } else if (extractFullPage && !rssPreview) {
       try {
         const rawPage = await fetchFullPageHtml(originalUrl, 5500);
         const extracted = extractReadableArticle(rawPage, originalUrl);
-        if (extracted) {
+        if (extracted && !isPublisherPreview(extracted.bodyHtml)) {
           bodyHtml = extracted.bodyHtml;
           hasFullContent = true;
           if (extracted.ogImage) {
@@ -122,7 +126,7 @@ async function crawlRssFeed({
     }
 
     if (!bodyHtml) {
-      bodyHtml = `<p>${escapeHtml(excerpt)}</p><p>Brief dispatch from <strong>${escapeHtml(source)}</strong>. Open the original link below for the complete story.</p>`;
+      bodyHtml = rssPreview ? sanitizeHtml(richRssHtml) : `<p>${escapeHtml(excerpt)}</p>`;
     }
 
     const slug = makeUniqueSlug(title, originalUrl);
@@ -299,6 +303,18 @@ async function crawlNyTimes() {
 async function run() {
   const tasks = [
     // VnExpress English Edition (desk defaults separated from verified story locations)
+    {
+      label: 'Viet Nam News Society',
+      fn: () =>
+        crawlRssFeed({
+          url: 'https://vietnamnews.vn/rss/society.rss',
+          source: 'Viet Nam News',
+          category: 'vietnam',
+          sourceLang: 'en',
+          limit: 12,
+          extractFullPage: false,
+        }),
+    },
     {
       label: 'VnExpress International News',
       fn: () =>
@@ -621,12 +637,14 @@ async function run() {
 
   const metadataMap = loadArticleMetadata(path.join(DATA_DIR, 'article-metadata.json'));
   const normalizedCollected = rawCollected.map((item) =>
-    applyEditorialMetadata(item, metadataMap)
+    enrichGlobeStory(item, metadataMap)
   );
   const freshValidated = normalizedCollected.filter((c) => ArticleSchema.safeParse(c).success);
 
   if (freshValidated.length === 0) {
     console.warn('[crawler] No new articles fetched; keeping existing articles.json intact.');
+    const existing = JSON.parse(await fs.readFile(ARTICLES_PATH, 'utf8'));
+    await updateGlobeArchive([], existing);
     process.exit(0);
   }
 
@@ -641,7 +659,8 @@ async function run() {
 
   const englishPrev = previousList
     .filter((a) => a.sourceLang === 'en')
-    .map((item) => applyEditorialMetadata(item, metadataMap));
+    .map((item) => enrichGlobeStory(item, metadataMap));
+  await updateGlobeArchive(freshValidated, englishPrev);
   const capped = mergeAndBalanceArticles(freshValidated, englishPrev, 180, 0);
 
   const bySource = {};
@@ -666,7 +685,9 @@ async function run() {
   await fs.writeFile(META_PATH, JSON.stringify(meta, null, 2) + '\n', 'utf8');
 
   try {
-    const manifest = await cache3DCovers(capped, ROOT_DIR);
+    const archive = JSON.parse(await fs.readFile(path.join(DATA_DIR, 'globe-archive.json'), 'utf8'));
+    const withArchive = [...new Map([...archive, ...capped].map(item => [item.slug, item])).values()];
+    const manifest = await cache3DCovers(withArchive, ROOT_DIR);
     console.log(`[crawler] Cached ${Object.keys(manifest).length} same-origin 3D cover images.`);
   } catch (err) {
     console.warn('[crawler] 3D cover cache warning:', err?.message || err);

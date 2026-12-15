@@ -19,6 +19,7 @@ interface Props {
   image?: string;
   transparentHeader?: boolean;
   fullBleed?: boolean;
+  activeCategory?: string;
 }
 
 const {
@@ -27,6 +28,7 @@ const {
   image = '/editorial-covers/islands-arch.svg',
   transparentHeader = false,
   fullBleed = false,
+  activeCategory,
 } = Astro.props;
 
 const pathname = Astro.url.pathname;
@@ -55,6 +57,12 @@ const readerNavLinks = [
   { href: '/category/vietnam', label: 'Vietnam' },
   { href: '/category/culture', label: 'Culture' },
 ];
+const activeCategoryHref = activeCategory ? `/category/${activeCategory}` : '';
+const currentNav = (href: string) => {
+  if (pathname.replace(/\/$/, '') === href.replace(/\/$/, '')) return 'page';
+  if (href !== '/' && (pathname.startsWith(`${href}/`) || href === activeCategoryHref)) return 'location';
+  return undefined;
+};
 ---
 
 <!doctype html>
@@ -131,16 +139,14 @@ const readerNavLinks = [
         <nav class="hidden items-center gap-1 xl:flex" aria-label="Editorial Sections">
           {
             readerNavLinks.map((link) => {
-              const isActive =
-                link.href === '/'
-                  ? pathname === '/'
-                  : pathname === link.href || pathname.startsWith(`${link.href}/`);
+              const current = currentNav(link.href);
               return (
                 <a
                   href={link.href}
+                  aria-current={current}
                   class:list={[
                     'rounded-none px-3 py-1.5 font-mono-code text-[12px] font-semibold uppercase tracking-wider transition-colors',
-                    isActive
+                    current
                       ? 'bg-ink text-paper'
                       : 'text-print-muted hover:bg-ink/5 hover:text-ink',
                   ]}
@@ -179,12 +185,6 @@ const readerNavLinks = [
 
           <DisplaySettings />
 
-          <a
-            href="/news"
-            class="hidden rounded-none bg-ink px-3.5 py-1.5 font-mono-code text-[12px] font-semibold uppercase tracking-wider text-paper hover:bg-print-accent sm:inline-flex xl:hidden"
-          >
-            Read
-          </a>
         </div>
       </div>
 
@@ -193,9 +193,10 @@ const readerNavLinks = [
           readerNavLinks.map((link) => (
             <a
               href={link.href}
+              aria-current={currentNav(link.href)}
               class:list={[
                 'shrink-0 rounded-none px-2.5 py-1 font-semibold uppercase tracking-wider',
-                pathname === link.href || (link.href !== '/' && pathname.startsWith(`${link.href}/`))
+                currentNav(link.href)
                   ? 'bg-ink text-paper'
                   : 'text-print-muted',
               ]}

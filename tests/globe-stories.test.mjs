@@ -17,6 +17,11 @@ describe('globe editorial adapter', () => {
   it('does not fill an empty archive with stale demo stories', () => {
     expect(buildGlobeLocations([])).toEqual([]);
   });
+  it('combines automatic and editorial coordinates for the same city', () => {
+    const groups = buildGlobeLocations([article('one', { location: { ...location, label: 'Hanoi', countryCode: 'VN', lat: 21.0285, lon: 105.8542, precision: 'city' } }), article('two', { location: { ...location, label: 'Hanoi, Vietnam', countryCode: 'VN', lat: 21.03, lon: 105.85, precision: 'city' } })]);
+    expect(groups).toHaveLength(1);
+    expect(groups[0].stories).toHaveLength(2);
+  });
   it('keeps distinct places, source evidence, local covers and article dates', () => {
     const groups = buildGlobeLocations([article('one'), article('tokyo', { location: { ...location, label: 'Tokyo', lat: 35.68, lon: 139.76, countryCode: 'JP', precision: 'city' } })], { one: '/cover.jpg' });
     expect(groups).toHaveLength(2);

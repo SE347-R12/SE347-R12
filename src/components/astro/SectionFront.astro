@@ -37,7 +37,7 @@ const longTitle = lead.title.length > 90;
         {showDesk && <span class="font-semibold">{getCategoryMeta(lead.category).label}</span>}
         <time datetime={lead.publishedAt.toISOString()} class="text-print-muted">{formatDateVi(lead.publishedAt)}</time>
       </div>
-      <h2 transition:name={`title-${lead.slug}`} data-long-title={String(longTitle)} class="lead-title mt-2 font-editorial font-semibold">
+      <h2 data-long-title={String(longTitle)} class="lead-title mt-2 font-editorial font-semibold">
         <a href={leadHref} class="hover:text-print-accent">{lead.title}</a>
       </h2>
     </header>
@@ -45,8 +45,7 @@ const longTitle = lead.title.length > 90;
     {leadCover ? (
       <a href={leadHref} aria-label={`Read ${lead.title}`} data-fallback-label={lead.title}
         class="lead-visual news-image-frame block aspect-16/10 overflow-hidden bg-paper-panel md:aspect-3/2">
-        <img src={leadCover} alt="" width="960" height="640" referrerpolicy="no-referrer" data-news-image
-          transition:name={`cover-${lead.slug}`} class="h-full w-full object-cover" />
+        <img src={leadCover} alt="" width="960" height="640" referrerpolicy="no-referrer" data-news-image class="h-full w-full object-cover" />
       </a>
     ) : (
       <div class="lead-visual grid min-h-24 place-items-center border-y border-ink/15 bg-paper-panel px-4 py-5 font-editorial text-3xl font-semibold text-print-muted" aria-hidden="true">
@@ -60,7 +59,7 @@ const longTitle = lead.title.length > 90;
         leadCover ? 'line-clamp-2 md:line-clamp-3' : 'line-clamp-5',
       ]}>{lead.excerpt}</p>
       <div class="mt-1 flex flex-wrap items-center justify-between gap-x-4 font-mono-code text-xs uppercase tracking-wider text-print-muted">
-        <span>{lead.source} · {lead.readingTime} min read</span>
+        <span>{lead.source} · {lead.hasFullContent ? `${lead.readingTime} min read` : 'Preview'}</span>
         <a href={leadHref} class="inline-flex min-h-11 shrink-0 items-center gap-2 font-bold text-print-accent hover:underline">
           Read story <span aria-hidden="true">→</span>
         </a>
