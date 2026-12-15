@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "crawl": "node scripts/crawl.mjs",
+    "globe:refresh": "node scripts/globe-archive.mjs",
     "test": "vitest run",
     "check": "astro sync && astro check",
     "build": "astro build && node scripts/build-search.mjs",

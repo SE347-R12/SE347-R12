@@ -1,15 +1,18 @@
 import * as THREE from 'three';
 import type { GlobeLocation } from '../../lib/globeStories';
+import { pickNearbyCities } from '../../lib/globePinPicking';
+import { placeMapLabel, type LabelBox } from '../../lib/globeLabelPlacement';
 
 const RADIUS = 2;
 const PIN_HIT_RADIUS = 22;
 const DRAG_THRESHOLD = 4;
 const DRAG_SPEED = 0.0045;
-const LABEL_HALF_HEIGHT = 18;
-const LABEL_PIN_OFFSET = 18;
+const LABEL_HALF_HEIGHT = 22;
 const MAX_INERTIA = 7;
 const SUN_FOLLOW_RATE = 6;
 const MAX_SUN_DEGREES_PER_SECOND = 120;
+// Tạm tắt chọn thành phố xung quanh theo góp ý UX; giữ mã để có thể bật lại.
+const NEARBY_CITY_PICKER_ENABLED = false;
 
 interface Flight {
   from: THREE.Quaternion;
@@ -27,12 +30,14 @@ interface PinScreen {
   visible: boolean;
   left: number;
   right: number;
+  top: number;
+  bottom: number;
 }
 
 const easeInOutCubic = (t: number) =>
   t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
 
-export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[], showTourStory: (slug: string) => void) {
+export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[], showFocusedStory: (slug: string) => void) {
   const canvas = root.querySelector<HTMLCanvasElement>('#globe-canvas')!;
   const stage = root.querySelector<HTMLElement>('#scene-stage')!;
   const status = root.querySelector<HTMLElement>('#scene-status')!;
@@ -42,7 +47,21 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
   const hourInput = root.querySelector<HTMLInputElement>('#solar-hour')!;
   const timeOutput = root.querySelector<HTMLOutputElement>('#solar-time')!;
   const labels = [...root.querySelectorAll<HTMLButtonElement>('[data-map-location]')];
+  const labelLeaders = [...root.querySelectorAll<SVGPathElement>('[data-map-leader]')];
+  const labelPlacements: (string | undefined)[] = labels.map(() => undefined);
+  const cityNames = labels.map(label => label.querySelector('[data-map-city]')!.textContent!);
   const trace = root.querySelector<SVGPathElement>('[data-trace]')!;
+  const heroCopy = root.querySelector<HTMLElement>('.hero-copy')!;
+  const picker = root.querySelector<HTMLElement>('#pin-picker')!;
+  const pickerOptions = picker.querySelector<HTMLElement>('[data-pin-picker-options]')!;
+  let pickerTrigger: HTMLElement | null = null;
+  const isCity = (index: number) => locations[index].location.precision !== 'country';
+  const closePicker = (restoreFocus = false) => {
+    picker.hidden = true;
+    delete heroCopy.dataset.pickerOpen;
+    delete root.dataset.choosing;
+    if (restoreFocus && pickerTrigger?.isConnected) pickerTrigger.focus({ preventScroll: true });
+  };
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const mobile = matchMedia('(max-width: 760px)');
   const listeners = new AbortController();
@@ -54,6 +73,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
   let disposed = false;
 
   const fallback = (message: string) => {
+    closePicker();
     root.dataset.state = 'fallback';
     status.textContent = message;
     canvas.tabIndex = -1;
@@ -65,6 +85,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
       label.tabIndex = -1;
       label.setAttribute('aria-hidden', 'true');
     });
+    labelLeaders.forEach(line => { line.style.opacity = '0'; });
   };
 
   status.textContent = 'Preparing the Earth…';
@@ -106,11 +127,13 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
   let inView = true;
   let touring = false;
   let tourTimer: ReturnType<typeof setTimeout> | undefined;
-  let tourTarget: number | null = null;
+  let focusTarget: number | null = null;
+  let pendingSlug: string | null = null;
   // Open the demo with Tokyo → Hanoi when available, then visit the rest of the edition.
-  const stops = locations.map((_, index) => index);
-  const hanoi = stops.find(index => locations[index].location.label === 'Hanoi, Vietnam');
-  const tokyo = stops.find(index => locations[index].location.label === 'Tokyo, Japan');
+  const activeLocations = new Set<number>(JSON.parse(root.dataset.activeLocations ?? JSON.stringify(locations.map((_, index) => index))));
+  let stops = locations.map((_, index) => index).filter(index => activeLocations.has(index) && isCity(index));
+  const hanoi = stops.find(index => locations[index].location.label.split(',')[0] === 'Hanoi');
+  const tokyo = stops.find(index => locations[index].location.label.split(',')[0] === 'Tokyo');
   if (hanoi !== undefined && tokyo !== undefined) {
     stops.splice(stops.indexOf(hanoi), 1);
     stops.splice(stops.indexOf(tokyo) + 1, 0, hanoi);
@@ -124,14 +147,16 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
   let flight: Flight | null = null;
   let cloudFade: { material: THREE.ShaderMaterial; start: number } | null = null;
   let pointer: { id: number; x: number; y: number; startX: number; startY: number; moved: boolean } | null = null;
+  let pendingTap: { x: number; y: number } | null = null;
   let inertia = false;
   const velocity = { pitch: 0, yaw: 0 };
   let lastMoveTime = 0;
 
-  const dotGeometry = new THREE.SphereGeometry(0.025, 14, 10);
-  const dotMaterial = new THREE.MeshBasicMaterial({ color: '#ffcaa6' });
+  const dotGeometry = new THREE.SphereGeometry(0.016, 12, 8);
+  const dotMaterial = new THREE.MeshBasicMaterial({ color: '#f1d3b4' });
+  const mutedDotMaterial = new THREE.MeshBasicMaterial({ color: '#7f939f', transparent: true, opacity: 0.58 });
   const activeDotMaterial = new THREE.MeshBasicMaterial({ color: '#ffdcc4' });
-  const ringGeometry = new THREE.RingGeometry(0.05, 0.064, 36);
+  const ringGeometry = new THREE.RingGeometry(0.034, 0.044, 32);
   const ringMaterial = new THREE.MeshBasicMaterial({
     color: '#f2b391',
     transparent: true,
@@ -146,6 +171,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
     side: THREE.DoubleSide,
     depthWrite: false,
   });
+  const outlineMaterial = new THREE.MeshBasicMaterial({ color: '#07121c', side: THREE.DoubleSide, depthWrite: false });
 
   const zAxis = new THREE.Vector3(0, 0, 1);
   const pins = locations.map(group => {
@@ -170,7 +196,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
     return { mesh, ring, hoverRing, normal };
   });
 
-  const pinScreen: PinScreen[] = locations.map(() => ({ x: -9999, y: -9999, front: false, visible: false, left: 0, right: 0 }));
+  const pinScreen: PinScreen[] = locations.map(() => ({ x: -9999, y: -9999, front: false, visible: false, left: 0, right: 0, top: 0, bottom: 0 }));
   const labelVisible: (boolean | undefined)[] = labels.map(() => undefined);
   let labelWidths = labels.map(() => 0);
   let labelsDirty = true;
@@ -274,6 +300,13 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
       if (i === hoveredPin) label.dataset.hovered = 'true';
       else delete label.dataset.hovered;
     });
+    if (next >= 0) {
+      const point = pinScreen[next];
+      const nearby = pickNearbyCities(projectedCities(), point.x, point.y);
+      const action = NEARBY_CITY_PICKER_ENABLED && nearby.length > 1 ? 'Choose city' : 'View dispatches';
+      labels[next].setAttribute('aria-label', `${cityNames[next]} · ${action}`);
+    }
+    labelsDirty = true;
     if (!pointer?.moved) canvas.style.cursor = hoveredPin >= 0 ? 'pointer' : 'grab';
     invalidate();
   }
@@ -283,6 +316,10 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
     const bounds = stage.getBoundingClientRect();
     const px = clientX - bounds.left;
     const py = clientY - bounds.top;
+    for (let i = 0; i < pinScreen.length; i++) {
+      const p = pinScreen[i];
+      if (p.visible && px >= p.left && px <= p.right && py >= p.top && py <= p.bottom) return i;
+    }
     let best = -1;
     let bestDist = PIN_HIT_RADIUS;
     for (let i = 0; i < pinScreen.length; i++) {
@@ -295,12 +332,79 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
       }
     }
     if (best >= 0) return best;
-    for (let i = 0; i < pinScreen.length; i++) {
-      const p = pinScreen[i];
-      if (p.visible && px >= p.left && px <= p.right && Math.abs(py - p.y) <= LABEL_HALF_HEIGHT) return i;
+    // Keep a displaced hover label reachable across its short leader line.
+    const current = pinScreen[hoveredPin];
+    if (current?.visible) {
+      const endX = Math.max(current.left, Math.min(current.right, current.x));
+      const endY = Math.max(current.top, Math.min(current.bottom, current.y));
+      const dx = endX - current.x;
+      const dy = endY - current.y;
+      const t = Math.max(0, Math.min(1, ((px - current.x) * dx + (py - current.y) * dy) / Math.max(1, dx * dx + dy * dy)));
+      if (Math.hypot(px - current.x - t * dx, py - current.y - t * dy) <= 8) return hoveredPin;
     }
     return -1;
   }
+
+  function projectedCities() {
+    return pinScreen.flatMap((point, index) => point.front ? [{ index, x: point.x, y: point.y }] : []);
+  }
+
+  function openPicker(members: number[], trigger: HTMLElement = canvas) {
+    pickerTrigger = trigger;
+    stopTour();
+    flight = null;
+    inertia = false;
+    targetRotation.copy(world.quaternion);
+    setHoveredPin(-1);
+    pickerOptions.replaceChildren();
+    for (const index of members) {
+      const option = document.createElement('button');
+      option.type = 'button';
+      option.dataset.pickerIndex = String(index);
+      const name = document.createElement('span');
+      name.textContent = cityNames[index];
+      const count = document.createElement('small');
+      const available = root.querySelectorAll(`[data-location-panel="${index}"] [data-dispatch]:not([data-out-of-period="true"])`).length;
+      count.textContent = `${available} ${available === 1 ? 'dispatch' : 'dispatches'}`;
+      option.append(name, count);
+      option.setAttribute('aria-pressed', String(index === selected));
+      pickerOptions.append(option);
+    }
+    picker.hidden = false;
+    heroCopy.dataset.pickerOpen = 'true';
+    root.dataset.choosing = 'true';
+    status.textContent = 'Choose a nearby city from the dispatch list.';
+    pickerOptions.querySelector<HTMLButtonElement>('button')?.focus({ preventScroll: true });
+    if (mobile.matches) picker.scrollIntoView({ behavior: motion.matches ? 'instant' : 'smooth', block: 'start' });
+    invalidate();
+  }
+  picker.addEventListener('click', event => {
+    const option = (event.target as Element).closest<HTMLElement>('[data-picker-index]');
+    if (option) {
+      root.dispatchEvent(new CustomEvent('globe-pin-select', { detail: { index: Number(option.dataset.pickerIndex) } }));
+      closePicker();
+      root.querySelector<HTMLButtonElement>(`[data-select-location="${option.dataset.pickerIndex}"]`)?.focus({ preventScroll: true });
+    }
+    if ((event.target as Element).closest('[data-close-pin-picker]')) closePicker(true);
+  }, { signal });
+  picker.addEventListener('keydown', event => {
+    if (event.key === 'Escape') { event.preventDefault(); closePicker(true); }
+  }, { signal });
+
+  labels.forEach((label, index) => {
+    label.addEventListener('pointerenter', () => setHoveredPin(index), { signal });
+    label.addEventListener('pointerleave', () => setHoveredPin(-1), { signal });
+    label.addEventListener('focus', () => setHoveredPin(index), { signal });
+    label.addEventListener('blur', () => setHoveredPin(-1), { signal });
+    label.addEventListener('click', event => {
+      event.stopPropagation();
+      const point = pinScreen[index];
+      if (!point.front) return;
+      const nearby = pickNearbyCities(projectedCities(), point.x, point.y);
+      if (NEARBY_CITY_PICKER_ENABLED && nearby.length > 1) openPicker(nearby, label);
+      else root.dispatchEvent(new CustomEvent('globe-pin-select', { detail: { index } }));
+    }, { signal });
+  });
 
   function render(now: number) {
     raf = 0;
@@ -316,10 +420,11 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
         targetRotation.copy(flight.to);
         camera.position.z = baseDistance;
         flight = null;
+        if (focusTarget !== null) arriveAtLocation();
       } else {
         if (flight.start < 0) flight.start = now;
         const t = Math.min(1, (now - flight.start) / flight.duration);
-        if (tourTarget !== null) {
+        if (focusTarget !== null) {
           // Fade out on approach; keep the outgoing story readable during takeoff.
           const fade = easeInOutCubic(Math.min(1, Math.max(0, (t - 0.35) / 0.65)));
           root.style.setProperty('--depart-opacity', String(1 - fade));
@@ -334,7 +439,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
           targetRotation.copy(flight.to);
           camera.position.z = baseDistance;
           flight = null;
-          if (tourTarget !== null) arriveAtStop();
+          if (focusTarget !== null) arriveAtLocation();
           if (shouldTrace) triggerTrace();
         } else {
           animating = true;
@@ -377,11 +482,13 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
 
     world.updateMatrixWorld(true);
     pins.forEach((pin, i) => {
-      const isSelected = i === selected;
-      const isHovered = i === hoveredPin;
-      pin.ring.visible = isSelected;
-      pin.hoverRing.visible = isHovered && !isSelected;
-      pin.mesh.material = isSelected || isHovered ? activeDotMaterial : dotMaterial;
+      const active = activeLocations.has(i) && isCity(i);
+      pin.mesh.visible = active;
+      const isSelected = i === selected && focusTarget === null;
+      const isHovered = i === hoveredPin && focusTarget === null;
+      pin.ring.visible = active && isSelected;
+      pin.hoverRing.visible = active && isHovered && !isSelected;
+      pin.mesh.material = isSelected || isHovered ? activeDotMaterial : touring ? mutedDotMaterial : dotMaterial;
       pin.mesh.scale.setScalar(isHovered ? 1.52 : isSelected ? 1.32 : 1);
     });
 
@@ -401,45 +508,69 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
       const longitude = THREE.MathUtils.degToRad(displayedSolarLongitude);
       sun.set(Math.cos(longitude), 0, -Math.sin(longitude)).applyQuaternion(world.quaternion);
     }
-    renderer.render(scene, camera);
-
     // One batched layout read (only when needed), then compositor-only writes.
     if (labelsDirty) measureLabels();
-    const occupied: { left: number; right: number; y: number }[] = [];
+    const occupied: LabelBox[] = [];
+    const points: { index: number; x: number; y: number }[] = [];
+    pins.forEach((pin, i) => {
+      pin.mesh.getWorldPosition(projected);
+      normal.copy(pin.normal).applyQuaternion(world.quaternion);
+      direction.copy(camera.position).sub(projected).normalize();
+      const front = activeLocations.has(i) && isCity(i) && normal.dot(direction) > 0.12;
+      projected.project(camera);
+      const x = (projected.x * 0.5 + 0.5) * width;
+      const y = (-projected.y * 0.5 + 0.5) * height;
+      const inBounds = x >= 22 && x <= width - 22 && y >= 22 && y <= height - 56;
+      pinScreen[i] = { x, y, front: front && inBounds, visible: false, left: 0, right: 0, top: 0, bottom: 0 };
+      if (front && inBounds) points.push({ index: i, x, y });
+    });
+    root.dataset.cityPins = String(points.length);
     const order = pins
       .map((_, i) => i)
-      .sort((a, b) => Number(b === selected) - Number(a === selected) || Number(b === hoveredPin) - Number(a === hoveredPin));
+      .sort((a, b) => Number(b === hoveredPin) - Number(a === hoveredPin) || Number(b === selected) - Number(a === selected));
 
     for (const i of order) {
       const pin = pins[i];
       const label = labels[i];
-      pin.mesh.getWorldPosition(projected);
-      normal.copy(pin.normal).applyQuaternion(world.quaternion);
-      direction.copy(camera.position).sub(projected).normalize();
-      const front = normal.dot(direction) > 0.12;
-      projected.project(camera);
-      const pinX = (projected.x * 0.5 + 0.5) * width;
-      const pinY = (-projected.y * 0.5 + 0.5) * height;
+      const p = pinScreen[i];
+      const { x: pinX, y: pinY } = p;
+      const front = p.front;
+      if (label.dataset.mapFront !== String(front)) label.dataset.mapFront = String(front);
+      if (front) {
+        const point = `${pinX.toFixed(1)},${pinY.toFixed(1)}`;
+        if (label.dataset.mapPoint !== point) label.dataset.mapPoint = point;
+      }
+      pin.mesh.visible = front;
+      pin.ring.visible = front && i === selected && focusTarget === null;
+      const hovered = i === hoveredPin && focusTarget === null;
+      pin.hoverRing.visible = front && !(i === selected && focusTarget === null);
+      pin.hoverRing.material = hovered ? hoverRingMaterial : outlineMaterial;
+      pin.hoverRing.scale.setScalar(hovered ? 1.12 : 0.62);
 
-      const left = pinX - LABEL_PIN_OFFSET;
-      const right = left + labelWidths[i];
       const isPriority = i === selected || i === hoveredPin;
-      const crowded = !isPriority && occupied.some(box => left < box.right + 8 && right + 8 > box.left && Math.abs(pinY - box.y) < 34);
-      const inBounds = pinX > 12 && right < width - 6 && pinY > 20 && pinY < height - 42;
-      const visible = front && !crowded && (isPriority || occupied.length < 7) && inBounds;
-      pinScreen[i] = { x: pinX, y: pinY, front, visible, left, right };
+      const placement = front && isPriority && focusTarget === null
+        ? placeMapLabel({ index: i, x: pinX, y: pinY }, labelWidths[i], LABEL_HALF_HEIGHT * 2,
+          { width, height }, points, occupied, labelPlacements[i]) : null;
+      const visible = placement !== null;
+      pinScreen[i] = { ...p, visible, left: placement?.left ?? 0, right: placement?.right ?? 0, top: placement?.top ?? 0, bottom: placement?.bottom ?? 0 };
 
       if (front && i === selected) updateTrace(pinX, pinY);
-      label.style.transform = `translate3d(${left.toFixed(1)}px, ${(pinY - LABEL_HALF_HEIGHT).toFixed(1)}px, 0)`;
+      if (placement) {
+        labelPlacements[i] = placement.key;
+        label.dataset.labelPlacement = placement.key;
+        label.style.transform = `translate3d(${placement.left.toFixed(1)}px, ${placement.top.toFixed(1)}px, 0)`;
+        labelLeaders[i].setAttribute('d', `M ${pinX.toFixed(1)} ${pinY.toFixed(1)} L ${placement.endX.toFixed(1)} ${placement.endY.toFixed(1)}`);
+        occupied.push(placement);
+      }
       if (labelVisible[i] !== visible) {
         labelVisible[i] = visible;
         label.style.opacity = visible ? '1' : '0';
+        labelLeaders[i].style.opacity = visible ? '1' : '0';
         label.tabIndex = visible ? 0 : -1;
         label.setAttribute('aria-hidden', String(!visible));
       }
-      if (visible) occupied.push({ left, right, y: pinY });
     }
-
+    renderer.render(scene, camera);
     frameCount++;
     if (!animating) {
       lastFrame = 0;
@@ -457,47 +588,55 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
   };
 
   function clearDeparture() {
-    tourTarget = null;
-    delete root.dataset.tourFlight;
+    focusTarget = null;
+    delete root.dataset.focusFlight;
+    delete root.dataset.focusTarget;
+    pendingSlug = null;
     root.style.removeProperty('--depart-opacity');
     root.style.removeProperty('--depart-y');
   }
 
   function stopTour() {
     clearTimeout(tourTimer);
-    if (tourTarget !== null) {
+    if (focusTarget !== null) {
       targetRotation.copy(world.quaternion);
       flight = null;
       clearDeparture();
       invalidate();
     }
     touring = false;
+    delete root.dataset.touring;
+    invalidate();
     tourButton.setAttribute('aria-pressed', 'false');
     tourButton.textContent = '▶ News tour';
   }
 
   function scheduleStop() {
+    const next = stops[(stops.indexOf(selected) + 1) % stops.length];
+    const slug = firstAvailableSlug(next);
+    if (!slug) return;
+    const image = root.querySelector<HTMLImageElement>(`[data-dispatch="${CSS.escape(slug)}"] img`);
+    if (image) image.loading = 'eager';
     tourTimer = setTimeout(() => {
-      const next = stops[(stops.indexOf(selected) + 1) % stops.length];
-      const slug = locations[next].stories[0].slug;
-      const image = root.querySelector<HTMLImageElement>(`[data-dispatch="${CSS.escape(slug)}"] img`);
-      if (image) image.loading = 'eager';
       clearTrace();
-      tourTarget = next;
-      root.dataset.tourFlight = 'true';
+      focusTarget = next;
+      pendingSlug = slug;
+      root.dataset.focusTarget = String(next);
+      root.dataset.focusFlight = 'true';
       focusCamera(false, true, next);
-      if (!flight) arriveAtStop();
+      if (!flight) arriveAtLocation();
     }, 4000);
   }
 
-  function arriveAtStop() {
-    if (tourTarget === null) return;
-    selected = tourTarget;
+  function arriveAtLocation() {
+    if (focusTarget === null) return;
+    selected = focusTarget;
+    const slug = pendingSlug ?? firstAvailableSlug(selected);
     clearDeparture();
-    showTourStory(locations[selected].stories[0].slug);
+    if (slug) showFocusedStory(slug);
     labelsDirty = true;
     status.textContent = `${locations[selected].location.label} in focus.`;
-    scheduleStop();
+    if (touring) scheduleStop();
   }
 
   function focusCamera(immediate = false, traceOnArrive = false, index = selected) {
@@ -526,28 +665,51 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
         if (traceOnArrive) triggerTrace();
       } else {
         const ratio = Math.min(angle / Math.PI, 1);
-        const duration = tourTarget !== null ? Math.round(950 + ratio * 350) : Math.round(900 + ratio * 850);
+        const duration = focusTarget !== null ? Math.round(950 + ratio * 350) : Math.round(900 + ratio * 850);
         const arc = mobile.matches ? 0 : Math.sin(Math.min(angle * 0.5, Math.PI * 0.5)) * Math.min(angle * 0.42, 0.92);
         flight = { from, to: goal, start: -1, duration, arc, traceOnArrive };
       }
     }
-    if (tourTarget === null) status.textContent = `${place.label} in focus.`;
+    if (focusTarget === null) status.textContent = `${place.label} in focus.`;
     lastFrame = 0;
     invalidate();
   }
 
-  root.addEventListener(
-    'dispatch-selected',
-    () => {
-      stopTour();
-      selected = Math.max(0, Number(root.dataset.selected) || 0);
-      labelsDirty = true; // the selected label switches to a bolder weight
-      clearTrace();
-      focusCamera(false, true);
-    },
-    { signal },
-  );
-  root.querySelector('.hero-copy')?.addEventListener('focusin', stopTour, { signal });
+  function firstAvailableSlug(index: number) {
+    return root.querySelector<HTMLElement>(`[data-location-panel="${index}"] [data-dispatch]:not([data-out-of-period="true"])`)?.dataset.dispatch;
+  }
+
+  root.addEventListener('globe-focus-request', event => {
+    const { index, slug } = (event as CustomEvent<{ index: number; slug: string }>).detail;
+    if (!activeLocations.has(index) || !locations[index]?.stories.some(story => story.slug === slug)) return;
+    closePicker();
+    stopTour();
+    setHoveredPin(-1);
+    clearTrace();
+    pendingSlug = slug;
+    focusTarget = index;
+    root.dataset.focusTarget = String(index);
+    root.dataset.focusFlight = 'true';
+    const image = root.querySelector<HTMLImageElement>(`[data-dispatch="${CSS.escape(slug)}"] img`);
+    if (image) image.loading = 'eager';
+    focusCamera(!inView || document.hidden, true, index);
+    if (!flight) arriveAtLocation();
+  }, { signal });
+  root.addEventListener('globe-period-change', () => {
+    closePicker();
+    stopTour();
+    activeLocations.clear();
+    for (const index of JSON.parse(root.dataset.activeLocations ?? '[]')) activeLocations.add(index);
+    stops = locations.map((_, index) => index).filter(index => activeLocations.has(index) && isCity(index));
+    selected = Number(root.dataset.selected);
+    setHoveredPin(-1);
+    labelsDirty = true;
+    clearTrace();
+    tourButton.disabled = motion.matches || !ready || contextLost || stops.length < 2;
+    if (selected >= 0) focusCamera(true, false);
+    invalidate();
+  }, { signal });
+  heroCopy.addEventListener('focusin', () => { if (touring) stopTour(); }, { signal });
 
   function resize() {
     const bounds = stage.getBoundingClientRect();
@@ -668,13 +830,17 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
         stopTour();
         status.textContent = 'News tour paused.';
       } else {
+        closePicker();
         if (exploring) setExploring(false);
         touring = true;
+        root.dataset.touring = 'true';
+        setHoveredPin(-1);
         inertia = false;
         tourButton.textContent = 'Ⅱ Pause tour';
         tourButton.setAttribute('aria-pressed', 'true');
         status.textContent = 'News tour playing.';
-        scheduleStop();
+        if (focusTarget === null) scheduleStop();
+        invalidate();
       }
     },
     { signal },
@@ -694,6 +860,8 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
     'pointerdown',
     event => {
       if (!ready || contextLost || event.button !== 0) return;
+      closePicker();
+      pendingTap = null;
       inertia = false;
       velocity.pitch = 0;
       velocity.yaw = 0;
@@ -773,18 +941,30 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
           invalidate();
         }
       } else {
-        const hit = pickPin(event.clientX, event.clientY);
-        if (hit >= 0) root.dispatchEvent(new CustomEvent('globe-pin-select', { detail: { index: hit } }));
+        pendingTap = { x: event.clientX, y: event.clientY };
       }
       canvas.style.cursor = pickPin(event.clientX, event.clientY) >= 0 ? 'pointer' : 'grab';
     },
     { signal },
   );
 
+  // Let the native click target settle before changing mobile layout or scrolling.
+  // Opening on pointerup lets the following compatibility click hit a newly moved option.
+  canvas.addEventListener('click', () => {
+    const tap = pendingTap;
+    pendingTap = null;
+    if (!tap || !ready || contextLost) return;
+    const bounds = stage.getBoundingClientRect();
+    const nearby = pickNearbyCities(projectedCities(), tap.x - bounds.left, tap.y - bounds.top);
+    if (NEARBY_CITY_PICKER_ENABLED && nearby.length > 1) openPicker(nearby);
+    else if (nearby.length > 0) root.dispatchEvent(new CustomEvent('globe-pin-select', { detail: { index: nearby[0] } }));
+  }, { signal });
+
   for (const type of ['pointercancel', 'lostpointercapture'] as const) {
     canvas.addEventListener(
       type,
       () => {
+        if (pointer) pendingTap = null;
         pointer = null;
         canvas.style.cursor = hoveredPin >= 0 ? 'pointer' : 'grab';
       },
@@ -826,6 +1006,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
         camera.position.z = baseDistance;
         flight = null;
       }
+      if (motion.matches) focusCamera(true, false);
       tourButton.disabled = motion.matches || !ready || contextLost || stops.length < 2;
       invalidate();
     },
@@ -973,6 +1154,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
   return () => {
     if (disposed) return;
     disposed = true;
+    closePicker();
     stopTour();
     flight = null;
     inertia = false;
@@ -983,7 +1165,7 @@ export function mountCinematicGlobe(root: HTMLElement, locations: GlobeLocation[
     resizeObserver.disconnect();
     observer.disconnect();
     const geometries = new Set<THREE.BufferGeometry>([sphere, dotGeometry, ringGeometry]);
-    const materials = new Set<THREE.Material>([dotMaterial, activeDotMaterial, ringMaterial, hoverRingMaterial]);
+    const materials = new Set<THREE.Material>([dotMaterial, mutedDotMaterial, activeDotMaterial, ringMaterial, hoverRingMaterial, outlineMaterial]);
     scene.traverse(object => {
       const mesh = object as THREE.Mesh;
       if (mesh.geometry) geometries.add(mesh.geometry);

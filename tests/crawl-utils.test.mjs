@@ -148,6 +148,24 @@ describe('crawl-utils', () => {
     expect(result.filter((a) => a.featured).length).toBeLessThanOrEqual(4);
   });
 
+  it('replaces successful source feeds independently of the separate globe archive', () => {
+    const story = (slug, ageInDays, location) => ({
+      id: slug, slug, title: `Dispatch ${slug}`, excerpt: 'Reporting excerpt',
+      bodyHtml: '<p>Reporting excerpt</p>', hasFullContent: true, category: 'world',
+      source: 'Example News', sourceLang: 'en', author: 'Staff',
+      publishedAt: new Date(Date.now() - ageInDays * 86_400_000).toISOString(),
+      image: null, originalUrl: `https://example.com/${slug}`, readingTime: 2, featured: false, location,
+    });
+    const location = {
+      label: 'Tokyo, Japan', countryCode: 'JP', lat: 35.68, lon: 139.76, precision: 'city',
+      evidence: { text: 'Reporting from Tokyo', sourceUrl: 'https://example.com/tokyo' },
+    };
+    const actual = mergeAndBalanceArticles([story('fresh', 0)], [
+      story('located', 2, location), story('expired', 8, location), story('no-place', 1),
+    ], 5);
+    expect(actual.map(item => item.slug)).toEqual(['fresh']);
+  });
+
   it('upgrades low-res BBC, Tuoi Tre, and DEV.to image URLs while preserving signed CDN URLs', () => {
     expect(
       upgradeImageUrl('https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ac8/live/hero.jpg')

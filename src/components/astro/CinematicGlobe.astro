@@ -10,9 +10,11 @@ const city = (label: string) => {
   return label.split(',')[0];
 };
 const initial = Math.max(0, locations.findIndex(group => city(group.location.label) === 'Tokyo'));
+const cityCount = locations.filter(group => group.location.precision !== 'country').length;
+const countryCount = locations.length - cityCount;
 const date = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 ---
-<div class="cinematic-globe" id="cinematic-globe" data-state="loading" data-initial={initial} data-selected={initial} data-island="webgl" data-island-label="Three.js · verified reporting locations">
+<div class="cinematic-globe" id="cinematic-globe" data-state="loading" data-initial={initial} data-selected={initial} data-island="webgl" data-island-label="Three.js · reported cities and country coverage">
   <link rel="preload" as="image" href="/globe-lab/earth-day.jpg" fetchpriority="high" />
   <link rel="preload" as="image" href="/globe-lab/earth-night.jpg" />
   <script type="application/json" data-globe-data set:html={JSON.stringify(locations).replace(/</g, '\\u003c')} />
@@ -20,8 +22,9 @@ const date = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', 
     <div class="scene-stage" id="scene-stage">
       <div class="earth-fallback" aria-hidden="true"></div>
       <div class="globe-loader" aria-hidden="true"><span class="globe-loader-ring"></span><span class="globe-loader-text">Loading the Earth</span></div>
-      <canvas id="globe-canvas" tabindex="-1" aria-label="Interactive Earth. Drag or use arrow keys to rotate."></canvas>
-      {locations.map((group, index) => <button class="map-location" data-map-location={index} data-globe-control type="button" tabindex="-1" aria-hidden="true" disabled>{city(group.location.label)}</button>)}
+      <canvas id="globe-canvas" tabindex="-1" aria-describedby={locations.length ? 'globe-map-help' : undefined} aria-label="Interactive Earth. Drag or use arrow keys to rotate."></canvas>
+      <svg class="map-label-leaders" aria-hidden="true">{locations.map((_, index) => <path data-map-leader={index} />)}</svg>
+      {locations.map((group, index) => <button class="map-location" data-map-location={index} data-globe-control type="button" tabindex="-1" aria-hidden="true" aria-label={`${city(group.location.label)} · View dispatches`} disabled><span data-map-city>{city(group.location.label)}</span><span class="map-action" data-map-action aria-hidden="true"><svg width="12" height="12" viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M3 3h8v8" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" /></svg></span></button>)}
        <div class="scene-controls">
          <button id="tour-toggle" data-globe-control type="button" aria-pressed="false" disabled>▶ News tour</button>
          <button id="explore-toggle" data-globe-control type="button" aria-pressed="false" aria-controls="explore-tools" disabled>Explore</button>
@@ -40,14 +43,21 @@ const date = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', 
     <svg class="dispatch-trace" aria-hidden="true"><path data-trace pathLength="1" /></svg>
     <div class="hero-copy">
       <p class="edition-kicker">World Edition</p>
+      <section id="pin-picker" class="pin-picker" hidden aria-labelledby="nearby-city-heading">
+        <div class="pin-picker-heading"><h2 id="nearby-city-heading">Nearby cities</h2><button type="button" data-close-pin-picker aria-label="Close nearby cities">×</button></div>
+        <p>Choose a city to see its dispatches.</p>
+        <div data-pin-picker-options></div>
+      </section>
+      <div class="dispatch-content">
       {locations.map((group, index) => <div data-location-panel={index} hidden={index !== initial}>
         <h1>{city(group.location.label)}<span>.</span></h1>
+        {group.location.precision === 'country' && <p class="edition-kicker">Country report · city not specified</p>}
         {group.stories.map((story, storyIndex) => <article data-dispatch={story.slug} hidden={index !== initial || storyIndex !== 0}>
           <h2><a href={`/article/${story.slug}`}>{story.title}</a></h2>
           <a class="read-dispatch" href={`/article/${story.slug}`}>Read dispatch <span aria-hidden="true">↗</span></a>
           <figure>
             <a class="dispatch-image news-image-frame" data-fallback-label={story.title} href={`/article/${story.slug}`} aria-label={`Read ${story.title}`}>
-              <img src={story.cover} alt="" width="640" height="320" referrerpolicy="no-referrer" data-news-image loading={index === initial && !storyIndex ? 'eager' : 'lazy'} style={index === initial && !storyIndex ? `view-transition-name:cover-${story.slug}` : undefined} />
+              <img src={story.cover} alt="" width="640" height="320" referrerpolicy="no-referrer" data-news-image loading={index === initial && !storyIndex ? 'eager' : 'lazy'} />
             </a>
             <figcaption>{story.source} · <time datetime={story.publishedAt}>{date.format(new Date(story.publishedAt))}</time> · {story.readingTime} min read</figcaption>
           </figure>
@@ -57,11 +67,32 @@ const date = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', 
         </nav>}
       </div>)}
       {!locations.length && <><h1>World Edition.</h1><a class="read-dispatch" href="/news">Read the newsroom ↗</a></>}
+      </div>
     </div>
   </section>
+  {locations.length > 0 && <div class="globe-period" role="group" aria-label="Reporting period">
+    <button type="button" data-globe-period="14d" aria-pressed="true">Past 14 days</button>
+    <button type="button" data-globe-period="48h" aria-pressed="false">Latest 48 hours</button>
+    <span class="map-help" id="globe-map-help"><span class="map-help-pointer">Hover a point for its city · Click to view dispatches</span><span class="map-help-touch">Tap a point to view dispatches</span></span>
+    <span data-period-empty hidden>No located dispatches in this period. Choose past 14 days.</span>
+  </div>}
   {locations.length > 0 && <nav class="location-selector" aria-label="Choose a reporting location">
-    {locations.map((group, index) => <button type="button" data-select-location={index} aria-pressed={index === initial}>{city(group.location.label)}</button>)}
+    <span class="location-count">{cityCount} city pins · past 14 days</span>
+    <div class="location-rail">
+      <button class="location-step" type="button" data-location-step="-1" aria-label="Previous cities" aria-controls="city-location-list" disabled><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m10 4-4 4 4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+      <div class="location-scroll" id="city-location-list" tabindex="0" role="group" aria-label="Reporting cities">
+        {locations.map((group, index) => group.location.precision !== 'country' && <button type="button" data-select-location={index} aria-pressed={index === initial}>{city(group.location.label)}</button>)}
+      </div>
+      <button class="location-step" type="button" data-location-step="1" aria-label="Next cities" aria-controls="city-location-list" disabled><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m6 4 4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+    </div>
   </nav>}
+  {countryCount > 0 && <details class="country-reports">
+    <summary>Country reports <span data-country-count>· {countryCount} countries</span></summary>
+    <p>These reports identify a country but no specific city. They are available here without a city pin.</p>
+    <nav aria-label="Choose country reports">
+      {locations.map((group, index) => group.location.precision === 'country' && <button type="button" data-select-location={index} aria-pressed={index === initial}>{group.location.label}</button>)}
+    </nav>
+  </details>}
   <noscript><style is:inline>.cinematic-globe .location-selector,.cinematic-globe .story-switch,.cinematic-globe .globe-loader{display:none}.cinematic-globe .earth-fallback{display:block}</style><details><summary>All reporting locations</summary>
     {locations.map(group => <section><strong>{city(group.location.label)}</strong><ul>{group.stories.map(story => <li><a href={`/article/${story.slug}`}>{story.title}</a></li>)}</ul></section>)}
   </details></noscript>

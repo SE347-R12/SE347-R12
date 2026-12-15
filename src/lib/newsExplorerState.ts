@@ -13,6 +13,7 @@ export const VALID_EXPLORER_CATEGORIES = new Set([
 export interface ExplorerState {
   category: string;
   source: string;
+  country: string;
   query: string;
   page: number;
   saved: boolean;
@@ -21,6 +22,7 @@ export interface ExplorerState {
 export const DEFAULT_EXPLORER_STATE: ExplorerState = {
   category: 'all',
   source: 'all',
+  country: 'all',
   query: '',
   page: 1,
   saved: false,
@@ -36,7 +38,8 @@ function parsePositivePage(raw: string | null): number {
 
 export function parseExplorerState(
   params: URLSearchParams,
-  sources: string[]
+  sources: string[],
+  countries: string[] = []
 ): ExplorerState {
   const rawCategory = (params.get('category') || 'all').trim();
   const category = VALID_EXPLORER_CATEGORIES.has(rawCategory) ? rawCategory : 'all';
@@ -44,12 +47,14 @@ export function parseExplorerState(
   const rawSource = params.get('source') || 'all';
   const sourceSet = new Set(sources);
   const source = rawSource !== 'all' && sourceSet.has(rawSource) ? rawSource : 'all';
+  const rawCountry = params.get('country')?.toUpperCase() ?? '';
+  const country = countries.includes(rawCountry) ? rawCountry : 'all';
 
   const query = params.get('q') ?? '';
   const page = parsePositivePage(params.get('page'));
   const saved = params.get('saved') === '1';
 
-  return { category, source, query, page, saved };
+  return { category, source, country, query, page, saved };
 }
 
 export function serializeExplorerState(state: ExplorerState): URLSearchParams {
@@ -59,6 +64,9 @@ export function serializeExplorerState(state: ExplorerState): URLSearchParams {
   }
   if (state.source && state.source !== 'all') {
     params.set('source', state.source);
+  }
+  if (/^[A-Z]{2}$/.test(state.country)) {
+    params.set('country', state.country);
   }
   const normalizedQuery = state.query.trim();
   if (normalizedQuery) {

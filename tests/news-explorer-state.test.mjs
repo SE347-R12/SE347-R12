@@ -34,6 +34,7 @@ describe('newsExplorerState', () => {
     const state = {
       category: 'world',
       source: 'BBC News',
+      country: 'VN',
       query: 'Việt Nam & AI',
       page: 2,
       saved: true,
@@ -43,8 +44,9 @@ describe('newsExplorerState', () => {
     expect(serialized.toString()).toContain('saved=1');
     expect(serialized.toString()).toContain('page=2');
 
-    const parsed = parseExplorerState(new URLSearchParams(serialized.toString()), SOURCES);
+    const parsed = parseExplorerState(new URLSearchParams(serialized.toString()), SOURCES, ['VN', 'JP']);
     expect(parsed).toEqual(state);
+    expect(parseExplorerState(new URLSearchParams('country=BR'), SOURCES, ['VN']).country).toBe('all');
 
     expect(serializeExplorerState(DEFAULT_EXPLORER_STATE).toString()).toBe('');
   });

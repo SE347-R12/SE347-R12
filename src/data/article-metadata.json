@@ -46,7 +46,18 @@
     "category": "technology"
   },
   "31-chinese-nationals-go-on-trial-in-vietnam-for-posing-as-women-online-t-77b266": {
-    "category": "vietnam"
+    "category": "vietnam",
+    "location": {
+      "label": "Ho Chi Minh City, Vietnam",
+      "countryCode": "VN",
+      "lat": 10.82,
+      "lon": 106.63,
+      "precision": "city",
+      "evidence": {
+        "text": "31 Chinese nationals went on trial in Ho Chi Minh City on Tuesday, accused of posing as women on dating apps to lure Japanese men into fake shopping and cryptocurrency schemes that took more than 87 million yen (US$542,000).",
+        "sourceUrl": "https://e.vnexpress.net/news/news/crime/31-chinese-nationals-go-on-trial-in-vietnam-for-posing-as-women-online-to-scam-japanese-men-seeking-love-5153895.html"
+      }
+    }
   },
   "vietnamese-physicist-returns-home-from-us-under-hanoi-talent-program-22e739": {
     "category": "vietnam"
@@ -100,6 +111,20 @@
     "category": "vietnam"
   },
   "japanese-sushi-chain-hama-sushi-opens-first-singapore-outlet-with-two-mo-762b05": {
+    "category": "culture",
+    "location": {
+      "label": "Singapore",
+      "countryCode": "SG",
+      "lat": 1.35,
+      "lon": 103.82,
+      "precision": "city",
+      "evidence": {
+        "text": "Hama-Sushi, Japan’s largest sushi chain, is launching its first store in Singapore at the Pasir Ris Mall.",
+        "sourceUrl": "https://e.vnexpress.net/news/business/companies/japanese-sushi-chain-hama-sushi-opens-first-singapore-outlet-with-two-more-planned-5153705.html"
+      }
+    }
+  },
+  "malaysian-billionaire-lee-yeow-seng-s-ioi-properties-reportedly-eyes-50--45158b": {
     "category": "world",
     "location": {
       "label": "Singapore",
@@ -108,13 +133,10 @@
       "lon": 103.82,
       "precision": "city",
       "evidence": {
-        "text": "Japanese sushi chain Hama-Sushi opens first Singapore outlet, with two more planned. Hama-Sushi, Japan’s largest sushi chain, is launching its first store in Singapore at the Pasir Ris Mall.",
-        "sourceUrl": "https://e.vnexpress.net/news/business/companies/japanese-sushi-chain-hama-sushi-opens-first-singapore-outlet-with-two-more-planned-5153705.html"
+        "text": "Malaysian billionaire Lee Yeow Seng's IOI Properties is reportedly conducting exclusive due diligence for a 50% stake in the Frasers Tower office building in Singapore's prime central business district (CBD).",
+        "sourceUrl": "https://e.vnexpress.net/news/business/property/malaysian-billionaire-lee-yeow-seng-s-ioi-properties-reportedly-eyes-50-stake-in-prime-singapore-office-tower-5153632.html"
       }
     }
-  },
-  "malaysian-billionaire-lee-yeow-seng-s-ioi-properties-reportedly-eyes-50--45158b": {
-    "category": "world"
   },
   "dbs-ceo-tan-su-shan-leads-3-singaporeans-on-forbes-2026-world-s-most-pow-3374cd": {
     "category": "world"
@@ -153,7 +175,18 @@
     "category": "vietnam"
   },
   "china-s-record-breaking-glass-cliff-walk-takes-thrill-seekers-300-m-abov-a2c0cb": {
-    "category": "culture"
+    "category": "culture",
+    "location": {
+      "label": "Xinxiang, China",
+      "countryCode": "CN",
+      "lat": 35.3,
+      "lon": 113.93,
+      "precision": "city",
+      "evidence": {
+        "text": "With nothing but transparent glass between their feet and a drop of more than 300 m, visitors put their nerves to the test at the Baoquan Scenic Area in Xinxiang, central China's Henan Province.",
+        "sourceUrl": "https://e.vnexpress.net/news/travel/places/china-s-record-breaking-glass-cliff-walk-takes-thrill-seekers-300-m-above-stunning-gorge-5153160.html"
+      }
+    }
   },
   "irish-traveler-spends-108-000-visiting-193-countries-6f3d68": {
     "category": "culture"
@@ -238,5 +271,267 @@
         "sourceUrl": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1"
       }
     }
+  },
+  "hanoi-swelters-through-34-degree-winter-be4ef8": {
+    "category": "vietnam",
+    "location": {
+      "label": "Hanoi, Vietnam",
+      "countryCode": "VN",
+      "lat": 21.03,
+      "lon": 105.85,
+      "precision": "city",
+      "evidence": {
+        "text": "Hanoi is experiencing unusually warm weather this December, with temperatures reaching 34 degrees Celsius, dampening sales of winter clothing, forcing households to turn their air conditioners back on and leaving outdoor workers exhausted.",
+        "sourceUrl": "https://e.vnexpress.net/news/life/trend/hanoi-swelters-through-34-degree-winter-5154138.html"
+      }
+    }
+  },
+  "ho-chi-minh-city-urged-to-let-factories-hire-50-000-foreign-workers-as-t-6434ce": {
+    "category": "vietnam",
+    "location": {
+      "label": "Ho Chi Minh City, Vietnam",
+      "countryCode": "VN",
+      "lat": 10.82,
+      "lon": 106.63,
+      "precision": "city",
+      "evidence": {
+        "text": "A business group in Ho Chi Minh City has proposed that the city pilot the recruitment of around 50,000 foreign workers to ease labor shortages in some manufacturing industries.",
+        "sourceUrl": "https://e.vnexpress.net/news/news/ho-chi-minh-city-urged-to-let-factories-hire-50-000-foreign-workers-as-they-struggle-to-fill-jobs-5154322.html"
+      }
+    }
+  },
+  "300m-malaysian-superyacht-docks-on-saigon-river-cc2693": {
+    "category": "vietnam",
+    "location": {
+      "label": "Ho Chi Minh City, Vietnam",
+      "countryCode": "VN",
+      "lat": 10.82,
+      "lon": 106.63,
+      "precision": "city",
+      "evidence": {
+        "text": "The 119-meter Motor Yacht A, valued at an estimated US$300 million, has been docked at Saigon Port since Dec. 3 and drawing the attention of yacht enthusiasts.",
+        "sourceUrl": "https://e.vnexpress.net/news/travel/300m-malaysian-superyacht-docks-on-saigon-river-5153986.html"
+      }
+    }
+  },
+  "park-hyatt-opens-first-resort-in-vietnam-on-phu-quoc-372c22": {
+    "category": "vietnam",
+    "location": {
+      "label": "Phu Quoc, Vietnam",
+      "countryCode": "VN",
+      "lat": 10.22,
+      "lon": 103.96,
+      "precision": "city",
+      "evidence": {
+        "text": "Park Hyatt Phu Quoc opened on Tuesday, featuring a 65-hectare beachfront estate inspired by traditional Vietnamese villages, with cultural, culinary, and wellness experiences rooted in local island life.",
+        "sourceUrl": "https://e.vnexpress.net/news/travel/park-hyatt-opens-first-resort-in-vietnam-on-phu-quoc-5153905.html"
+      }
+    }
+  },
+  "woman-faces-charges-for-hiding-7-bangladeshi-visa-overstayers-on-vietnam-ebb211": {
+    "category": "vietnam",
+    "location": {
+      "label": "Phu Quoc, Vietnam",
+      "countryCode": "VN",
+      "lat": 10.22,
+      "lon": 103.96,
+      "precision": "city",
+      "evidence": {
+        "text": "A woman on Phu Quoc kept seven Bangladeshi workers on her payroll after their visas expired, housed them and helped them hide when police came to check, investigators say.",
+        "sourceUrl": "https://e.vnexpress.net/news/news/crime/woman-faces-charges-for-hiding-7-bangladeshi-visa-overstayers-on-vietnam-s-phu-quoc-island-5154195.html"
+      }
+    }
+  },
+  "world-bank-adb-lift-vietnam-s-2026-gdp-growth-forecasts-to-9-or-higher-2a4b5c": {
+    "category": "vietnam",
+    "location": {
+      "label": "Vietnam",
+      "countryCode": "VN",
+      "lat": 14.06,
+      "lon": 108.28,
+      "precision": "country",
+      "evidence": {
+        "text": "The World Bank and Asian Development Bank (ADB) on Wednesday raised their forecasts for Vietnam's economic growth in 2026 to 9.2% and 9%, respectively.",
+        "sourceUrl": "https://e.vnexpress.net/news/business/economy/world-bank-adb-lift-vietnam-s-2026-gdp-growth-forecasts-to-9-or-higher-5154295.html"
+      }
+    }
+  },
+  "these-10-vietnamese-universities-attract-the-most-foreign-lecturers-a78656": {
+    "category": "vietnam",
+    "location": {
+      "label": "Vietnam",
+      "countryCode": "VN",
+      "lat": 14.06,
+      "lon": 108.28,
+      "precision": "country",
+      "evidence": {
+        "text": "More than 4,200 foreign lecturers came to Vietnam for academic exchanges, work, and research over a five-year period, with Vietnam National University-Ho Chi Minh City attracting the largest share.",
+        "sourceUrl": "https://e.vnexpress.net/news/news/education/these-10-vietnamese-universities-attract-the-most-foreign-lecturers-5154298.html"
+      }
+    }
+  },
+  "monthong-durian-prices-hit-6-per-kilogram-as-year-end-demand-rises-968bbd": {
+    "category": "vietnam",
+    "location": {
+      "label": "Vietnam",
+      "countryCode": "VN",
+      "lat": 14.06,
+      "lon": 108.28,
+      "precision": "country",
+      "evidence": {
+        "text": "Durian prices in Vietnam’s Mekong Delta have surged 30-55% since the peak harvest season in September, with top-grade Monthong durians fetching up to VND155,000 (US$6) per kilogram at warehouses.",
+        "sourceUrl": "https://e.vnexpress.net/news/business/economy/monthong-durian-prices-hit-6-per-kilogram-as-year-end-demand-rises-5154056.html"
+      }
+    }
+  },
+  "kyoto-approves-dual-bus-fares-to-counter-overtourism-99fd96": {
+    "category": "world",
+    "location": {
+      "label": "Kyoto, Japan",
+      "countryCode": "JP",
+      "lat": 35.01,
+      "lon": 135.77,
+      "precision": "city",
+      "evidence": {
+        "text": "Kyoto's city assembly passed a plan on Tuesday to introduce a dual-pricing system for municipal buses, charging non-residents higher fares as the historic Japanese locale grapples with a surge in tourists.",
+        "sourceUrl": "https://e.vnexpress.net/news/news/traffic/kyoto-approves-dual-bus-fares-to-counter-overtourism-5154202.html"
+      }
+    }
+  },
+  "two-dead-at-japan-dental-clinic-after-reports-of-gunfire-media-bf83b6": {
+    "category": "world",
+    "location": {
+      "label": "Hiroshima, Japan",
+      "countryCode": "JP",
+      "lat": 34.39,
+      "lon": 132.46,
+      "precision": "city",
+      "evidence": {
+        "text": "Two people were dead after a suspected shooting Wednesday at a dental clinic in the western Japanese city of Hiroshima, police and media said.",
+        "sourceUrl": "https://e.vnexpress.net/news/news/crime/two-dead-at-japan-dental-clinic-after-reports-of-gunfire-media-5154141.html"
+      }
+    }
+  },
+  "singapore-charges-resorts-world-sentosa-casino-manager-two-others-in-mon-cc3c6b": {
+    "category": "world",
+    "location": {
+      "label": "Singapore",
+      "countryCode": "SG",
+      "lat": 1.35,
+      "lon": 103.82,
+      "precision": "city",
+      "evidence": {
+        "text": "A casino manager and two others were charged Wednesday following their arrests for suspected money laundering in a Singapore police operation that seized over S$11 million (US$8.5 million) in assets.",
+        "sourceUrl": "https://e.vnexpress.net/news/business/companies/singapore-charges-resorts-world-sentosa-casino-manager-two-others-in-money-laundering-probe-5154276.html"
+      }
+    }
+  },
+  "brazilian-beauty-queen-thamires-nogueira-found-dead-three-days-after-pag-630c13": {
+    "category": "world",
+    "location": {
+      "label": "Fortaleza, Brazil",
+      "countryCode": "BR",
+      "lat": -3.73,
+      "lon": -38.52,
+      "precision": "city",
+      "evidence": {
+        "text": "Thamires Nogueira, 26, was found dead in her apartment in Fortaleza, Brazil, three days after competing in the Miss Ceará Supranational 2027 final.",
+        "sourceUrl": "https://e.vnexpress.net/news/life/celebrities/brazilian-beauty-queen-thamires-nogueira-found-dead-three-days-after-pageant-final-5153624.html"
+      }
+    }
+  },
+  "diana-s-iconic-revenge-dress-sells-for-5-8m-at-new-york-auction-63dae1": {
+    "location": {
+      "label": "New York, United States",
+      "countryCode": "US",
+      "lat": 40.71,
+      "lon": -74.01,
+      "precision": "city",
+      "evidence": {
+        "text": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  "texas-a-m-university-opens-space-institute-near-nasa-johnson-fdfd48": {
+    "location": {
+      "label": "Houston, United States",
+      "countryCode": "US",
+      "lat": 29.76,
+      "lon": -95.37,
+      "precision": "city",
+      "evidence": {
+        "text": "The future of space exploration is taking shape in Houston.   The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight.  The institut",
+        "sourceUrl": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/"
+      }
+    }
+  },
+  "russian-court-sentences-american-to-10-years-in-prison-on-drug-charge-5b3183": {
+    "location": {
+      "label": "Moscow, Russia",
+      "countryCode": "RU",
+      "lat": 55.76,
+      "lon": 37.62,
+      "precision": "city",
+      "evidence": {
+        "text": "The court identified the man as Henry Joseph Ramos and said that he had been detained at a Moscow airport in March.",
+        "sourceUrl": "https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html"
+      }
+    }
+  },
+  "houthi-attack-on-kingdom-tower-in-saudi-arabia-injures-13-officials-say-104951": {
+    "location": {
+      "label": "Riyadh, Saudi Arabia",
+      "countryCode": "SA",
+      "lat": 24.71,
+      "lon": 46.68,
+      "precision": "city",
+      "evidence": {
+        "text": "The attack on Kingdom Tower was the latest in a string of aerial assaults on Riyadh, the Saudi capital. The militia said the strikes were retaliation for Saudi attacks in Yemen.",
+        "sourceUrl": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html"
+      }
+    }
+  },
+  "malaysian-influencer-apologizes-for-lyrics-about-pregnancy-pulls-lunar-n-faa5b4": {
+    "category": "culture"
+  },
+  "ex-singapore-airlines-flight-attendant-recalls-crew-s-list-of-10-most-fe-96437b": {
+    "category": "culture"
+  },
+  "thai-teen-found-in-suitcase-may-have-been-alive-when-put-inside-police-s-079fe7": {
+    "category": "world"
+  },
+  "south-korea-to-ease-visa-rules-for-three-asian-countries-319e12": {
+    "category": "world"
+  },
+  "80-year-old-hong-kong-singer-law-kar-ying-conquers-china-s-sacred-mount--cb0563": {
+    "category": "culture"
+  },
+  "japan-hong-kong-airports-hit-by-check-in-system-glitches-ce3f50": {
+    "category": "world"
+  },
+  "korean-tourists-praised-for-lifting-trapped-suv-from-snow-covered-ditch--90d810": {
+    "category": "culture"
+  },
+  "dbs-ceo-tan-su-shan-picks-hong-kong-as-top-investment-market-for-2027-b2c8ec": {
+    "category": "world"
+  },
+  "directors-of-singapore-s-eight-korean-bbq-operator-fined-147-000-for-ill-e72d2c": {
+    "category": "world"
+  },
+  "bethlehem-turns-to-locals-as-foreign-visitors-stay-away-34d8a1": {
+    "category": "world"
+  },
+  "vietnam-us-wrap-up-reciprocal-trade-negotiations-5b321d": {
+    "category": "vietnam"
+  },
+  "gold-prices-dip-0-37-343cf6": {
+    "category": "vietnam"
+  },
+  "dollar-slides-against-dong-deeea6": {
+    "category": "vietnam"
+  },
+  "english-language-school-chain-ames-confirms-closure-of-15-centers-across-a79d7d": {
+    "category": "vietnam"
   }
 }

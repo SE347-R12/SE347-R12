@@ -98,6 +98,11 @@
 }
 
 /* Nonblocking ClientRouter top progress bar */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 120ms;
+}
+
 .navigation-progress {
   position: fixed;
   top: 0;
@@ -126,6 +131,11 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+  }
+
   .navigation-progress,
   .navigation-progress[data-state='loading'],
   .navigation-progress[data-state='finishing'] {
