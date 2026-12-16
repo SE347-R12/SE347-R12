@@ -1,5 +1,730 @@
 [
   {
+    "id": "israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know-75a521",
+    "slug": "israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know-75a521",
+    "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+    "excerpt": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.",
+    "bodyHtml": "<p>The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-16T20:08:52.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Syria",
+      "countryCode": "SY",
+      "lat": 34.8,
+      "lon": 38.99,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-preside-645bc4",
+    "slug": "pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-preside-645bc4",
+    "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
+    "excerpt": "The pope urged President Herzog to resume efforts at diplomatic dialogue and work towards a 'just and lasting peace'.",
+    "bodyHtml": "<p>The pope urged President Herzog to resume efforts at diplomatic dialogue and work towards a 'just and lasting peace'.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-16T20:04:59.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Gaza",
+      "countryCode": "PS",
+      "lat": 31.5,
+      "lon": 34.47,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "film-on-hind-rajab-s-killing-in-gaza-makes-oscars-shortlist-510d12",
+    "slug": "film-on-hind-rajab-s-killing-in-gaza-makes-oscars-shortlist-510d12",
+    "title": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
+    "excerpt": "Close Your Eyes Hind, co-produced by Al Jazeera, is one of 15 films in contention for best live action short.",
+    "bodyHtml": "<p>Close Your Eyes Hind, co-produced by Al Jazeera, is one of 15 films in contention for best live action short.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-16T19:53:55.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Gaza",
+      "countryCode": "PS",
+      "lat": 31.5,
+      "lon": 34.47,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "new-york-ag-probes-nvidia-board-on-ceo-s-affair-15c4b7",
+    "slug": "new-york-ag-probes-nvidia-board-on-ceo-s-affair-15c4b7",
+    "title": "New York AG probes Nvidia board on CEO’s affair",
+    "excerpt": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs.",
+    "bodyHtml": "<p>AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-16T19:24:52.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "New York",
+      "countryCode": "US",
+      "lat": 40.71,
+      "lon": -74.01,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "New York AG probes Nvidia board on CEO’s affair",
+        "sourceUrl": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "us-states-sue-openai-anthropic-and-google-to-stop-ultrahazardous-ai-79b4c1",
+    "slug": "us-states-sue-openai-anthropic-and-google-to-stop-ultrahazardous-ai-79b4c1",
+    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+    "excerpt": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+    "bodyHtml": "<p>They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.</p>",
+    "hasFullContent": false,
+    "category": "technology",
+    "source": "BBC Technology",
+    "sourceLang": "en",
+    "author": "BBC Technology",
+    "publishedAt": "2026-12-16T19:05:16.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "conjoined-babies-die-as-israeli-restrictions-delay-gaza-evacuation-611fb4",
+    "slug": "conjoined-babies-die-as-israeli-restrictions-delay-gaza-evacuation-611fb4",
+    "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+    "excerpt": "Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their transfer abroad for separation surgery",
+    "bodyHtml": "<p>Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their transfer abroad for separation surgery</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-16T18:53:17.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Gaza",
+      "countryCode": "PS",
+      "lat": 31.5,
+      "lon": 34.47,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qa-3517e3",
+    "slug": "psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qa-3517e3",
+    "title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
+    "excerpt": "Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain's 2-0 win over Mamelodi Sundowns of South Africa.",
+    "bodyHtml": "<p>Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain's 2-0 win over Mamelodi Sundowns of South Africa.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-16T18:23:42.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Qatar",
+      "countryCode": "QA",
+      "lat": 25.4,
+      "lon": 51.2,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
+        "sourceUrl": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "us-prosecutors-re-file-child-sex-abuse-charges-against-actor-timothy-bus-9acffa",
+    "slug": "us-prosecutors-re-file-child-sex-abuse-charges-against-actor-timothy-bus-9acffa",
+    "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+    "excerpt": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
+    "bodyHtml": "<p>The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-16T18:10:29.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d9d2/live/ddd16cc0-c9b1-11f1-a04a-83cd2533e4f9.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "war-in-space-is-not-inevitable-despite-weapons-in-orbit-head-of-us-space-d1f1b1",
+    "slug": "war-in-space-is-not-inevitable-despite-weapons-in-orbit-head-of-us-space-d1f1b1",
+    "title": "'War in space is not inevitable' despite weapons in orbit, head of US Space Command says",
+    "excerpt": "The final frontier is becoming increasingly contested, as the U.S., China and Russia ramp up their off-Earth capabilities. But a space war is not inevitable, said the head of U.S. Space Command.",
+    "bodyHtml": "<article>\n                                <p>The increased militarization of space is not necessarily building toward an explosive conclusion, a high-ranking U.S. official stressed.</p><p>In September, the U.S. military acknowledged that it <a href=\"https://www.space.com/space-exploration/satellites/us-space-force-says-it-operates-weapons-in-orbit-our-aim-is-deterrence\"><u>operates weapons in Earth orbit</u></a> but emphasized that it does so for deterrence purposes — a message that Gen. Stephen Whiting, the head of U.S. Space Command, reiterated this week.</p><p>\"<a href=\"https://www.space.com/space-exploration/satellites/us-space-force-now-has-a-framework-for-fighting-a-war-in-space\"><u>War in space</u></a> is not inevitable,\" Whiting said on Monday (Dec. 14) during a <a href=\"https://www.youtube.com/watch?v=nKrhEncC7J4\" target=\"_blank\"><u>livestreamed interview</u></a> with Kari Bingen, director of the Center for Strategic and International Studies' Aerospace Security Project. \"The goal here is to not have a war in space while ensuring that American interests in, from and to space are protected.\"</p><p>The chief threats to U.S. space assets come from China and Russia, which have been flexing their military-space muscles recently. Russia, for example, has tailed American spy satellites with <a href=\"https://www.space.com/space-exploration/launches-spacecraft/russian-inspector-satellite-appears-to-break-apart-in-orbit-raising-debris-concerns\"><u>\"inspector\" spacecraft</u></a> and, according to U.S intelligence officials, is developing a satellite <a href=\"https://www.space.com/space-exploration/satellites/russia-is-developing-a-nuclear-space-weapon-us-intelligence-report-finds\"><u>designed to carry a nuclear weapon</u></a>.</p><p>China meanwhile has ratcheted up its spy-satellite launches in recent years. And, in October, the nation apparently attempted to <a href=\"https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report\"><u>hit a missile</u></a> with a projectile fired from a satellite, testing advanced new technology that the U.S. has yet to demonstrate.</p><p>Whiting told Bingen that he's not surprised by the recent China test, which he said \"is proof that China is very focused on trying to develop the capabilities, and fielding those capabilities, that can hold at risk our space systems.\"</p><p>\"It's really the culmination of years of planning and investment by them,\" Whiting added. That planning goes back to at least 2007, when China <a href=\"https://www.space.com/3415-china-anti-satellite-test-worrisome-debris-cloud-circles-earth.html\"><u>destroyed one of its own defunct weather satellites</u></a> with a missile, generating 3,500 new pieces of <a href=\"https://www.space.com/kessler-syndrome-space-debris\"><u>space debris</u></a>. </p><p>Russia conducted a destructive anti-satellite test of <a href=\"https://www.space.com/russia-asat-test-space-debris-dangerous-irresponsible\"><u>its own in November 2021</u></a>, which also created a big new debris cloud. And, according to Whiting, the nation's actions in the past few years have \"demonstrated that they continue to prioritize investing in counterspace capabilities even while they're trying to achieve their war aims in Ukraine.\"</p><p>Whiting said that China and Russia have been studying U.S. military space capabilities since at least Operation Desert Storm in 1991, when those capabilities were first demonstrated in wartime.</p><p>\"I believe they think if they can undermine our space capabilities in any future conflict with the United States, that that helps to offset any conventional imbalances that they may perceive that they have,\" Whiting said. \"So, they know that it's foundational to how we we fight, and my guess is that's probably the motivation for why they've developed the capabilities that they have.\"</p><p>The United States, of course, continues to develop its own space (and counterspace) capabilities, and to map out how they may be used. For example, last week, Whiting revealed the existence of Project Pericles, which is designed to ready the nation for a potential space war.</p><p>Project Pericles isn't really a war plan, Whiting told Bingen. Rather, it's \"our<strong> </strong>lead planning team that ensures that we have the right plans to use the capabilities that we've been given,\" he said.</p><p>\"Now, we do have a plan, and that plan is important, but it's ultimately about the processes that have been developed,\" Whiting added. \"Because, as the threat continues to evolve, as the strategic context changes, as we continue to field more and more capability, that plan will be continually adjusted.\"</p><p>Whiting stressed that he hopes the nation will never have to put any of its space-war plans into action. And there is reason for such hope, he added, citing a prominent example from history.</p><p>\"The <a href=\"https://www.space.com/space-exploration/did-the-soviet-union-really-fire-a-cannon-from-a-space-station\"><u>Cold War</u></a> lasted for 45 years, and, you know, we never fought a hot war with the Soviet Union,\" Whiting said. </p><p>\"I think normalizing the domain, being more transparent about the activities we're doing there, highlighting that we are ready for any conflict that might arise — I think those can all promote deterrence,\" he added. \"That's what I expect to happen, and that's what I want to see continue to happen.\"</p><p>Whiting's conversation with Bingen was the general's final public talk as head of U.S. Space Command: He's retiring in January. <a href=\"https://www.space.com/us-space-force-history-mission-capabilities\"><u>Space Force</u></a> Lt. Gen. David Miller Jr. has been nominated to succeed him.</p>\n                                                            </article>",
+    "hasFullContent": true,
+    "category": "science",
+    "source": "Space.com",
+    "sourceLang": "en",
+    "author": "Mike Wall",
+    "publishedAt": "2026-12-16T18:00:00.000Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/rvQbLW2KNxuqReNpTzhBXd-1920-80.jpg",
+    "originalUrl": "https://www.space.com/space-exploration/satellites/war-in-space-is-not-inevitable-despite-weapons-in-orbit-head-of-us-space-command-says",
+    "readingTime": 4,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "'War in space is not inevitable' despite weapons in orbit, head of US Space Command says",
+        "sourceUrl": "https://www.space.com/space-exploration/satellites/war-in-space-is-not-inevitable-despite-weapons-in-orbit-head-of-us-space-command-says"
+      }
+    }
+  },
+  {
+    "id": "palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplie-436aa5",
+    "slug": "palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplie-436aa5",
+    "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+    "excerpt": "Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.",
+    "bodyHtml": "<p>Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-16T17:52:13.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Gaza",
+      "countryCode": "PS",
+      "lat": 31.5,
+      "lon": 34.47,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "israeli-fire-kills-two-peacekeepers-in-southern-syria-u-n-says-0ec472",
+    "slug": "israeli-fire-kills-two-peacekeepers-in-southern-syria-u-n-says-0ec472",
+    "title": "Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says",
+    "excerpt": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.",
+    "bodyHtml": "<p>The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Adam Rasgon and Johnatan Reiss",
+    "publishedAt": "2026-12-16T17:23:37.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-Israel-Golan-jthl/16int-Israel-Golan-jthl-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Syria",
+      "countryCode": "SY",
+      "lat": 34.8,
+      "lon": 38.99,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says",
+        "sourceUrl": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
+      }
+    }
+  },
+  {
+    "id": "us-supreme-court-agrees-to-hear-trump-s-appeal-in-e-jean-carroll-case-f1f82a",
+    "slug": "us-supreme-court-agrees-to-hear-trump-s-appeal-in-e-jean-carroll-case-f1f82a",
+    "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+    "excerpt": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+    "bodyHtml": "<p>The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-16T16:54:50.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "mike-leigh-offers-a-master-class-in-compassion-in-tender-loving-care-86ffcc",
+    "slug": "mike-leigh-offers-a-master-class-in-compassion-in-tender-loving-care-86ffcc",
+    "title": "Mike Leigh offers a master class in compassion in 'Tender Loving Care'",
+    "excerpt": "Leigh's latest — and likely last — film centers on two London social workers who look after those in need while confronting their own family issues.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"storytext\">\n      <div id=\"resg-s1-159454\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg 1800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/2400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg 2400w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg\" sizes=\"(min-width: 1350px) 953px, (min-width: 1025px) calc(100vw - 395px), (min-width: 768px) calc(100vw - 60px), calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg 1800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/2400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg 2400w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg\" sizes=\"(min-width: 1350px) 953px, (min-width: 1025px) calc(100vw - 395px), (min-width: 768px) calc(100vw - 60px), calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg\" alt=\"Kate O'Flynn in Tender Loving Care\" fetchpriority=\"high\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Kate O'Flynn plays Amy, a London social worker who's been dumped by her boyfriend, in <em>Tender Loving Care.</em>\n                <b aria-label=\"Image credit\">\n                    \n                    Joseph Lynn/Thin Man Films Ltd and Bleecker Street\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Joseph Lynn/Thin Man Films Ltd and Bleecker Street\n        \n    </span>\n</p></div>\n   </div>\n   <p>Any filmmaker will tell you, few things are harder than capturing genuine goodness. It's so easy to fall into soppiness or soft-mindedness, to make one's heroes so virtuous they're boring.</p>   <p>Happily, the good guys are fun to watch in <em>Tender Loving Care</em>, the heartening new film by <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2019/04/08/711224496/mike-leigh\" target=\"_blank\">Mike Leigh</a>, the great English filmmaker whose work has explored everything from gnarly East End families to the genius of the painter <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2014/12/20/372070574/turner-was-a-brute-but-he-painted-with-romantic-radiance\" target=\"_blank\">William Turner</a>. For half a century, he's set his sights on characters the movies usually ignore — working people, the unemployed, the wildly eccentric, the sadly unloved and the annoyingly unlovable. In <em>Tender Loving Care</em>, which the 83-year-old director sees as his last film, Leigh gives a masterclass in compassion — the beauties and pains of caring for, and about, other people.</p>   \n   <p>The terrific actress Kate O'Flynn — who won an Emmy for <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/05/22/nx-s1-5827181/widows-bay-review-apple-tv\" target=\"_blank\"><em>Widow's Bay</em></a> — is Amy, a 40-ish London social worker who's been dumped by her nasty boyfriend, Jamie. She moves in with her pal Rosie, another care worker, played by bright, likable Alice Bailey Johnson. </p>   \n   \n<!-- END ID=\"RESNX-S1-6079949-100\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>By day, Amy and Rosie tackle their draining, thankless jobs with big-hearted devotion — helping a senior living on the street get proper medical care, trying to coach a hostile mother in what it takes to get her kids back from child services. Small wonder that, by night in their apartment, they pop open the wine, crack dark jokes, discuss the lousiness of the men in their lives and bemoan the dwindling resources the government allots to the disadvantaged.</p>   <p>Amy's close to her aging parents, the quietly genial Geoff — that's a superb Paul Jesson — and the more garrulous Birdie, played by Marion Bailey, a wonderful Leigh regular who's also his partner. They're one of those pleasingly loving couples you sometimes get in Leigh — think of Jim Broadbent and Alison Steadman as Andy and Wendy in <em>Life Is Sweet</em>. </p>   <p>Viewing Rosie like a second daughter, Geoff and Birdie like to reminisce about their younger days and bemoan how mean Britain has gotten since <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/sections/thetwo-way/2013/04/08/176552998/former-british-prime-minister-thatcher-dies\" target=\"_blank\">Margaret Thatcher</a> began dismantling the safety net. Like Amy, we worry that her folks are becoming frail.</p>   \n      \n<!-- END ID=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" CLASS=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" ARIA-LABEL=\"RECOMMENDED STORIES\" -->\n   <p>Now, <em>Tender Loving Care</em> is plotted like life itself. We get a series of daily events, most of them quite commonplace, with occasional eruptions of drama in which the stakes are raised. In lesser hands, such simple, direct storytelling could feel prosaic, flat. Yet Leigh keeps every moment brimming with funny, touching life, whether Amy and Rosie are dancing around their flat or, in a beautiful scene during a medical scare, the two join Amy's folks in singing a bedside rendition of \"The Great Pretender.\"</p>   \n   \n<!-- END ID=\"RESNX-S1-6079949-101\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>An actor's director, Leigh has long been famous for his working methods. Rather than present his cast with a finished script, he workshops with them to find their characters and imagine scenarios, then writes up a screenplay later. While this labor-intensive method has led to some bravura star turns — like David Thewlis' furious, misogynist drifter in <em>Naked</em> — Leigh's true brilliance lies elsewhere, in capturing the currents and eddies of human relationships.</p>   <p><em>Tender Loving Care</em> is not about \"great performances\" — although everyone in it is great — but about evanescent moments of connection and empathy: capturing the way Birdie looks at her daughter with loving concern or how Amy's expression delicately changes as she empathizes with the soul-killing futility felt by one of her younger colleagues. (O'Flynn has so much emotion pulsing behind her eyes it's amazing.) This film portrays decent, warm-hearted characters who do that surprisingly rare thing: They genuinely see other people.</p>   \n   \n<!-- END ID=\"RESNX-S1-6079949-102\" CLASS=\"BUCKETWRAP PULLQUOTE\" -->\n   <p>What gives this story its unsentimental spine is Leigh's burning awareness that living is hard for everyone — we all know disappointment, sorrow and loss — and harder still for those on their own in a society that treats the needy as little more than a tax burden.</p>   <p>Although <em>Tender Loving Care</em> is filled with a tenderness and love that may bring tears to your eyes, it's worth noting that its final shot — almost certainly the final shot of Leigh's career — is of a white-bearded vagabond who looks a lot like Leigh. As the camera moves in on his almost Biblical face, his ferocious eyes stare back at us as if to say, \"I can see you. Do better.\"<br></p>\n</div></DIV>",
+    "hasFullContent": true,
+    "category": "culture",
+    "source": "NPR Culture",
+    "sourceLang": "en",
+    "author": "John Powers",
+    "publishedAt": "2026-12-16T16:45:21.000Z",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/965x543+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2Fa1%2Fea0652eb49d6878054a6dc3c49dc%2Ftenderlovingcare.jpg",
+    "originalUrl": "https://www.npr.org/2026/12/16/nx-s1-6079949/tender-loving-care-mike-leigh-review",
+    "readingTime": 4,
+    "featured": false,
+    "location": {
+      "label": "London",
+      "countryCode": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Leigh's latest — and likely last — film centers on two London social workers who look after those in need while confronting their own family issues.",
+        "sourceUrl": "https://www.npr.org/2026/12/16/nx-s1-6079949/tender-loving-care-mike-leigh-review"
+      }
+    }
+  },
+  {
+    "id": "updates-israeli-shelling-of-un-position-in-syria-kills-four-peacekeepers-170673",
+    "slug": "updates-israeli-shelling-of-un-position-in-syria-kills-four-peacekeepers-170673",
+    "title": "Updates: Israeli shelling of UN position in Syria kills four peacekeepers",
+    "excerpt": "The UN says it is investigating the incident described by Israel as 'inadvertent'.",
+    "bodyHtml": "<p>The UN says it is investigating the incident described by Israel as 'inadvertent'.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-16T16:20:50.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Syria",
+      "countryCode": "SY",
+      "lat": 34.8,
+      "lon": 38.99,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Updates: Israeli shelling of UN position in Syria kills four peacekeepers",
+        "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "israel-pm-condemns-racist-attacks-on-arabs-at-anti-government-protest-078d75",
+    "slug": "israel-pm-condemns-racist-attacks-on-arabs-at-anti-government-protest-078d75",
+    "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+    "excerpt": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+    "bodyHtml": "<p>Gadi Eisenkot says demonstrators in Jerusalem crossed a &quot;red line&quot; by attacking passers-by and motorists.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-16T16:02:12.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/fdbd/live/945e3830-f962-11f1-8195-9b194497d3ab.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Israel",
+      "countryCode": "IL",
+      "lat": 31.05,
+      "lon": 34.85,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips-04eaf1",
+    "slug": "china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips-04eaf1",
+    "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+    "excerpt": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+    "bodyHtml": "<p>Xi Jinping and Donald Trump have agreed to cooperate on semiconductors after meeting at the G20 summit in Miami, according to Chinese state media, despite US efforts to tighten controls over chip exports to China in the wake of the Nvidia scandal.</p>\n<p>At a private dinner with Xi on Tuesday at the end of the G20 leaders’ meeting, Trump offered to export more chips to China, news agency Xinhua said. The meeting was the fourth this year between the US and Chinese leaders, capping a period of extraordinary in-person diplomacy.</p>\n<p>“Both sides agreed to carry out cooperation in the field of chips to achieve mutual benefit and win-win results,” said Xinhua.</p><p><a href=\"https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/#comments\">Comments</a></p>",
+    "hasFullContent": true,
+    "category": "technology",
+    "source": "Ars Technica",
+    "sourceLang": "en",
+    "author": "Joe Leahy, Financial Times",
+    "publishedAt": "2026-12-16T15:14:56.000Z",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg",
+    "originalUrl": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "China",
+      "countryCode": "CN",
+      "lat": 35.86,
+      "lon": 104.2,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
+      }
+    }
+  },
+  {
+    "id": "schools-factories-businesses-iran-shuts-down-under-energy-crisis-af4c99",
+    "slug": "schools-factories-businesses-iran-shuts-down-under-energy-crisis-af4c99",
+    "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
+    "excerpt": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
+    "bodyHtml": "<p>Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Erika Solomon and Sanam Mahoozi",
+    "publishedAt": "2026-12-16T14:54:06.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15iran-energy-01-cklf/15iran-energy-01-cklf-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Iran",
+      "countryCode": "IR",
+      "lat": 32.43,
+      "lon": 53.69,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
+        "sourceUrl": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html"
+      }
+    }
+  },
+  {
+    "id": "france-s-national-rally-criticised-over-plan-to-attend-tribute-to-auschw-f0d3df",
+    "slug": "france-s-national-rally-criticised-over-plan-to-attend-tribute-to-auschw-f0d3df",
+    "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+    "excerpt": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+    "bodyHtml": "<p>Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-16T14:21:56.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bda7/live/451eeab0-f950-11f1-b36e-f5b06db2f034.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "France",
+      "countryCode": "FR",
+      "lat": 46.23,
+      "lon": 2.21,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "eisenkot-condemns-attacks-on-arabs-in-anti-government-protests-in-israel-9d8e0c",
+    "slug": "eisenkot-condemns-attacks-on-arabs-in-anti-government-protests-in-israel-9d8e0c",
+    "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
+    "excerpt": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
+    "bodyHtml": "<p>Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Isabel Kershner",
+    "publishedAt": "2026-12-16T14:04:56.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Israel",
+      "countryCode": "IL",
+      "lat": 31.05,
+      "lon": 34.85,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
+        "sourceUrl": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html"
+      }
+    }
+  },
+  {
+    "id": "greetings-from-india-s-himalayan-village-dotted-with-ghost-houses-697352",
+    "slug": "greetings-from-india-s-himalayan-village-dotted-with-ghost-houses-697352",
+    "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
+    "excerpt": "In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them \"ghost houses.\"",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"storytext\">\n      <div id=\"resg-s1-159457\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1000/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 1000w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1300/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 1300w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/2000/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 2000w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/2600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 2600w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg\" sizes=\"(min-width: 1300px) 1238px, (min-width: 1025px) calc(100vw - 60px), (min-width: 768px) calc(100vw - 60px), calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1000/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 1000w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1300/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 1300w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/2000/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 2000w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/2600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 2600w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg\" sizes=\"(min-width: 1300px) 1238px, (min-width: 1025px) calc(100vw - 60px), (min-width: 768px) calc(100vw - 60px), calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg\" alt=\"FarFlungPostcard_ghosthouses.jpg\" fetchpriority=\"high\">\n        </picture>\n</div>\n<div>\n    \n\n    <p><span aria-label=\"Image credit\">\n        \n        Omkar Khandekar/NPR\n        \n    </span>\n</p></div>\n   </div>\n   <p>I was recently visiting Arunachal Pradesh, an Indian state in the eastern Himalayas, when I noticed something super interesting.</p>   <p>Most residents live in quaint bamboo cottages. But lately there's been an explosion of cement and concrete houses along its highways and near rivers. No one lives in the houses — some don't even have doors. Yet, there were thousands of these homes, sometimes two- or three-stories high<strong>,</strong> in the places I visited.</p>   <p>Locals call them \"ghost houses.\" They're not spooky, just… clever.</p>   <p>Ever since India's border dispute with China flared up in 2020, India has been pushing for a large-scale infrastructure buildup in the border state. Roads are being widened. There is a hydropower dam planned. All this needs land. But landowners say the Indian government's compensation rates for families displaced by public projects are stuck in 2013, which is incongruous with present-day living expenses.</p>   \n   <p>Landowners build dummy houses because compensation rates for land with houses on them are higher. It's a classic Indian hack — when the system is rigged, you innovate to recoup your losses.</p>   <p><em>For more Far-Flung Postcards, click </em><a rel=\"noopener noreferrer\" href=\"https://www.npr.org/series/g-s1-62275/international-postcards\" target=\"_blank\"><em>here</em></a><em>.</em></p>\n</div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "NPR World",
+    "sourceLang": "en",
+    "author": "Omkar Khandekar",
+    "publishedAt": "2026-12-16T13:58:16.000Z",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg",
+    "originalUrl": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "India",
+      "countryCode": "IN",
+      "lat": 20.59,
+      "lon": 78.96,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Greetings from India's Himalayan village dotted with 'ghost houses'",
+        "sourceUrl": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses"
+      }
+    }
+  },
+  {
+    "id": "is-it-safe-to-cook-vegetables-or-make-soup-with-water-used-to-boil-meat-6ce229",
+    "slug": "is-it-safe-to-cook-vegetables-or-make-soup-with-water-used-to-boil-meat-6ce229",
+    "title": "Is it safe to cook vegetables or make soup with water used to boil meat?",
+    "excerpt": "My mother-in-law often uses the water left over from boiling meat to prepare soup or cook vegetables. But seeing foam and small particles floating on the surface makes me question whether the water is clean enough to reuse. (Yen, 38, Hanoi)",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tMy mother-in-law often uses the water left over from boiling meat to prepare soup or cook vegetables. But seeing foam and small particles floating on the surface makes me question whether the water is clean enough to reuse. (Yen, 38, Hanoi)\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p><strong>Answer:</strong></p><p>Yes. Water used to boil meat is safe for making soup, cooking vegetables or preparing other dishes, provided the meat is fresh, properly handled and thoroughly cooked.</p><p>Many people throw away the water over concerns that the foam contains impurities or toxins. However, the foam typically forms when proteins in the meat coagulate during cooking.</p><p>These proteins are harmless, although the foam may contain traces of residue from the surface of the meat. Skimming it off can help make the broth clearer and improve its flavor.</p><p>Boiling fatty cuts such as pork belly, ribs or pork hock, or simmering meat for extended periods, causes some of the fat to melt into the broth. Vegetables cooked in this liquid will contain additional fat, particularly when a visible layer of grease forms on the surface.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Để có nồi nước dùng trong và thơm ngon, người nội trợ nên chọn thịt tươi, sơ chế kỹ và có thể chần thịt qua một lần nước sôi trước khi luộc chính thức. Ảnh: Bùi Thủy\" data-natural-h=\"907\" data-natural-width=\"1359\" src=\"https://vcdn1-suckhoe.vnecdn.net/2026/12/04/Anh-1-Luoc-so-ban-dau-loai-bo-1164-2386-1796349425.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=nmy3ulKqVpSUdtwimKXx_g\" data-original-2x=\"https://vcdn1-suckhoe.vnecdn.net/2026/12/04/Anh-1-Luoc-so-ban-dau-loai-bo-1164-2386-1796349425.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=nmy3ulKqVpSUdtwimKXx_g\" data-original-video=\"\" data-vertical=\"https://vcdn1-suckhoe.vnecdn.net/2026/12/04/Anh-1-Luoc-so-ban-dau-loai-bo-1164-2386-1796349425.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=nmy3ulKqVpSUdtwimKXx_g\" data-horizontal=\"https://vcdn1-suckhoe.vnecdn.net/2026/12/04/Anh-1-Luoc-so-ban-dau-loai-bo-1164-2386-1796349425.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=nmy3ulKqVpSUdtwimKXx_g\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Fresh meat and careful preparation help produce a clear, flavorful broth. Photo by Bui Thuy</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>This is generally fine in moderation. However, people who are overweight, have abnormal blood lipid levels or need to limit their calorie intake may want to remove the excess fat. This can be easily done once the broth cools and the fat solidifies on the surface.</p><p>During cooking, meat releases compounds that give the broth its naturally sweet flavor. While some nutrients also seep into the water, the broth alone does not offer the same nutritional benefits as eating the meat itself.</p><p>The safety of the broth largely depends on how the meat is handled and prepared. Choose fresh meat from a reliable source and cook it thoroughly to eliminate harmful microorganisms. Use clean utensils when handling the cooked broth to prevent contamination.</p><p>If the meat has excessive surface residue, you can briefly blanch it, discard the water and continue cooking it in fresh water. This helps produce a clearer broth, though proper handling and thorough cooking remain essential.</p><p>The broth should be used immediately or refrigerated for later use. Leaving it at room temperature for extended periods encourages bacterial growth and increases the risk of spoilage.</p><p>If you plan to use it later, cool the broth quickly and refrigerate it in a clean, covered container. Reheat it thoroughly before use and discard it if it develops a sour or rancid smell or shows other signs of spoilage.</p><p>Assoc. Prof. Dr. <strong>Nguyen Duy Thinh</strong></p><p><em>Former staff of the School of Biotechnology and Food Technology, Hanoi University of Science and Technology</em></p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "culture",
+    "source": "VnExpress Life",
+    "sourceLang": "en",
+    "author": "VnExpress Life",
+    "publishedAt": "2026-12-16T12:45:47.000Z",
+    "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/10/howtomakebraisedporkbelly-1796-6063-4127-1796890067.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=fVF1JrF8rqM1EV5aCvhz-w",
+    "originalUrl": "https://e.vnexpress.net/news/life/wellness/is-it-safe-to-cook-vegetables-or-make-soup-with-water-used-to-boil-meat-5154651.html",
+    "readingTime": 2,
+    "featured": false,
+    "location": {
+      "label": "Hanoi",
+      "countryCode": "VN",
+      "lat": 21.03,
+      "lon": 105.85,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "My mother-in-law often uses the water left over from boiling meat to prepare soup or cook vegetables. But seeing foam and small particles floating on the surface makes me question whether the water is clean enough to reuse. (Yen, 38, Hanoi)",
+        "sourceUrl": "https://e.vnexpress.net/news/life/wellness/is-it-safe-to-cook-vegetables-or-make-soup-with-water-used-to-boil-meat-5154651.html"
+      }
+    }
+  },
+  {
+    "id": "agonising-wait-for-families-of-miners-trapped-in-india-s-west-bengal-c48de8",
+    "slug": "agonising-wait-for-families-of-miners-trapped-in-india-s-west-bengal-c48de8",
+    "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
+    "excerpt": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners.",
+    "bodyHtml": "<p>The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC Asia",
+    "sourceLang": "en",
+    "author": "BBC Asia",
+    "publishedAt": "2026-12-16T11:44:47.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4189/live/2d84ed40-f942-11f1-a177-cdd300155b36.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "India",
+      "countryCode": "IN",
+      "lat": 20.59,
+      "lon": 78.96,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "'Agonising wait' for families of miners trapped in India's West Bengal",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "did-a-free-speech-furor-make-a-film-festival-stronger-its-director-think-83a62b",
+    "slug": "did-a-free-speech-furor-make-a-film-festival-stronger-its-director-think-83a62b",
+    "title": "Did a Free-Speech Furor Make a Film Festival Stronger? Its Director Thinks So.",
+    "excerpt": "After the last edition of the Berlin Film Festival, it looked like its leader would be fired. She held on — but can she still attract big-name talent?",
+    "bodyHtml": "<p>After the last edition of the Berlin Film Festival, it looked like its leader would be fired. She held on — but can she still attract big-name talent?</p>",
+    "hasFullContent": false,
+    "category": "culture",
+    "source": "NYT Arts",
+    "sourceLang": "en",
+    "author": "Thomas Rogers",
+    "publishedAt": "2026-12-16T11:00:14.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16cul-berlinale-01-jwzm/16cul-berlinale-01-jwzm-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/16/movies/berlin-film-festival-tricia-tuttle.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Berlin",
+      "countryCode": "DE",
+      "lat": 52.52,
+      "lon": 13.41,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "After the last edition of the Berlin Film Festival, it looked like its leader would be fired. She held on — but can she still attract big-name talent?",
+        "sourceUrl": "https://www.nytimes.com/2026/12/16/movies/berlin-film-festival-tricia-tuttle.html"
+      }
+    }
+  },
+  {
+    "id": "fire-at-ho-chi-minh-city-tourist-park-kills-one-d9d802",
+    "slug": "fire-at-ho-chi-minh-city-tourist-park-kills-one-d9d802",
+    "title": "Fire at Ho Chi Minh City tourist park kills one",
+    "excerpt": "A fire broke out at a fuel storage area in Dai Nam Tourist Park in Ho Chi Minh City on Wednesday afternoon, killing one person and sending thick plumes of black smoke into the air.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/news/news/fire-at-ho-chi-minh-city-tourist-park-kills-one-5156895.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tA fire broke out at a fuel storage area in Dai Nam Tourist Park in Ho Chi Minh City on Wednesday afternoon, killing one person and sending thick plumes of black smoke into the air.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The blaze started around 2 p.m. in the park's amusement area in Phu An Ward, formerly part of Binh Duong Province, and quickly intensified.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Black smoke billows during a fire at Dai Nam Tourist Park in HCMC, Dec. 16, 2026. Photo by Thai Ha\" data-natural-h=\"607\" data-natural-width=\"1077\" src=\"https://vcdn1-english.vnecdn.net/2026/12/16/1797413746121-5417048757951507-5033-9180-1797418575.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=CiYHOdApR92ordM3joETYw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/16/1797413746121-5417048757951507-5033-9180-1797418575.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=CiYHOdApR92ordM3joETYw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/16/1797413746121-5417048757951507-5033-9180-1797418575.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=CiYHOdApR92ordM3joETYw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/16/1797413746121-5417048757951507-5033-9180-1797418575.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=CiYHOdApR92ordM3joETYw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Black smoke billows during a fire at Dai Nam Tourist Park in HCMC, Dec. 16, 2026. Photo by Thai Ha</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Flames rose high as thick black smoke billowed from the site, visible from a distance.</p><p>Park staff and security guards tried to extinguish the fire using water hoses and on-site firefighting equipment but were unsuccessful.</p><p>Ho Chi Minh City fire and rescue police dispatched multiple specialized vehicles and dozens of firefighters to the scene.</p><p>Authorities identified the victim as Quach Van Chon, 38.</p><figure>\n                                <!--start video embed-->\n                                \n                                <!--end video embed-->\n                                <figcaption><p>Dai Nam Tourist Park in HCMC is on fire on Dec. 16, 2026. Video courtesy of a local resident</p></figcaption></figure><p>Witnesses said few visitors were at the park when the fire broke out, with most people present being staff and security personnel.</p><p>The fire was largely brought under control by 3:30 p.m. and did not spread to surrounding areas.</p><p>Opened in 2008, Dai Nam Tourist Park covers nearly 450 hectares and features religious sites and entertainment facilities. It is one of the largest tourist complexes in Ho Chi Minh City.</p><p>The cause of the fire remains under investigation, and authorities are assessing the property damage.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Black smoke from a fire at Dai Nam Tourist Park in HCMC seen hundreds of meters away, Dec. 6, 2026. Photo by Thai Ha\" data-natural-h=\"960\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/16/2aOboRJtZ0JIrNrLfIEXoOKlx11qy7-8784-2287-1797418886.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=QDNNCv3dPFrf6XVtXyr_Ng\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/16/2aOboRJtZ0JIrNrLfIEXoOKlx11qy7-8784-2287-1797418886.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=QDNNCv3dPFrf6XVtXyr_Ng\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/16/2aOboRJtZ0JIrNrLfIEXoOKlx11qy7-8784-2287-1797418886.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=QDNNCv3dPFrf6XVtXyr_Ng\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/16/2aOboRJtZ0JIrNrLfIEXoOKlx11qy7-8784-2287-1797418886.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=QDNNCv3dPFrf6XVtXyr_Ng\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Black smoke from a fire at Dai Nam Tourist Park in HCMC seen hundreds of meters away, Dec. 16, 2026. Photo by Thai Ha</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "VnExpress International",
+    "sourceLang": "en",
+    "author": "VnExpress International",
+    "publishedAt": "2026-12-16T10:51:56.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/16/179741374612154170487579515078-2462-4250-1797418303.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=ki7kZ95VAPqgo8LMq0Qc3A",
+    "originalUrl": "https://e.vnexpress.net/news/news/fire-at-ho-chi-minh-city-tourist-park-kills-one-5156895.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Ho Chi Minh City",
+      "countryCode": "VN",
+      "lat": 10.82,
+      "lon": 106.63,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Fire at Ho Chi Minh City tourist park kills one",
+        "sourceUrl": "https://e.vnexpress.net/news/news/fire-at-ho-chi-minh-city-tourist-park-kills-one-5156895.html"
+      }
+    }
+  },
+  {
+    "id": "give-me-some-sugah-review-holiday-cheer-and-tears-75ff64",
+    "slug": "give-me-some-sugah-review-holiday-cheer-and-tears-75ff64",
+    "title": "‘Give Me Some Sugah’ Review: Holiday Cheer and Tears",
+    "excerpt": "Taraji P. Henson rises to a melodrama’s relentless challenges in this saccharine film, based on the true story of a Chicago bakery owner.",
+    "bodyHtml": "<p>Taraji P. Henson rises to a melodrama’s relentless challenges in this saccharine film, based on the true story of a Chicago bakery owner.</p>",
+    "hasFullContent": false,
+    "category": "culture",
+    "source": "NYT Arts",
+    "sourceLang": "en",
+    "author": "Lisa Kennedy",
+    "publishedAt": "2026-12-16T10:07:12.000Z",
+    "image": null,
+    "originalUrl": "https://www.nytimes.com/2026/12/16/movies/give-me-some-sugah-review.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Chicago",
+      "countryCode": "US",
+      "lat": 41.88,
+      "lon": -87.63,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Taraji P. Henson rises to a melodrama’s relentless challenges in this saccharine film, based on the true story of a Chicago bakery owner.",
+        "sourceUrl": "https://www.nytimes.com/2026/12/16/movies/give-me-some-sugah-review.html"
+      }
+    }
+  },
+  {
     "id": "thousands-gather-in-thailand-for-queen-mother-sirikit-s-funeral-564b40",
     "slug": "thousands-gather-in-thailand-for-queen-mother-sirikit-s-funeral-564b40",
     "title": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
@@ -232,89 +957,31 @@
     }
   },
   {
-    "id": "the-key-questions-us-commerce-secretary-lutnick-could-face-over-nvidia-s-eb887c",
-    "slug": "the-key-questions-us-commerce-secretary-lutnick-could-face-over-nvidia-s-eb887c",
-    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-    "excerpt": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-    "bodyHtml": "<p>Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.</p>",
+    "id": "five-dead-after-eating-anthrax-infected-hippo-meat-in-kenya-2d3e6f",
+    "slug": "five-dead-after-eating-anthrax-infected-hippo-meat-in-kenya-2d3e6f",
+    "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+    "excerpt": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+    "bodyHtml": "<p>Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.</p>",
     "hasFullContent": false,
-    "category": "technology",
-    "source": "BBC Technology",
+    "category": "world",
+    "source": "BBC News",
     "sourceLang": "en",
-    "author": "BBC Technology",
-    "publishedAt": "2026-12-16T05:55:59.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+    "author": "BBC News",
+    "publishedAt": "2026-12-16T05:41:11.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/044f/live/6ed0cf40-f90f-11f1-aa03-45dfc36afd8b.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
     "readingTime": 1,
     "featured": false,
     "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
+      "label": "Kenya",
+      "countryCode": "KE",
+      "lat": -0.02,
+      "lon": 37.91,
       "precision": "country",
       "method": "text-match",
       "evidence": {
-        "text": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
-    "id": "death-toll-from-india-s-mine-blast-rises-to-at-least-18-d08e02",
-    "slug": "death-toll-from-india-s-mine-blast-rises-to-at-least-18-d08e02",
-    "title": "Death toll from India’s mine blast rises to at least 18",
-    "excerpt": "Rescuers have retrieved another seven bodies from a mine in India where the death toll from an explosion has killed 18.",
-    "bodyHtml": "<p>Rescuers have retrieved another seven bodies from a mine in India where the death toll from an explosion has killed 18.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-16T05:52:18.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "India",
-      "countryCode": "IN",
-      "lat": 20.59,
-      "lon": 78.96,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Death toll from India’s mine blast rises to at least 18",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "malaysian-ringgit-inches-higher-against-us-dollar-84e6c8",
-    "slug": "malaysian-ringgit-inches-higher-against-us-dollar-84e6c8",
-    "title": "Malaysian ringgit inches higher against US dollar",
-    "excerpt": "The Malaysian ringgit opened higher against the U.S. dollar and major Southeast Asian currencies on Wednesday as the greenback struggled to hold its gains despite continued hawkish signals from U.S. Federal Reserve officials.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/business/markets/malaysian-ringgit-inches-higher-against-us-dollar-5156746.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tThe Malaysian ringgit opened higher against the U.S. dollar and major Southeast Asian currencies on Wednesday as the greenback struggled to hold its gains despite continued hawkish signals from U.S. Federal Reserve officials.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The ringgit strengthened to 4.1735 against the dollar from Tuesday’s close of 4.1755.</p><p>Bank Muamalat Malaysia Bhd chief economist Mohd Afzanizam Abdul Rashid said the U.S. Dollar Index fell 0.11% to 105.798 after briefly touching 106.</p><p>\"This happened despite continued hawkish remarks from Fed officials, with the latest indication from New York Federal Reserve President John Williams suggesting that the Fed needs to raise interest rates next year to bring inflation down towards its two per cent target,\" he said, as quoted by the state-owned newspaper <em>Bernama.</em></p><p>\"It's a standard mantra, but the DXY is struggling to break above 106 points on a sustained basis,\" he added.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"This photo illustration shows Malaysian ringgit banknotes in Kuala Lumpur on June 29, 2015. Photo by AFP\" data-natural-h=\"720\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/16/afp-hkg10191741-v1-highres-mal-8857-8358-1797394362.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=n9f9wdV8NjpvhxIcQLRy4Q\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/16/afp-hkg10191741-v1-highres-mal-8857-8358-1797394362.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=n9f9wdV8NjpvhxIcQLRy4Q\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/16/afp-hkg10191741-v1-highres-mal-8857-8358-1797394362.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=n9f9wdV8NjpvhxIcQLRy4Q\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/16/afp-hkg10191741-v1-highres-mal-8857-8358-1797394362.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=n9f9wdV8NjpvhxIcQLRy4Q\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>This photo illustration shows Malaysian ringgit banknotes in Kuala Lumpur on June 29, 2015. Photo by AFP</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>He said yields on two-year and 10-year U.S. Treasury securities fell five and two basis points to 4.67% and 4.84%, respectively, reflecting differing market expectations.</p><p>The U.S. producer price index came in lower than expected in November, with headline and core PPI at 5.7% and 4.9%, respectively, suggesting that inflationary pressures could ease in the coming months, particularly as crude oil prices have remained below $100 per barrel for some time.</p><p>Brent crude was trading at $83.17 per barrel, down from $118 at the end of October, Mohd Afzanizam said.</p><p>He also said the ringgit, which closed 0.10% lower against the U.S. dollar on Tuesday, was expected to recover some ground on Wednesday as technical indicators neared oversold territory.</p><p>The ringgit rose against major ASEAN peers. It strengthened 0.13% against the Singapore dollar, 0.12% against the Thai baht, and 0.33% against the Philippine peso, according to TradingView data.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress Business",
-    "sourceLang": "en",
-    "author": "VnExpress Business",
-    "publishedAt": "2026-12-16T04:19:23.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/16/afp-hkg10191741-v1-highres-mal-8182-3940-1797394362.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=CKSeVylAOCaE8iADNN9XWw",
-    "originalUrl": "https://e.vnexpress.net/news/business/markets/malaysian-ringgit-inches-higher-against-us-dollar-5156746.html",
-    "readingTime": 2,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Malaysian ringgit inches higher against US dollar",
-        "sourceUrl": "https://e.vnexpress.net/news/business/markets/malaysian-ringgit-inches-higher-against-us-dollar-5156746.html"
+        "text": "Five dead after eating anthrax-infected hippo meat in Kenya",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss"
       }
     }
   },
@@ -323,7 +990,7 @@
     "slug": "singapore-boosts-state-revenue-from-global-minimum-tax-8822a7",
     "title": "Singapore boosts state revenue from global minimum tax",
     "excerpt": "The implementation of the global minimum tax is helping Singapore increase state budget revenue while reducing the tax benefits enjoyed by multinational corporations under its tax incentive policies.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/business/economy/singapore-boosts-state-revenue-from-global-minimum-tax-5156618.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tThe implementation of the global minimum tax is helping Singapore increase state budget revenue while reducing the tax benefits enjoyed by multinational corporations under its tax incentive policies.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Three U.S. corporations - Micron Technology, Apple and Visa - alone recorded nearly US$12 billion in Singapore top-up tax charges in fiscal year 2026, <em>The Straits Times</em> reported.</p><p>The latest financial reports of these corporations highlight the growing impact of the global minimum tax on Singapore's corporate income tax revenue.</p><p>The policy applies to fiscal years beginning on or after Jan. 1, 2025, allowing Singapore to impose additional taxes on multinational corporations whose effective tax rate on profits generated in the country falls below 15% after tax incentives, exemptions and reductions are taken into account.</p><p>The top-up applies to corporations whose consolidated annual revenue is 750 million euro (US805 million) or more in at least two of the four preceding financial years.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Central Business District from top of Marina Sands Hotel, Singapore. Photo by Robert Harding RF via AFP\" data-natural-h=\"383\" data-natural-width=\"680\" src=\"https://vcdn1-english.vnecdn.net/2026/12/16/AFP-20250922-1365-1104-v1-High-9562-3790-1797385894.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=Yysoeecjj9_oUdmSANm7Aw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/16/AFP-20250922-1365-1104-v1-High-9562-3790-1797385894.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=Yysoeecjj9_oUdmSANm7Aw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/16/AFP-20250922-1365-1104-v1-High-9562-3790-1797385894.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=Yysoeecjj9_oUdmSANm7Aw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/16/AFP-20250922-1365-1104-v1-High-9562-3790-1797385894.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=Yysoeecjj9_oUdmSANm7Aw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Central Business District from top of Marina Sands Hotel, Singapore. Photo by Robert Harding RF via AFP</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Singapore has long offered exemptions, incentives, refundable credits or lower income tax rates from qualifying activities to attract investments such as regional headquarters and manufacturing plants.</p><p>The 15% global minimum tax emerged from a decade-long international effort to stop large multinational corporations from shifting profits to low-tax jurisdictions.</p><p>Singapore collected S$34.4 billion (US$26.4 billion) in corporate income tax in FY2025/2026, referring to the period from April 1, 2025, to March 31, 2026.</p><p>The duty is the largest source of the city-state's revenue collection, accounting for 35.4% of the S$97.3 billion in total tax revenue collected in FY2025/2026. It has forecast corporate income tax collections of S$37.77 billion for FY2026/2027.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/news/business/economy/singapore-boosts-state-revenue-from-global-minimum-tax-5156618.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tThe implementation of the global minimum tax is helping Singapore increase state budget revenue while reducing the tax benefits enjoyed by multinational corporations under its tax incentive policies.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Three U.S. corporations - Micron Technology, Apple and Visa - alone recorded nearly US$12 billion in Singapore top-up tax charges in fiscal year 2026, <em>The Straits Times</em> reported.</p><p>The latest financial reports of these corporations highlight the growing impact of the global minimum tax on Singapore's corporate income tax revenue.</p><p>The policy applies to fiscal years beginning on or after Jan. 1, 2025, allowing Singapore to impose additional taxes on multinational corporations whose effective tax rate on profits generated in the country falls below 15% after tax incentives, exemptions and reductions are taken into account.</p><p>The top-up applies to corporations whose consolidated annual revenue is 750 million euro (US805 million) or more in at least two of the four preceding financial years.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Central Business District from top of Marina Sands Hotel, Singapore. Photo by Robert Harding RF via AFP\" data-natural-h=\"383\" data-natural-width=\"680\" src=\"https://vcdn1-english.vnecdn.net/2026/12/16/AFP-20250922-1365-1104-v1-High-9562-3790-1797385894.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=Yysoeecjj9_oUdmSANm7Aw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/16/AFP-20250922-1365-1104-v1-High-9562-3790-1797385894.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=Yysoeecjj9_oUdmSANm7Aw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/16/AFP-20250922-1365-1104-v1-High-9562-3790-1797385894.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=Yysoeecjj9_oUdmSANm7Aw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/16/AFP-20250922-1365-1104-v1-High-9562-3790-1797385894.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=Yysoeecjj9_oUdmSANm7Aw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Central Business District from top of Marina Sands Hotel, Singapore. Photo by Robert Harding RF via AFP</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Singapore has long offered exemptions, incentives, refundable credits or lower income tax rates from qualifying activities to attract investments such as regional headquarters and manufacturing plants.</p><p>The 15% global minimum tax emerged from a decade-long international effort to stop large multinational corporations from shifting profits to low-tax jurisdictions.</p><p>Singapore collected S$34.4 billion (US$26.4 billion) in corporate income tax in FY2025/2026, referring to the period from April 1, 2025, to March 31, 2026.</p><p>The duty is the largest source of the city-state's revenue collection, accounting for 35.4% of the S$97.3 billion in total tax revenue collected in FY2025/2026. It has forecast corporate income tax collections of S$37.77 billion for FY2026/2027.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
     "hasFullContent": true,
     "category": "world",
     "source": "VnExpress Business",
@@ -373,35 +1040,6 @@
       "evidence": {
         "text": "Singapore drops out of top 5 in Global Power City Index",
         "sourceUrl": "https://e.vnexpress.net/news/business/economy/singapore-drops-out-of-top-5-in-global-power-city-index-5156421.html"
-      }
-    }
-  },
-  {
-    "id": "fruit-vegetable-imports-from-us-top-1b-for-first-time-90adeb",
-    "slug": "fruit-vegetable-imports-from-us-top-1b-for-first-time-90adeb",
-    "title": "Fruit, vegetable imports from US top $1B for first time",
-    "excerpt": "Vietnam’s fruit and vegetable imports from the U.S. have exceeded US$1 billion in value for the first time ever this year.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/business/economy/fruit-vegetable-imports-from-us-top-1b-for-first-time-5156657.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tVietnam’s fruit and vegetable imports from the U.S. have exceeded US$1 billion in value for the first time ever this year.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Accounting for 30.7% of Vietnam’s fruit and vegetable imports, the U.S. was the second largest seller after China, with its shipments surging by 72.5% year-on-year in the first 11 months, according to customs data.</p><p>Imports from the U.S. have risen rapidly in the last two years, rising from $544 million in 2024 and $900 million last year.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"American nectarines sold in a supermarket in Ho Chi Minh City. Photo by VnExpress/Thi Ha\" data-natural-h=\"1278\" data-natural-width=\"2040\" src=\"https://vcdn1-english.vnecdn.net/2026/12/16/wm1-xuan-dao-1797320763-5124-1-6791-1187-1797389551.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vpKSlujhjXAqlRT0mwQUsw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/16/wm1-xuan-dao-1797320763-5124-1-6791-1187-1797389551.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vpKSlujhjXAqlRT0mwQUsw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/16/wm1-xuan-dao-1797320763-5124-1-6791-1187-1797389551.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vpKSlujhjXAqlRT0mwQUsw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/16/wm1-xuan-dao-1797320763-5124-1-6791-1187-1797389551.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vpKSlujhjXAqlRT0mwQUsw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>American nectarines sold in a supermarket in Ho Chi Minh City. Photo by VnExpress/Thi Ha</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>U.S. produce has become widely available around Vietnam. Red and purple potatoes from that country, once used mainly by restaurants and hotels, are now sold at many supermarkets and food stores.</p><p>Some fruits have also become cheaper. A November market survey found that U.S. nectarines were 15–20% cheaper than a year earlier, while prices of apples fell by 5–10%.</p><p>The U.S. has been stepping up trade promotions in Vietnam.</p><p>In November, Deputy Secretary of Agriculture Stephen Alexander Vaden led a delegation to Vietnam that included executives from 43 companies and 37 trade and industry organizations, the largest ever agricultural trade mission to visit the Southeast Asian nation, according to the U.S. Department of Agriculture.</p><p><a target=\"_blank\" href=\"https://e.vnexpress.net/news/business/economy/vietnam-us-wrap-up-reciprocal-trade-negotiations-5154186.html\" rel=\"noopener noreferrer\">The U.S.</a> is in turn a large market for Vietnamese fruits and vegetables, with exports in the first 11 months of the year being worth $619 million.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress Business",
-    "sourceLang": "en",
-    "author": "VnExpress Business",
-    "publishedAt": "2026-12-16T03:59:56.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/16/xuan-dao-1797388167-9513-1797389552.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=B162YXG_LDbQq_sX3X-dnQ",
-    "originalUrl": "https://e.vnexpress.net/news/business/economy/fruit-vegetable-imports-from-us-top-1b-for-first-time-5156657.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Fruit, vegetable imports from US top $1B for first time",
-        "sourceUrl": "https://e.vnexpress.net/news/business/economy/fruit-vegetable-imports-from-us-top-1b-for-first-time-5156657.html"
       }
     }
   },
@@ -460,35 +1098,6 @@
       "evidence": {
         "text": "Indonesia draws 13.3 million foreign arrivals in 10 months",
         "sourceUrl": "https://e.vnexpress.net/news/travel/places/indonesia-draws-13-3-million-foreign-arrivals-in-10-months-5156688.html"
-      }
-    }
-  },
-  {
-    "id": "meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp-bdbf3b",
-    "slug": "meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp-bdbf3b",
-    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-    "excerpt": "Muse app will be available only on iOS in India at launch",
-    "bodyHtml": "<p>Muse app will be available only on iOS in India at launch</p>",
-    "hasFullContent": false,
-    "category": "technology",
-    "source": "TechCrunch",
-    "sourceLang": "en",
-    "author": "Jagmeet Singh",
-    "publishedAt": "2026-12-16T03:42:00.000Z",
-    "image": null,
-    "originalUrl": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "India",
-      "countryCode": "IN",
-      "lat": 20.59,
-      "lon": 78.96,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-        "sourceUrl": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
       }
     }
   },
@@ -812,35 +1421,6 @@
     }
   },
   {
-    "id": "man-who-fled-to-u-s-over-persecution-as-a-christian-faces-return-to-erit-64f9e3",
-    "slug": "man-who-fled-to-u-s-over-persecution-as-a-christian-faces-return-to-erit-64f9e3",
-    "title": "Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea",
-    "excerpt": "A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders.",
-    "bodyHtml": "<p>A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Megha Rajagopalan",
-    "publishedAt": "2026-12-15T18:26:50.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-eritrea-deportation-1-ltwq/15int-eritrea-deportation-1-ltwq-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea",
-        "sourceUrl": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html"
-      }
-    }
-  },
-  {
     "id": "belgium-confirms-raids-on-houses-linked-to-dr-congo-president-29a24b",
     "slug": "belgium-confirms-raids-on-houses-linked-to-dr-congo-president-29a24b",
     "title": "Belgium confirms raids on houses linked to DR Congo president",
@@ -1135,16 +1715,16 @@
     "slug": "stavian-industrial-metal-named-among-vietnam-s-top-30-outstanding-indust-969358",
     "title": "Stavian Industrial Metal named among Vietnam's top 30 outstanding industrial, trade and service enterprises",
     "excerpt": "Stavian Industrial Metal has been named among Vietnam's Top 30 Outstanding Industrial, Trade and Service Enterprises in 2026 for developing integrated business solutions and connecting global supply chains.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tStavian Industrial Metal has been named among Vietnam's Top 30 Outstanding Industrial, Trade and Service Enterprises in 2026 for developing integrated business solutions and connecting global supply chains.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Stavian Industrial Metal Joint Stock Company received the recognition at an awards ceremony organized by the Ministry of Industry and Trade at the Vietnam-Soviet Friendship Palace of Culture and Labor in Hanoi on Dec. 14.</p><p>The awards recognize businesses for their production and commercial performance and contributions to Vietnam's industrial and trade sectors. Evaluation criteria include innovation, advanced technology adoption, digital transformation, green development and corporate social responsibility.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"David Nguyen Minh Tu, vice chairman of Stavian Group and chairman of Stavian Industrial Metal, receives the Top 30 Outstanding Industrial, Trade and Service Enterprises in 2026 recognition on behalf of the company. Photo courtesy of Stavian Industrial Metal\" data-natural-h=\"1184\" data-natural-width=\"1809\" src=\"https://vcdn1-english.vnecdn.net/2026/12/15/anh-mr-david-nguyen-minh-tu-vi-4890-2537-1797333454.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=fY2XGC7XUuiGPxs6hxNdUA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/15/anh-mr-david-nguyen-minh-tu-vi-4890-2537-1797333454.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=fY2XGC7XUuiGPxs6hxNdUA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/15/anh-mr-david-nguyen-minh-tu-vi-4890-2537-1797333454.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=fY2XGC7XUuiGPxs6hxNdUA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/15/anh-mr-david-nguyen-minh-tu-vi-4890-2537-1797333454.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=fY2XGC7XUuiGPxs6hxNdUA\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>David Nguyen Minh Tu, Vice Chairman of Stavian Group and Chairman of Stavian Industrial Metal, receives the Top 30 Outstanding Industrial, Trade and Service Enterprises in 2026 recognition on behalf of the company. Photo courtesy of Stavian Industrial Metal</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Building on its trading operations, Stavian Industrial Metal has expanded into global trading and processing across four metal categories: steel, aluminum, copper and zinc.</p><p>The company has developed five business models and 25 integrated solutions covering procurement, supply, trading, finance, payment, logistics, processing, manufacturing partnerships, investment, risk management and sustainable development. It says these services help customers diversify supply sources, manage costs and respond to fluctuations in global metal markets.</p><p>As a member of Stavian Group, a leading infrastructure enterprise with four core pillars industry, technology, energy and trade, Stavian Industrial Metal draws on the group's manufacturing, logistics and distribution networks.</p><p>According to the group, it has more than 5,000 employees, nearly 20 manufacturing facilities, over 30 international branches and more than 40 logistics hubs. Its network also includes more than five industrial and digital parks, over 10 gas supply centers and more than 20,000 customers across over 100 countries and territories.</p><p>These resources support the company's efforts to expand internationally and coordinate supply chains.</p><p>\"Stavian Industrial Metal's core competitive advantages lie in its market understanding, supply coordination capabilities, and ability to connect domestic and international partner networks. Beyond supplying metal products, we focus on developing integrated business solutions, working alongside customers and partners to strengthen their competitiveness and create long-term value,\" said Justin Nguyen Minh Tiep, the company's CEO.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Justin Nguyen Minh Tiep, CEO of Stavian Industrial Metal, speaks at the event. Photo courtesy of Stavian Industrial Metal\" data-natural-h=\"1352\" data-natural-width=\"2400\" src=\"https://vcdn1-english.vnecdn.net/2026/12/15/anh-mr-justin-nguyen-minh-tiep-8553-4079-1797333454.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=1WrOWhDpaJbdmDWXfe2xIg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/15/anh-mr-justin-nguyen-minh-tiep-8553-4079-1797333454.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=1WrOWhDpaJbdmDWXfe2xIg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/15/anh-mr-justin-nguyen-minh-tiep-8553-4079-1797333454.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=1WrOWhDpaJbdmDWXfe2xIg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/15/anh-mr-justin-nguyen-minh-tiep-8553-4079-1797333454.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=1WrOWhDpaJbdmDWXfe2xIg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Justin Nguyen Minh Tiep, CEO of Stavian Industrial Metal, speaks at the event. Photo courtesy of Stavian Industrial Metal</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>A milestone in 2026 was the company's participation in receiving and distributing Vietnam's first commercial shipment of aluminum ingots produced at the Dak Nong Aluminum Electrolysis Plant on July 26.</p><p>The initiative connected domestic aluminum production with end markets, creating opportunities for locally produced metals and diversifying raw material supplies for processing and manufacturing industries.</p><p>Stavian Industrial Metal has also identified green metals as a long-term strategic priority. Its development strategy includes applying digital technologies and artificial intelligence to data analysis, market forecasting and supply chain management, while incorporating environmental, social and governance (ESG) considerations.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"The companys delegation at the 2026 Vietnam Industrial, Trade and Service Awards ceremony. Photo courtesy of Stavian Industrial Metal\" data-natural-h=\"1598\" data-natural-width=\"2400\" src=\"https://vcdn1-english.vnecdn.net/2026/12/15/anh-the-stavian-industrial-met-2647-2908-1797333454.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=YHJUnIrnS4lDEP7X8G2bCw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/15/anh-the-stavian-industrial-met-2647-2908-1797333454.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=YHJUnIrnS4lDEP7X8G2bCw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/15/anh-the-stavian-industrial-met-2647-2908-1797333454.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=YHJUnIrnS4lDEP7X8G2bCw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/15/anh-the-stavian-industrial-met-2647-2908-1797333454.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=YHJUnIrnS4lDEP7X8G2bCw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The company's delegation at the 2026 Vietnam Industrial, Trade and Service Awards ceremony. Photo courtesy of Stavian Industrial Metal</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>By 2030, the company aims to become Southeast Asia's leading enterprise in green metal trading and carbon credit services and rank among the world's top 10 industrial metal trading and processing companies.</p><p>The recognition marks a milestone in its efforts to expand internationally, support sustainable industrial development and strengthen the position of Vietnamese metals in global value chains.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
+    "bodyHtml": "<p>Stavian Industrial Metal has been named among Vietnam's Top 30 Outstanding Industrial, Trade and Service Enterprises in 2026 for developing integrated business solutions and connecting global supply chains.</p>",
+    "hasFullContent": false,
     "category": "world",
     "source": "VnExpress Business",
     "sourceLang": "en",
     "author": "VnExpress Business",
     "publishedAt": "2026-12-15T12:00:00.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/15/anh-mr-david-nguyen-minh-tu-vi-3497-4091-1797333454.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=r8HapTJ03HQvQ5mbI4UZgA",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/15/anh-mr-david-nguyen-minh-tu-vi-3497-4091-1797333454.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=mzxpPWgaxeOVmyWsX6LTug",
     "originalUrl": "https://e.vnexpress.net/news/business/stavian-industrial-metal-named-among-vietnam-s-top-30-outstanding-industrial-trade-and-service-enterprises-5155963.html",
-    "readingTime": 3,
+    "readingTime": 1,
     "featured": false,
     "location": {
       "label": "Vietnam",
@@ -1251,16 +1831,16 @@
     "slug": "vietjet-s-founding-shareholder-proposes-7-8b-driverless-metro-across-ho--263fb4",
     "title": "Vietjet's founding shareholder proposes $7.8B driverless metro across Ho Chi Minh City",
     "excerpt": "Sovico Group, a founding shareholder of budget carrier Vietjet, has proposed building Ho Chi Minh City's 45-km Dong Thanh-Hiep Phuoc metro line, estimated at nearly VND204.3 trillion (US$7.8 billion), from 2027 to 2032, three years ahead of the city's schedule.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tSovico Group, a founding shareholder of budget carrier Vietjet, has proposed building Ho Chi Minh City's 45-km Dong Thanh-Hiep Phuoc metro line, estimated at nearly VND204.3 trillion (US$7.8 billion), from 2027 to 2032, three years ahead of the city's schedule.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Sovico sent the proposal to the municipal People's Committee and relevant departments after completing a feasibility study and front-end engineering design (FEED) for the project, known as metro line No. 4.</p><p>The route's length has been adjusted from the preliminary plan to follow planning orientations and optimize investment efficiency. When Sovico first proposed investing in the line in June last year, the route was about 47 km long.</p><p>Under the new plan, the line would run about 45 km, 20.7 km of it underground and 24.3 km elevated. Starting from a depot in Dong Thanh in the city's northwest, it would pass through 21 communes and wards before ending at a depot in Hiep Phuoc in the city's southeast.</p><p>It would mainly follow Dang Thuc Vinh, Ha Huy Giap, Nguyen Oanh, Truong Son, Nguyen Van Troi, Hai Ba Trung, Le Loi, Tran Hung Dao, Khanh Hoi, Nguyen Huu Tho and Nguyen Van Tao streets, among others.</p><p>The line would have 31 stations, 15 underground and 16 elevated, 10 of which would let passengers transfer to other urban rail lines.</p><p>Of the total investment, more than VND174.5 trillion would cover construction and loan interest, and more than VND29.7 trillion compensation, resettlement support and the relocation of technical infrastructure.</p><p>That is nearly 4.7 times the cost of metro line No. 1 (Ben Thanh-Suoi Tien), which is nearly 20 km long and cost more than VND43.5 trillion, and about 3.7 times that of line No. 2 (Ben Thanh-Tham Luong), which is more than 11 km long and has a budget of more than VND55 trillion.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"A rendering of an elevated station on Ho Chi Minh Citys proposed metro line No. 4. Photo courtesy of the design consultant\" data-natural-h=\"675\" data-natural-width=\"1125\" src=\"https://vcdn1-english.vnecdn.net/2026/12/15/hcmc-metro-line-4-thumb-1125x6-5451-1485-1797329973.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=2_Ew8QErBeCHfkrG7x5hwg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/15/hcmc-metro-line-4-thumb-1125x6-5451-1485-1797329973.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=2_Ew8QErBeCHfkrG7x5hwg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/15/hcmc-metro-line-4-thumb-1125x6-5451-1485-1797329973.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=2_Ew8QErBeCHfkrG7x5hwg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/15/hcmc-metro-line-4-thumb-1125x6-5451-1485-1797329973.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=2_Ew8QErBeCHfkrG7x5hwg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>A rendering of an elevated station on Ho Chi Minh City's proposed metro line No. 4. Photo courtesy of the design consultant</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Sovico proposed carrying out the project under a build-transfer (BT) contract. As the land to be handed over in payment has not yet been identified, the company has for now asked the city to pay the full contract value from the state budget, with the financing plan to be updated during appraisal.</p><p>It also recommended splitting compensation and site clearance into a separate state-funded project, with the HCMC Management Authority for Urban Railways as investor, to begin as soon as the route and the locations of the works are approved.</p><p>The line is designed for fully automated, driverless operation (GoA4), with maximum operating speeds of 80 kph on underground sections and 110 kph on elevated ones. Trains would start with three cars and expand to six as demand grows.</p><p>Metro line No. 4 is among the urban rail lines HCMC has prioritized for investment, with a completion target of 2035.</p><p>Sovico describes it as a north-south line through the city center, connecting northern urban areas, Tan Son Nhat airport and downtown with residential, industrial and logistics zones in the south.</p><p>Arguing that the project is ready to be considered for implementation now that the feasibility study and FEED are complete, Sovico asked the city to add the line to its list of important and urgent projects so investment can start early.</p><p>The company expects to build the line within five years of approval, from 2027 to 2032.</p><p>HCMC currently has one operating metro line, the nearly 20-km Ben Thanh-Suoi Tien. The city aims to expand its urban rail network to 255 km by 2030.</p><p>Lines and sections under construction include Ben Thanh-Tham Luong, Ben Thanh-Thu Thiem and Ben Thanh-Can Gio.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
+    "bodyHtml": "<p>Sovico Group, a founding shareholder of budget carrier Vietjet, has proposed building Ho Chi Minh City's 45-km Dong Thanh-Hiep Phuoc metro line, estimated at nearly VND204.3 trillion (US$7.8 billion), from 2027 to 2032, three years ahead of the city's schedule.</p>",
+    "hasFullContent": false,
     "category": "world",
     "source": "VnExpress International",
     "sourceLang": "en",
     "author": "VnExpress International",
     "publishedAt": "2026-12-15T10:41:04.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/15/hcmcmetroline4thumb1125x675-17-1638-4550-1797329973.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=6fyJG74P1M2vKre21IRYeg",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/15/hcmcmetroline4thumb1125x675-17-1638-4550-1797329973.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=5j3AwaWA1qv-PDaSSsCo3w",
     "originalUrl": "https://e.vnexpress.net/news/news/traffic/vietjet-s-founding-shareholder-proposes-7-8b-driverless-metro-across-ho-chi-minh-city-5156497.html",
-    "readingTime": 3,
+    "readingTime": 1,
     "featured": false,
     "location": {
       "label": "Ho Chi Minh City",
@@ -1280,16 +1860,16 @@
     "slug": "drukpa-regent-gyalwa-dokhampa-returns-to-vietnam-for-new-year-ceremonies-5e05ef",
     "title": "Drukpa regent Gyalwa Dokhampa returns to Vietnam for New Year ceremonies",
     "excerpt": "Gyalwa Dokhampa, a Bhutan-based regent of the Drukpa Lineage of Buddhism, returned to Vietnam on Monday and will lead a silent countdown to 2027 at the Tay Thien Mandala Great Stupa in Phu Tho Province.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tGyalwa Dokhampa, a Bhutan-based regent of the Drukpa Lineage of Buddhism, returned to Vietnam on Monday and will lead a silent countdown to 2027 at the Tay Thien Mandala Great Stupa in Phu Tho Province.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>He will preside over the New Year celebrations at the stupa in Dai Dinh Commune as part of the 2027 Padmasambhava Dharma Assembly, opening on Dec. 31 with a memorial prayer ceremony for Vietnam's fallen heroes and martyrs.</p><p>Participants will light lamps that evening, walk around the stupa and attend a year-end prayer for peace. From 11:50 p.m. to 0:10 a.m., the Himalayan master will lead a silent countdown under fireworks to wish for a peaceful 2027.</p><p>On Jan. 1, he will give a Dharma teaching and confer an empowerment associated with Padmasambhava. In Vajrayana Buddhism, this is considered an auspicious and sacred time for participants to make their wishes.</p><p>The monastic community will also hold a fire puja and a long-life ceremony that day, special Vajrayana rituals usually performed by senior masters and monastics on important occasions to pray for health and peace.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Monks, nuns and Buddhists welcome Gyalwa Dokhampa and Drukpa Lineage monastics at Noi Bai International Airport on Dec. 14, 2026. Photo courtesy of Drukpa Vietnam\" data-natural-h=\"877\" data-natural-width=\"1462\" src=\"https://vcdn1-english.vnecdn.net/2026/12/15/gyalwa-dokhampa-thumb-1462x877-7131-8347-1797326619.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=x9jKPZ-PkepDduYy5deKKA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/15/gyalwa-dokhampa-thumb-1462x877-7131-8347-1797326619.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=x9jKPZ-PkepDduYy5deKKA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/15/gyalwa-dokhampa-thumb-1462x877-7131-8347-1797326619.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=x9jKPZ-PkepDduYy5deKKA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/15/gyalwa-dokhampa-thumb-1462x877-7131-8347-1797326619.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=x9jKPZ-PkepDduYy5deKKA\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Monks, nuns and Buddhists welcome Drukpa regent Gyalwa Dokhampa (C) and Drukpa Lineage monastics at Noi Bai International Airport in Hanoi on Dec. 14, 2026. Photo courtesy of Drukpa Vietnam</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>The ceremonies are part of a teaching visit of more than a month by Gyalwa Dokhampa and Drukpa Lineage monastics from India and Bhutan, approved by the Government Committee for Religious Affairs and the Vietnam Buddhist Sangha.</p><p>After Phu Tho, the delegation will teach and hold Buddhist cultural exchanges in Da Nang, Dong Nai and Ho Chi Minh City.</p><p>Gyalwa Dokhampa has visited Vietnam more than 10 times since 2007 and has welcomed the New Year with Vietnamese Buddhists on several occasions.</p><p>Born in 1981, he graduated from Tango Monastic University and lives in Thimphu, the capital of Bhutan.</p><p>Over the past two decades, he has held talks on four continents and made podcasts and written books on using mindfulness to deal with the stress of modern life. Several of his books have been published in Vietnam.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Drukpa regent Gyalwa Dokhampa. Photo by Drukpa Vietnam\" data-natural-h=\"1979\" data-natural-width=\"1657\" src=\"https://vcdn1-english.vnecdn.net/2026/12/15/Du-c-Nhie-p-Chi-nh-Vu-o-ng-Gya-8414-6641-1797331227.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=IMylKvmVn8ItaCYE3PIOjg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/15/Du-c-Nhie-p-Chi-nh-Vu-o-ng-Gya-8414-6641-1797331227.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=IMylKvmVn8ItaCYE3PIOjg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/15/Du-c-Nhie-p-Chi-nh-Vu-o-ng-Gya-8414-6641-1797331227.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=IMylKvmVn8ItaCYE3PIOjg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/15/Du-c-Nhie-p-Chi-nh-Vu-o-ng-Gya-8414-6641-1797331227.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=IMylKvmVn8ItaCYE3PIOjg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Drukpa regent Gyalwa Dokhampa. Photo courtesy of Drukpa Vietnam</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Beyond his religious work, he has led long-distance walks to promote environmental protection in the Himalayas, Chile and Norway, joined the water conservation group Waterkeeper Alliance and led a campaign to plant 100,000 trees in Ladakh, India, in 2023.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
+    "bodyHtml": "<p>Gyalwa Dokhampa, a Bhutan-based regent of the Drukpa Lineage of Buddhism, returned to Vietnam on Monday and will lead a silent countdown to 2027 at the Tay Thien Mandala Great Stupa in Phu Tho Province.</p>",
+    "hasFullContent": false,
     "category": "world",
     "source": "VnExpress International",
     "sourceLang": "en",
     "author": "VnExpress International",
     "publishedAt": "2026-12-15T10:40:42.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/15/gyalwadokhampathumb1462x877-17-7850-3242-1797326619.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=QRB0xsvzXw7xruBIm8NA6w",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/15/gyalwadokhampathumb1462x877-17-7850-3242-1797326619.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=eJWifSQEd5dsV-XfNRNQWg",
     "originalUrl": "https://e.vnexpress.net/news/news/drukpa-regent-gyalwa-dokhampa-returns-to-vietnam-for-new-year-ceremonies-5156472.html",
-    "readingTime": 2,
+    "readingTime": 1,
     "featured": false,
     "location": {
       "label": "Vietnam",
@@ -1338,14 +1918,14 @@
     "slug": "thailand-approves-13-tourist-entry-fee-5a0f54",
     "title": "Thailand approves $13 tourist entry fee",
     "excerpt": "Thailand’s Cabinet on Tuesday approved a draft regulation imposing a 450-baht (US$13) entry fee on foreign visitors arriving by air, land or sea.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/news/travel/thailand-approves-13-tourist-entry-fee-5156458.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tThailand’s Cabinet on Tuesday approved a draft regulation imposing a 450-baht (US$13) entry fee on foreign visitors arriving by air, land or sea.\t\t\t</span></p><div>\n<p>Deputy government spokesperson Lalida Persvivatana announced the decision following the Cabinet meeting at Government House, <em>Khaosod English </em>news site reported.</p>\n\n<div>\n<p>The levy will initially be imposed on foreign visitors arriving by air and extended to those entering by land and sea a year later. It will cover multiple entries within a 30-day period, <em>Bloomberg</em> reported.</p>\n\n<p>Exemptions will apply to foreign nationals holding work permits, transit passengers and children aged two or younger.</p>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Tourists visit the Grand Palace in Bangkok, Thailand, on Jan. 7, 2023. Photo by Reuters\" data-natural-h=\"408\" data-natural-width=\"680\" src=\"https://vcdn1-english.vnecdn.net/2026/12/15/image-1796874040-4687-17968740-6156-7647-1797324841.png?w=680&h=0&q=100&dpr=2&fit=crop&s=vLAZEwwrshbAGAUoufgJ1g\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/15/image-1796874040-4687-17968740-6156-7647-1797324841.png?w=680&h=0&q=100&dpr=2&fit=crop&s=vLAZEwwrshbAGAUoufgJ1g\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/15/image-1796874040-4687-17968740-6156-7647-1797324841.png?w=680&h=0&q=100&dpr=2&fit=crop&s=vLAZEwwrshbAGAUoufgJ1g\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/15/image-1796874040-4687-17968740-6156-7647-1797324841.png?w=680&h=0&q=100&dpr=2&fit=crop&s=vLAZEwwrshbAGAUoufgJ1g\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Tourists visit the Grand Palace in Bangkok, Thailand, on Jan. 7, 2023. Photo by Reuters</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n</div>\n\n<p>The charge will take effect 180 days after its publication in the Royal Gazette, meaning no sooner than June 2027.</p>\n\n<p>The fee is said to help finance tourism development, boost the industry's competitiveness and provide insurance coverage for foreign visitors during their stay in Thailand.</p>\n\n<p>The move comes as Thailand’s tourism sector, which accounts for about one-fifth of the economy, grapples with mounting headwinds.</p>\n\n<p>The country received 28.1 million foreign tourists in the first 11 months this year, down 4.48% from a year earlier, far from its year-end target of 31.5 million arrivals.</p>\n\n\n</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
-    "hasFullContent": true,
+    "bodyHtml": "<p>Thailand’s Cabinet on Tuesday approved a draft regulation imposing a 450-baht (US$13) entry fee on foreign visitors arriving by air, land or sea.</p>",
+    "hasFullContent": false,
     "category": "culture",
     "source": "VnExpress Travel",
     "sourceLang": "en",
     "author": "VnExpress Travel",
     "publishedAt": "2026-12-15T10:23:54.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/15/image179687404046871796874060-9613-7999-1797324841.png?w=680&h=0&q=100&dpr=1&fit=crop&s=hBs4SsKaVt7_ZnYlfjTWHg",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/15/image179687404046871796874060-9613-7999-1797324841.png?w=900&h=0&q=100&dpr=1&fit=crop&s=XkfSool3YbsUEW1qFRCJYg",
     "originalUrl": "https://e.vnexpress.net/news/travel/thailand-approves-13-tourist-entry-fee-5156458.html",
     "readingTime": 1,
     "featured": false,
@@ -1359,35 +1939,6 @@
       "evidence": {
         "text": "Thailand approves $13 tourist entry fee",
         "sourceUrl": "https://e.vnexpress.net/news/travel/thailand-approves-13-tourist-entry-fee-5156458.html"
-      }
-    }
-  },
-  {
-    "id": "how-gadi-eisenkot-navigated-intrigue-and-deception-to-become-israel-s-pr-a51d79",
-    "slug": "how-gadi-eisenkot-navigated-intrigue-and-deception-to-become-israel-s-pr-a51d79",
-    "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
-    "excerpt": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.",
-    "bodyHtml": "<p>Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "David M. Halbfinger, Johnatan Reiss and Natan Odenheimer",
-    "publishedAt": "2026-12-15T10:02:23.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-israel-eisenkot-ticktock-1-bfzj/00int-israel-eisenkot-ticktock-1-bfzj-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Israel",
-      "countryCode": "IL",
-      "lat": 31.05,
-      "lon": 34.85,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
-        "sourceUrl": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html"
       }
     }
   },
@@ -1446,35 +1997,6 @@
       "evidence": {
         "text": "Ho Chi Minh City police on Tuesday arrested Facebook influencer Nguyen Viet Sin, accused of posting an unverified video that insulted traffic police and of lending money at up to 10% interest a month.",
         "sourceUrl": "https://e.vnexpress.net/news/news/crime/vietnamese-influencer-with-2-2-million-followers-arrested-for-insulting-police-usury-5156448.html"
-      }
-    }
-  },
-  {
-    "id": "ho-chi-minh-city-s-public-transport-serves-over-100-million-trips-in-202-2aa723",
-    "slug": "ho-chi-minh-city-s-public-transport-serves-over-100-million-trips-in-202-2aa723",
-    "title": "Ho Chi Minh City's public transport serves over 100 million trips in 2026",
-    "excerpt": "Ho Chi Minh City's public bus and metro networks have recorded more than 100 million passenger trips in 2026, with ridership gains following a fare-free bus pilot.",
-    "bodyHtml": "<p>Ho Chi Minh City's public bus and metro networks have recorded more than 100 million passenger trips in 2026, with ridership gains following a fare-free bus pilot.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-15T08:00:00.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/15/dji-d-1797229146-1797309361.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=oy0Dj_TlgaOfmfxL1f4PpQ",
-    "originalUrl": "https://e.vnexpress.net/infographics/news/ho-chi-minh-citys-public-transport-serves-over-100-million-trips-in-2026-5156321.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Ho Chi Minh City",
-      "countryCode": "VN",
-      "lat": 10.82,
-      "lon": 106.63,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Ho Chi Minh City's public transport serves over 100 million trips in 2026",
-        "sourceUrl": "https://e.vnexpress.net/infographics/news/ho-chi-minh-citys-public-transport-serves-over-100-million-trips-in-2026-5156321.html"
       }
     }
   },
@@ -1856,35 +2378,6 @@
     }
   },
   {
-    "id": "what-are-the-powers-of-israel-s-new-october-7-commission-5af76a",
-    "slug": "what-are-the-powers-of-israel-s-new-october-7-commission-5af76a",
-    "title": "What are the powers of Israel’s new October 7 commission?",
-    "excerpt": "The inquiry announced by Prime Minister Gadi Eisenkot's government is due to have a broad scope and consequences.",
-    "bodyHtml": "<p>The inquiry announced by Prime Minister Gadi Eisenkot's government is due to have a broad scope and consequences.</p><p>Brief dispatch from <strong>Al Jazeera</strong>. Open the original link below for the complete story.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-14T22:16:24.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Israel",
-      "countryCode": "IL",
-      "lat": 31.05,
-      "lon": 34.85,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "What are the powers of Israel’s new October 7 commission?",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "kodiak-launches-daily-driverless-freight-runs-in-texas-7b20c8",
     "slug": "kodiak-launches-daily-driverless-freight-runs-in-texas-7b20c8",
     "title": "Kodiak launches daily driverless freight runs in Texas",
@@ -2065,8 +2558,8 @@
     "excerpt": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
     "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"storytext\">\n      <div id=\"resg-s1-135816\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg\" alt=\"Brazilian Indigenous leader Chief Raoni Metuktire attends the Free Land Camp in Brasília on April 8, 2026, where thousands gathered to demand Indigenous land rights.\" fetchpriority=\"high\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Brazilian Indigenous leader Chief Raoni Metuktire attends the Free Land Camp in Brasília on April 8, 2026, where thousands gathered to demand Indigenous land rights.\n                <b aria-label=\"Image credit\">\n                    \n                    Evaristo Sa/AFP via Getty Images\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Evaristo Sa/AFP via Getty Images\n        \n    </span>\n</p></div>\n   </div>\n   <p>RIO DE JANEIRO — Brazil's most influential Indigenous leader, Chief Raoni Metuktire, has died at the estimated age of 94.</p>   <p>For decades, Raoni fought to protect his people — the Kayapó, or Mẽbêngôkre. He fought to protect the Amazon rainforest and Indigenous rights, too. Over the years, he became one of the world's best-known environmental advocates.</p>   <p>His distinctive appearance — marked by the traditional wooden <em>botoque</em> lip plate and a yellow feathered headdress — made him an instantly recognizable symbol of Indigenous resistance and rainforest conservation.</p>   \n   \n   \n<!-- END ID=\"RESNX-S1-5884852-100\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>Raoni was born in a Kayapó village in Brazil's Mato Grosso state, in the Xingu River basin, in the 1930s; the exact year remains uncertain. His first contact with non-Indigenous people came about two decades later, when an expedition led by the legendary Villas-Bôas brothers reached the Xingu region. The brothers had been tasked with mapping parts of central Brazil that were still largely uncharted, and their expedition brought them into contact with Indigenous nations living along the river.</p>   <p>It was then that he learned Portuguese, built relationships with Brazilian leaders and began the lifelong campaign that would define his legacy.</p>   \n   \n<!-- END ID=\"RESNX-S1-5884852-101\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>Speaking in 2021 after becoming an honorary member of the International Union for Conservation of Nature, Raoni reflected on Indigenous peoples' historical connection to the land. \"Our ancestors got here first. You came later, and took all our riches,\" he said. </p>   <p>He also warned of the consequences of deforestation, saying, \"You destroy the forest, and that is bad for us Indigenous.\"</p>   <p>Raoni first gained international prominence through the 1978 documentary <em>Raoni,</em> directed by Jean-Pierre Dutilleux and Luiz Carlos Saldanha. The English-language version, narrated by actor Marlon Brando, was nominated for an Oscar and introduced global audiences to the Kayapó people and their struggle to defend their ancestral territory against land grabs, poaching and illegal logging.</p>   \n      \n<!-- END ID=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" CLASS=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" ARIA-LABEL=\"RECOMMENDED STORIES\" -->\n   <p>His international profile grew further after musician Sting met him during a visit to the Xingu Indigenous Park in 1987. The encounter inspired a global campaign that took the pair to more than a dozen countries in 1989, where they met world leaders and drew international attention to the destruction of the Amazon.</p>   <div id=\"resg-s1-135818\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F5a%2F5ab5c1694619bdfac62b618c4abd%2Fgettyimages-1155285670.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F5a%2F5ab5c1694619bdfac62b618c4abd%2Fgettyimages-1155285670.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F5a%2F5ab5c1694619bdfac62b618c4abd%2Fgettyimages-1155285670.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F5a%2F5ab5c1694619bdfac62b618c4abd%2Fgettyimages-1155285670.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F5a%2F5ab5c1694619bdfac62b618c4abd%2Fgettyimages-1155285670.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F5a%2F5ab5c1694619bdfac62b618c4abd%2Fgettyimages-1155285670.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F5a%2F5ab5c1694619bdfac62b618c4abd%2Fgettyimages-1155285670.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F5a%2F5ab5c1694619bdfac62b618c4abd%2Fgettyimages-1155285670.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F5a%2F5ab5c1694619bdfac62b618c4abd%2Fgettyimages-1155285670.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F5a%2F5ab5c1694619bdfac62b618c4abd%2Fgettyimages-1155285670.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F5a%2F5ab5c1694619bdfac62b618c4abd%2Fgettyimages-1155285670.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F5a%2F5ab5c1694619bdfac62b618c4abd%2Fgettyimages-1155285670.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F5a%2F5ab5c1694619bdfac62b618c4abd%2Fgettyimages-1155285670.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F5a%2F5ab5c1694619bdfac62b618c4abd%2Fgettyimages-1155285670.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F5a%2F5ab5c1694619bdfac62b618c4abd%2Fgettyimages-1155285670.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F5a%2F5ab5c1694619bdfac62b618c4abd%2Fgettyimages-1155285670.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F5a%2F5ab5c1694619bdfac62b618c4abd%2Fgettyimages-1155285670.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F5a%2F5ab5c1694619bdfac62b618c4abd%2Fgettyimages-1155285670.jpg\" alt=\"British musician Sting and Brazilian Indigenous leader Chief Raoni Metuktire pose in Paris on April 13, 1989, during a campaign to raise support for protecting the Brazilian rainforest.\" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                British musician Sting and Brazilian Indigenous leader Chief Raoni Metuktire pose in Paris on April 13, 1989, during a campaign to raise support for protecting the Brazilian rainforest.\n                <b aria-label=\"Image credit\">\n                    \n                    Pascal George/AFP via Getty Images\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Pascal George/AFP via Getty Images\n        \n    </span>\n</p></div>\n   </div>\n   <p>Speaking at the time, Sting said: \"He's on the front line with his tribe. And I believe he's fighting a battle for me. I believe he's fighting a battle for my children and my grandchildren too, because if the forest goes, then it's a part of dominoes, and everything falls.\"</p>   <p>The campaign helped secure legal protection for large areas of Kayapó territory during the 1990s.</p>   <p>Raoni's activism continued through decades of political change in Brazil. He strongly opposed the construction of the Belo Monte hydroelectric dam and frequently criticized policies he believed threatened Indigenous communities and the rainforest.</p>   \n   \n<!-- END ID=\"RESNX-S1-5884852-102\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>Former Brazilian President Jair Bolsonaro publicly dismissed Raoni during his first address to the United Nations General Assembly, calling him a pawn of foreign interests. Raoni responded during an appearance in Brazil's Congress, where supporters chanted, \"Yes to Raoni, no to Bolsonaro!\"</p>   <p>\"Bolsonaro says I'm not a leader,\" Raoni said, \"He's the one who is not a leader.\"</p>   <p>Despite advancing age, Raoni continued traveling internationally, meeting leaders including Pope Francis and French President Emmanuel Macron while appealing for stronger action against deforestation.</p>   <div id=\"resg-s1-135819\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc7%2Fe7%2Fcf4cde70413babe3ff0eba753e76%2Fgettyimages-1245928095.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc7%2Fe7%2Fcf4cde70413babe3ff0eba753e76%2Fgettyimages-1245928095.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc7%2Fe7%2Fcf4cde70413babe3ff0eba753e76%2Fgettyimages-1245928095.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc7%2Fe7%2Fcf4cde70413babe3ff0eba753e76%2Fgettyimages-1245928095.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc7%2Fe7%2Fcf4cde70413babe3ff0eba753e76%2Fgettyimages-1245928095.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc7%2Fe7%2Fcf4cde70413babe3ff0eba753e76%2Fgettyimages-1245928095.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc7%2Fe7%2Fcf4cde70413babe3ff0eba753e76%2Fgettyimages-1245928095.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc7%2Fe7%2Fcf4cde70413babe3ff0eba753e76%2Fgettyimages-1245928095.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc7%2Fe7%2Fcf4cde70413babe3ff0eba753e76%2Fgettyimages-1245928095.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc7%2Fe7%2Fcf4cde70413babe3ff0eba753e76%2Fgettyimages-1245928095.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc7%2Fe7%2Fcf4cde70413babe3ff0eba753e76%2Fgettyimages-1245928095.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc7%2Fe7%2Fcf4cde70413babe3ff0eba753e76%2Fgettyimages-1245928095.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc7%2Fe7%2Fcf4cde70413babe3ff0eba753e76%2Fgettyimages-1245928095.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc7%2Fe7%2Fcf4cde70413babe3ff0eba753e76%2Fgettyimages-1245928095.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc7%2Fe7%2Fcf4cde70413babe3ff0eba753e76%2Fgettyimages-1245928095.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc7%2Fe7%2Fcf4cde70413babe3ff0eba753e76%2Fgettyimages-1245928095.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc7%2Fe7%2Fcf4cde70413babe3ff0eba753e76%2Fgettyimages-1245928095.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc7%2Fe7%2Fcf4cde70413babe3ff0eba753e76%2Fgettyimages-1245928095.jpg\" alt=\"Brazilian President Luiz Inácio Lula da Silva stands with Indigenous leader Chief Raoni Metuktire after Lula's inauguration in Brasília on Jan. 1, 2023.\" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Brazilian President Luiz Inácio Lula da Silva stands with Indigenous leader Chief Raoni Metuktire after Lula's inauguration in Brasília on Jan. 1, 2023.\n                <b aria-label=\"Image credit\">\n                    \n                    Evaristo Sa/AFP via Getty Images\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Evaristo Sa/AFP via Getty Images\n        \n    </span>\n</p></div>\n   </div>\n   <p>His decades of advocacy earned widespread recognition. In 2020, he was nominated for the Nobel Peace Prize for his efforts to defend Indigenous lands and protect the Amazon.</p>   <p>When Luiz Inácio Lula da Silva returned to Brazil's presidency in 2023, Raoni appeared alongside him at his inauguration. But he continued pressing the government to expand legal protections for Indigenous territories. In a message that spread widely on social media, he urged the president: \"Demarcate the land, Lula!\"</p>   \n   \n   \n<!-- END ID=\"RESNX-S1-5884852-103\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>Later that year, Raoni told NPR he remained deeply concerned about legislation affecting Indigenous communities. \"Lawmakers make a lot of bad laws for us Indigenous people, and this worries me,\" he said. \"I think a lot about what we have to do so they don't keep killing us.\"</p>   <p>Even as his own journey neared its end, Raoni looked to those who would carry his legacy forward.&#160;</p>   <p>\"Young people will have to continue my fight,\" he told NPR. \"I take care of all Indigenous peoples. I've spoken to their chiefs, and many people tell me that my words offer them protection.\"&#160;</p>\n</div></DIV>",
     "hasFullContent": true,
-    "category": "world",
-    "source": "NPR World",
+    "category": "science",
+    "source": "NPR Science",
     "sourceLang": "en",
     "author": "Júlia Dias Carneiro",
     "publishedAt": "2026-12-14T19:04:49.000Z",
@@ -2146,35 +2639,6 @@
     }
   },
   {
-    "id": "families-of-detained-scholars-in-china-look-to-trump-0d2d2d",
-    "slug": "families-of-detained-scholars-in-china-look-to-trump-0d2d2d",
-    "title": "Families of Detained Scholars in China Look to Trump",
-    "excerpt": "President Trump and Xi Jinping will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on seemingly flimsy charges.",
-    "bodyHtml": "<p>President Trump and Xi Jinping will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on seemingly flimsy charges.</p>",
-    "hasFullContent": false,
-    "category": "science",
-    "source": "NYT Science",
-    "sourceLang": "en",
-    "author": "Zeyi Yang",
-    "publishedAt": "2026-12-14T15:06:15.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/13SCI-G20-DETAINED-SCHOLARS-01/13SCI-G20-DETAINED-SCHOLARS-01-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "China",
-      "countryCode": "CN",
-      "lat": 35.86,
-      "lon": 104.2,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Families of Detained Scholars in China Look to Trump",
-        "sourceUrl": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html"
-      }
-    }
-  },
-  {
     "id": "actor-in-singapore-tv-dramas-denies-cheating-on-singer-amanda-wang-after-69b572",
     "slug": "actor-in-singapore-tv-dramas-denies-cheating-on-singer-amanda-wang-after-69b572",
     "title": "Actor in Singapore TV dramas denies cheating on singer Amanda Wang after being spotted at motel with another woman",
@@ -2208,14 +2672,14 @@
     "slug": "south-korean-actor-ha-jung-woo-marries-actress-cha-jung-won-after-report-2d9c38",
     "title": "South Korean actor Ha Jung-woo marries actress Cha Jung-won after reportedly dating for a decade",
     "excerpt": "South Korean actor Ha Jung-woo and actress Cha Jung-won, 11 years his junior, tied the knot in a private ceremony in Seoul.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/life/celebrities/south-korean-actor-ha-jung-woo-marries-actress-cha-jung-won-after-reportedly-dating-for-a-decade-5156000.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tSouth Korean actor Ha Jung-woo and actress Cha Jung-won, 11 years his junior, tied the knot in a private ceremony in Seoul.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>\"Our wedding has been met with so much warmth and celebration,\" the Korea JoongAng Daily quoted Ha as saying. \"The love I have received is more than I could ever ask for, and I promise to return it wholeheartedly for the rest of my life.\"</p><p>Cha also expressed her gratitude for the well-wishes. \"I will cherish the happiness and gratitude I feel today for years to come and give back the love you have shown me,\" she said.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Vợ chồng Ha Jung Woo, Cha Jung Won. Ảnh: News1\" data-natural-h=\"1350\" data-natural-width=\"1080\" src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/14/cuoi-1-1797212954-1182-1797213240.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=zSr1qIxb7Dj3MWYohKnyjA\" data-original-2x=\"https://vcdn1-giaitri.vnecdn.net/2026/12/14/cuoi-1-1797212954-1182-1797213240.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=zSr1qIxb7Dj3MWYohKnyjA\" data-original-video=\"\" data-vertical=\"https://vcdn1-giaitri.vnecdn.net/2026/12/14/cuoi-1-1797212954-1182-1797213240.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=zSr1qIxb7Dj3MWYohKnyjA\" data-horizontal=\"https://vcdn1-giaitri.vnecdn.net/2026/12/14/cuoi-1-1797212954-1182-1797213240.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=zSr1qIxb7Dj3MWYohKnyjA\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Ha Jung Woo and Cha Jung Won pose for a wedding portrait. Photo via FMKorea<em> </em></p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>The couple exchanged vows at The Shilla Seoul on Sunday afternoon, with fellow actor Kim Nam-gil hosting the ceremony. Singer Sung Si-kyung and the band Jannabi performed at the wedding.</p><p>Though the couple only went public with their relationship earlier this year, they are believed to have been together for nearly a decade, according to The Straits Times.</p><p>Past sightings of the couple and the phrase \"our 10th winter together\" on their wedding invitation have lent weight to the speculation.</p><p>Ha, 48, made his big-screen debut in the 2002 film \"Madeleine\" before rising to prominence with hits including \"The Chaser,\" \"Kundo: Age of the Rampant,\" \"Nameless Gangster: Rules of the Time\" and \"The Handmaiden.\"</p><p>He has also ventured into directing, with credits including \"Fasten Your Seatbelt,\" \"Lobby\" and \"The People Upstairs.\"</p><p>Cha, 36, began her acting career in the 2012 horror anthology \"Horror Stories\" and has since appeared in television dramas such as \"Lawless Lawyer\" and \"Eccentric! Chef Moon.\"</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
-    "hasFullContent": true,
+    "bodyHtml": "<p>South Korean actor Ha Jung-woo and actress Cha Jung-won, 11 years his junior, tied the knot in a private ceremony in Seoul.</p>",
+    "hasFullContent": false,
     "category": "culture",
     "source": "VnExpress Life",
     "sourceLang": "en",
     "author": "VnExpress Life",
     "publishedAt": "2026-12-14T12:54:56.000Z",
-    "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/14/cuoi-1797235538-3911-1797236068.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=gHiSxzcjAYZ_0J-yi9I8yA",
+    "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/14/cuoi-1797235538-3911-1797236068.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Ix9EbtetVC2DhcpxXuWmTg",
     "originalUrl": "https://e.vnexpress.net/news/life/celebrities/south-korean-actor-ha-jung-woo-marries-actress-cha-jung-won-after-reportedly-dating-for-a-decade-5156000.html",
     "readingTime": 1,
     "featured": false,
@@ -2523,35 +2987,6 @@
     }
   },
   {
-    "id": "new-york-archbishop-named-among-pope-leo-s-first-new-cardinals-5d8809",
-    "slug": "new-york-archbishop-named-among-pope-leo-s-first-new-cardinals-5d8809",
-    "title": "New York Archbishop named among Pope Leo's first new cardinals",
-    "excerpt": "Pope Leo XIV said Sunday that seven men will be made cardinals in February, including New York Archbishop Ronald Hicks.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"storytext\">\n      <div id=\"resg-s1-159106\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg\" alt=\"Archbishop Ronald Hicks sits for the liturgy, during his Mass of Installation at St. Patrick's Cathedral, Friday, Feb. 6, 2026, in New York.\" fetchpriority=\"high\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Archbishop Ronald Hicks sits for the liturgy, during his Mass of Installation at St. Patrick's Cathedral, Friday, Feb. 6, 2026, in New York.\n                <b aria-label=\"Image credit\">\n                    \n                    Yuki Iwamura/AP\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Yuki Iwamura/AP\n        \n    </span>\n</p></div>\n   </div>\n   <p>Pope Leo XIV <a rel=\"noopener noreferrer\" href=\"https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-announces-7-new-cardinals.html\" target=\"_blank\"><u>said</u></a> Sunday that seven men will be made cardinals in February, including New York Archbishop Ronald Hicks.</p>   <p>\"I know that this appointment not only says something about the trust that the Holy Father places in me, but also reflects the tremendous esteem in which he holds the Archdiocese of New York and God's people in this corner of the Lord's vineyard,\" Hicks said in a statement. \"I look forward to continuing to work with the Holy Father, and pledge my love and loyalty to him, and pray that I may prove worthy of this great honor.\"</p>   \n   <p>Leo named Hicks as Archbishop of New York one year ago. A fellow Chicagoan, the 59-year-old had previously served as Bishop of Joliet in Illinois.</p>   \n   \n<!-- END ID=\"RESNX-S1-6077452-100\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>Hicks presided over Sunday mass at St. Patrick's Cathedral in New York City.</p>   <p>\"I haven't looked at my phone yet today, is there any big news out there yet?\" Hicks joked during the mass.</p>   <p>Hicks said he was filled with advent joy and greatly humbled.</p>   <p>\"I look forward to serving together with all of the people of God, united with our Holy Father, Pope Leo,\" Hicks said.</p>   <div id=\"resg-s1-159105\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F3a%2F7a39a99a4e82a94bcf2642ba3c58%2Fap26347415943758.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F3a%2F7a39a99a4e82a94bcf2642ba3c58%2Fap26347415943758.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F3a%2F7a39a99a4e82a94bcf2642ba3c58%2Fap26347415943758.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F3a%2F7a39a99a4e82a94bcf2642ba3c58%2Fap26347415943758.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F3a%2F7a39a99a4e82a94bcf2642ba3c58%2Fap26347415943758.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F3a%2F7a39a99a4e82a94bcf2642ba3c58%2Fap26347415943758.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F3a%2F7a39a99a4e82a94bcf2642ba3c58%2Fap26347415943758.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F3a%2F7a39a99a4e82a94bcf2642ba3c58%2Fap26347415943758.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F3a%2F7a39a99a4e82a94bcf2642ba3c58%2Fap26347415943758.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F3a%2F7a39a99a4e82a94bcf2642ba3c58%2Fap26347415943758.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F3a%2F7a39a99a4e82a94bcf2642ba3c58%2Fap26347415943758.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F3a%2F7a39a99a4e82a94bcf2642ba3c58%2Fap26347415943758.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F3a%2F7a39a99a4e82a94bcf2642ba3c58%2Fap26347415943758.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F3a%2F7a39a99a4e82a94bcf2642ba3c58%2Fap26347415943758.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F3a%2F7a39a99a4e82a94bcf2642ba3c58%2Fap26347415943758.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F3a%2F7a39a99a4e82a94bcf2642ba3c58%2Fap26347415943758.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F3a%2F7a39a99a4e82a94bcf2642ba3c58%2Fap26347415943758.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F3a%2F7a39a99a4e82a94bcf2642ba3c58%2Fap26347415943758.jpg\" alt=\"Pope Leo XIV delivers his speech during the Angelus noon prayer from the window of his studio overlooking St.Peter's Square, at the Vatican, Sunday, Dec. 13, 2026.\" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Pope Leo XIV delivers his speech during the Angelus noon prayer from the window of his studio overlooking St.Peter's Square, at the Vatican, Sunday, Dec. 13, 2026.\n                <b aria-label=\"Image credit\">\n                    \n                    Alessandra Tarantino/AP\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Alessandra Tarantino/AP\n        \n    </span>\n</p></div>\n   </div>\n   <p>Other Cardinal-elects include Archbishop Filippo Iannone, the Italian who replaced Leo at the Vatican's bishop office, Paris Archbishop Laurent Ulrich, and Archbishop José Manuel Imbamba, of Saurimo, Angola.</p>   <p>Rounding out the list is Archbishop of Westminster Richard Moth, Archbishop of Zagreb, Croatia Dražen Kutleša and Archbishop of Addis Ababa, Ethiopia Tesfaye Tadesse Gebresilasie.</p>   <p>\"Let us pray for these brothers of ours,\" Leo said Sunday.</p>   <p>These are the first cardinals Leo has created since he became pope. The men join the College of Cardinals, advising the pope and eventually are tasked with choosing Leo's successor. All cardinals under the age of 80 participate in the conclave in the Sistine Chapel to select the next pope.</p>   \n      \n<!-- END ID=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" CLASS=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" ARIA-LABEL=\"RECOMMENDED STORIES\" -->\n   <p>All but one of the seven new cardinals are in their 50s and 60s – Archbishop Laurent Ulrich is 75 years old. The Vatican says after the Feb. 22 ceremony to welcome the new cardinals, there will be 264 members of the College of Cardinals, 122 of whom will be electors.</p>   <p>After the Feb 22. 2027 ceremony, 11 cardinals will turn 80 in 2027 and will no longer be electors.</p>   <p>In October, Leo, who is 71, had <a rel=\"noopener noreferrer\" href=\"https://www.vaticannews.va/en/pope/news/2026-10/pope-leo-xiv-fifth-day-health-update-gemelli-hospital.html\" target=\"_blank\"><u>surgery</u></a> to remove some of his right lung following a cancer diagnosis.<br></p>\n</div></DIV>",
-    "hasFullContent": true,
-    "category": "culture",
-    "source": "NPR Culture",
-    "sourceLang": "en",
-    "author": "Ava Pukatch",
-    "publishedAt": "2026-12-13T17:58:29.000Z",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3036+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg",
-    "originalUrl": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
-    "readingTime": 2,
-    "featured": false,
-    "location": {
-      "label": "New York",
-      "countryCode": "US",
-      "lat": 40.71,
-      "lon": -74.01,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "New York Archbishop named among Pope Leo's first new cardinals",
-        "sourceUrl": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals"
-      }
-    }
-  },
-  {
     "id": "kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year-4965e0",
     "slug": "kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year-4965e0",
     "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
@@ -2811,35 +3246,6 @@
     }
   },
   {
-    "id": "nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza-285574",
-    "slug": "nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza-285574",
-    "title": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
-    "excerpt": "Navi Pillay, who chaired the UN inquiry on Gaza, says ‘high-level perpetrators will be brought to book’ for the genocide.",
-    "bodyHtml": "<p>Navi Pillay, who chaired the UN inquiry on Gaza, says ‘high-level perpetrators will be brought to book’ for the genocide.</p><p>Brief dispatch from <strong>Al Jazeera</strong>. Open the original link below for the complete story.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-09T18:34:55.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Gaza",
-      "countryCode": "PS",
-      "lat": 31.5,
-      "lon": 34.47,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming-6e9a5d",
     "slug": "sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming-6e9a5d",
     "title": "Sentimental Alex Eala draws huge crowd in Philippines tennis homecoming",
@@ -2951,35 +3357,6 @@
       "evidence": {
         "text": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
         "sourceUrl": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "child-among-three-killed-in-israeli-attacks-on-gaza-dbf2df",
-    "slug": "child-among-three-killed-in-israeli-attacks-on-gaza-dbf2df",
-    "title": "Child among three killed in Israeli attacks on Gaza",
-    "excerpt": "Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged.",
-    "bodyHtml": "<p>Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged.</p><p>Brief dispatch from <strong>Al Jazeera</strong>. Open the original link below for the complete story.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-09T17:28:18.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Gaza",
-      "countryCode": "PS",
-      "lat": 31.5,
-      "lon": 34.47,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Child among three killed in Israeli attacks on Gaza",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss"
       }
     }
   },
@@ -3299,34 +3676,6 @@
     }
   },
   {
-    "id": "hanoi-swelters-through-34-degree-winter-be4ef8",
-    "slug": "hanoi-swelters-through-34-degree-winter-be4ef8",
-    "title": "Hanoi swelters through 34-degree winter",
-    "excerpt": "Hanoi is experiencing unusually warm weather this December, with temperatures reaching 34 degrees Celsius, dampening sales of winter clothing, forcing households to turn their air conditioners back on and leaving outdoor workers exhausted.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tHanoi is experiencing unusually warm weather this December, with temperatures reaching 34 degrees Celsius, dampening sales of winter clothing, forcing households to turn their air conditioners back on and leaving outdoor workers exhausted.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>At noon on Dec. 6, inside her stall packed with puffer and leather jackets at Ninh Hiep Market in Phu Dong Commune, 33-year-old Vu Thi Trang was drenched in sweat as temperatures outside climbed past 30 Celsius.</p><p>Under the heat-trapping metal roof, the towering piles of heavy garments made the air feel even more stifling. \"I was afraid of the chill in the morning, and so wore a turtleneck sweater to the market. By noon, the sun was blazing. Just looking at the piles of winter clothes makes me feel suffocated,\" she says.</p><p>Having been a seller for 10 years in the largest wholesale clothing market in northern Vietnam, Trang says early winter weather has never been as unpredictable as it is this year.</p><p>December is usually the peak shopping season, with buyers and delivery trucks crowding the market from dawn. But this year, many stalls have been empty even on weekends.</p><p>When the first cold snap arrived earlier in November, vendors rushed to put out their winter stock. But the chill lasted barely three days before the heat returned, forcing them to pack away heavy coats and hang summer clothes back up.</p><p>\"Customers don't know what to buy, and we don't know what to sell. Competition is already tiring, and now we have to fight the weather too,\" Trang says wearily.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Chợ Ninh Hiệp treo cả đồ đông và đồ mùa hè cho khách lựa chọn khi thời tiết nóng - lạnh thất thường. Ảnh: Vũ Trang\" data-natural-h=\"1916\" data-natural-width=\"1367\" src=\"https://vcdn1-giadinh.vnecdn.net/2026/12/08/1796215589643-4067496576605181-9120-9113-1796720534.png?w=680&h=0&q=100&dpr=2&fit=crop&s=cMnt4SGuK9dY64bx2-3JXQ\" data-original-2x=\"https://vcdn1-giadinh.vnecdn.net/2026/12/08/1796215589643-4067496576605181-9120-9113-1796720534.png?w=680&h=0&q=100&dpr=2&fit=crop&s=cMnt4SGuK9dY64bx2-3JXQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-giadinh.vnecdn.net/2026/12/08/1796215589643-4067496576605181-9120-9113-1796720534.png?w=680&h=0&q=100&dpr=2&fit=crop&s=cMnt4SGuK9dY64bx2-3JXQ\" data-horizontal=\"https://vcdn1-giadinh.vnecdn.net/2026/12/08/1796215589643-4067496576605181-9120-9113-1796720534.png?w=680&h=0&q=100&dpr=2&fit=crop&s=cMnt4SGuK9dY64bx2-3JXQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Vendors at Ninh Hiep Market display both summer and winter clothing amid unpredictable temperature swings. Photo by Vu Trang</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>For families with young children, the constant temperature changes through the day is also disrupting daily life. In a 10 m2 room in Hanoi, Tran Thi Thuy was busy packing up blankets and warm clothes to wash and store away. She had bought winter clothes for her seven-month-old baby in late autumn, but by early winter the north had still had not seen a longish spell of cold weather.</p><p>After she put out the blankets for just two days, the weather became hot and muggy again, and so she had to take them to the laundromat to free up some space.</p><p>When their air conditioner broke down, her husband put off repairs, thinking they wouldn't need it in December.</p><p>But on the night of Dec. 7, their older son tossed and turned despite a fan running at full speed, and eventually woke up at midnight drenched in sweat. They then had to call a repairman urgently the next morning. \"This month's electricity bill will probably be just as high as during summer,\" Thuy says.</p><p>Preschool teachers are also struggling to cope with the ever-shifting temperatures. Thu Ha, a teacher at a nursery school in Cau Giay Ward, says the mornings are chilly, and so many people dress their children in sweatshirts, long pants, and thick socks.</p><p>By noon, after the sun comes out, the children sweat heavily, and teachers have to take off the extra layers and swap out sweaty socks for every child. \"Many kids only have autumn and winter clothes in their backpacks, and so we have to turn on the air conditioner and borrow thin clothes from other kids to keep them cool and prevent sweat,\" Ha says.</p><p>On the streets, outdoor workers are directly affected. Hanoi delivery driver Trinh Dinh Ky, 30, has had to trade his sweaters and puffer jackets for UV-protective shirts.</p><p>On blistering afternoons, he takes longer midday breaks as the heat drains his energy. Chilly mornings, hot afternoons, and fine dust have left him frequently coughing and catching the flu. \"I've been sick for a whole week and haven't recovered, but I still have to push myself to deliver orders,\" he says.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Người Hà Nội di chuyển trong trời nắng gắt trên phố Đào Tấn. Ảnh: Tùng Đinh\" data-natural-h=\"666\" data-natural-width=\"1093\" src=\"https://vcdn1-giadinh.vnecdn.net/2026/12/08/screenshot-1796739995-17967400-5688-7472-1796740861.png?w=680&h=0&q=100&dpr=2&fit=crop&s=PcBWBHTlHP9V59GWW7jE7Q\" data-original-2x=\"https://vcdn1-giadinh.vnecdn.net/2026/12/08/screenshot-1796739995-17967400-5688-7472-1796740861.png?w=680&h=0&q=100&dpr=2&fit=crop&s=PcBWBHTlHP9V59GWW7jE7Q\" data-original-video=\"\" data-vertical=\"https://vcdn1-giadinh.vnecdn.net/2026/12/08/screenshot-1796739995-17967400-5688-7472-1796740861.png?w=680&h=0&q=100&dpr=2&fit=crop&s=PcBWBHTlHP9V59GWW7jE7Q\" data-horizontal=\"https://vcdn1-giadinh.vnecdn.net/2026/12/08/screenshot-1796739995-17967400-5688-7472-1796740861.png?w=680&h=0&q=100&dpr=2&fit=crop&s=PcBWBHTlHP9V59GWW7jE7Q\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Hanoi residents travel along Dao Tan Street under the scorching sun. Photo by Tung Dinh</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Daytime highs in the northern delta in December typically range from 21 to 24 degrees Celsius, but the recent surge to 32-34 degrees sits 8-13 degrees higher than normal.</p><p>Dr. Truong Ba Kien of the faculty of hydrology, meteorology and oceanography at Vietnam National University, blames it on a western low-pressure system drawing warm air into the region along with a strong El Nino holding back seasonal cold fronts.</p><p>Associate Professor Dr. Tran Thi Tuyet Hanh, a lecturer in environmental and occupational health at the Hanoi University of Public Health, says the human body normally needs a few days to a few weeks to adapt to new weather conditions.</p><p>When temperatures swing sharply within 24-48 hours, the body's temperature control system easily gets overloaded, putting pressure on the heart and lungs, increasing the risk of strokes, respiratory infections, and sleep disorders, she warns.</p><p>Young children, the elderly, outdoor laborers, and those with chronic conditions such as hypertension, heart disease, diabetes, or asthma face the greatest danger.</p><p>A 2022 study published in The Lancet Planetary Health journal estimated that short-term temperature swings are linked to about 1.75 million deaths worldwide each year.</p><p>According to Hanh, this shows that sudden temperature changes are also a major health risk and not just extreme heat or cold.</p><p>For Tran Thu Huong, 33, who relocated from Ho Chi Minh City to Hanoi two months ago with her husband, the northern climate has been a shock.</p><p>Afraid she wouldn't be able to handle the winter cold, she had bought warm clothes, only to find a blazing sun and a few slightly chilly days before the heat returned. \"I constantly feel sluggish and don't sleep deeply. This week, I had to take sick leave,\" she says.</p><p>Her husband, Alex, said adjusting to life and people in Hanoi was much easier than dealing with the weather. \"Even locals who have lived in the north for 20 years tell me they can't make sense of this winter.\"</p><p>Exhausted by the weather, the couple fly back to Ho Chi Minh City whenever they can. On Dec. 8, following news that the northeast monsoon was about to set in, business at Ninh Hiep market began to pick up.</p><p>\"I hope the deep cold arrives in two days and lasts a long time so that customers will shop, and vendors can sell their goods to earn money for <em>Tet</em>,\" Trang adds.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "vietnam",
-    "source": "VnExpress Life",
-    "sourceLang": "en",
-    "author": "VnExpress Life",
-    "publishedAt": "2026-12-09T09:38:24.000Z",
-    "image": "https://vcdn1-giadinh.vnecdn.net/2026/12/08/screenshot-1796740060-1556-1796740862.png?w=680&h=0&q=100&dpr=1&fit=crop&s=bPMIv16dgQc3wTDhhO2jIA",
-    "originalUrl": "https://e.vnexpress.net/news/life/trend/hanoi-swelters-through-34-degree-winter-5154138.html",
-    "readingTime": 5,
-    "featured": false,
-    "location": {
-      "label": "Hanoi, Vietnam",
-      "countryCode": "VN",
-      "lat": 21.03,
-      "lon": 105.85,
-      "precision": "city",
-      "evidence": {
-        "text": "Hanoi is experiencing unusually warm weather this December, with temperatures reaching 34 degrees Celsius, dampening sales of winter clothing, forcing households to turn their air conditioners back on and leaving outdoor workers exhausted.",
-        "sourceUrl": "https://e.vnexpress.net/news/life/trend/hanoi-swelters-through-34-degree-winter-5154138.html"
-      }
-    }
-  },
-  {
     "id": "two-dead-at-japan-dental-clinic-after-reports-of-gunfire-media-bf83b6",
     "slug": "two-dead-at-japan-dental-clinic-after-reports-of-gunfire-media-bf83b6",
     "title": "Two dead at Japan dental clinic after reports of gunfire: media",
@@ -3521,35 +3870,6 @@
       "evidence": {
         "text": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv. Before this year, Russians attacked at night with drones that were easier to intercept. Now, they are using fast-moving, jet-powered drones and missiles, hitting Kyiv day and night.",
         "sourceUrl": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv"
-      }
-    }
-  },
-  {
-    "id": "naza-filmmakers-expose-israeli-military-s-killing-of-civilians-in-gaza-e983a6",
-    "slug": "naza-filmmakers-expose-israeli-military-s-killing-of-civilians-in-gaza-e983a6",
-    "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
-    "excerpt": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
-    "bodyHtml": "<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3800x2138+0+0/resize/3800x2138!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7e%2F06%2F77c04f3946fa8e5beaff0e86beb3%2F5460.jpg' alt='<em>NAZA</em> filmmakers Yuval Abraham and Rachel Szor have faced backlash over their documentary in Israel and are currently living and working in London.'/><p>\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.</p><p>(Image credit: David Levene)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6069539' />",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "NPR World",
-    "sourceLang": "en",
-    "author": "Dave Davies",
-    "publishedAt": "2026-12-08T20:34:56.000Z",
-    "image": null,
-    "originalUrl": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Gaza",
-      "countryCode": "PS",
-      "lat": 31.5,
-      "lon": 34.47,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
-        "sourceUrl": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers"
       }
     }
   },
