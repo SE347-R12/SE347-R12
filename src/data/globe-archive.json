@@ -1,5 +1,614 @@
 [
   {
+    "id": "vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market-6b561a",
+    "slug": "vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market-6b561a",
+    "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+    "excerpt": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+    "bodyHtml": "<p>The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.</p>",
+    "hasFullContent": false,
+    "category": "technology",
+    "source": "TechCrunch",
+    "sourceLang": "en",
+    "author": "Kirsten Korosec",
+    "publishedAt": "2026-12-17T21:03:48.000Z",
+    "image": null,
+    "originalUrl": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+        "sourceUrl": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
+      }
+    }
+  },
+  {
+    "id": "us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap-ecc269",
+    "slug": "us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap-ecc269",
+    "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+    "excerpt": "Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.",
+    "bodyHtml": "<p>Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-17T20:44:18.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "US deputy ambassador to UN departs, leaving looming leadership gap",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed-f2af1b",
+    "slug": "un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed-f2af1b",
+    "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+    "excerpt": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+    "bodyHtml": "<p>UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-17T20:39:15.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Syria",
+      "countryCode": "SY",
+      "lat": 34.8,
+      "lon": 38.99,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "nepal-seeks-answers-after-israeli-strike-killed-4-peacekeepers-c85431",
+    "slug": "nepal-seeks-answers-after-israeli-strike-killed-4-peacekeepers-c85431",
+    "title": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
+    "excerpt": "Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force.",
+    "bodyHtml": "<p>Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Binod Ghimire",
+    "publishedAt": "2026-12-17T20:35:57.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-nepal-1-fqch/17int-nepal-1-fqch-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Nepal",
+      "countryCode": "NP",
+      "lat": 28.39,
+      "lon": 84.12,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
+        "sourceUrl": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html"
+      }
+    }
+  },
+  {
+    "id": "us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report-c66bfe",
+    "slug": "us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report-c66bfe",
+    "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+    "excerpt": "Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.",
+    "bodyHtml": "<p>Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-17T20:27:04.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "india-and-the-eu-sign-landmark-free-trade-agreement-3b187a",
+    "slug": "india-and-the-eu-sign-landmark-free-trade-agreement-3b187a",
+    "title": "India and the EU sign landmark free trade agreement",
+    "excerpt": "Deal will eventually affect billions of dollars in goods.",
+    "bodyHtml": "<p>Deal will eventually affect billions of dollars in goods.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-17T20:26:51.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "India",
+      "countryCode": "IN",
+      "lat": 20.59,
+      "lon": 78.96,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "India and the EU sign landmark free trade agreement",
+        "sourceUrl": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into--25955f",
+    "slug": "lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into--25955f",
+    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "excerpt": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+    "bodyHtml": "<p>Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.</p>",
+    "hasFullContent": false,
+    "category": "technology",
+    "source": "TechCrunch",
+    "sourceLang": "en",
+    "author": "Julie Bort",
+    "publishedAt": "2026-12-17T19:55:41.000Z",
+    "image": null,
+    "originalUrl": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "China",
+      "countryCode": "CN",
+      "lat": 35.86,
+      "lon": 104.2,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+      }
+    }
+  },
+  {
+    "id": "iran-attacks-most-tankers-in-single-day-since-start-of-war-7553a9",
+    "slug": "iran-attacks-most-tankers-in-single-day-since-start-of-war-7553a9",
+    "title": "Iran attacks most tankers in single day since start of war",
+    "excerpt": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
+    "bodyHtml": "<p>Six ​of the eight tankers struck across the Gulf were carrying crude oil.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-17T19:44:09.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Iran",
+      "countryCode": "IR",
+      "lat": 32.43,
+      "lon": 53.69,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Iran attacks most tankers in single day since start of war",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "la-gradiva-review-voyage-to-italy-past-and-present-da40a9",
+    "slug": "la-gradiva-review-voyage-to-italy-past-and-present-da40a9",
+    "title": "‘La Gradiva’ Review: Voyage to Italy, Past and Present",
+    "excerpt": "In this luminous, touching debut feature from Marine Atlan, a group of French high-school students visit Pompeii, a trip to Italy with deeply moving consequences.",
+    "bodyHtml": "<p>In this luminous, touching debut feature from Marine Atlan, a group of French high-school students visit Pompeii, a trip to Italy with deeply moving consequences.</p>",
+    "hasFullContent": false,
+    "category": "culture",
+    "source": "NYT Arts",
+    "sourceLang": "en",
+    "author": "Manohla Dargis",
+    "publishedAt": "2026-12-17T19:02:49.000Z",
+    "image": null,
+    "originalUrl": "https://www.nytimes.com/2026/12/17/movies/la-gradiva-review-marine-atlan.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Italy",
+      "countryCode": "IT",
+      "lat": 41.87,
+      "lon": 12.57,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "‘La Gradiva’ Review: Voyage to Italy, Past and Present",
+        "sourceUrl": "https://www.nytimes.com/2026/12/17/movies/la-gradiva-review-marine-atlan.html"
+      }
+    }
+  },
+  {
+    "id": "congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-year-07b5ef",
+    "slug": "congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-year-07b5ef",
+    "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
+    "excerpt": "Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.",
+    "bodyHtml": "<p>Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.</p>",
+    "hasFullContent": false,
+    "category": "technology",
+    "source": "WIRED",
+    "sourceLang": "en",
+    "author": "Aarian Marshall",
+    "publishedAt": "2026-12-17T19:02:36.000Z",
+    "image": "https://media.wired.com/photos/6b241f438cfbc2d116caae03/master/pass/GettyImages-2189879262.jpg",
+    "originalUrl": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
+        "sourceUrl": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/"
+      }
+    }
+  },
+  {
+    "id": "mistral-thinks-its-new-open-weight-ai-models-are-cheap-enough-to-leapfro-93b78f",
+    "slug": "mistral-thinks-its-new-open-weight-ai-models-are-cheap-enough-to-leapfro-93b78f",
+    "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+    "excerpt": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+    "bodyHtml": "<p>The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.</p>",
+    "hasFullContent": false,
+    "category": "technology",
+    "source": "WIRED",
+    "sourceLang": "en",
+    "author": "Joel Khalili",
+    "publishedAt": "2026-12-17T18:42:51.000Z",
+    "image": "https://media.wired.com/photos/6b24106faacc37101073759e/master/pass/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg",
+    "originalUrl": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "China",
+      "countryCode": "CN",
+      "lat": 35.86,
+      "lon": 104.2,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+        "sourceUrl": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+      }
+    }
+  },
+  {
+    "id": "mistral-takes-aim-at-china-s-open-ai-dominance-with-two-new-models-76c066",
+    "slug": "mistral-takes-aim-at-china-s-open-ai-dominance-with-two-new-models-76c066",
+    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "excerpt": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+    "bodyHtml": "<p>French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.</p>",
+    "hasFullContent": false,
+    "category": "technology",
+    "source": "TechCrunch",
+    "sourceLang": "en",
+    "author": "Rebecca Bellan",
+    "publishedAt": "2026-12-17T18:29:37.000Z",
+    "image": null,
+    "originalUrl": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "China",
+      "countryCode": "CN",
+      "lat": 35.86,
+      "lon": 104.2,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Mistral takes aim at China’s open AI dominance with two new models",
+        "sourceUrl": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+      }
+    }
+  },
+  {
+    "id": "nigeria-hit-by-nationwide-blackouts-after-power-grid-collapse-520f6c",
+    "slug": "nigeria-hit-by-nationwide-blackouts-after-power-grid-collapse-520f6c",
+    "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+    "excerpt": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
+    "bodyHtml": "<p>Two collapses in as many days expose long-standing challenges in the country's electricity sector.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-17T17:46:04.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e9e0/live/511ada10-f9e4-11f1-a09e-9fd21af0fd87.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Nigeria",
+      "countryCode": "NG",
+      "lat": 9.08,
+      "lon": 8.68,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Nigeria hit by nationwide blackouts after power grid collapse",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "trump-keeps-siding-with-russia-zelensky-is-fed-up-79d38c",
+    "slug": "trump-keeps-siding-with-russia-zelensky-is-fed-up-79d38c",
+    "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
+    "excerpt": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
+    "bodyHtml": "<p>President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Siobhán O’Grady",
+    "publishedAt": "2026-12-17T17:33:46.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17ukraine-zelensky-01-chqb/17ukraine-zelensky-01-chqb-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Russia",
+      "countryCode": "RU",
+      "lat": 61.52,
+      "lon": 105.32,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
+        "sourceUrl": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html"
+      }
+    }
+  },
+  {
+    "id": "keith-richards-letter-to-tony-blair-over-iraq-war-released-in-declassifi-587d5a",
+    "slug": "keith-richards-letter-to-tony-blair-over-iraq-war-released-in-declassifi-587d5a",
+    "title": "Keith Richards' letter to Tony Blair over Iraq war released in declassified papers",
+    "excerpt": "Newly-released papers also show ex-Welsh MP Ann Clwyd playing a key role helping make the case for war.",
+    "bodyHtml": "<p>Newly-released papers also show ex-Welsh MP Ann Clwyd playing a key role helping make the case for war.</p>",
+    "hasFullContent": false,
+    "category": "culture",
+    "source": "BBC Culture",
+    "sourceLang": "en",
+    "author": "BBC Culture",
+    "publishedAt": "2026-12-17T16:05:04.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8cfe/live/92e6e860-f4aa-11f1-8a37-6ddfb44ce7fc.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/crn80qvw9dneo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Iraq",
+      "countryCode": "IQ",
+      "lat": 33.22,
+      "lon": 43.68,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Keith Richards' letter to Tony Blair over Iraq war released in declassified papers",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/crn80qvw9dneo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "israel-s-new-government-condemned-for-advancing-plans-for-3-000-settler--e4daf7",
+    "slug": "israel-s-new-government-condemned-for-advancing-plans-for-3-000-settler--e4daf7",
+    "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+    "excerpt": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+    "bodyHtml": "<p>Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is &quot;committed to strengthening settlements”.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-17T15:55:52.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Israel",
+      "countryCode": "IL",
+      "lat": 31.05,
+      "lon": 34.85,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "work-on-vietnam-s-67b-bullet-train-could-start-in-late-2027-3e9313",
+    "slug": "work-on-vietnam-s-67b-bullet-train-could-start-in-late-2027-3e9313",
+    "title": "Work on Vietnam's $67B bullet train could start in late 2027",
+    "excerpt": "Construction Minister Tran Hong Minh has asked consultants to plan for work on the North-South high-speed railway to begin in late 2027, with the Hanoi-Vinh and Ho Chi Minh City-Nha Trang sections possibly breaking ground first.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tConstruction Minister Tran Hong Minh has asked consultants to plan for work on the North-South high-speed railway to begin in late 2027, with the Hanoi-Vinh and Ho Chi Minh City-Nha Trang sections possibly breaking ground first.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>At a meeting on the project's progress on Thursday, Minh asked the consultancy consortium to work out a plan for starting construction a year ahead of the schedule the project investor set in November.</p><p>He said sections with relatively uniform terrain and geology, such as Hanoi-Vinh and Ho Chi Minh City-Nha Trang, could be prioritized for surveys, design and paperwork so they can break ground first.</p><p>For that to happen, the route must be settled soon so localities can clear land.</p><p>Minh told the Thang Long Project Management Board, the project investor, and the consultants to work urgently with provinces and cities to agree on the route and the locations of key structures, particularly the two hub stations in Hanoi and Ho Chi Minh City.</p><p>Land clearance boundary markers should be handed over to localities soon so they can carry out compensation, support and resettlement.</p><p>Based on the station locations, the board and the consultants should also help localities draw up transit-oriented development (TOD) plans and prepare to attract investment.</p><p>Because the project is large and crosses localities with varied terrain, Minh asked the consortium to draw up a detailed plan for each task, identify difficulties early and propose solutions.</p><p>The standards framework for surveys and design should be completed by the end of this year.</p><p>\"If the time needed to prepare the feasibility study can be cut further from the 30-month contract period, so much the better,\" he said.</p><p>On Nov. 25, the board signed a contract for surveys and the feasibility study with a consortium of eight contractors from France, South Korea and Vietnam led by France's Systra.</p><p>The package is worth more than VND10.2 trillion ($388 million) and runs for 30 months. Under the roadmap the investor released in November, construction was to start in late 2028.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"A high-speed train on Frances Paris-Lyon line. Photo by VnExpress/Anh Minh\" data-natural-h=\"719\" data-natural-width=\"1199\" src=\"https://vcdn1-english.vnecdn.net/2026/12/17/high-speed-railway-2027-thumb-9653-9960-1797521630.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=2bllsm22loBJdAExURj_kQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/17/high-speed-railway-2027-thumb-9653-9960-1797521630.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=2bllsm22loBJdAExURj_kQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/17/high-speed-railway-2027-thumb-9653-9960-1797521630.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=2bllsm22loBJdAExURj_kQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/17/high-speed-railway-2027-thumb-9653-9960-1797521630.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=2bllsm22loBJdAExURj_kQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>A high-speed train on France's Paris-Lyon line. Photo by VnExpress/Anh Minh</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Patrick Desforges, general director of Systra Vietnam, said the consortium had mobilized staff since Dec. 2 and committed to completing the feasibility study within 30 months. The timeline could be shortened with active support from ministries, agencies and localities.</p><p>The consortium will compare high-speed rail standards around the world with Vietnamese standards to build a set suited to the project. Requirements for technology transfer to the domestic rail industry will also be considered for inclusion in the bidding documents.</p><p>Dominique Rulens, project director for the consultancy package, said the consortium had completed preliminary surveys to gather data for the design.</p><p>One major challenge is setting a route that meets technical and operating speed requirements while fitting local plans.</p><p>The choice of technology must also balance technical requirements, economic efficiency, conditions in Vietnam and the ability to transfer it. The aim is for the chosen technology to serve not only the North-South line but other rail projects too, with Vietnam eventually mastering and exporting it.</p><p>Determining the total investment is also difficult because the project will use many materials and pieces of equipment from domestic and foreign suppliers, which calls for a suitable system of cost norms and unit prices.</p><p>The National Assembly approved the investment policy for the railway in November 2024. The 1,541-km line will run from Ngoc Hoi Station in Hanoi to Thu Thiem Station in Ho Chi Minh City, passing through 15 provinces and cities under current administrative boundaries.</p><p>The double-track, 1,435 mm-gauge line is designed for 350 kph, with 23 passenger stations and five freight stations.</p><p>Its preliminary investment is more than VND1.7 quadrillion (US$67.34 billion), and it is set to be largely completed in 2035.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "VnExpress International",
+    "sourceLang": "en",
+    "author": "VnExpress International",
+    "publishedAt": "2026-12-17T15:52:49.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/17/highspeedrailway2027thumb1199x-5660-6491-1797521630.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=o-6cpnte_6msc50QdmR_og",
+    "originalUrl": "https://e.vnexpress.net/news/news/traffic/work-on-vietnam-s-67b-bullet-train-could-start-in-late-2027-5157392.html",
+    "readingTime": 3,
+    "featured": false,
+    "location": {
+      "label": "Vietnam",
+      "countryCode": "VN",
+      "lat": 14.06,
+      "lon": 108.28,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Work on Vietnam's $67B bullet train could start in late 2027",
+        "sourceUrl": "https://e.vnexpress.net/news/news/traffic/work-on-vietnam-s-67b-bullet-train-could-start-in-late-2027-5157392.html"
+      }
+    }
+  },
+  {
+    "id": "israel-s-new-prime-minister-set-to-meet-trump-in-mar-a-lago-his-office-s-3b1959",
+    "slug": "israel-s-new-prime-minister-set-to-meet-trump-in-mar-a-lago-his-office-s-3b1959",
+    "title": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
+    "excerpt": "The meeting, which is expected to take place on Tuesday, would be Gadi Eisenkot’s first face-to-face with the president.",
+    "bodyHtml": "<p>The meeting, which is expected to take place on Tuesday, would be Gadi Eisenkot’s first face-to-face with the president.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Isabel Kershner",
+    "publishedAt": "2026-12-17T15:31:27.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17israel-trump-fjtk/17israel-trump-fjtk-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Israel",
+      "countryCode": "IL",
+      "lat": 31.05,
+      "lon": 34.85,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
+        "sourceUrl": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html"
+      }
+    }
+  },
+  {
+    "id": "trump-saying-ukraine-doesn-t-want-peace-deal-is-nonsense-zelensky-says-c10984",
+    "slug": "trump-saying-ukraine-doesn-t-want-peace-deal-is-nonsense-zelensky-says-c10984",
+    "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+    "excerpt": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+    "bodyHtml": "<p>The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was &quot;taking Russia's side&quot;.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-17T14:55:05.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Ukraine",
+      "countryCode": "UA",
+      "lat": 48.38,
+      "lon": 31.17,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "hcmc-pushes-for-investment-in-six-industrial-parks-worth-over-2b-e564e5",
+    "slug": "hcmc-pushes-for-investment-in-six-industrial-parks-worth-over-2b-e564e5",
+    "title": "HCMC pushes for investment in six industrial parks worth over $2B",
+    "excerpt": "Ho Chi Minh City is promoting investment in six large-scale industrial parks spanning over 4,000 hectares, with total capital exceeding VND57 trillion (US$2.18 billion), to expand industrial space and attract new manufacturing investments.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\">\n\t\t    \n\t\t\n\t\t\n\t\t<p>\n\t\t\tHo Chi Minh City is promoting investment in six large-scale industrial parks spanning over 4,000 hectares, with total capital exceeding VND57 trillion (US$2.18 billion), to expand industrial space and attract new manufacturing investments.\t</p>\n\t\t\t\t\t<div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<figure>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://vcdn1-english.vnecdn.net/2026/12/17/Industrial-parks-English-USD-1797503946.png?w=1200&h=0&q=100&dpr=2&fit=crop&s=srokZB2CbxeXEmgnxEzm2g\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<figcaption itemprop=\"caption description\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t</figcaption>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</figure>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\n\t\t\t\t\t\t<p><em>Designed by Ngan Ha</em></p>\n\t\t\t \n\t\t                       \n\n\t\t\n\t\t\t\t\t\t    \n\t\t  \n\t\t\t\t<!--<div id=\"box_newsletters\" style=\"width:100%\"></div>-->\n\t\t\n\t\t\t</div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "VnExpress Business",
+    "sourceLang": "en",
+    "author": "VnExpress Business",
+    "publishedAt": "2026-12-17T14:00:00.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/17/banner-settop-1797504077.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=77U2K2EsuuD1NMIhiXRD3A",
+    "originalUrl": "https://e.vnexpress.net/infographics/business/hcmc-pushes-for-investment-in-six-industrial-parks-worth-over-2b-5157351.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Ho Chi Minh City",
+      "countryCode": "VN",
+      "lat": 10.82,
+      "lon": 106.63,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "HCMC pushes for investment in six industrial parks worth over $2B",
+        "sourceUrl": "https://e.vnexpress.net/infographics/business/hcmc-pushes-for-investment-in-six-industrial-parks-worth-over-2b-5157351.html"
+      }
+    }
+  },
+  {
+    "id": "philippines-sara-duterte-has-been-impeached-what-happens-next-c28741",
+    "slug": "philippines-sara-duterte-has-been-impeached-what-happens-next-c28741",
+    "title": "Philippines' Sara Duterte has been impeached - what happens next?",
+    "excerpt": "South East Asia correspondent Jonathan Head explains what could be next for Duterte as she is ousted as vice-president and banned from politics.",
+    "bodyHtml": "<p>South East Asia correspondent Jonathan Head explains what could be next for Duterte as she is ousted as vice-president and banned from politics.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC Asia",
+    "sourceLang": "en",
+    "author": "BBC Asia",
+    "publishedAt": "2026-12-17T12:42:13.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5d89/live/6d9ae140-fa15-11f1-83aa-1be806eb3ef7.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Philippines",
+      "countryCode": "PH",
+      "lat": 12.88,
+      "lon": 121.77,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Philippines' Sara Duterte has been impeached - what happens next?",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
     "id": "tesla-spent-2026-quietly-quitting-the-car-business-1c99de",
     "slug": "tesla-spent-2026-quietly-quitting-the-car-business-1c99de",
     "title": "Tesla spent 2026 quietly quitting the car business",
@@ -97,7 +706,7 @@
     "source": "NYT World",
     "sourceLang": "en",
     "author": "Mark Landler",
-    "publishedAt": "2026-12-17T11:37:14.000Z",
+    "publishedAt": "2026-12-17T11:37:15.000Z",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17france-memorial-tmbf/17france-memorial-tmbf-mediumSquareAt3X.jpg",
     "originalUrl": "https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html",
     "readingTime": 1,
@@ -127,7 +736,7 @@
     "sourceLang": "en",
     "author": "BBC News",
     "publishedAt": "2026-12-17T11:20:14.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/597d/live/1d2b82c0-fa04-11f1-8fa1-a54610e984de.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/26b7/live/b3cd85f0-fa29-11f1-89f2-4ff09550d950.jpg",
     "originalUrl": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
     "readingTime": 1,
     "featured": false,
@@ -141,35 +750,6 @@
       "evidence": {
         "text": "Sara Duterte ousted as Philippines vice-president and banned from politics",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
-    "id": "trump-remark-that-ukraine-doesn-t-want-peace-deal-nonsense-zelensky-says-c10984",
-    "slug": "trump-remark-that-ukraine-doesn-t-want-peace-deal-nonsense-zelensky-says-c10984",
-    "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-    "excerpt": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-    "bodyHtml": "<p>The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was &quot;taking Russia's side&quot;.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-17T10:58:14.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Ukraine",
-      "countryCode": "UA",
-      "lat": 48.38,
-      "lon": 31.17,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
       }
     }
   },
@@ -290,35 +870,6 @@
     }
   },
   {
-    "id": "why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports-b4eef7",
-    "slug": "why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports-b4eef7",
-    "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
-    "excerpt": "US lawmakers are scrutinising Lutnick's role in Nvidia chip export controls amid concerns over national security risks.",
-    "bodyHtml": "<p>US lawmakers are scrutinising Lutnick's role in Nvidia chip export controls amid concerns over national security risks.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-17T10:10:11.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
-        "sourceUrl": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "strike-on-un-peacekeepers-why-are-israeli-troops-in-syria-b51c24",
     "slug": "strike-on-un-peacekeepers-why-are-israeli-troops-in-syria-b51c24",
     "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
@@ -344,6 +895,35 @@
       "evidence": {
         "text": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
         "sourceUrl": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "7-nyc-art-museum-shows-to-catch-this-holiday-season-before-they-close-c119f6",
+    "slug": "7-nyc-art-museum-shows-to-catch-this-holiday-season-before-they-close-c119f6",
+    "title": "7 NYC Art Museum Shows to Catch This Holiday Season Before They Close",
+    "excerpt": "The following must-see exhibitions include a pairing of fashions with Met masterworks and a reflection on art’s Pop phase.",
+    "bodyHtml": "<p>The following must-see exhibitions include a pairing of fashions with Met masterworks and a reflection on art’s Pop phase.</p>",
+    "hasFullContent": false,
+    "category": "culture",
+    "source": "NYT Arts",
+    "sourceLang": "en",
+    "author": "Rachel Sherman",
+    "publishedAt": "2026-12-17T10:01:39.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/17cul-last-chance-qwmb/17cul-last-chance-qwmb-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/17/arts/design/last-chance-art-shows.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "New York",
+      "countryCode": "US",
+      "lat": 40.71,
+      "lon": -74.01,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "7 NYC Art Museum Shows to Catch This Holiday Season Before They Close",
+        "sourceUrl": "https://www.nytimes.com/2026/12/17/arts/design/last-chance-art-shows.html"
       }
     }
   },
@@ -406,60 +986,31 @@
     }
   },
   {
-    "id": "nigeria-hit-by-nationwide-blackout-after-power-grid-collapse-520f6c",
-    "slug": "nigeria-hit-by-nationwide-blackout-after-power-grid-collapse-520f6c",
-    "title": "Nigeria hit by nationwide blackout after power grid collapse",
-    "excerpt": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
-    "bodyHtml": "<p>Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-17T09:33:39.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e9e0/live/511ada10-f9e4-11f1-a09e-9fd21af0fd87.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Nigeria",
-      "countryCode": "NG",
-      "lat": 9.08,
-      "lon": 8.68,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Nigeria hit by nationwide blackout after power grid collapse",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
-    "id": "amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners-39fc22",
-    "slug": "amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners-39fc22",
-    "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
-    "excerpt": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"headlineaudio\">\n      <article id=\"resnx-s1-10047390\" aria-label=\"audio-module\"><div>\n      <h4>Amid U.S. pressure, Cuba agrees to release over 700 prisoners</h4>\n   \n\n   \n    <div>\n        <ul>\n                <li><a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://ondemand.npr.org/anon.npr-mp3/npr/me/2026/12/20261217_me_amid_u.s._pressure_cuba_agrees_to_release_over_700_prisoners.mp3?t=progseg&e=nx-s1-6002619&p=3&seg=5&d=223&size=3569834&sc=siteplayer&aw_0_1st.playerid=siteplayer\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_download&quot;,&quot;storyId&quot;:&quot;nx-s1-6081561&quot;,&quot;mediaId&quot;:&quot;nx-s1-10047390&quot;,&quot;title&quot;:&quot;Amid U.S. pressure, Cuba agrees to release over 700 prisoners&quot;,&quot;type&quot;:&quot;ondemand&quot;}\"><svg><use href=\"#icon-download\" /></svg><b>Download</b></a>\n                </li>\n\n                <li>\n                    \n\n                    <p>\n                        <label>\n                            <svg><use href=\"#icon-embed\" /></svg>\n                            <b>Embed</b>\n                            \n                        </label>\n\n                        <b>\n                            <code><b>&lt;</b>iframe src=\"https://www.npr.org/player/embed/nx-s1-6081561/nx-s1-10047390\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\"&gt;</code>\n                        </b>\n\n                    </p>\n                </li>\n\n        </ul>\n    </div>\n</div>\n</article>\n</div><div id=\"storytext\">\n      <p>As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.</p>   \n</div></DIV>",
+    "id": "four-states-are-suing-ai-giants-new-mexico-s-attorney-general-explains-w-7d26ee",
+    "slug": "four-states-are-suing-ai-giants-new-mexico-s-attorney-general-explains-w-7d26ee",
+    "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
+    "excerpt": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"storytext\">\n      <div id=\"resg-s1-159956\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg\" alt=\"New Mexico Attorney General Raúl Torrez speaks with former Meta engineer Arturo Béjar before a rally organized by Accountable Tech and Design It For Us calling on tech and social media companies to protect children and teens online on Jan. 31, 2024, in Washington, D.C.\" fetchpriority=\"high\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                New Mexico Attorney General Raúl Torrez speaks with former Meta engineer Arturo Béjar before a rally organized by Accountable Tech and Design It For Us calling on tech and social media companies to protect children and teens online on Jan. 31, 2024, in Washington, D.C.\n                <b aria-label=\"Image credit\">\n                    \n                    Jemal Countess/Getty Images North America\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Jemal Countess/Getty Images North America\n        \n    </span>\n</p></div>\n   </div>\n   \n   \n<!-- END ID=\"RESNX-S1-6081325-100\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>A bipartisan coalition of four state attorneys general is taking some of the world's biggest artificial intelligence companies to court in an effort to prevent what the states say could be catastrophic harm.</p>   <p>The lawsuit, filed Wednesday by the attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire, names U.S. companies Anthropic, OpenAI, Meta, SpaceX and Google and its parent company, Alphabet. It also names Chinese companies Alibaba, DeepSeek, Moonshot AI and Z.ai.</p>   <p>The states are seeking court-enforced safety measures rather than financial penalties, including a halt to the development of high-risk AI models until independent experts can verify their safety.</p>   <p>Anthropic and OpenAI expressed support for government oversight of AI, though Anthropic disputed the lawsuit's claims.</p>   \n   <p>In an interview with <em>Morning Edition</em>, New Mexico Attorney General Raúl Torrez, a Democrat who is leading the coalition, explained how the states are invoking longstanding legal principles to address a rapidly evolving technology.</p>   <p>Below are two key takeaways from the conversation.</p>   <h3>What legal grounds do states have to intervene before harm occurs?</h3>   <p>Torrez said the lawsuit draws on a legal doctrine known as \"abnormally dangerous activity,\" arguing that certain technologies pose such extraordinary risks that conventional negligence standards are insufficient.</p>   <p>He drew a parallel to nuclear reactors, saying private companies would not be allowed to set them up near American cities without taking extraordinary precautions to protect the public.</p>   <p>Torrez also referred to Anthropic's recent filing to go public, which he said outlines potential risks associated with its technology, including human extinction.</p>   <p>\"This is a technology that these developers neither fully understand nor completely control, and because of that, it's something that requires an extraordinary step,\" he said.</p>   <h3>Why does Torrez believe voluntary safeguards aren't enough?</h3>   <p>Torrez described the industry's pursuit of financial rewards and technological advances as a \"collective action problem.\"</p>   <p>\"If one slows down, they're worried about ceding a competitive advantage to a domestic competitor, but even an international competitor,\" he said.</p>   \n      \n<!-- END ID=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" CLASS=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" ARIA-LABEL=\"RECOMMENDED STORIES\" -->\n   <p>He argued that a federal judge, working with independent monitors, could ensure companies operate within common safety boundaries.</p>   <p>Meanwhile, Democrats are preparing a regulatory push when they take control of Congress in January. Their proposals include an FDA-style regulatory agency and an AI bill of rights.</p>   <p>A majority of Americans think AI is advancing too quickly, according to <a rel=\"noopener noreferrer\" href=\"https://www.pewresearch.org/chart/72-of-americans-say-ai-is-moving-too-fast-up-from-early-2026/\" target=\"_blank\">a recent Pew Research Center poll</a>.</p>   <p><em>Anthropic, Google and OpenAI are financial supporters of NPR.</em></p>   <p><em>Majd Al-Waheidi adapted the interview for the web and Treye Green edited the digital version. WKU Public Radio's Lisa Autry </em><a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/12/17/nx-s1-6081568/states-sue-ai-firms\" target=\"_blank\"><em>contributed reporting</em></a><em>.</em></p>\n</div></DIV>",
     "hasFullContent": true,
     "category": "world",
     "source": "NPR World",
     "sourceLang": "en",
-    "author": "Eyder Peralta",
-    "publishedAt": "2026-12-17T09:21:11.000Z",
-    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-    "originalUrl": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
-    "readingTime": 1,
+    "author": "Steve Inskeep",
+    "publishedAt": "2026-12-17T09:26:44.000Z",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x4608+0+428/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg",
+    "originalUrl": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
+    "readingTime": 2,
     "featured": false,
     "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
+      "label": "Mexico",
+      "countryCode": "MX",
+      "lat": 23.63,
+      "lon": -102.55,
       "precision": "country",
       "method": "text-match",
       "evidence": {
-        "text": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
-        "sourceUrl": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners"
+        "text": "Four states are suing AI giants. New Mexico's attorney general explains why",
+        "sourceUrl": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez"
       }
     }
   },
@@ -500,9 +1051,9 @@
     "bodyHtml": "<p>Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.</p>",
     "hasFullContent": false,
     "category": "world",
-    "source": "BBC News",
+    "source": "BBC Asia",
     "sourceLang": "en",
-    "author": "BBC News",
+    "author": "BBC Asia",
     "publishedAt": "2026-12-17T07:58:48.000Z",
     "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/179e/live/20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
     "originalUrl": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
@@ -605,35 +1156,6 @@
       "evidence": {
         "text": "Finland to make foreign students prove language skills for residence permits",
         "sourceUrl": "https://e.vnexpress.net/news/education/world-s-happiest-country-to-make-foreign-students-prove-language-skills-for-residence-permits-5157218.html"
-      }
-    }
-  },
-  {
-    "id": "spacex-launches-classified-mission-to-orbit-for-the-u-s-space-force-phot-0ea74b",
-    "slug": "spacex-launches-classified-mission-to-orbit-for-the-u-s-space-force-phot-0ea74b",
-    "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (photos)",
-    "excerpt": "SpaceX launched the classified USSF-491 mission for the U.S. Space Force early this morning (Dec. 17), sending mystery payloads to orbit from California's central coast.",
-    "bodyHtml": "<article>\n                                <p>Another day, another classified SpaceX launch from California.</p><p>One of the company's <a href=\"https://www.space.com/18962-spacex-falcon-9.html\"><u>Falcon 9</u></a> rockets lifted off from <a href=\"https://www.space.com/34147-vandenberg-air-force-base.html\"><u>Vandenberg Space Force Base</u></a> today (Dec. 17) at 1:19<strong> </strong>a.m. EST (0619 GMT; 10:19 p.m. on Dec. 16 local California time), on a classified mission for the <a href=\"https://www.space.com/us-space-force-history-mission-capabilities\"><u>U.S. Space Force</u></a> called USSF-491.</p><p>It was the second secret Space Force launch for the company in the past four days, following on the heels of <a href=\"https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321\"><u>USSF-321</u></a>, which flew from Vandenberg on Sunday night (Dec. 13). USSF-491 also continued a longer string of national security launches for <a href=\"https://www.space.com/18853-spacex.html\"><u>SpaceX</u></a>, which has now conducted 10 of them since Nov. 6.</p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"5LMf8R3vh8Kq5u9HMxjH6B\" name=\"Screenshot 2026-12-16 at 10.28.07 PM\" alt=\"a black and white rocket rests on the deck of a ship at night\" src=\"https://cdn.mos.cms.futurecdn.net/5LMf8R3vh8Kq5u9HMxjH6B-1920-80.jpg\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"2560\" height=\"1440\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"caption-text\">The Falcon 9's first stage rests on the deck of a drone ship after launching the USSF-491 mission on Dec. 17, 2026. </span><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: SpaceX)</span></figcaption></figure><p>We don't know what went up on USSF-491; it's a classified mission, after all. However, experts <a href=\"https://nextspaceflight.com/launches/details/8338/\" target=\"_blank\"><u>speculate</u></a> that the payloads may be a batch of SpaceX <a href=\"https://www.space.com/space-exploration/satellites/what-is-starshield-a-look-at-spacexs-military-satellite-network\"><u>Starshield satellites</u></a>, which will be incorporated into the Space Force's Space Data Network (SDN) Backbone.</p><p>The SDN Backbone is a nascent data-transport constellation in <a href=\"https://www.space.com/low-earth-orbit\"><u>low Earth orbit</u></a> (LEO). In May 2026, the Space Force awarded SpaceX a <a href=\"https://www.airandspaceforces.com/ussf-spacex-2-29-billion-space-data-network-backbone/\" target=\"_blank\"><u>$2.29 billion contract</u></a> to develop the network and get a prototype version up and running by the end of 2027. </p><p>Everything appeared to go well on USSF-491. The Falcon 9's first stage came back to <a href=\"https://www.space.com/54-earth-history-composition-and-atmosphere.html\"><u>Earth</u></a> as planned, touching down about 8.5 minutes after liftoff on the droneship Of Course I Still Love You, which was stationed in the Pacific Ocean. It was the 19th flight for this particular booster, according to <a href=\"https://www.spacex.com/launches/ussf491\" target=\"_blank\"><u>SpaceX's mission description</u></a>.</p><p>SpaceX cut off its launch webcast shortly after the landing, as it generally does on national security missions. So we didn't get to see the Falcon 9's upper stage haul the USSF-491 payloads to orbit and deploy them there.</p><p>USSF-491 was the 131st Falcon 9 launch of 2026. SpaceX has also launched six other missions this year — three apiece with its Falcon Heavy rocket and massive <a href=\"https://www.space.com/spacex-starship-super-heavy.html\"><u>Starship</u></a> vehicle.</p><p>The <a href=\"https://www.space.com/39779-falcon-heavy-facts.html\"><u>Falcon Heavy</u></a> flights were operational missions, carrying customer payloads to the final frontier, including NASA's powerful <a href=\"https://www.space.com/space-exploration/launches-spacecraft/nasa-roman-space-telescope-launch-success-on-a-spacex-falcon-heavy-rocket-spectacular-launch-video\"><u>Nancy Grace Roman Space Telescope</u></a>. The Starship liftoffs were test flights, though <a href=\"https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-15-chopsticks-double-catch-super-heavy-ship\"><u>the most recent two</u></a> successfully deployed batches of SpaceX's next-gen Starlink satellites in LEO.</p>\n                                                            </article>",
-    "hasFullContent": true,
-    "category": "science",
-    "source": "Space.com",
-    "sourceLang": "en",
-    "author": "Mike Wall",
-    "publishedAt": "2026-12-17T06:38:48.000Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/dJCWCjo4xxkFGLR9bjwoV3-1920-80.jpg",
-    "originalUrl": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
-    "readingTime": 2,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "SpaceX launches classified mission to orbit for the U.S. Space Force (photos)",
-        "sourceUrl": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission"
       }
     }
   },
@@ -761,9 +1283,9 @@
     "bodyHtml": "<p>India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.</p>",
     "hasFullContent": false,
     "category": "world",
-    "source": "BBC News",
+    "source": "BBC Asia",
     "sourceLang": "en",
-    "author": "BBC News",
+    "author": "BBC Asia",
     "publishedAt": "2026-12-17T06:22:05.000Z",
     "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
     "originalUrl": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
@@ -932,7 +1454,7 @@
     "slug": "japan-welcomes-record-3-62-million-foreign-visitors-in-november-12e82b",
     "title": "Japan welcomes record 3.62 million foreign visitors in November",
     "excerpt": "Japan received around 3.62 million foreign visitors in November, up 3% from a year earlier and the highest figure ever recorded for the month, according to the Japan National Tourism Organization (JNTO).",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/news/travel/places/japan-welcomes-record-3-62-million-foreign-visitors-in-november-5157027.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tJapan received around 3.62 million foreign visitors in November, up 3% from a year earlier and the highest figure ever recorded for the month, according to the Japan National Tourism Organization (JNTO).\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>South Korea was the largest source market, accounting for 967,700 visitors, up 17.4% year-on-year, followed by Taiwan with 600,700, an increase of 10.8%.</p><p>The number of visitors from South Korea between January and November reached 10.27 million, surpassing the full-year record of around 9.5 million set in 2025.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Visitors walk along Nakamise-dori street as they visit Sensoji temple at Asakusa district, a popular sightseeing spot in Tokyo, Japan March 10, 2025. Photo by Reuters\" data-natural-h=\"1152\" data-natural-width=\"1920\" src=\"https://vcdn1-english.vnecdn.net/2026/12/17/3b6s5h6iffpopbtpzahm6zblvu-179-1690-5990-1797472816.png?w=680&h=0&q=100&dpr=2&fit=crop&s=hOk7AWOdntRVoRm6Z6zsEQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/17/3b6s5h6iffpopbtpzahm6zblvu-179-1690-5990-1797472816.png?w=680&h=0&q=100&dpr=2&fit=crop&s=hOk7AWOdntRVoRm6Z6zsEQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/17/3b6s5h6iffpopbtpzahm6zblvu-179-1690-5990-1797472816.png?w=680&h=0&q=100&dpr=2&fit=crop&s=hOk7AWOdntRVoRm6Z6zsEQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/17/3b6s5h6iffpopbtpzahm6zblvu-179-1690-5990-1797472816.png?w=680&h=0&q=100&dpr=2&fit=crop&s=hOk7AWOdntRVoRm6Z6zsEQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Visitors walk along Nakamise-dori street as they visit Sensoji temple at Asakusa District, a popular sightseeing spot in Tokyo, Japan, March 10, 2025. Photo by Reuters</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>In contrast, arrivals from mainland China fell 39.5% year-on-year to 340,400 in November, marking the 12th consecutive month of decline amid diplomatic tension between the two countries, Japan's <em>Mainichi </em>newspaper reported.</p><p>Despite November's high, Japan is on course to fall short of matching its annual visitor record of 42.68 million set in 2025.</p><p>Total arrivals from January to November declined 2% from a year earlier to 38.27 million.</p><p>The Japanese government aims to attract 60 million foreign visitors annually by 2030.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/travel/places/japan-welcomes-record-3-62-million-foreign-visitors-in-november-5157027.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tJapan received around 3.62 million foreign visitors in November, up 3% from a year earlier and the highest figure ever recorded for the month, according to the Japan National Tourism Organization (JNTO).\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>South Korea was the largest source market, accounting for 967,700 visitors, up 17.4% year-on-year, followed by Taiwan with 600,700, an increase of 10.8%.</p><p>The number of visitors from South Korea between January and November reached 10.27 million, surpassing the full-year record of around 9.5 million set in 2025.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Visitors walk along Nakamise-dori street as they visit Sensoji temple at Asakusa district, a popular sightseeing spot in Tokyo, Japan March 10, 2025. Photo by Reuters\" data-natural-h=\"1152\" data-natural-width=\"1920\" src=\"https://vcdn1-english.vnecdn.net/2026/12/17/3b6s5h6iffpopbtpzahm6zblvu-179-1690-5990-1797472816.png?w=680&h=0&q=100&dpr=2&fit=crop&s=hOk7AWOdntRVoRm6Z6zsEQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/17/3b6s5h6iffpopbtpzahm6zblvu-179-1690-5990-1797472816.png?w=680&h=0&q=100&dpr=2&fit=crop&s=hOk7AWOdntRVoRm6Z6zsEQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/17/3b6s5h6iffpopbtpzahm6zblvu-179-1690-5990-1797472816.png?w=680&h=0&q=100&dpr=2&fit=crop&s=hOk7AWOdntRVoRm6Z6zsEQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/17/3b6s5h6iffpopbtpzahm6zblvu-179-1690-5990-1797472816.png?w=680&h=0&q=100&dpr=2&fit=crop&s=hOk7AWOdntRVoRm6Z6zsEQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Visitors walk along Nakamise-dori street as they visit Sensoji temple at Asakusa District, a popular sightseeing spot in Tokyo, Japan, March 10, 2025. Photo by Reuters</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>In contrast, arrivals from mainland China fell 39.5% year-on-year to 340,400 in November, marking the 12th consecutive month of decline amid diplomatic tension between the two countries, Japan's <em>Mainichi </em>newspaper reported.</p><p>Despite November's high, Japan is on course to fall short of matching its annual visitor record of 42.68 million set in 2025.</p><p>Total arrivals from January to November declined 2% from a year earlier to 38.27 million.</p><p>The Japanese government aims to attract 60 million foreign visitors annually by 2030.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
     "hasFullContent": true,
     "category": "culture",
     "source": "VnExpress Travel",
@@ -1015,35 +1537,6 @@
     }
   },
   {
-    "id": "frenchman-wanted-by-interpol-arrested-at-vietnam-border-gate-e77f22",
-    "slug": "frenchman-wanted-by-interpol-arrested-at-vietnam-border-gate-e77f22",
-    "title": "Frenchman wanted by Interpol arrested at Vietnam border gate",
-    "excerpt": "Border guards in Quang Tri Province arrested a French national wanted under an Interpol Red Notice on Monday while he was attempting to exit Vietnam through the Laos border.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/news/crime/frenchman-wanted-by-interpol-arrested-at-vietnam-border-gate-5157068.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tBorder guards in Quang Tri Province arrested a French national wanted under an Interpol Red Notice on Monday while he was attempting to exit Vietnam through the Laos border.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Officers flagged the passenger during a routine immigration check.</p><p>Authorities identified the suspect as 30-year-old Felmann Jordan Claude. The Ministry of Public Security’s Immigration Department had entered his Interpol Red Notice into the national alert system on Dec. 1.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Lao Bao International Border Guard officers hands over Felmann Jordan Claude to Quang Tri police. Photo by VnExpress/Hoai Nam\" data-natural-h=\"1536\" data-natural-width=\"2048\" src=\"https://vcdn1-english.vnecdn.net/2026/12/16/1797394011383-4047584404485048-6195-6727-1797414327.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=8Gux-buHNEIMYduorgqB7A\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/16/1797394011383-4047584404485048-6195-6727-1797414327.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=8Gux-buHNEIMYduorgqB7A\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/16/1797394011383-4047584404485048-6195-6727-1797414327.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=8Gux-buHNEIMYduorgqB7A\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/16/1797394011383-4047584404485048-6195-6727-1797414327.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=8Gux-buHNEIMYduorgqB7A\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Lao Bao International Border Guard officers hands over Felmann Jordan Claude to Quang Tri police. Photo by Hoai Nam</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Immigration records show Claude had previously entered Vietnam via the same Lao Bao International Border Gate before the alert was issued. He was apprehended upon returning to complete exit procedures.</p><p>Border guards have transferred Claude to Quang Tri provincial police for further legal proceedings in accordance with Vietnamese law and international treaties.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-17T02:38:31.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/17/1797394011383-1797474937-6947-1797475096.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=aaTt_Yo2VHoTtB8C1_TOLg",
-    "originalUrl": "https://e.vnexpress.net/news/news/crime/frenchman-wanted-by-interpol-arrested-at-vietnam-border-gate-5157068.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Vietnam",
-      "countryCode": "VN",
-      "lat": 14.06,
-      "lon": 108.28,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Frenchman wanted by Interpol arrested at Vietnam border gate",
-        "sourceUrl": "https://e.vnexpress.net/news/news/crime/frenchman-wanted-by-interpol-arrested-at-vietnam-border-gate-5157068.html"
-      }
-    }
-  },
-  {
     "id": "france-s-top-court-rejects-marine-le-pen-s-graft-case-challenge-366d68",
     "slug": "france-s-top-court-rejects-marine-le-pen-s-graft-case-challenge-366d68",
     "title": "France’s top court rejects Marine Le Pen’s graft case challenge",
@@ -1069,35 +1562,6 @@
       "evidence": {
         "text": "France’s top court rejects Marine Le Pen’s graft case challenge",
         "sourceUrl": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "the-key-questions-us-commerce-secretary-lutnick-could-face-over-nvidia-s-eb887c",
-    "slug": "the-key-questions-us-commerce-secretary-lutnick-could-face-over-nvidia-s-eb887c",
-    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-    "excerpt": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-    "bodyHtml": "<p>Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.</p>",
-    "hasFullContent": false,
-    "category": "technology",
-    "source": "BBC Technology",
-    "sourceLang": "en",
-    "author": "BBC Technology",
-    "publishedAt": "2026-12-17T02:23:09.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
       }
     }
   },
@@ -1134,13 +1598,13 @@
     "id": "former-bachelor-australia-star-pleads-guilty-to-strangling-wife-aab60c",
     "slug": "former-bachelor-australia-star-pleads-guilty-to-strangling-wife-aab60c",
     "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-    "excerpt": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
-    "bodyHtml": "<p>Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.</p>",
+    "excerpt": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged with two domestic violence offences in October.",
+    "bodyHtml": "<p>Sam Wood, who rose to fame in 2015 on the reality TV show, was charged with two domestic violence offences in October.</p>",
     "hasFullContent": false,
     "category": "world",
-    "source": "BBC News",
+    "source": "BBC Asia",
     "sourceLang": "en",
-    "author": "BBC News",
+    "author": "BBC Asia",
     "publishedAt": "2026-12-17T02:00:49.000Z",
     "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bfd8/live/f978a480-c2ad-11f1-bb9a-fd58761e0615.jpg",
     "originalUrl": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
@@ -1305,35 +1769,6 @@
     }
   },
   {
-    "id": "outrage-after-israeli-strike-on-un-facility-in-syria-kills-four-f63375",
-    "slug": "outrage-after-israeli-strike-on-un-facility-in-syria-kills-four-f63375",
-    "title": "Outrage after Israeli strike on UN facility in Syria kills four",
-    "excerpt": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
-    "bodyHtml": "<p>An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-17T00:21:08.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Syria",
-      "countryCode": "SY",
-      "lat": 34.8,
-      "lon": 38.99,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Outrage after Israeli strike on UN facility in Syria kills four",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "another-miserable-night-in-gaza-f7abb1",
     "slug": "another-miserable-night-in-gaza-f7abb1",
     "title": "Another miserable night in Gaza",
@@ -1417,35 +1852,6 @@
       "evidence": {
         "text": "Philippines vice-president Duterte faces a nail-biting impeachment vote. Will she survive?",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cw24e0pzply8o?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
-    "id": "ho-chi-minh-city-s-first-elevated-road-nears-completion-paving-way-for-l-156b74",
-    "slug": "ho-chi-minh-city-s-first-elevated-road-nears-completion-paving-way-for-l-156b74",
-    "title": "Ho Chi Minh City's first elevated road nears completion, paving way for Long Thanh airport link",
-    "excerpt": "The 17-km elevated section of Ho Chi Minh City's Ring Road 3 at its eastern gateway is largely complete and expected to open to traffic this month, providing another route to Long Thanh International Airport in neighboring Dong Nai City.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/photo/traffic/ho-chi-minh-citys-first-elevated-road-nears-completion-paving-way-for-long-thanh-airport-link-5156759.html\">\n        \n    \n    \n    <p>\n        The 17-km elevated section of Ho Chi Minh City's Ring Road 3 at its eastern gateway is largely complete and expected to open to traffic this month, providing another route to Long Thanh International Airport in neighboring Dong Nai City.    </p>\n            <article>\n            <div id=\"article_content\">\n                                                                                                                <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Ho Chi Minh City's first elevated road nears completion, paving way for Long Thanh airport link\" data-reference-id=\"35225965\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-dji-1797347252-1797347513.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=AAd34YS_2uEsKx5hmoD5Ow\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-dji-1797347252-1797347513.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=AAd34YS_2uEsKx5hmoD5Ow\" data-component-caption=\"<p class=&quot;Normal&quot;><span><span><span><span>As of Dec. 15, the road surface at Tan Van Interchange, the starting point of Ring Road 3's elevated section, had been largely paved. Contractors are accelerating work on the remaining components to ensure the entire section opens simultaneously.</span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span>Costing more than VND1.8 trillion (US$70.6 million), Tan Van is the largest interchange on Ring Road 3, linking the former Binh Duong Province area with eastern Ho Chi Minh City and Dong Nai. Once completed, five new flyover ramps and the existing Tan Van overpass will form a three-level road system.</span></span></span></span></p>\" id=\"vne_slide_image_0\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p><span><span><span><span>As of Dec. 15, the road surface at Tan Van Interchange, the starting point of Ring Road 3's elevated section, had been largely paved. Contractors are accelerating work on the remaining components to ensure the entire section opens simultaneously.</span></span></span></span></p>\n\n<p><span><span><span><span>Costing more than VND1.8 trillion (US$70.6 million), Tan Van is the largest interchange on Ring Road 3, linking the former Binh Duong Province area with eastern Ho Chi Minh City and Dong Nai. Once completed, five new flyover ramps and the existing Tan Van overpass will form a three-level road system.</span></span></span></span></p></div>\n                                                                            </div>\n                                                                                                                                    <div data-type=\"214\">\n                                <div>\n                                    <div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0974-1797344364-1797344887.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=RQjAQ8o93Pfb3voOlFbkZA\" data-component-value2=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0974-1797344364-1797344887.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=RQjAQ8o93Pfb3voOlFbkZA\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0974-1797344364-1797344887.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=RQjAQ8o93Pfb3voOlFbkZA\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0974-1797344364-1797344887.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=RQjAQ8o93Pfb3voOlFbkZA\" data-mobile-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0974-1797344364-1797344887.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=RQjAQ8o93Pfb3voOlFbkZA\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;><span><span><span><span>The main branch crossing National Highway 1 and the existing Tan Van overpass has been painted with lane markings and fitted with streetlights and traffic signs. Several connecting ramps remain under construction to link the elevated road with the streets below.</span></span></span></span></p>\">\n                                            </span></p><p><span><span><span><span>The main branch crossing National Highway 1 and the existing Tan Van overpass has been painted with lane markings and fitted with streetlights and traffic signs. Several connecting ramps remain under construction to link the elevated road with the streets below.</span></span></span></span></p>\n                                        </div><div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0976-1797344364-1797344887.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=j0VIaDkE9YM_o0sQI3Gzhw\" data-component-value2=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0976-1797344364-1797344887.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=j0VIaDkE9YM_o0sQI3Gzhw\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0976-1797344364-1797344887.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=j0VIaDkE9YM_o0sQI3Gzhw\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0976-1797344364-1797344887.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=j0VIaDkE9YM_o0sQI3Gzhw\" data-mobile-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0976-1797344364-1797344887.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=j0VIaDkE9YM_o0sQI3Gzhw\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;><span><span><span><span>The main branch crossing National Highway 1 and the existing Tan Van overpass has been painted with lane markings and fitted with streetlights and traffic signs. Several connecting ramps remain under construction to link the elevated road with the streets below.</span></span></span></span></p>\">\n                                            </span></p><p><span><span><span><span>The main branch crossing National Highway 1 and the existing Tan Van overpass has been painted with lane markings and fitted with streetlights and traffic signs. Several connecting ramps remain under construction to link the elevated road with the streets below.</span></span></span></span></p>\n                                        </div>                                </div>\n                                                                    <div>\n                                        <p><span><span><span><span>The main branch crossing National Highway 1 and the existing Tan Van overpass has been painted with lane markings and fitted with streetlights and traffic signs. Several connecting ramps remain under construction to link the elevated road with the streets below.</span></span></span></span></p>\n                                    </div>\n                                                            </div>\n                                                                                                                                            <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Ho Chi Minh City's first elevated road nears completion, paving way for Long Thanh airport link\" data-reference-id=\"35225967\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/16/wm1-dji-0882-1797385101-1797385246.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=ZtPQ96MWyTUGgz2zs1ELaA\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/16/wm1-dji-0882-1797385101-1797385246.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=ZtPQ96MWyTUGgz2zs1ELaA\" data-component-caption=\"<p class=&quot;Normal&quot;><span><span><span><span>The roughly 3-km stretch passing through the Vinhomes Grand Park urban area has been completed, making it the fastest-progressing segment of the route.</span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span>The four-lane elevated road is 19.5 meters wide, widening to 21.5 meters at points with emergency stopping lanes.</span></span></span></span></p>\" id=\"vne_slide_image_2\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p><span><span><span><span>The roughly 3-km stretch passing through the Vinhomes Grand Park urban area has been completed, making it the fastest-progressing segment of the route.</span></span></span></span></p>\n\n<p><span><span><span><span>The four-lane elevated road is 19.5 meters wide, widening to 21.5 meters at points with emergency stopping lanes.</span></span></span></span></p></div>\n                                                                            </div>\n                                                                                                                                    <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/233A4539-1797345513-1797345642.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=dYWMwHe0jrR1toQ4FYhZYg\"></p>\n                                                                        <div data-type=\"214\">\n                                <div>\n                                    <div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-233A4573-1797345722-1797345968.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jjQy8FrCTZnUsIw2uhibBQ\" data-component-value2=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-233A4573-1797345722-1797345968.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jjQy8FrCTZnUsIw2uhibBQ\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-233A4573-1797345722-1797345968.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jjQy8FrCTZnUsIw2uhibBQ\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-233A4573-1797345722-1797345968.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jjQy8FrCTZnUsIw2uhibBQ\" data-mobile-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-233A4573-1797345722-1797345968.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jjQy8FrCTZnUsIw2uhibBQ\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;><span><span><span><span>The entire elevated section has been equipped with lighting, traffic and directional signs, and anti-glare panels. Alongside concrete medians, several sections also feature movable metal barriers to allow flexible traffic diversion during incidents.</span></span></span></span></p>\">\n                                            </span></p><p><span><span><span><span>The entire elevated section has been equipped with lighting, traffic and directional signs, and anti-glare panels. Alongside concrete medians, several sections also feature movable metal barriers to allow flexible traffic diversion during incidents.</span></span></span></span></p>\n                                        </div><div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-233A4521-1797345722-1797345969.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=GV3fxqGogG2zLrlRbt_ByQ\" data-component-value2=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-233A4521-1797345722-1797345969.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=GV3fxqGogG2zLrlRbt_ByQ\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-233A4521-1797345722-1797345969.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=GV3fxqGogG2zLrlRbt_ByQ\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-233A4521-1797345722-1797345969.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=GV3fxqGogG2zLrlRbt_ByQ\" data-mobile-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-233A4521-1797345722-1797345969.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=GV3fxqGogG2zLrlRbt_ByQ\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;><span><span><span><span>The entire elevated section has been equipped with lighting, traffic and directional signs, and anti-glare panels. Alongside concrete medians, several sections also feature movable metal barriers to allow flexible traffic diversion during incidents.</span></span></span></span></p>\">\n                                            </span></p><p><span><span><span><span>The entire elevated section has been equipped with lighting, traffic and directional signs, and anti-glare panels. Alongside concrete medians, several sections also feature movable metal barriers to allow flexible traffic diversion during incidents.</span></span></span></span></p>\n                                        </div>                                </div>\n                                                                    <div>\n                                        <p><span><span><span><span>The entire elevated section has been equipped with lighting, traffic and directional signs, and anti-glare panels. Alongside concrete medians, several sections also feature movable metal barriers to allow flexible traffic diversion during incidents.</span></span></span></span></p>\n                                    </div>\n                                                            </div>\n                                                                                                                                            <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Ho Chi Minh City's first elevated road nears completion, paving way for Long Thanh airport link\" data-reference-id=\"35225970\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/16/wm1-dji-0950-1797385050-1797385247.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=VsFgq7QkDe7SOH35LtfAAg\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/16/wm1-dji-0950-1797385050-1797385247.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=VsFgq7QkDe7SOH35LtfAAg\" data-component-caption=\"<p class=&quot;Normal&quot;><span><span><span><span>The elevated section running along the Dong Nai River through Long Binh Ward has been completed. Below it, contractors are accelerating work on a four-lane parallel road, slated to be finished alongside the elevated route this year.</span></span></span></span></p>\" id=\"vne_slide_image_5\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <p><span><span><span><span>The elevated section running along the Dong Nai River through Long Binh Ward has been completed. Below it, contractors are accelerating work on a four-lane parallel road, slated to be finished alongside the elevated route this year.</span></span></span></span></p>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Ho Chi Minh City's first elevated road nears completion, paving way for Long Thanh airport link\" data-reference-id=\"35225971\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-dji-1797347480-1797347514.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=xkA16jB5mkZ_cLHhJSwR5Q\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-dji-1797347480-1797347514.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=xkA16jB5mkZ_cLHhJSwR5Q\" data-component-caption=\"<p class=&quot;Normal&quot;><span><span><span><span>The connecting ramps between the parallel road and the elevated route are receiving their final layers of asphalt. The surface uses porous asphalt concrete to improve drainage, prevent water accumulation, and reduce spray onto other vehicles during rain.</span></span></span></span></p>\" id=\"vne_slide_image_6\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <p><span><span><span><span>The connecting ramps between the parallel road and the elevated route are receiving their final layers of asphalt. The surface uses porous asphalt concrete to improve drainage, prevent water accumulation, and reduce spray onto other vehicles during rain.</span></span></span></span></p>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Ho Chi Minh City's first elevated road nears completion, paving way for Long Thanh airport link\" data-reference-id=\"35225972\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-dji-1797347493-1797347514.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=r4CS4wNAnV0IRdr9waRZhA\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-dji-1797347493-1797347514.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=r4CS4wNAnV0IRdr9waRZhA\" data-component-caption=\"<p class=&quot;Normal&quot;><span><span><span><span>At Long Truong Interchange, the endpoint of the elevated section, most ramps have been paved.</span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span>The interchange features six branches linking the elevated road with the Ho Chi Minh City-Long Thanh-Dau Giay Expressway and the access road to Nhon Trach Bridge, which is already operational.</span></span></span></span></p>\" id=\"vne_slide_image_7\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p><span><span><span><span>At Long Truong Interchange, the endpoint of the elevated section, most ramps have been paved.</span></span></span></span></p>\n\n<p><span><span><span><span>The interchange features six branches linking the elevated road with the Ho Chi Minh City-Long Thanh-Dau Giay Expressway and the access road to Nhon Trach Bridge, which is already operational.</span></span></span></span></p></div>\n                                                                            </div>\n                                                                                                                                    <div data-type=\"214\">\n                                <div>\n                                    <div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0854-1797343886-1797344058.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=o0FJv-Kx53hlRM_K0qB_5w\" data-component-value2=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0854-1797343886-1797344058.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=o0FJv-Kx53hlRM_K0qB_5w\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0854-1797343886-1797344058.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=o0FJv-Kx53hlRM_K0qB_5w\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0854-1797343886-1797344058.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=o0FJv-Kx53hlRM_K0qB_5w\" data-mobile-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0854-1797343886-1797344058.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=o0FJv-Kx53hlRM_K0qB_5w\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;><span><span><span><span>Contractors are laying the final layer of asphalt where the elevated road descends to ground level, linking it with the ramps and access roads at Long Truong Interchange.</span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span>Once the interchange is complete, vehicles on Ring Road 3 will be able to cross Nhon Trach Bridge and take Provincial Roads 25B and 25C to Long Thanh International Airport in Dong Nai, around 40 km from HCMC. </span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span>Drivers can also connect to the Ho Chi Minh City-Long Thanh-Dau Giay Expressway to reach the city center, or continue toward National Highway 51 and the Bien Hoa-Vung Tau Expressway that links Dong Nai and Vung Tau.</span></span></span></span></p>\">\n                                            </span></p>\n                                        </div><div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0846-1797343886-1797344058.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9Bs2Aaoa980g1wAORxc5qw\" data-component-value2=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0846-1797343886-1797344058.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9Bs2Aaoa980g1wAORxc5qw\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0846-1797343886-1797344058.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9Bs2Aaoa980g1wAORxc5qw\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0846-1797343886-1797344058.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9Bs2Aaoa980g1wAORxc5qw\" data-mobile-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/15/wm1-DJI-0846-1797343886-1797344058.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9Bs2Aaoa980g1wAORxc5qw\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;><span><span><span><span>Contractors are laying the final layer of asphalt where the elevated road descends to ground level, linking it with the ramps and access roads at Long Truong Interchange.</span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span>Once the interchange is complete, vehicles on Ring Road 3 will be able to cross Nhon Trach Bridge and take Provincial Roads 25B and 25C to Long Thanh International Airport in Dong Nai, around 40 km from HCMC. </span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span>Drivers can also connect to the Ho Chi Minh City-Long Thanh-Dau Giay Expressway to reach the city center, or continue toward National Highway 51 and the Bien Hoa-Vung Tau Expressway that links Dong Nai and Vung Tau.</span></span></span></span></p>\">\n                                            </span></p>\n                                        </div>                                </div>\n                                                                    <div><p><span><span><span><span>Contractors are laying the final layer of asphalt where the elevated road descends to ground level, linking it with the ramps and access roads at Long Truong Interchange.</span></span></span></span></p>\n\n<p><span><span><span><span>Once the interchange is complete, vehicles on Ring Road 3 will be able to cross Nhon Trach Bridge and take Provincial Roads 25B and 25C to Long Thanh International Airport in Dong Nai, around 40 km from HCMC. </span></span></span></span></p>\n\n<p><span><span><span><span>Drivers can also connect to the Ho Chi Minh City-Long Thanh-Dau Giay Expressway to reach the city center, or continue toward National Highway 51 and the Bien Hoa-Vung Tau Expressway that links Dong Nai and Vung Tau.</span></span></span></span></p></div>\n                                                            </div>\n                                                                        <div>\n                                \n                                <!--start video embed-->\n                                \n                                <!--end video embed-->\n                                \n                                                                    <p>An aerial view of the elevated Ring Road 3 in Ho Chi Minh City. Video by Quynh Tran</p>\n                                                            </div>\n                                                                                                                                            <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Ho Chi Minh City's first elevated road nears completion, paving way for Long Thanh airport link\" data-reference-id=\"35226520\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/16/map-1797409925.png?w=1200&h=0&q=100&dpr=2&fit=crop&s=792-LxzS_QuKsOx855ZwoQ\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/16/map-1797409925.png?w=1200&h=0&q=100&dpr=2&fit=crop&s=792-LxzS_QuKsOx855ZwoQ\" data-component-caption=\"<p class=&quot;Normal&quot;>Map shows the route of Ring Road 3 passing through Dong Nai, Ho Chi Minh City and Tay Ninh. Graphic by Khanh Hoang</p>\" id=\"vne_slide_image_10\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <p>Map shows the route of Ring Road 3 passing through Dong Nai, Ho Chi Minh City and Tay Ninh. Graphic by Khanh Hoang</p>\n                                                                            </div>\n                                                                                                                                    </div>\n        </article>\n\n                    \n         \n        \n            \n    \n    <!--<div id=\"box_newsletters\" style=\"width:100%\"></div>-->\n     \n    \n    \n    </div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-16T23:00:21.000Z",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/dji-1797384694.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=dF6iObV2sUHLMkF0dlwSzA",
-    "originalUrl": "https://e.vnexpress.net/photo/traffic/ho-chi-minh-citys-first-elevated-road-nears-completion-paving-way-for-long-thanh-airport-link-5156759.html",
-    "readingTime": 7,
-    "featured": false,
-    "location": {
-      "label": "Ho Chi Minh City",
-      "countryCode": "VN",
-      "lat": 10.82,
-      "lon": 106.63,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Ho Chi Minh City's first elevated road nears completion, paving way for Long Thanh airport link",
-        "sourceUrl": "https://e.vnexpress.net/photo/traffic/ho-chi-minh-citys-first-elevated-road-nears-completion-paving-way-for-long-thanh-airport-link-5156759.html"
       }
     }
   },
@@ -1653,35 +2059,6 @@
     }
   },
   {
-    "id": "china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips-04eaf1",
-    "slug": "china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips-04eaf1",
-    "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-    "excerpt": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-    "bodyHtml": "<p>Xi Jinping and Donald Trump have agreed to cooperate on semiconductors after meeting at the G20 summit in Miami, according to Chinese state media, despite US efforts to tighten controls over chip exports to China in the wake of the Nvidia scandal.</p>\n<p>At a private dinner with Xi on Tuesday at the end of the G20 leaders’ meeting, Trump offered to export more chips to China, news agency Xinhua said. The meeting was the fourth this year between the US and Chinese leaders, capping a period of extraordinary in-person diplomacy.</p>\n<p>“Both sides agreed to carry out cooperation in the field of chips to achieve mutual benefit and win-win results,” said Xinhua.</p><p><a href=\"https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/#comments\">Comments</a></p>",
-    "hasFullContent": true,
-    "category": "technology",
-    "source": "Ars Technica",
-    "sourceLang": "en",
-    "author": "Joe Leahy, Financial Times",
-    "publishedAt": "2026-12-16T15:14:56.000Z",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg",
-    "originalUrl": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "China",
-      "countryCode": "CN",
-      "lat": 35.86,
-      "lon": 104.2,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
-      }
-    }
-  },
-  {
     "id": "schools-factories-businesses-iran-shuts-down-under-energy-crisis-af4c99",
     "slug": "schools-factories-businesses-iran-shuts-down-under-energy-crisis-af4c99",
     "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
@@ -1736,35 +2113,6 @@
       "evidence": {
         "text": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
-    "id": "greetings-from-india-s-himalayan-village-dotted-with-ghost-houses-697352",
-    "slug": "greetings-from-india-s-himalayan-village-dotted-with-ghost-houses-697352",
-    "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-    "excerpt": "In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them \"ghost houses.\"",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"storytext\">\n      <div id=\"resg-s1-159457\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1000/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 1000w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1300/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 1300w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/2000/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 2000w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/2600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 2600w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg\" sizes=\"(min-width: 1300px) 1238px, (min-width: 1025px) calc(100vw - 60px), (min-width: 768px) calc(100vw - 60px), calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1000/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 1000w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1300/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 1300w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/2000/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 2000w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/2600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg 2600w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg\" sizes=\"(min-width: 1300px) 1238px, (min-width: 1025px) calc(100vw - 60px), (min-width: 768px) calc(100vw - 60px), calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg\" alt=\"FarFlungPostcard_ghosthouses.jpg\" fetchpriority=\"high\">\n        </picture>\n</div>\n<div>\n    \n\n    <p><span aria-label=\"Image credit\">\n        \n        Omkar Khandekar/NPR\n        \n    </span>\n</p></div>\n   </div>\n   <p>I was recently visiting Arunachal Pradesh, an Indian state in the eastern Himalayas, when I noticed something super interesting.</p>   <p>Most residents live in quaint bamboo cottages. But lately there's been an explosion of cement and concrete houses along its highways and near rivers. No one lives in the houses — some don't even have doors. Yet, there were thousands of these homes, sometimes two- or three-stories high<strong>,</strong> in the places I visited.</p>   <p>Locals call them \"ghost houses.\" They're not spooky, just… clever.</p>   <p>Ever since India's border dispute with China flared up in 2020, India has been pushing for a large-scale infrastructure buildup in the border state. Roads are being widened. There is a hydropower dam planned. All this needs land. But landowners say the Indian government's compensation rates for families displaced by public projects are stuck in 2013, which is incongruous with present-day living expenses.</p>   \n   <p>Landowners build dummy houses because compensation rates for land with houses on them are higher. It's a classic Indian hack — when the system is rigged, you innovate to recoup your losses.</p>   <p><em>For more Far-Flung Postcards, click </em><a rel=\"noopener noreferrer\" href=\"https://www.npr.org/series/g-s1-62275/international-postcards\" target=\"_blank\"><em>here</em></a><em>.</em></p>\n</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "NPR World",
-    "sourceLang": "en",
-    "author": "Omkar Khandekar",
-    "publishedAt": "2026-12-16T13:58:16.000Z",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg",
-    "originalUrl": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "India",
-      "countryCode": "IN",
-      "lat": 20.59,
-      "lon": 78.96,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-        "sourceUrl": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses"
       }
     }
   },
@@ -2063,7 +2411,7 @@
     "slug": "singapore-boosts-state-revenue-from-global-minimum-tax-8822a7",
     "title": "Singapore boosts state revenue from global minimum tax",
     "excerpt": "The implementation of the global minimum tax is helping Singapore increase state budget revenue while reducing the tax benefits enjoyed by multinational corporations under its tax incentive policies.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/news/business/economy/singapore-boosts-state-revenue-from-global-minimum-tax-5156618.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tThe implementation of the global minimum tax is helping Singapore increase state budget revenue while reducing the tax benefits enjoyed by multinational corporations under its tax incentive policies.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Three U.S. corporations - Micron Technology, Apple and Visa - alone recorded nearly US$12 billion in Singapore top-up tax charges in fiscal year 2026, <em>The Straits Times</em> reported.</p><p>The latest financial reports of these corporations highlight the growing impact of the global minimum tax on Singapore's corporate income tax revenue.</p><p>The policy applies to fiscal years beginning on or after Jan. 1, 2025, allowing Singapore to impose additional taxes on multinational corporations whose effective tax rate on profits generated in the country falls below 15% after tax incentives, exemptions and reductions are taken into account.</p><p>The top-up applies to corporations whose consolidated annual revenue is 750 million euro (US805 million) or more in at least two of the four preceding financial years.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Central Business District from top of Marina Sands Hotel, Singapore. Photo by Robert Harding RF via AFP\" data-natural-h=\"383\" data-natural-width=\"680\" src=\"https://vcdn1-english.vnecdn.net/2026/12/16/AFP-20250922-1365-1104-v1-High-9562-3790-1797385894.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=Yysoeecjj9_oUdmSANm7Aw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/16/AFP-20250922-1365-1104-v1-High-9562-3790-1797385894.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=Yysoeecjj9_oUdmSANm7Aw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/16/AFP-20250922-1365-1104-v1-High-9562-3790-1797385894.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=Yysoeecjj9_oUdmSANm7Aw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/16/AFP-20250922-1365-1104-v1-High-9562-3790-1797385894.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=Yysoeecjj9_oUdmSANm7Aw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Central Business District from top of Marina Sands Hotel, Singapore. Photo by Robert Harding RF via AFP</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Singapore has long offered exemptions, incentives, refundable credits or lower income tax rates from qualifying activities to attract investments such as regional headquarters and manufacturing plants.</p><p>The 15% global minimum tax emerged from a decade-long international effort to stop large multinational corporations from shifting profits to low-tax jurisdictions.</p><p>Singapore collected S$34.4 billion (US$26.4 billion) in corporate income tax in FY2025/2026, referring to the period from April 1, 2025, to March 31, 2026.</p><p>The duty is the largest source of the city-state's revenue collection, accounting for 35.4% of the S$97.3 billion in total tax revenue collected in FY2025/2026. It has forecast corporate income tax collections of S$37.77 billion for FY2026/2027.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/business/economy/singapore-boosts-state-revenue-from-global-minimum-tax-5156618.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tThe implementation of the global minimum tax is helping Singapore increase state budget revenue while reducing the tax benefits enjoyed by multinational corporations under its tax incentive policies.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Three U.S. corporations - Micron Technology, Apple and Visa - alone recorded nearly US$12 billion in Singapore top-up tax charges in fiscal year 2026, <em>The Straits Times</em> reported.</p><p>The latest financial reports of these corporations highlight the growing impact of the global minimum tax on Singapore's corporate income tax revenue.</p><p>The policy applies to fiscal years beginning on or after Jan. 1, 2025, allowing Singapore to impose additional taxes on multinational corporations whose effective tax rate on profits generated in the country falls below 15% after tax incentives, exemptions and reductions are taken into account.</p><p>The top-up applies to corporations whose consolidated annual revenue is 750 million euro (US805 million) or more in at least two of the four preceding financial years.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Central Business District from top of Marina Sands Hotel, Singapore. Photo by Robert Harding RF via AFP\" data-natural-h=\"383\" data-natural-width=\"680\" src=\"https://vcdn1-english.vnecdn.net/2026/12/16/AFP-20250922-1365-1104-v1-High-9562-3790-1797385894.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=Yysoeecjj9_oUdmSANm7Aw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/16/AFP-20250922-1365-1104-v1-High-9562-3790-1797385894.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=Yysoeecjj9_oUdmSANm7Aw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/16/AFP-20250922-1365-1104-v1-High-9562-3790-1797385894.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=Yysoeecjj9_oUdmSANm7Aw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/16/AFP-20250922-1365-1104-v1-High-9562-3790-1797385894.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=Yysoeecjj9_oUdmSANm7Aw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Central Business District from top of Marina Sands Hotel, Singapore. Photo by Robert Harding RF via AFP</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Singapore has long offered exemptions, incentives, refundable credits or lower income tax rates from qualifying activities to attract investments such as regional headquarters and manufacturing plants.</p><p>The 15% global minimum tax emerged from a decade-long international effort to stop large multinational corporations from shifting profits to low-tax jurisdictions.</p><p>Singapore collected S$34.4 billion (US$26.4 billion) in corporate income tax in FY2025/2026, referring to the period from April 1, 2025, to March 31, 2026.</p><p>The duty is the largest source of the city-state's revenue collection, accounting for 35.4% of the S$97.3 billion in total tax revenue collected in FY2025/2026. It has forecast corporate income tax collections of S$37.77 billion for FY2026/2027.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
     "hasFullContent": true,
     "category": "world",
     "source": "VnExpress Business",
@@ -2200,35 +2548,6 @@
       "evidence": {
         "text": "Hong Kong named world's leading airport for customer experience",
         "sourceUrl": "https://e.vnexpress.net/news/travel/places/hong-kong-named-world-s-leading-airport-for-customer-experience-5156601.html"
-      }
-    }
-  },
-  {
-    "id": "shiba-inu-in-china-spends-two-years-learning-to-write-calligraphy-with-a-e81fe8",
-    "slug": "shiba-inu-in-china-spends-two-years-learning-to-write-calligraphy-with-a-e81fe8",
-    "title": "Shiba Inu in China spends two years learning to write calligraphy with a brush in its mouth",
-    "excerpt": "A Shiba Inu in eastern China has learned to write Chinese characters with a calligraphy brush held in his mouth, earning him the nickname \"the most cultured dog online.\"",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tA Shiba Inu in eastern China has learned to write Chinese characters with a calligraphy brush held in his mouth, earning him the nickname \"the most cultured dog online.\"\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The 5-year-old dog, named Huochai, or \"Matchstick,\" lives in Nanjing, Jiangsu Province, with his owner Sun Chongran and several other dogs and cats, the <em>South China Morning Post</em> reported. Sun brought him home as a 3-month-old puppy in 2021 and soon noticed his fondness for carrying sticks and toys in his mouth.</p><p>When Huochai turned 1, Sun noticed he had relatively low energy. Worried the dog was getting bored, he decided to teach him to write with a calligraphy brush.</p><p>Training began when Huochai was 2. At first, he earned treats simply for holding a brush in his mouth for five seconds.</p><p>Sun then held a treat just above a drawing board and guided the dog to follow his fingers and touch the brush tip to the surface, rewarding him immediately. He later moved on to basic calligraphy strokes, including horizontal, vertical and sweeping lines.</p><p>Sun told local media that Shiba Inus have a stubborn streak, which made Huochai harder to train than dogs of other breeds. At first, the dog struggled to control his grip on the brush and could manage only basic shapes.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Huochai poses next to one of his calligraphy pieces, signed with a red paw print. Photo courtesy of Red Note\" data-natural-h=\"1145\" data-natural-width=\"1024\" src=\"https://vcdn1-english.vnecdn.net/2026/12/16/c66e42c3-aaf5a0d-b39b-dabc07-1-1686-9828-1797383332.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=cp8SkX38n2WMGXtQ9VrJtQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/16/c66e42c3-aaf5a0d-b39b-dabc07-1-1686-9828-1797383332.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=cp8SkX38n2WMGXtQ9VrJtQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/16/c66e42c3-aaf5a0d-b39b-dabc07-1-1686-9828-1797383332.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=cp8SkX38n2WMGXtQ9VrJtQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/16/c66e42c3-aaf5a0d-b39b-dabc07-1-1686-9828-1797383332.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=cp8SkX38n2WMGXtQ9VrJtQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Huochai poses next to one of his calligraphy pieces, a Chinese idiom that expresses a promise of everlasting love and devotion, signed with a red paw print. Photo courtesy of Red Note</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>After two years of practice, Huochai can now write simple Chinese characters using a custom brush shaped to fit his mouth. His most viral piece is the four-character phrase \"hao jiu bu jian,\" meaning \"long time no see,\" written with long, graceful horizontal strokes.</p><p>His portfolio also includes the names of months, birthday wishes and traditional Chinese festivals, with Sun decorating the paper backgrounds. In his latest video, Huochai tried his paw at painting, producing his own version of Vincent van Gogh's \"The Starry Night.\"</p><p>To keep the treats from spoiling his appetite, his practice is limited to short sessions of about 10 minutes. Sun, a pet photographer who runs social media accounts as a hobby, said the dog's fame has brought him a surge of clients from across the country.</p><p>On Chinese social media, one user called Huochai \"a calligraphy master of the pet world who can even pull off a pause-and-press brushstroke.\"</p><p>Another joked that the training process \"must have been 'so tough,' eating all those meat jerky treats.\"</p><p>Some online users have claimed the videos were AI-generated or staged with hidden strings. Sun dismissed the rumors, crediting patience and teamwork.</p><p>When a reporter from <em>Litchi News</em>, the news site of provincial broadcaster Jiangsu Broadcasting Corporation, met Sun and the dog at a residential compound in Nanjing's Lishui district, Sun demonstrated a training session with the specially made brush.</p><p>Huochai cannot really read the characters, the outlet reported. He has been trained to hold the brush steady and move it in the direction he is cued, and because his control of pressure is imperfect and practice time is limited, characters with many strokes remain difficult and not every attempt succeeds.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-16T02:19:40.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/16/c66e42c3-aaf5a0d-b39b-dabc07-1-8780-2799-1797383332.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=NVlnAfchcmAp9k8uYuirRg",
-    "originalUrl": "https://e.vnexpress.net/news/news/shiba-inu-in-china-spends-two-years-learning-to-write-calligraphy-with-a-brush-in-its-mouth-5156385.html",
-    "readingTime": 3,
-    "featured": false,
-    "location": {
-      "label": "China",
-      "countryCode": "CN",
-      "lat": 35.86,
-      "lon": 104.2,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Shiba Inu in China spends two years learning to write calligraphy with a brush in its mouth",
-        "sourceUrl": "https://e.vnexpress.net/news/news/shiba-inu-in-china-spends-two-years-learning-to-write-calligraphy-with-a-brush-in-its-mouth-5156385.html"
       }
     }
   },
@@ -2465,35 +2784,6 @@
     }
   },
   {
-    "id": "eu-and-israel-to-reset-ties-as-kallas-says-new-government-wants-change-001d56",
-    "slug": "eu-and-israel-to-reset-ties-as-kallas-says-new-government-wants-change-001d56",
-    "title": "EU and Israel to reset ties as Kallas says new government ‘wants change’",
-    "excerpt": "Israel's foreign minister says the Eisenkot government will change policy towards the occupied West Bank.",
-    "bodyHtml": "<p>Israel's foreign minister says the Eisenkot government will change policy towards the occupied West Bank.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-15T16:12:40.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Israel",
-      "countryCode": "IL",
-      "lat": 31.05,
-      "lon": 34.85,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "EU and Israel to reset ties as Kallas says new government ‘wants change’",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "jerusalem-daily-israel-arrests-100-palestinians-including-two-journalist-cda60f",
     "slug": "jerusalem-daily-israel-arrests-100-palestinians-including-two-journalist-cda60f",
     "title": "Jerusalem Daily: Israel arrests 100 Palestinians including two journalists",
@@ -2552,64 +2842,6 @@
     }
   },
   {
-    "id": "nvidia-reportedly-pauses-ai-chip-shipments-to-china-809a30",
-    "slug": "nvidia-reportedly-pauses-ai-chip-shipments-to-china-809a30",
-    "title": "Nvidia reportedly pauses AI chip shipments to China",
-    "excerpt": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-    "bodyHtml": "<p>Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.</p>",
-    "hasFullContent": false,
-    "category": "technology",
-    "source": "TechCrunch",
-    "sourceLang": "en",
-    "author": "Rebecca Bellan",
-    "publishedAt": "2026-12-15T15:11:14.000Z",
-    "image": null,
-    "originalUrl": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "China",
-      "countryCode": "CN",
-      "lat": 35.86,
-      "lon": 104.2,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Nvidia reportedly pauses AI chip shipments to China",
-        "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
-      }
-    }
-  },
-  {
-    "id": "israel-and-eu-s-top-diplomats-promise-to-repair-strained-relations-61d3b9",
-    "slug": "israel-and-eu-s-top-diplomats-promise-to-repair-strained-relations-61d3b9",
-    "title": "Israel and EU's top diplomats promise to repair strained relations",
-    "excerpt": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
-    "bodyHtml": "<p>The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-15T14:46:47.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2acb/live/69ed2d90-f88b-11f1-a177-cdd300155b36.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Israel",
-      "countryCode": "IL",
-      "lat": 31.05,
-      "lon": 34.85,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Israel and EU's top diplomats promise to repair strained relations",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
     "id": "apple-begins-shipping-mac-minis-assembled-in-houston-83bd69",
     "slug": "apple-begins-shipping-mac-minis-assembled-in-houston-83bd69",
     "title": "Apple begins shipping Mac Minis assembled in Houston",
@@ -2664,35 +2896,6 @@
       "evidence": {
         "text": "Archaeologists Are Unearthing a Massive 1,000-Year-Old Cathedral in Sudan That May Have Been a Medieval Seat of Christian Power Along the Nile",
         "sourceUrl": "https://www.smithsonianmag.com/smart-news/archaeologists-are-unearthing-a-massive-1000-year-old-cathedral-in-sudan-a-medieval-seat-of-christian-power-along-the-nile-180990052/"
-      }
-    }
-  },
-  {
-    "id": "three-people-injured-after-planes-clip-tails-at-jfk-airport-in-new-york-9ec777",
-    "slug": "three-people-injured-after-planes-clip-tails-at-jfk-airport-in-new-york-9ec777",
-    "title": "Three people injured after planes clip tails at JFK airport in New York",
-    "excerpt": "Authorities say three people received minor injuries and that the airport is running as normal.",
-    "bodyHtml": "<p>Authorities say three people received minor injuries and that the airport is running as normal.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-15T12:51:18.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1239/live/13233070-f888-11f1-9640-53a78e398cb4.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "New York",
-      "countryCode": "US",
-      "lat": 40.71,
-      "lon": -74.01,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Three people injured after planes clip tails at JFK airport in New York",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss"
       }
     }
   },
@@ -3215,35 +3418,6 @@
       "evidence": {
         "text": "How do the Houthis keep attacking Saudi Arabia?",
         "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "apple-s-messy-compliance-with-russia-sanctions-hits-developers-who-left--f1ebae",
-    "slug": "apple-s-messy-compliance-with-russia-sanctions-hits-developers-who-left--f1ebae",
-    "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-    "excerpt": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
-    "bodyHtml": "<p>In September, Apple abruptly suspended developers from its App Store after new European Union sanctions kicked in that started prohibiting transactions with entities in Russia and Belarus providing crypto-asset services.</p>\n<p>Launching a seemingly broad enforcement action, Apple suspended not just developers based in Russia and Belarus. It also swept in developers who were previously located in those countries but had since established permanent residency elsewhere. And although <a href=\"https://developer.apple.com/help/app-store-connect/reference/account-management/compliance-review\">Apple’s policy</a> claimed that Apple aims to be “quick and efficient” in correcting enforcement mistakes through 14-day compliance reviews, at least three developers confirmed to Ars that it was impossible to get their actual residency documents reviewed.</p>\n<p>Apple did not even provide a detailed answer on why their accounts were suspended, Ars’ reviews of suspension notices and support emails showed. Additionally, phone support was no longer available. In all three cases, there appeared to be no path for developers to simply update their residency status and negate their historical connection to Russia. At stake were apps that contributed valuable income and carried sentimental value.</p><p><a href=\"https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/#comments\">Comments</a></p>",
-    "hasFullContent": true,
-    "category": "technology",
-    "source": "Ars Technica",
-    "sourceLang": "en",
-    "author": "Ashley Belanger",
-    "publishedAt": "2026-12-14T21:18:21.000Z",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307094758-1024x648.jpg",
-    "originalUrl": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Russia",
-      "countryCode": "RU",
-      "lat": 61.52,
-      "lon": 105.32,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/"
       }
     }
   },
@@ -3851,35 +4025,6 @@
       "evidence": {
         "text": "Why has the far-right won power in Germany?",
         "sourceUrl": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming-6e9a5d",
-    "slug": "sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming-6e9a5d",
-    "title": "Sentimental Alex Eala draws huge crowd in Philippines tennis homecoming",
-    "excerpt": "World number 15 Alex Eala attracts a crowd of 31,000 for an exhibition tennis match in her home country.",
-    "bodyHtml": "<p>World number 15 Alex Eala attracts a crowd of 31,000 for an exhibition tennis match in her home country.</p><p>Brief dispatch from <strong>Al Jazeera</strong>. Open the original link below for the complete story.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-09T18:32:24.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/sports/2026/12/9/sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Philippines",
-      "countryCode": "PH",
-      "lat": 12.88,
-      "lon": 121.77,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Sentimental Alex Eala draws huge crowd in Philippines tennis homecoming",
-        "sourceUrl": "https://www.aljazeera.com/sports/2026/12/9/sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming?traffic_source=rss"
       }
     }
   },
