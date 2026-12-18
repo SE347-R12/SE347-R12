@@ -1,18 +1,250 @@
 [
   {
-    "id": "guggenheim-slashes-new-york-staff-after-abu-dhabi-museum-opens-05159b",
-    "slug": "guggenheim-slashes-new-york-staff-after-abu-dhabi-museum-opens-05159b",
-    "title": "Guggenheim Slashes New York Staff After Abu Dhabi Museum Opens",
-    "excerpt": "Nearly 14 percent of New York employees will lose their jobs, affecting 36 people. The Guggenheim’s finances are in precarious shape despite its bet on the Middle East.",
-    "bodyHtml": "<p>Nearly 14 percent of New York employees will lose their jobs, affecting 36 people. The Guggenheim’s finances are in precarious shape despite its bet on the Middle East.</p>",
+    "id": "chile-firefighters-and-forestry-workers-get-long-jail-terms-for-starting-029cca",
+    "slug": "chile-firefighters-and-forestry-workers-get-long-jail-terms-for-starting-029cca",
+    "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+    "excerpt": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+    "bodyHtml": "<p>Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.</p>",
     "hasFullContent": false,
-    "category": "culture",
-    "source": "NYT Arts",
+    "category": "world",
+    "source": "BBC News",
     "sourceLang": "en",
-    "author": "Zachary Small",
-    "publishedAt": "2026-12-18T17:00:11.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18cul-guggenheim-layoff-lwhp/18cul-guggenheim-layoff-lwhp-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/18/arts/design/guggenheim-layoffs-new-york-abu-dhabi-museum.html",
+    "author": "BBC News",
+    "publishedAt": "2026-12-18T21:18:24.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Chile",
+      "countryCode": "CL",
+      "lat": -35.68,
+      "lon": -71.54,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary-507652",
+    "slug": "us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary-507652",
+    "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+    "excerpt": "Megaspeed Indonesia flagged for aiding 'users of concern', triggering restrictions on access to advanced US technology.",
+    "bodyHtml": "<p>Megaspeed Indonesia flagged for aiding 'users of concern', triggering restrictions on access to advanced US technology.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-18T20:53:31.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+        "sourceUrl": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "drones-arms-exports-what-s-in-japan-s-new-national-security-strategy-3335c0",
+    "slug": "drones-arms-exports-what-s-in-japan-s-new-national-security-strategy-3335c0",
+    "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+    "excerpt": "On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.",
+    "bodyHtml": "<p>On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-18T20:47:45.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Japan",
+      "countryCode": "JP",
+      "lat": 36.2,
+      "lon": 138.25,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+        "sourceUrl": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un-4dbfa0",
+    "slug": "aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un-4dbfa0",
+    "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+    "excerpt": "Chad on 'the front line of the world's largest displacement crisis', UN Refugee Agency official warns.",
+    "bodyHtml": "<p>Chad on 'the front line of the world's largest displacement crisis', UN Refugee Agency official warns.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-18T20:47:38.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Sudan",
+      "countryCode": "SD",
+      "lat": 12.86,
+      "lon": 30.22,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "australia-inquiry-finds-flawed-process-allowed-bondi-gunmen-to-obtain-fo-b06146",
+    "slug": "australia-inquiry-finds-flawed-process-allowed-bondi-gunmen-to-obtain-fo-b06146",
+    "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+    "excerpt": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
+    "bodyHtml": "<p>The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Victoria Kim",
+    "publishedAt": "2026-12-18T20:46:49.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-OZ-Royalcommission-jkcv/18int-OZ-Royalcommission-jkcv-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Australia",
+      "countryCode": "AU",
+      "lat": -25.27,
+      "lon": 133.78,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+        "sourceUrl": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html"
+      }
+    }
+  },
+  {
+    "id": "eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas-d7f700",
+    "slug": "eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas-d7f700",
+    "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+    "excerpt": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
+    "bodyHtml": "<p>Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-18T20:06:49.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Gaza",
+      "countryCode": "PS",
+      "lat": 31.5,
+      "lon": 34.47,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdraw-8a0dc1",
+    "slug": "lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdraw-8a0dc1",
+    "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+    "excerpt": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
+    "bodyHtml": "<p>PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-18T20:06:01.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Lebanon",
+      "countryCode": "LB",
+      "lat": 33.85,
+      "lon": 35.86,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "un-peacekeepers-to-phase-out-lebanon-withdrawal-over-next-year-52bd82",
+    "slug": "un-peacekeepers-to-phase-out-lebanon-withdrawal-over-next-year-52bd82",
+    "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+    "excerpt": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+    "bodyHtml": "<p>The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-18T19:57:35.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Lebanon",
+      "countryCode": "LB",
+      "lat": 33.85,
+      "lon": 35.86,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "chinese-chef-liang-jie-cai-who-was-killed-in-subway-attack-remembered-at-9b3776",
+    "slug": "chinese-chef-liang-jie-cai-who-was-killed-in-subway-attack-remembered-at-9b3776",
+    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+    "excerpt": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+    "bodyHtml": "<p>&quot;We are standing here, not because of hatred but because of love,&quot; his cousin told the crowd, which included immigrants and people who'd never met &quot;Jacky&quot;.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-18T19:55:02.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
     "readingTime": 1,
     "featured": false,
     "location": {
@@ -23,8 +255,66 @@
       "precision": "city",
       "method": "text-match",
       "evidence": {
-        "text": "Guggenheim Slashes New York Staff After Abu Dhabi Museum Opens",
-        "sourceUrl": "https://www.nytimes.com/2026/12/18/arts/design/guggenheim-layoffs-new-york-abu-dhabi-museum.html"
+        "text": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "serbia-raises-death-toll-from-arms-factory-explosions-to-16-people-df6d99",
+    "slug": "serbia-raises-death-toll-from-arms-factory-explosions-to-16-people-df6d99",
+    "title": "Serbia raises death toll from arms factory explosions to 16 people",
+    "excerpt": "Searches continue as European experts assess whether evacuated residents can safely return home.",
+    "bodyHtml": "<p>Searches continue as European experts assess whether evacuated residents can safely return home.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-18T19:47:42.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Serbia",
+      "countryCode": "RS",
+      "lat": 44,
+      "lon": 21,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Serbia raises death toll from arms factory explosions to 16 people",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "the-eskimo-curlew-was-last-seen-63-years-ago-canada-just-declared-the-bi-15cadd",
+    "slug": "the-eskimo-curlew-was-last-seen-63-years-ago-canada-just-declared-the-bi-15cadd",
+    "title": "The Eskimo Curlew Was Last Seen 63 Years Ago. Canada Just Declared the Bird Extinct, Marking Its First Avian Extinction Since 1914",
+    "excerpt": "Hundreds of thousands of Eskimo curlews once flew the skies above North, Central and South America. But the last confirmed one was spotted in 1963 when it was accidentally shot in Barbados",
+    "bodyHtml": "<p>Hundreds of thousands of Eskimo curlews once flew the skies above North, Central and South America. But the last confirmed one was spotted in 1963 when it was accidentally shot in Barbados</p>",
+    "hasFullContent": false,
+    "category": "culture",
+    "source": "Smithsonian Magazine",
+    "sourceLang": "en",
+    "author": "Smithsonian Magazine",
+    "publishedAt": "2026-12-18T19:36:48.000Z",
+    "image": "https://th-thumbnailer.cdn-si-edu.com/N6OBI-QtW6j40QF92t-AT37ZUW0=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/5f/29/5f293eb8-4f12-4407-ac83-1c74e6e5c7af/smithsonian_feature_images_38.png",
+    "originalUrl": "https://www.smithsonianmag.com/smart-news/the-eskimo-curlew-was-last-seen-63-years-ago-canada-just-declared-the-bird-extinct-marking-its-first-avian-extinction-since-1914-180990084/",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Canada",
+      "countryCode": "CA",
+      "lat": 56.13,
+      "lon": -106.35,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "The Eskimo Curlew Was Last Seen 63 Years Ago. Canada Just Declared the Bird Extinct, Marking Its First Avian Extinction Since 1914",
+        "sourceUrl": "https://www.smithsonianmag.com/smart-news/the-eskimo-curlew-was-last-seen-63-years-ago-canada-just-declared-the-bird-extinct-marking-its-first-avian-extinction-since-1914-180990084/"
       }
     }
   },
@@ -39,7 +329,7 @@
     "source": "NYT World",
     "sourceLang": "en",
     "author": "Emma Bubola, Muriel Alarcón and Cristóbal Olivares",
-    "publishedAt": "2026-12-18T16:55:02.000Z",
+    "publishedAt": "2026-12-18T19:23:25.000Z",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-chile-firefighters-promo/18int-chile-firefighters-mlck-mediumSquareAt3X.jpg",
     "originalUrl": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
     "readingTime": 1,
@@ -54,6 +344,180 @@
       "evidence": {
         "text": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
         "sourceUrl": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html"
+      }
+    }
+  },
+  {
+    "id": "black-man-stopped-by-police-nearly-a-dozen-times-wins-landmark-canada-co-cdce1e",
+    "slug": "black-man-stopped-by-police-nearly-a-dozen-times-wins-landmark-canada-co-cdce1e",
+    "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+    "excerpt": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+    "bodyHtml": "<p>Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-18T19:09:26.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4b91/live/e2ad5c60-fb00-11f1-ab45-c5c33df3b5a5.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Canada",
+      "countryCode": "CA",
+      "lat": 56.13,
+      "lon": -106.35,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "protesters-rally-outside-israeli-embassy-in-kathmandu-eb137f",
+    "slug": "protesters-rally-outside-israeli-embassy-in-kathmandu-eb137f",
+    "title": "Protesters rally outside Israeli Embassy in Kathmandu",
+    "excerpt": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
+    "bodyHtml": "<p>Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-18T18:46:43.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Kathmandu",
+      "countryCode": "NP",
+      "lat": 27.72,
+      "lon": 85.32,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Protesters rally outside Israeli Embassy in Kathmandu",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot-95e3e9",
+    "slug": "israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot-95e3e9",
+    "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+    "excerpt": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
+    "bodyHtml": "<p>New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-18T18:23:18.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Gaza",
+      "countryCode": "PS",
+      "lat": 31.5,
+      "lon": 34.47,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "5-000-years-of-london-history-in-12-objects-919e8e",
+    "slug": "5-000-years-of-london-history-in-12-objects-919e8e",
+    "title": "5,000 Years of London History in 12 Objects",
+    "excerpt": "A dozen highlights at the newly reopened London Museum trace the city’s evolution from a Roman river crossing to a global metropolis.",
+    "bodyHtml": "<p>A dozen highlights at the newly reopened London Museum trace the city’s evolution from a Roman river crossing to a global metropolis.</p>",
+    "hasFullContent": false,
+    "category": "culture",
+    "source": "NYT Arts",
+    "sourceLang": "en",
+    "author": "Alex Marshall",
+    "publishedAt": "2026-12-18T18:00:00.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18cul-london-museum-kiosk-bkzh/18cul-london-museum-kiosk-bkzh-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/18/arts/design/london-museum-highlights.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "London",
+      "countryCode": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "5,000 Years of London History in 12 Objects",
+        "sourceUrl": "https://www.nytimes.com/2026/12/18/arts/design/london-museum-highlights.html"
+      }
+    }
+  },
+  {
+    "id": "us-farm-bill-passes-senate-heads-to-trump-for-signature-bcabfd",
+    "slug": "us-farm-bill-passes-senate-heads-to-trump-for-signature-bcabfd",
+    "title": "US farm bill passes Senate, heads to Trump for signature",
+    "excerpt": "Farm bill passage ends years of gridlock, securing agricultural safety nets and new opportunities for US farmers.",
+    "bodyHtml": "<p>Farm bill passage ends years of gridlock, securing agricultural safety nets and new opportunities for US farmers.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-18T17:58:07.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "US farm bill passes Senate, heads to Trump for signature",
+        "sourceUrl": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "guggenheim-slashes-new-york-staff-after-abu-dhabi-museum-opens-05159b",
+    "slug": "guggenheim-slashes-new-york-staff-after-abu-dhabi-museum-opens-05159b",
+    "title": "Guggenheim Slashes New York Staff After Abu Dhabi Museum Opens",
+    "excerpt": "Nearly 14 percent of New York employees will lose their jobs, affecting 36 people. The Guggenheim’s finances are in precarious shape despite its bet on the Middle East.",
+    "bodyHtml": "<p>Nearly 14 percent of New York employees will lose their jobs, affecting 36 people. The Guggenheim’s finances are in precarious shape despite its bet on the Middle East.</p>",
+    "hasFullContent": false,
+    "category": "culture",
+    "source": "NYT Arts",
+    "sourceLang": "en",
+    "author": "Zachary Small",
+    "publishedAt": "2026-12-18T17:25:36.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18cul-guggenheim-layoff-lwhp/18cul-guggenheim-layoff-lwhp-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/18/arts/design/guggenheim-layoffs-new-york-abu-dhabi-museum.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "New York",
+      "countryCode": "US",
+      "lat": 40.71,
+      "lon": -74.01,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Guggenheim Slashes New York Staff After Abu Dhabi Museum Opens",
+        "sourceUrl": "https://www.nytimes.com/2026/12/18/arts/design/guggenheim-layoffs-new-york-abu-dhabi-museum.html"
       }
     }
   },
@@ -83,35 +547,6 @@
       "evidence": {
         "text": "Israel returns Palestinian teenagers’ bodies after months of withholding",
         "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "5-000-years-of-london-history-in-12-objects-919e8e",
-    "slug": "5-000-years-of-london-history-in-12-objects-919e8e",
-    "title": "5,000 Years of London History in 12 Objects",
-    "excerpt": "A dozen highlights at the newly reopened London Museum trace the city’s evolution from a Roman river crossing to a global metropolis.",
-    "bodyHtml": "<p>A dozen highlights at the newly reopened London Museum trace the city’s evolution from a Roman river crossing to a global metropolis.</p>",
-    "hasFullContent": false,
-    "category": "culture",
-    "source": "NYT Arts",
-    "sourceLang": "en",
-    "author": "Alex Marshall",
-    "publishedAt": "2026-12-18T16:16:57.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18cul-london-museum-kiosk-bkzh/18cul-london-museum-kiosk-bkzh-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/18/arts/design/london-museum-highlights.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "London",
-      "countryCode": "GB",
-      "lat": 51.51,
-      "lon": -0.13,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "5,000 Years of London History in 12 Objects",
-        "sourceUrl": "https://www.nytimes.com/2026/12/18/arts/design/london-museum-highlights.html"
       }
     }
   },
@@ -261,35 +696,6 @@
     }
   },
   {
-    "id": "incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts--0ee752",
-    "slug": "incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts--0ee752",
-    "title": "Incoming coronal mass ejection could spark northern lights across parts of the US this weekend — here's when to look",
-    "excerpt": "A slow-moving coronal mass ejection (CME) could trigger minor geomagnetic storm conditions on Dec. 20-21, potentially bringing northern lights as far south as northern Michigan and Maine.",
-    "bodyHtml": "<article>\n                                <p>The northern lights could put on an early Christmas show this weekend as a slow-moving solar storm heads toward Earth. <br /><br />A coronal mass ejection (<a href=\"https://www.space.com/coronal-mass-ejections-cme\"><u>CME</u></a>) — a huge plume of plasma and magnetic field from the sun — erupted early on Dec. 17 and is now heading our way. <br /><br />The CME is taking its time getting here, but its arrival could spark minor (G1) geomagnetic storms. <a href=\"https://www.spaceweather.gov/products/3-day-forecast\" target=\"_blank\"><u>NOAA's Space Weather Prediction Center</u></a> forecasts periods of G1 conditions on Dec. 20, as fast <a href=\"https://www.space.com/22215-solar-wind.html\"><u>solar wind</u></a> and the incoming CME could stir up Earth's magnetic environment. Meanwhile, the <a href=\"https://weather.metoffice.gov.uk/specialist-forecasts/space-weather\" target=\"_blank\"><u>U.K. Met Office suggests</u></a> the CME could arrive late on Dec. 20, though Dec. 21 is more likely. </p><h2 class=\"article-body__section\" id=\"section-what-does-this-mean\"><span>What does this mean? </span></h2><p>During G1 geomagnetic storms, the <a href=\"https://www.space.com/15139-northern-lights-auroras-earth-facts-sdcmp.html\"><u>northern lights</u></a> can be visible as far south as northern Michigan and Maine, according to <a href=\"https://www.spaceweather.gov/noaa-scales-explanation\" target=\"_blank\"><u>NOAA's geomagnetic storm scale</u></a>. Across the U.K., skywatchers in Scotland and possibly northern England could also be in with a chance of spotting auroras. </p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:800px;\"><p class=\"vanilla-image-block\" style=\"padding-top:62.63%;\"><img id=\"mh9bph5XEafgAnyvhEXHr\" name=\"Recording2026-12-18111831-ezgif.com-video-to-gif-converter\" alt=\"gif animation showing the eruption of the cme and possible arrival around Dec. 20\" src=\"https://cdn.mos.cms.futurecdn.net/mh9bph5XEafgAnyvhEXHr-1920-80.gif\" mos=\"\" align=\"middle\" fullscreen=\"1\" width=\"800\" height=\"501\" attribution=\"\" endorsement=\"\" class=\"inline expandable\" /><a href='https://cdn.mos.cms.futurecdn.net/mh9bph5XEafgAnyvhEXHr-1920-80.gif' target='_blank' class='expand-button icon-expand-image icon' ></a></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"caption-text\">NOAA model showing the predicted arrival of the CME at Earth (green dot) around Dec. 20. </span><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: NOAA Space Weather Prediction Center)</span></figcaption></figure><h2 class=\"article-body__section\" id=\"section-when-is-the-best-time-to-look-for-the-northern-lights\"><span>When is the best time to look for the northern lights? </span></h2><p>According to NOAA's current 3-day forecast, geomagnetic activity is expected to remain relatively low throughout Dec. 18 and 19 before picking up in the early hours of Dec. 20 (GMT). </p><p>The most <strong>promising window </strong>is currently between <strong>10 p.m. EST on Dec. 19 and 4 a.m. EST </strong>on <strong>Dec. 20</strong> (0300 to 0900 GMT), when the Kp index is forecast to reach G1 storm levels. </p><h2 id=\"aurora-forecast-for-the-northern-hemisphere-courtesy-of-the-uk-met-office\">Aurora forecast for the Northern Hemisphere courtesy of the UK Met Office</h2><div class=\"looped-video\"><video class=\"lazyload-in-view lazyloading\" data-src=\"https://data.consumer-digital.api.metoffice.gov.uk/models/ovation/forecast/issued/videos/aurora_map_FORECAST_N_2026-12-18_0000.mp4\" autoplay=\"\" loop=\"\" muted=\"\" playsinline=\"\" src=\"https://data.consumer-digital.api.metoffice.gov.uk/models/ovation/forecast/issued/videos/aurora_map_FORECAST_N_2026-12-18_0000.mp4\"></video></div><p>But don't write off Sunday or Monday night just yet. The U.K. Met Office is favoring a later arrival, and predicting exactly when a CME will reach Earth is notoriously tricky. </p><p>As always, much will depend on how the incoming solar material interacts with Earth's magnetic field. If the CME's magnetic field points southward, it can couple more effectively with Earth's <a href=\"https://www.space.com/earths-magnetic-field-explained\"><u>magnetic field</u></a>, allowing more energy to flow into our planet's magnetic environment and potentially fueling more impressive auroral displays.</p><p>Keep those camera batteries charged and those aurora alerts switched on over the coming days! I personally recommend \"My Aurora Forecast &amp; Alerts,\" available on both <a href=\"https://apps.apple.com/us/app/my-aurora-forecast-alerts/id1073082439\" target=\"_blank\" rel=\"nofollow\"><u>iOS</u></a> and <a href=\"https://play.google.com/store/apps/details?id=com.jrustonapps.myauroraforecast&amp;hl=en_GB\" target=\"_blank\" rel=\"nofollow\"><u>Android</u></a> for location-specific alerts, as well as \"Space Weather Live\" app <a href=\"https://apps.apple.com/us/app/spaceweatherlive/id1435501021\" target=\"_blank\" rel=\"nofollow\"><u>on iOS</u> </a>and <a href=\"https://play.google.com/store/apps/details?id=com.spaceweatherlive.app&amp;hl=en_GB&amp;pli=1\" target=\"_blank\" rel=\"nofollow\"><u>Android</u></a> to dive into the space weather forecasts in a little more detail. </p>\n                                                            </article>",
-    "hasFullContent": true,
-    "category": "science",
-    "source": "Space.com",
-    "sourceLang": "en",
-    "author": "Daisy Dobrijevic",
-    "publishedAt": "2026-12-18T14:00:02.000Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/4mm3cx8pRfYrGLGzb6CwLB-1920-80.jpg",
-    "originalUrl": "https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look",
-    "readingTime": 2,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Incoming coronal mass ejection could spark northern lights across parts of the US this weekend — here's when to look",
-        "sourceUrl": "https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look"
-      }
-    }
-  },
-  {
     "id": "germany-gives-vast-new-powers-to-intelligence-agencies-985b46",
     "slug": "germany-gives-vast-new-powers-to-intelligence-agencies-985b46",
     "title": "Germany Gives Vast New Powers to Intelligence Agencies",
@@ -315,35 +721,6 @@
       "evidence": {
         "text": "Germany Gives Vast New Powers to Intelligence Agencies",
         "sourceUrl": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html"
-      }
-    }
-  },
-  {
-    "id": "tp-link-changed-its-name-to-arqorem-in-the-us-c6b4a1",
-    "slug": "tp-link-changed-its-name-to-arqorem-in-the-us-c6b4a1",
-    "title": "TP-Link changed its name to Arqorem in the US",
-    "excerpt": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commit",
-    "bodyHtml": "<figure>\n\n<img alt=\"\" data-caption=\"\" data-portal-copyright=\"Image: TP-Link\" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/tp-link-wifi-8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">TP-Link Systems has <a href=\"https://www.businesswire.com/news/home/20261218199578/en/TP-Link-Systems-Changes-Its-Name-to-Arqorem\">changed its corporate name to Arqorem</a> in an attempt to distance itself from its Chinese origins amid the <a href=\"https://www.theverge.com/tech/899906/fcc-router-ban-march-2026-explainer\">US ban on foreign routers</a>. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commitments to invest $1 billion into US research and development and <a href=\"https://www.theverge.com/policy/1013807/tp-link-router-us-onshoring-manufacturing-assembly-interview\">establish domestic hardware production</a> in partnership with US manufacturer Key Tronic.</p>\n<p class=\"wp-block-paragraph\">The rebrand aims to convince lawmakers that its TP-Link Systems (now Arqorem) business, based in Irvine, California, is totally <a href=\"https://www.theverge.com/tech/881500/texas-tp-link-china-lawsuit-anzu-robotics\">separate from the Chinese TP-Link Technologies</a> it <a href=\"https://www.tp-link.com/us/press/news/21130/\">separated from in 2024</a>. According to Ar …</p>\n<p><a href=\"https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban\">Read the full story at The Verge.</a></p>",
-    "hasFullContent": false,
-    "category": "technology",
-    "source": "The Verge",
-    "sourceLang": "en",
-    "author": "Jess Weatherbed",
-    "publishedAt": "2026-12-18T11:55:56.000Z",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/tp-link-wifi-8.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "originalUrl": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "TP-Link changed its name to Arqorem in the US",
-        "sourceUrl": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban"
       }
     }
   },
@@ -671,7 +1048,7 @@
     "slug": "after-a-rare-glimpse-inside-gaza-jose-andres-says-reconstruction-cannot--4bf5c4",
     "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
     "excerpt": "World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"headlineaudio\">\n      <article id=\"resnx-s1-10049388\" aria-label=\"audio-module\"><div>\n      <h4>Chef Jose Andres on needs in Gaza after a rare trip</h4>\n   \n\n   \n    <div>\n        <ul>\n                <li><a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://ondemand.npr.org/anon.npr-mp3/npr/me/2026/12/20261218_me_chef_jose_andres_on_needs_in_gaza_after_a_rare_trip.mp3?t=progseg&e=nx-s1-6058356&p=3&seg=9&d=438&size=7016742&sc=siteplayer&aw_0_1st.playerid=siteplayer\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_download&quot;,&quot;storyId&quot;:&quot;nx-s1-6083943&quot;,&quot;mediaId&quot;:&quot;nx-s1-10049388&quot;,&quot;title&quot;:&quot;After a rare glimpse inside Gaza, Jos\\u00e9 Andr\\u00e9s says reconstruction &#39;cannot wait&#39;&quot;,&quot;type&quot;:&quot;ondemand&quot;}\"><svg><use href=\"#icon-download\" /></svg><b>Download</b></a>\n                </li>\n\n                <li>\n                    \n\n                    <p>\n                        <label>\n                            <svg><use href=\"#icon-embed\" /></svg>\n                            <b>Embed</b>\n                            \n                        </label>\n\n                        <b>\n                            <code><b>&lt;</b>iframe src=\"https://www.npr.org/player/embed/nx-s1-6083943/nx-s1-10049388\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\"&gt;</code>\n                        </b>\n\n                    </p>\n                </li>\n\n        </ul>\n    </div>\n</div>\n</article>\n</div><div id=\"storytext\">\n      <div id=\"resg-s1-160272\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg\" alt=\"Two people row a boat near damaged buildings along the coast of Gaza City, Gaza Strip, on Oct. 5, 2026.\" fetchpriority=\"high\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Two people row a boat near damaged buildings along the coast of Gaza City, Gaza Strip, on Oct. 5, 2026.\n                <b aria-label=\"Image credit\">\n                    \n                    Faiz Qreqa/AFP via Getty Images\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Faiz Qreqa/AFP via Getty Images\n        \n    </span>\n</p></div>\n   </div>\n   <p>You may know José Andrés from one of his restaurants in Washington, D.C. This week, the chef offered something foreign correspondents have been unable to obtain for more than three years: a firsthand account of life inside Gaza outside the confines of an Israeli military press tour.</p>   <p>Israel <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/10/15/nx-s1-6000378/three-years-on-israel-still-bars-foreign-journalists-from-entering-gaza\" target=\"_blank\">has barred foreign journalists</a> from entering Gaza independently since the Hamas-led attacks of Oct. 7, 2023, and the ensuing war, leaving Palestinian journalists to document life inside the territory.</p>   \n   \n   \n<!-- END ID=\"RESNX-S1-6083943-100\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>Andrés, as much a humanitarian as a restaurateur, spent two days in Gaza before meeting with members of Israel's new government. His organization, World Central Kitchen, opened its first official field kitchen in Gaza in December 2023 and <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2024/04/01/1242177519/world-central-kitchen-workers-deaths-gaza\" target=\"_blank\">temporarily suspended</a> operations in April 2024 after Israeli airstrikes killed seven of its aid workers.</p>   <p>Andrés' latest visit to Gaza was his third trip to the territory. It rained both days.</p>   <div id=\"resg-s1-160303\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg\" alt=\"José Andrés speaks with fishermen about their needs in northern Gaza on Dec. 16, 2026.\" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                José Andrés speaks with fishermen about their needs in northern Gaza on Dec. 16, 2026.\n                <b aria-label=\"Image credit\">\n                    \n                    World Central Kitchen\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        World Central Kitchen\n        \n    </span>\n</p></div>\n   </div>\n   <p>Speaking to <em>Morning Edition</em> from Tel Aviv on Friday, Andrés described Palestinians living under tarps, fishermen unable to venture far enough offshore to make a living and aid organizations struggling to bring basic supplies into Gaza.</p>   <p>\"The space within Gaza, where the Palestinian population have access, has shrunk enormously,\" Andrés said, estimating that Palestinians have access to about 40% of the territory.</p>   \n   \n<!-- END ID=\"RESNX-S1-6083943-101\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>Just three hours before his interview with NPR, Andrés had met with Israel's new foreign minister, Yair Lapid. He said he was encouraged by what he heard.</p>   <p>Lapid recently described the suffering of Gaza's residents as a \"human tragedy\" that \"contributes nothing to Israel's security.\"</p>   <p>For Andrés, the hope is that the change in tone translates into action.</p>   \n   \n<!-- END ID=\"RESNX-S1-6083943-102\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>\"Reconstruction cannot wait; needs to start yesterday,\" he said.</p>   <p>Among his requests to Israeli officials were protections for humanitarian workers and fewer restrictions on supplies entering Gaza. He said aid organizations sometimes wait weeks or months for permits, only to have their supplies turned away at the border.</p>   <p>And among the things he hopes to bring into Gaza are bees.</p>   <p>The Palestinian beekeepers he met had lost many of their hives. With a shortage of workers and flowers, Andrés said, honey production had all but disappeared.</p>   \n      \n<!-- END ID=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" CLASS=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" ARIA-LABEL=\"RECOMMENDED STORIES\" -->\n   <p>One beekeeper described to Andrés a journey his remaining bees still make: They fly among the trees left standing in Gaza, cross into Israel and return to Gaza to make honey.</p>   <p>The beekeeper seemed to ask: Wouldn't it be great if humans were more like bees?</p>   <p>Reflecting on the Palestinians he met, the chef said: \"They are hopeful because they have no other way but to be hopeful.\"</p>   <p><em>The radio interview was produced by Nia Dumas and edited by James Hider and Alice Woelfle. The digital version was edited by Treye Green.</em></p>\n</div></DIV>",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"headlineaudio\">\n      <article id=\"resnx-s1-10049388\" aria-label=\"audio-module\"><div>\n      <h4>Chef Jose Andres on needs in Gaza after a rare trip</h4>\n   \n\n   \n    <div>\n            <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/transcripts/nx-s1-6083943\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_click_transcript&quot;,&quot;storyId&quot;:&quot;nx-s1-6083943&quot;,&quot;mediaId&quot;:&quot;nx-s1-10049388&quot;,&quot;title&quot;:&quot;After a rare glimpse inside Gaza, Jos\\u00e9 Andr\\u00e9s says reconstruction &#39;cannot wait&#39;&quot;,&quot;type&quot;:&quot;ondemand&quot;}\">\n                <svg><use href=\"#icon-transcript\" /></svg>\n                <b>Transcript</b>\n            </a>\n        <ul>\n                <li><a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://ondemand.npr.org/anon.npr-mp3/npr/me/2026/12/20261218_me_chef_jose_andres_on_needs_in_gaza_after_a_rare_trip.mp3?t=progseg&e=nx-s1-6058356&p=3&seg=9&d=438&size=7016742&sc=siteplayer&aw_0_1st.playerid=siteplayer\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_download&quot;,&quot;storyId&quot;:&quot;nx-s1-6083943&quot;,&quot;mediaId&quot;:&quot;nx-s1-10049388&quot;,&quot;title&quot;:&quot;After a rare glimpse inside Gaza, Jos\\u00e9 Andr\\u00e9s says reconstruction &#39;cannot wait&#39;&quot;,&quot;type&quot;:&quot;ondemand&quot;}\"><svg><use href=\"#icon-download\" /></svg><b>Download</b></a>\n                </li>\n\n                <li>\n                    \n\n                    <p>\n                        <label>\n                            <svg><use href=\"#icon-embed\" /></svg>\n                            <b>Embed</b>\n                            \n                        </label>\n\n                        <b>\n                            <code><b>&lt;</b>iframe src=\"https://www.npr.org/player/embed/nx-s1-6083943/nx-s1-10049388\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\"&gt;</code>\n                        </b>\n\n                    </p>\n                </li>\n\n                <li>\n                  <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/transcripts/nx-s1-6083943\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_click_transcript&quot;,&quot;storyId&quot;:&quot;nx-s1-6083943&quot;,&quot;mediaId&quot;:&quot;nx-s1-10049388&quot;,&quot;title&quot;:&quot;After a rare glimpse inside Gaza, Jos\\u00e9 Andr\\u00e9s says reconstruction &#39;cannot wait&#39;&quot;,&quot;type&quot;:&quot;ondemand&quot;}\">\n                    <svg><use href=\"#icon-transcript\" /></svg>\n                    <b>Transcript</b>\n                  </a>\n                </li>\n        </ul>\n    </div>\n</div>\n</article>\n</div><div id=\"storytext\">\n      <div id=\"resg-s1-160272\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg\" alt=\"Two people row a boat near damaged buildings along the coast of Gaza City, Gaza Strip, on Oct. 5, 2026.\" fetchpriority=\"high\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Two people row a boat near damaged buildings along the coast of Gaza City, Gaza Strip, on Oct. 5, 2026.\n                <b aria-label=\"Image credit\">\n                    \n                    Faiz Qreqa/AFP via Getty Images\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Faiz Qreqa/AFP via Getty Images\n        \n    </span>\n</p></div>\n   </div>\n   <p>You may know José Andrés from one of his restaurants in Washington, D.C. This week, the chef offered something foreign correspondents have been unable to obtain for more than three years: a firsthand account of life inside Gaza outside the confines of an Israeli military press tour.</p>   <p>Israel <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/10/15/nx-s1-6000378/three-years-on-israel-still-bars-foreign-journalists-from-entering-gaza\" target=\"_blank\">has barred foreign journalists</a> from entering Gaza independently since the Hamas-led attacks of Oct. 7, 2023, and the ensuing war, leaving Palestinian journalists to document life inside the territory.</p>   \n   \n   \n<!-- END ID=\"RESNX-S1-6083943-100\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>Andrés, as much a humanitarian as a restaurateur, spent two days in Gaza before meeting with members of Israel's new government. His organization, World Central Kitchen, opened its first official field kitchen in Gaza in December 2023 and <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2024/04/01/1242177519/world-central-kitchen-workers-deaths-gaza\" target=\"_blank\">temporarily suspended</a> operations in April 2024 after Israeli airstrikes killed seven of its aid workers.</p>   <p>Andrés' latest visit to Gaza was his third trip to the territory. It rained both days.</p>   <div id=\"resg-s1-160303\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2Fec%2Fd0a618254e7fa2d83810d52a41b9%2F55713740752-1fbe4424a1-o.jpg\" alt=\"José Andrés speaks with fishermen about their needs in northern Gaza on Dec. 16, 2026.\" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                José Andrés speaks with fishermen about their needs in northern Gaza on Dec. 16, 2026.\n                <b aria-label=\"Image credit\">\n                    \n                    World Central Kitchen\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        World Central Kitchen\n        \n    </span>\n</p></div>\n   </div>\n   <p>Speaking to <em>Morning Edition</em> from Tel Aviv on Friday, Andrés described Palestinians living under tarps, fishermen unable to venture far enough offshore to make a living and aid organizations struggling to bring basic supplies into Gaza.</p>   <p>\"The space within Gaza, where the Palestinian population have access, has shrunk enormously,\" Andrés said, estimating that Palestinians have access to about 40% of the territory.</p>   \n   \n<!-- END ID=\"RESNX-S1-6083943-101\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>Just three hours before his interview with NPR, Andrés had met with Israel's new foreign minister, Yair Lapid. He said he was encouraged by what he heard.</p>   <p>Lapid recently described the suffering of Gaza's residents as a \"human tragedy\" that \"contributes nothing to Israel's security.\"</p>   <p>For Andrés, the hope is that the change in tone translates into action.</p>   \n   \n<!-- END ID=\"RESNX-S1-6083943-102\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>\"Reconstruction cannot wait; needs to start yesterday,\" he said.</p>   <p>Among his requests to Israeli officials were protections for humanitarian workers and fewer restrictions on supplies entering Gaza. He said aid organizations sometimes wait weeks or months for permits, only to have their supplies turned away at the border.</p>   <p>And among the things he hopes to bring into Gaza are bees.</p>   <p>The Palestinian beekeepers he met had lost many of their hives. With a shortage of workers and flowers, Andrés said, honey production had all but disappeared.</p>   \n      \n<!-- END ID=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" CLASS=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" ARIA-LABEL=\"RECOMMENDED STORIES\" -->\n   <p>One beekeeper described to Andrés a journey his remaining bees still make: They fly among the trees left standing in Gaza, cross into Israel and return to Gaza to make honey.</p>   <p>The beekeeper seemed to ask: Wouldn't it be great if humans were more like bees?</p>   <p>Reflecting on the Palestinians he met, the chef said: \"They are hopeful because they have no other way but to be hopeful.\"</p>   <p><em>The radio interview was produced by Nia Dumas and edited by James Hider and Alice Woelfle. The digital version was edited by Treye Green.</em></p>\n</div></DIV>",
     "hasFullContent": true,
     "category": "world",
     "source": "NPR World",
@@ -935,9 +1312,9 @@
     "bodyHtml": "<p>Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.</p>",
     "hasFullContent": false,
     "category": "world",
-    "source": "BBC News",
+    "source": "BBC Asia",
     "sourceLang": "en",
-    "author": "BBC News",
+    "author": "BBC Asia",
     "publishedAt": "2026-12-18T07:05:36.000Z",
     "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3008/live/96aaff20-faa6-11f1-85a8-35c443523bff.jpg",
     "originalUrl": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
@@ -1040,35 +1417,6 @@
       "evidence": {
         "text": "What to Know About the Air India Flight 171 Crash Investigation",
         "sourceUrl": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html"
-      }
-    }
-  },
-  {
-    "id": "australia-inquiry-finds-flawed-process-allowed-bondi-gunmen-to-obtain-fo-b06146",
-    "slug": "australia-inquiry-finds-flawed-process-allowed-bondi-gunmen-to-obtain-fo-b06146",
-    "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
-    "excerpt": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
-    "bodyHtml": "<p>The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Victoria Kim",
-    "publishedAt": "2026-12-18T06:16:22.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-OZ-Royalcommission-jkcv/18int-OZ-Royalcommission-jkcv-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Australia",
-      "countryCode": "AU",
-      "lat": -25.27,
-      "lon": 133.78,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
-        "sourceUrl": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html"
       }
     }
   },
@@ -1272,35 +1620,6 @@
       "evidence": {
         "text": "Rescue teams search for survivors after deadly landslide in Peru",
         "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "judge-orders-release-of-girl-15-arrested-after-fatal-new-york-subway-att-bdf4f4",
-    "slug": "judge-orders-release-of-girl-15-arrested-after-fatal-new-york-subway-att-bdf4f4",
-    "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-    "excerpt": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-    "bodyHtml": "<p>The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-18T01:30:09.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1828/live/998135f0-fa6c-11f1-b3c1-5b52aed17e3c.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "New York",
-      "countryCode": "US",
-      "lat": 40.71,
-      "lon": -74.01,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss"
       }
     }
   },
@@ -1685,8 +2004,8 @@
     "id": "lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into--25955f",
     "slug": "lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into--25955f",
     "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-    "excerpt": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-    "bodyHtml": "<p>Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.</p>",
+    "excerpt": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+    "bodyHtml": "<p>Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.</p>",
     "hasFullContent": false,
     "category": "technology",
     "source": "TechCrunch",
@@ -1765,35 +2084,6 @@
       "evidence": {
         "text": "‘La Gradiva’ Review: Voyage to Italy, Past and Present",
         "sourceUrl": "https://www.nytimes.com/2026/12/17/movies/la-gradiva-review-marine-atlan.html"
-      }
-    }
-  },
-  {
-    "id": "mistral-thinks-its-new-open-weight-ai-models-are-cheap-enough-to-leapfro-93b78f",
-    "slug": "mistral-thinks-its-new-open-weight-ai-models-are-cheap-enough-to-leapfro-93b78f",
-    "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-    "excerpt": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-    "bodyHtml": "<p>The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.</p>",
-    "hasFullContent": false,
-    "category": "technology",
-    "source": "WIRED",
-    "sourceLang": "en",
-    "author": "Joel Khalili",
-    "publishedAt": "2026-12-17T18:42:51.000Z",
-    "image": "https://media.wired.com/photos/6b24106faacc37101073759e/master/pass/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg",
-    "originalUrl": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "China",
-      "countryCode": "CN",
-      "lat": 35.86,
-      "lon": 104.2,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-        "sourceUrl": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
       }
     }
   },
@@ -2055,35 +2345,6 @@
       "evidence": {
         "text": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab.\nOne is a wedge-shaped, cold-gas-thruster-equipped party trick with lots of",
         "sourceUrl": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab"
-      }
-    }
-  },
-  {
-    "id": "oscars-shortlists-film-tribute-to-hind-rajab-all-gaza-s-children-a0a25e",
-    "slug": "oscars-shortlists-film-tribute-to-hind-rajab-all-gaza-s-children-a0a25e",
-    "title": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
-    "excerpt": "Al Jazeera, which co-produced Close Your Eyes Hind, lauds short film commended by Academy Awards.",
-    "bodyHtml": "<p>Al Jazeera, which co-produced Close Your Eyes Hind, lauds short film commended by Academy Awards.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-17T11:42:25.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Gaza",
-      "countryCode": "PS",
-      "lat": 31.5,
-      "lon": 34.47,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss"
       }
     }
   },
@@ -2581,35 +2842,6 @@
     }
   },
   {
-    "id": "japan-welcomes-record-3-62-million-foreign-visitors-in-november-12e82b",
-    "slug": "japan-welcomes-record-3-62-million-foreign-visitors-in-november-12e82b",
-    "title": "Japan welcomes record 3.62 million foreign visitors in November",
-    "excerpt": "Japan received around 3.62 million foreign visitors in November, up 3% from a year earlier and the highest figure ever recorded for the month, according to the Japan National Tourism Organization (JNTO).",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/travel/places/japan-welcomes-record-3-62-million-foreign-visitors-in-november-5157027.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tJapan received around 3.62 million foreign visitors in November, up 3% from a year earlier and the highest figure ever recorded for the month, according to the Japan National Tourism Organization (JNTO).\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>South Korea was the largest source market, accounting for 967,700 visitors, up 17.4% year-on-year, followed by Taiwan with 600,700, an increase of 10.8%.</p><p>The number of visitors from South Korea between January and November reached 10.27 million, surpassing the full-year record of around 9.5 million set in 2025.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Visitors walk along Nakamise-dori street as they visit Sensoji temple at Asakusa district, a popular sightseeing spot in Tokyo, Japan March 10, 2025. Photo by Reuters\" data-natural-h=\"1152\" data-natural-width=\"1920\" src=\"https://vcdn1-english.vnecdn.net/2026/12/17/3b6s5h6iffpopbtpzahm6zblvu-179-1690-5990-1797472816.png?w=680&h=0&q=100&dpr=2&fit=crop&s=hOk7AWOdntRVoRm6Z6zsEQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/17/3b6s5h6iffpopbtpzahm6zblvu-179-1690-5990-1797472816.png?w=680&h=0&q=100&dpr=2&fit=crop&s=hOk7AWOdntRVoRm6Z6zsEQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/17/3b6s5h6iffpopbtpzahm6zblvu-179-1690-5990-1797472816.png?w=680&h=0&q=100&dpr=2&fit=crop&s=hOk7AWOdntRVoRm6Z6zsEQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/17/3b6s5h6iffpopbtpzahm6zblvu-179-1690-5990-1797472816.png?w=680&h=0&q=100&dpr=2&fit=crop&s=hOk7AWOdntRVoRm6Z6zsEQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Visitors walk along Nakamise-dori street as they visit Sensoji temple at Asakusa District, a popular sightseeing spot in Tokyo, Japan, March 10, 2025. Photo by Reuters</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>In contrast, arrivals from mainland China fell 39.5% year-on-year to 340,400 in November, marking the 12th consecutive month of decline amid diplomatic tension between the two countries, Japan's <em>Mainichi </em>newspaper reported.</p><p>Despite November's high, Japan is on course to fall short of matching its annual visitor record of 42.68 million set in 2025.</p><p>Total arrivals from January to November declined 2% from a year earlier to 38.27 million.</p><p>The Japanese government aims to attract 60 million foreign visitors annually by 2030.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "culture",
-    "source": "VnExpress Travel",
-    "sourceLang": "en",
-    "author": "VnExpress Travel",
-    "publishedAt": "2026-12-17T02:41:13.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/17/3b6s5h6iffpopbtpzahm6zblvu-179-2155-5665-1797472816.png?w=680&h=0&q=100&dpr=1&fit=crop&s=fCod0mfwQByqY14jRk_cHw",
-    "originalUrl": "https://e.vnexpress.net/news/travel/places/japan-welcomes-record-3-62-million-foreign-visitors-in-november-5157027.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Japan",
-      "countryCode": "JP",
-      "lat": 36.2,
-      "lon": 138.25,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Japan welcomes record 3.62 million foreign visitors in November",
-        "sourceUrl": "https://e.vnexpress.net/news/travel/places/japan-welcomes-record-3-62-million-foreign-visitors-in-november-5157027.html"
-      }
-    }
-  },
-  {
     "id": "thai-king-and-queen-attend-royal-cremation-ceremony-for-queen-mother-sir-198937",
     "slug": "thai-king-and-queen-attend-royal-cremation-ceremony-for-queen-mother-sir-198937",
     "title": "Thai King and Queen attend royal cremation ceremony for Queen Mother Sirikit in Tiger Guards uniforms",
@@ -2809,64 +3041,6 @@
       "evidence": {
         "text": "Hanoi's pho shop named among world's 100 great legendary restaurants",
         "sourceUrl": "https://e.vnexpress.net/news/travel/food-recipes/hanoi-s-pho-shop-named-among-world-s-100-great-legendary-restaurants-5156989.html"
-      }
-    }
-  },
-  {
-    "id": "israeli-attack-on-un-troops-raises-questions-over-syria-mission-c21e82",
-    "slug": "israeli-attack-on-un-troops-raises-questions-over-syria-mission-c21e82",
-    "title": "Israeli attack on UN troops raises questions over Syria mission",
-    "excerpt": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
-    "bodyHtml": "<p>A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-17T00:24:27.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Syria",
-      "countryCode": "SY",
-      "lat": 34.8,
-      "lon": 38.99,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Israeli attack on UN troops raises questions over Syria mission",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "another-miserable-night-in-gaza-f7abb1",
-    "slug": "another-miserable-night-in-gaza-f7abb1",
-    "title": "Another miserable night in Gaza",
-    "excerpt": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
-    "bodyHtml": "<p>Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-17T00:07:52.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Gaza",
-      "countryCode": "PS",
-      "lat": 31.5,
-      "lon": 34.47,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Another miserable night in Gaza",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss"
       }
     }
   },
@@ -4118,35 +4292,6 @@
     }
   },
   {
-    "id": "putin-tells-g20-ukraine-war-is-not-an-invasion-as-burnham-urges-him-to-e-a2e160",
-    "slug": "putin-tells-g20-ukraine-war-is-not-an-invasion-as-burnham-urges-him-to-e-a2e160",
-    "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-    "excerpt": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-    "bodyHtml": "<p>Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.</p><p>Brief dispatch from <strong>BBC News</strong>. Open the original link below for the complete story.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-14T19:35:45.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Ukraine",
-      "countryCode": "UA",
-      "lat": 48.38,
-      "lon": 31.17,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
     "id": "brazil-s-chief-raoni-who-took-the-fight-for-the-amazon-global-dies-at-94-aade57",
     "slug": "brazil-s-chief-raoni-who-took-the-fight-for-the-amazon-global-dies-at-94-aade57",
     "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
@@ -4259,64 +4404,6 @@
       "evidence": {
         "text": "South Korean actor Ha Jung-woo and actress Cha Jung-won, 11 years his junior, tied the knot in a private ceremony in Seoul.",
         "sourceUrl": "https://e.vnexpress.net/news/life/celebrities/south-korean-actor-ha-jung-woo-marries-actress-cha-jung-won-after-reportedly-dating-for-a-decade-5156000.html"
-      }
-    }
-  },
-  {
-    "id": "vietnam-signs-over-1b-in-defense-deals-at-hanoi-expo-3-6-times-2024-tota-8ac6cd",
-    "slug": "vietnam-signs-over-1b-in-defense-deals-at-hanoi-expo-3-6-times-2024-tota-8ac6cd",
-    "title": "Vietnam signs over $1B in defense deals at Hanoi expo, 3.6 times 2024 total",
-    "excerpt": "Vietnamese agencies and units signed 23 commercial contracts worth around US$1.057 billion at this year's Vietnam International Defense Expo, over 3.6 times the value signed in 2024.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tVietnamese agencies and units signed 23 commercial contracts worth around US$1.057 billion at this year's Vietnam International Defense Expo, over 3.6 times the value signed in 2024.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>They also signed 18 cooperation agreements and programs during the expo, according to figures the organizers released on Monday morning.</p><p>At the 2024 expo, units of the General Department of Defense Industry and military-run telecom group Viettel signed 16 contracts worth $286.3 million and 17 strategic cooperation agreements with international partners. In two years, the number of contracts has risen by seven.</p><p>Senior Lieutenant General Le Quang Dao, deputy chief of the General Staff of the Vietnam People's Army and head of the expo's organizing committee, praised the expo's results in international cooperation and military trade promotion, as well as its draw for the public.</p><p>The expo received 80 international delegations from 44 countries and nearly 700,000 visitors, double the 2024 figure. International partners praised the organization, and security and safety were maintained throughout, according to the organizers.</p><p>One of this year's highlights was Vietnam's ability to research and build its own weapons and equipment. Many products made their debut, including light tanks, armored vehicles, missile systems, unmanned vehicles and military ships.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Prime Minister Le Minh Hung is briefed on the TDH-10B short-range missile system, developed for coastal and island defense, at the Vietnam International Defense Expo in Hanoi, Dec. 11, 2026. Photo by VnExpress/Giang Huy\" data-natural-h=\"900\" data-natural-width=\"1500\" src=\"https://vcdn1-english.vnecdn.net/2026/12/14/vietnam-defense-deals-thumb-15-4117-2058-1797230879.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vS-6IAJnxUYpZuACxWriyA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/14/vietnam-defense-deals-thumb-15-4117-2058-1797230879.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vS-6IAJnxUYpZuACxWriyA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/14/vietnam-defense-deals-thumb-15-4117-2058-1797230879.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vS-6IAJnxUYpZuACxWriyA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/14/vietnam-defense-deals-thumb-15-4117-2058-1797230879.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vS-6IAJnxUYpZuACxWriyA\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Prime Minister Le Minh Hung (C) is briefed on the TDH-10B short-range missile system, developed for coastal and island defense, at the Vietnam International Defense Expo in Hanoi, Dec. 11, 2026. Photo by VnExpress/Giang Huy</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Major General Nguyen Hong Son, director of the Department of Technology Management under the General Department of Defense Industry, told reporters at the expo that the weapons and equipment the department exhibited were about 95% self-reliant. Vietnam has mastered many foundational and core technologies, he said, except for some engines that are not made at home because demand for them is low.</p><p>Son said some product lines, such as unmanned vehicles, weapons systems on armored vehicles and military ships, have approached world technology levels. Many foreign partners came to the expo not only to sell their products, as in the past, but also to seek cooperation in research and production and to buy Vietnamese defense products, he added.</p><p>The expo has grown in scale and in the value of its trade deals over three editions. The first, in 2022, drew more than 170 units and businesses from 30 countries. Two years later, the number of businesses taking part rose to 242.</p><p>This year's edition, the biggest yet, held over four days at Gia Lam Airport in Hanoi, brought together 371 units and businesses from 37 countries, including 17 national pavilions. It covered nearly 124,000 square meters, about 24% more than in 2024.</p><p>The General Department of Defense Industry and Viettel alone displayed 579 products researched and made in Vietnam, 263 of them new.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-14T06:52:12.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/14/vietnamdefensedealsthumb1500x9-1294-2601-1797230879.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=kzctqA1g8aoBqfswUpn6TA",
-    "originalUrl": "https://e.vnexpress.net/news/news/vietnam-signs-over-1b-in-defense-deals-at-hanoi-expo-3-6-times-2024-total-5155951.html",
-    "readingTime": 2,
-    "featured": false,
-    "location": {
-      "label": "Hanoi",
-      "countryCode": "VN",
-      "lat": 21.03,
-      "lon": 105.85,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Vietnam signs over $1B in defense deals at Hanoi expo, 3.6 times 2024 total",
-        "sourceUrl": "https://e.vnexpress.net/news/news/vietnam-signs-over-1b-in-defense-deals-at-hanoi-expo-3-6-times-2024-total-5155951.html"
-      }
-    }
-  },
-  {
-    "id": "bangkok-urges-work-from-home-arrangement-as-pm2-5-pollution-threatens-to-3af6de",
-    "slug": "bangkok-urges-work-from-home-arrangement-as-pm2-5-pollution-threatens-to-3af6de",
-    "title": "Bangkok urges work-from-home arrangement as PM2.5 pollution threatens to rise",
-    "excerpt": "Bangkok authorities have urged government agencies, private businesses and educational institutions to allow employees to work from home on Dec. 14–15 as the city prepares for a potential increase in fine particulate pollution.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tBangkok authorities have urged government agencies, private businesses and educational institutions to allow employees to work from home on Dec. 14–15 as the city prepares for a potential increase in fine particulate pollution.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The Bangkok Metropolitan Administration (BMA) is seeking to reduce traffic and vehicle emissions ahead of deteriorating air circulation expected on Dec. 16, which could cause PM2.5 particles to accumulate, according to<em> The Nation</em>.</p><p>Bangkok Governor Chadchart Sittipunt said on Dec. 12 that hourly PM2.5 readings had started to decline, with the 24-hour average at 36.8 micrograms per cubic meter. However, he said weather conditions would need to be monitored closely.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"The skyline is seen through morning air pollution in Bangkok, Thailand February 8, 2018. Photo by Reuters\" data-natural-h=\"1281\" data-natural-width=\"1920\" src=\"https://vcdn1-english.vnecdn.net/2026/12/14/httpsarchive-images-prod-globa-8651-6211-1797219023.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Qq-XgJFBYN9n0_kgfw-hEA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/14/httpsarchive-images-prod-globa-8651-6211-1797219023.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Qq-XgJFBYN9n0_kgfw-hEA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/14/httpsarchive-images-prod-globa-8651-6211-1797219023.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Qq-XgJFBYN9n0_kgfw-hEA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/14/httpsarchive-images-prod-globa-8651-6211-1797219023.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Qq-XgJFBYN9n0_kgfw-hEA\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The skyline is seen through morning air pollution in Bangkok, Thailand, Feb. 8, 2018. Photo by Reuters</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Ventilation conditions are projected to weaken between Dec. 14 and 16, with the rate falling to 1,125 sq.m per second on Dec. 16, increasing the risk of dust accumulation.</p><p>In an urgent letter dated Dec. 12, BMA permanent secretary Taiwhut Khankaew asked departments and agencies under his office to consider remote working arrangements,<em> Thaiger </em>reported.</p><p>The recommendation excludes agencies involved in preparations for the Royal Cremation Ceremony of Her Majesty Queen Sirikit The Queen Mother and those providing services directly to the public.</p><p>District officials have also been instructed to approach businesses, private organizations, schools and universities to encourage them to adopt work-from-home arrangements where operationally feasible.</p><p>The BMA has advised residents to limit private car use, switch to public transport and avoid activities that generate smoke and dust, according to<em> Bangkok Post.</em></p><p>The city determines its pollution-control measures based on PM2.5 concentrations, the number of affected districts and weather forecasts.</p><p>Under its warning system, LINE alert notifications will be issued if PM2.5 readings exceed 37.5 micrograms per cubic meter across all 50 districts. Mobile phone alerts through the Cell Broadcast system will be triggered when concentrations surpass 75 micrograms per cubic meter in at least one district.</p><p>Work-from-home recommendations are considered when forecasts show orange-level PM2.5 pollution in at least 35 districts and an air ventilation rate below 2,000 sq.m per second. Wind direction and the number of pollution hotspots are also factored into the assessment.</p><p>The BMA may introduce Low Emission Zone restrictions depending on pollution levels, the number of affected districts and weather conditions.</p><p>Other measures include inspecting vehicles emitting excessive black smoke, encouraging engine maintenance and using automatic number plate recognition cameras to support enforcement</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-14T03:40:03.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/14/httpsarchive-images-prod-globa-1784-6463-1797219023.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=MpLZ0K6apj8IODUpx4BeSA",
-    "originalUrl": "https://e.vnexpress.net/news/news/environment/bangkok-urges-work-from-home-arrangement-as-pm2-5-pollution-threatens-to-rise-5155854.html",
-    "readingTime": 2,
-    "featured": false,
-    "location": {
-      "label": "Bangkok",
-      "countryCode": "TH",
-      "lat": 13.76,
-      "lon": 100.5,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Bangkok urges work-from-home arrangement as PM2.5 pollution threatens to rise",
-        "sourceUrl": "https://e.vnexpress.net/news/news/environment/bangkok-urges-work-from-home-arrangement-as-pm2-5-pollution-threatens-to-rise-5155854.html"
       }
     }
   },
@@ -4523,34 +4610,6 @@
     }
   },
   {
-    "id": "texas-a-m-university-opens-space-institute-near-nasa-johnson-fdfd48",
-    "slug": "texas-a-m-university-opens-space-institute-near-nasa-johnson-fdfd48",
-    "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
-    "excerpt": "The future of space exploration is taking shape in Houston.   The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight.  The institut",
-    "bodyHtml": "<div id=\"\" class=\"hds-article-hero-header nasa-gb-align-full bg-carbon-90 width-full maxw-full color-mode-dark hds-module hds-module-full alignfull wp-block-nasa-blocks-article-hero-header\">\t\t<div class=\"hds-cover-wrapper width-full maxw-full minh-tablet grid-container minh-tablet flex-column padding-0\">\n\t\t\t<div class=\"hds-foreground-wrapper display-flex flex-direction-column\">\n\t\t\t\t<div class=\"grid-container grid-container-block margin-top-auto width-full maxw-desktop-lg padding-y-9 padding-x-3 desktop:padding-x-3 z-400\">\n\t\t\t\t\t<div class=\"z-400 grid-col-12 tablet:grid-col-12 desktop:grid-col-7 z-400\">\n\t\t\t\t\t\t<div class=\"margin-0\">\n\t\t\t\t\t\t\t<div class=\"label color-spacesuit-white margin-bottom-2\">5 Min Read</div>\n\t\t\t\t\t\t\t<h1 class=\"heading-41 line-height-md color-spacesuit-white-important\">\n\t\t\t\t\t\t\t\tTexas A&amp;M University Opens Space Institute Near NASA Johnson\t\t\t\t\t\t\t</h1>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t<div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-5\"></div>\n\t\t\t\t\t<div class=\"skrim-overlay skrim-left mobile-skrim-top z-200\"></div>\n\t\t\t\t\t<figure class=\"hds-media-background \"><img fetchpriority=\"high\" decoding=\"async\" width=\"1536\" height=\"1074\" src=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg?w=1536\" class=\"attachment-1536x1536 size-1536x1536\" alt=\"\" style=\"transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;\" block_context=\"nasa-block\" loading=\"eager\" srcset=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg 7588w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg?resize=300,210 300w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg?resize=768,537 768w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg?resize=1024,716 1024w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg?resize=1536,1074 1536w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg?resize=2048,1432 2048w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg?resize=400,280 400w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg?resize=600,419 600w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg?resize=900,629 900w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg?resize=1200,839 1200w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg?resize=2000,1398 2000w\" sizes=\"auto, (max-width: 1536px) 100vw, 1536px\" /></figure>\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t\t<div class=\"padding-y-3 padding-x-3\">\n\t\t\t<div class=\"grid-container grid-container-block padding-x-0\">\n\t\t\t\t\t\t\t\t<figcaption class=\"hds-caption maxw-mobile desktop:padding-x-3\">\n\t\t\t\t\t<div class=\"hds-caption-text p-sm margin-0 color-carbon-30\">\n\t\t\t\t\t\t<div><figcaption>The Texas A&amp;M University Space Institute at Exploration Park on its opening day, Nov. 20, 2026.</figcaption></div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t<div class=\"hds-credits color-spacesuit-white-important\">\n\t\t\t\t\t\t<span>Credits: </span>\n\t\t\t\t\t\t<span>NASA/James Blair</span>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t</figcaption>\n\t\t\t\t\t\t\t</div>\n\t\t</div>\n\t</div>\n\n\n<p class=\"wp-block-paragraph\">The future of space exploration is taking shape in Houston.&nbsp;&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">The Texas A&amp;M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">The institute is the first building at Exploration Park, a 240-acre development outside Johnson’s gates designed to connect commercial partners with the center’s expertise and strengthen the United States’ competitiveness in the space and aerospace industries.&nbsp;</p>\n\n\n<div id=\"\" class=\"hds-media hds-module wp-block-image\"><div class=\"margin-left-auto margin-right-auto nasa-block-align-inline\"><div class=\"hds-media-wrapper margin-left-auto margin-right-auto\"><figure class=\"hds-media-inner hds-cover-wrapper hds-media-ratio-cover \"><a href=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427001.jpg\"><img decoding=\"async\" width=\"2048\" height=\"1365\" src=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427001.jpg?w=2048\" class=\"attachment-2048x2048 size-2048x2048\" alt=\"\" style=\"transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;\" block_context=\"nasa-block\" loading=\"lazy\" parallax_attr=\"\" parallax_off=\"1\" srcset=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427001.jpg 8256w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427001.jpg?resize=300,200 300w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427001.jpg?resize=768,512 768w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427001.jpg?resize=1024,683 1024w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427001.jpg?resize=1536,1024 1536w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427001.jpg?resize=2048,1365 2048w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427001.jpg?resize=400,267 400w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427001.jpg?resize=600,400 600w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427001.jpg?resize=900,600 900w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427001.jpg?resize=1200,800 1200w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427001.jpg?resize=2000,1333 2000w\" sizes=\"auto, (max-width: 2048px) 100vw, 2048px\" /></a></figure><figcaption class=\"hds-caption padding-y-2\"><div class=\"hds-caption-text p-sm margin-0\">An elevated view of the simulated lunar surface inside the Texas A&amp;M Space Institute. </div><div class=\"hds-credits\">NASA/James Blair</div></figcaption></div></div></div>\n\n<div id=\"\" class=\"hds-media hds-module wp-block-image\"><div class=\"margin-left-auto margin-right-auto nasa-block-align-inline\"><div class=\"hds-media-wrapper margin-left-auto margin-right-auto\"><figure class=\"hds-media-inner hds-cover-wrapper hds-media-ratio-cover \"><a href=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427002.jpg\"><img decoding=\"async\" width=\"2048\" height=\"1365\" src=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427002.jpg?w=2048\" class=\"attachment-2048x2048 size-2048x2048\" alt=\"\" style=\"transform: scale(1.2); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;\" block_context=\"nasa-block\" loading=\"lazy\" parallax_attr=\"\" parallax_off=\"1\" srcset=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427002.jpg 8256w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427002.jpg?resize=300,200 300w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427002.jpg?resize=768,512 768w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427002.jpg?resize=1024,683 1024w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427002.jpg?resize=1536,1024 1536w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427002.jpg?resize=2048,1365 2048w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427002.jpg?resize=400,267 400w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427002.jpg?resize=600,400 600w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427002.jpg?resize=900,600 900w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427002.jpg?resize=1200,800 1200w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427002.jpg?resize=2000,1333 2000w\" sizes=\"auto, (max-width: 2048px) 100vw, 2048px\" /></a></figure><figcaption class=\"hds-caption padding-y-2\"><div class=\"hds-caption-text p-sm margin-0\">An elevated view of the simulated Martian surface inside the Texas A&amp;M Space Institute.</div><div class=\"hds-credits\">NASA/James Blair</div></figcaption></div></div></div>\n\n\n<p class=\"wp-block-paragraph\">Researchers at the institute will have opportunities to address the challenges of living and working in low Earth orbit, on the Moon, and on Mars.&nbsp;</p>\n\n\n<div id=\"\" class=\"hds-media hds-module wp-block-image\"><div class=\"margin-left-auto margin-right-auto nasa-block-align-inline\"><div class=\"hds-media-wrapper margin-left-auto margin-right-auto\"><figure class=\"hds-media-inner hds-cover-wrapper hds-media-ratio-fit \"><a href=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427009.jpg\"><img decoding=\"async\" width=\"1365\" height=\"2048\" src=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427009.jpg?w=1365\" class=\"attachment-2048x2048 size-2048x2048\" alt=\"\" style=\"transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;\" block_context=\"nasa-block\" loading=\"lazy\" parallax_attr=\"\" parallax_off=\"1\" srcset=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427009.jpg 3337w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427009.jpg?resize=200,300 200w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427009.jpg?resize=768,1152 768w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427009.jpg?resize=683,1024 683w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427009.jpg?resize=1024,1536 1024w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427009.jpg?resize=1365,2048 1365w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427009.jpg?resize=267,400 267w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427009.jpg?resize=400,600 400w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427009.jpg?resize=600,900 600w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427009.jpg?resize=800,1200 800w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427009.jpg?resize=1333,2000 1333w\" sizes=\"auto, (max-width: 1365px) 100vw, 1365px\" /></a></figure><figcaption class=\"hds-caption padding-y-2\"><div class=\"hds-caption-text p-sm margin-0\">NASA’s Johnson Space Center Director Vanessa Wyche delivers remarks during the grand opening of the Texas A&amp;M University Space Institute. </div><div class=\"hds-credits\">NASA/James Blair</div></figcaption></div></div></div>\n\n\n<p class=\"wp-block-paragraph\">“Today’s grand opening marks a giant leap forward for NASA’s Johnson Space Center,” said Johnson Director Vanessa Wyche. “We now have a new neighbor and the first tenant of Exploration Park. What an exciting addition to our community and to the future of human spaceflight.”&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">Exploration Park aims to foster research, technology transfer, and a sustainable career development pipeline for the next generation of Texas workers transitioning to the aerospace sector. The park supports Johnson’s role as the hub of human spaceflight by developing strategic partnerships and contributing to a thriving space economy.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">“The Texas A&amp;M Space Institute is a landmark investment in the future of human space exploration and will enable full-scale integration testing for future lunar and Martian missions,” Wyche said.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">Robert Ambrose, associate director of the Texas A&amp;M University Space Institute, opened the ceremony by reflecting on the need for a dedicated facility where NASA, commercial partners, and researchers could work together to address the challenges of lunar exploration.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">“Houston, we now have a solution,” Ambrose said.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">The 416,000-square-foot facility houses two of the world’s largest indoor simulation spaces for lunar and Martian surface operations. Each spans approximately 117,000 square feet, enabling engineers, scientists, astronauts, and industry partners to develop, test, and demonstrate technologies in environments that simulate the surfaces of the Moon and Mars. &nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">During the opening, experts from NASA’s <a href=\"https://www.nasa.gov/moonbase/\" target=\"_blank\" rel=\"noopener\">Moon Base Program</a> spoke with attendees about the agency’s phased effort to establish a sustained human presence near the Moon’s South Pole region and develop infrastructure to support astronauts living and working on the lunar surface.&nbsp;</p>\n\n\n<div id=\"\" class=\"hds-media hds-module wp-block-image\"><div class=\"margin-left-auto margin-right-auto nasa-block-align-inline\"><div class=\"hds-media-wrapper margin-left-auto margin-right-auto\"><figure class=\"hds-media-inner hds-cover-wrapper hds-media-ratio-fit \"><a href=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427284.jpg\"><img decoding=\"async\" width=\"2048\" height=\"1638\" src=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427284.jpg?w=2048\" class=\"attachment-2048x2048 size-2048x2048\" alt=\"\" style=\"transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;\" block_context=\"nasa-block\" loading=\"lazy\" parallax_attr=\"\" parallax_off=\"1\" srcset=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427284.jpg 6641w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427284.jpg?resize=300,240 300w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427284.jpg?resize=768,614 768w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427284.jpg?resize=1024,819 1024w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427284.jpg?resize=1536,1229 1536w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427284.jpg?resize=2048,1638 2048w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427284.jpg?resize=400,320 400w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427284.jpg?resize=600,480 600w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427284.jpg?resize=900,720 900w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427284.jpg?resize=1200,960 1200w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427284.jpg?resize=2000,1600 2000w\" sizes=\"auto, (max-width: 2048px) 100vw, 2048px\" /></a></figure><figcaption class=\"hds-caption padding-y-2\"><div class=\"hds-caption-text p-sm margin-0\">An attendee operates a lunar surface simulator at NASA’s Moon Base exhibit. </div><div class=\"hds-credits\">NASA/James Blair</div></figcaption></div></div></div>\n\n\n<p class=\"wp-block-paragraph\">“The next generation of space explorers will literally walk on this ground,” said Glenn Hegar, chancellor of the Texas A&amp;M University System.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">The institute also features 10 adaptable research bays, including two reserved at no cost for Texas universities, as well as laboratories, maker spaces, a machine shop, and collaboration areas. These spaces are designed to support research and technology development, from initial concepts to mission demonstrations.&nbsp;</p>\n\n\n<div id=\"\" class=\"hds-media hds-module wp-block-image\"><div class=\"margin-left-auto margin-right-auto nasa-block-align-inline\"><div class=\"hds-media-wrapper margin-left-auto margin-right-auto\"><figure class=\"hds-media-inner hds-cover-wrapper hds-media-ratio-fit \"><a href=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427285.jpg\"><img decoding=\"async\" width=\"2048\" height=\"1365\" src=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427285.jpg?w=2048\" class=\"attachment-2048x2048 size-2048x2048\" alt=\"Visitors view an Artemis technology exhibit featuring a large spherical testing device and lunar exploration displays.\" style=\"transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;\" block_context=\"nasa-block\" loading=\"lazy\" parallax_attr=\"\" parallax_off=\"1\" srcset=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427285.jpg 7933w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427285.jpg?resize=300,200 300w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427285.jpg?resize=768,512 768w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427285.jpg?resize=1024,683 1024w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427285.jpg?resize=1536,1024 1536w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427285.jpg?resize=2048,1365 2048w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427285.jpg?resize=400,267 400w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427285.jpg?resize=600,400 600w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427285.jpg?resize=900,600 900w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427285.jpg?resize=1200,800 1200w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427285.jpg?resize=2000,1333 2000w\" sizes=\"auto, (max-width: 2048px) 100vw, 2048px\" /></a></figure><figcaption class=\"hds-caption padding-y-2\"><div class=\"hds-caption-text p-sm margin-0\">A solar concentrator from NASA’s Carbothermal Reduction Demonstration project is on display at the Texas A&amp;M University Space Institute. The project aims to extract oxygen from lunar soil using concentrated solar energy.</div><div class=\"hds-credits\">NASA/James Blair</div></figcaption></div></div></div>\n\n\n<p class=\"wp-block-paragraph\">Robert Bishop, vice chancellor and dean of engineering at Texas A&amp;M University, described the opening as the next step in the university’s commitment to solving the world’s most complex challenges through innovation and collaboration. The institute builds on Texas A&amp;M University’s legacy of leadership by creating a place where new ideas can be tested, technologies can be validated, and future explorers can prepare for missions beyond Earth.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">State Rep. Greg Bonnen, chairman of the Texas House Appropriations Committee, emphasized that the facility was intentionally designed to evolve alongside the needs of future missions and remain adaptable to challenges and opportunities researchers cannot yet fully imagine.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">Bonnen reflected on the people who will shape the institute’s legacy: students who will solve problems no one has solved before, researchers who will challenge what is possible, engineers whose inventions will operate on another planet, and astronauts preparing to live and work beyond Earth.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">The opening marked a milestone for Texas A&amp;M as the university celebrates its 150th anniversary. Texas A&amp;M University President Susan Ballabina highlighted the university’s contributions to space research, including faculty members who support NASA’s Perseverance rover science team and more than 280 faculty investigators across the Texas A&amp;M University System engaged in space-related research.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">Ballabina emphasized that the institute’s impact will extend beyond research, providing students with hands-on experience alongside NASA scientists, researchers, and industry leaders as they work to solve real-world challenges.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">The ceremony also featured remarks delivered on behalf of Texas A&amp;M University System Board of Regents Chairman Robert Albritton, highlighting the university’s history of developing leaders and problem-solvers and its commitment to advancing the next era of space exploration.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">Wyche recognized the state of Texas for its continued investment in human space exploration and emphasized the opportunities for NASA and Texas A&amp;M University to build on their longstanding partnership.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">“I look forward to seeing how the relationship between NASA’s Johnson Space Center and Texas A&amp;M continues to grow, evolve, and create fresh opportunities for collaboration and innovation,” Wyche said.&nbsp;</p>\n\n\n<div id=\"\" class=\"hds-media hds-module wp-block-image\"><div class=\"margin-left-auto margin-right-auto nasa-block-align-inline\"><div class=\"hds-media-wrapper margin-left-auto margin-right-auto\"><figure class=\"hds-media-inner hds-cover-wrapper hds-media-ratio-cover \"><a href=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427275.jpg\"><img decoding=\"async\" width=\"2048\" height=\"1365\" src=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427275.jpg?w=2048\" class=\"attachment-2048x2048 size-2048x2048\" alt=\"\" style=\"transform: scale(1); transform-origin: 50% 34%; object-position: 50% 34%; object-fit: cover;\" block_context=\"nasa-block\" loading=\"lazy\" parallax_attr=\"\" parallax_off=\"1\" srcset=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427275.jpg 8256w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427275.jpg?resize=300,200 300w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427275.jpg?resize=768,512 768w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427275.jpg?resize=1024,683 1024w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427275.jpg?resize=1536,1024 1536w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427275.jpg?resize=2048,1365 2048w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427275.jpg?resize=400,267 400w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427275.jpg?resize=600,400 600w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427275.jpg?resize=900,600 900w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427275.jpg?resize=1200,800 1200w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427275.jpg?resize=2000,1333 2000w\" sizes=\"auto, (max-width: 2048px) 100vw, 2048px\" /></a></figure><figcaption class=\"hds-caption padding-y-2\"><div class=\"hds-caption-text p-sm margin-0\">NASA astronaut Nancy Currie-Gregg holds a Texas A&amp;M University Space Institute flag on the simulated lunar surface, with NASA’s Space Exploration Vehicle at right. </div><div class=\"hds-credits\">NASA/James Blair</div></figcaption></div></div></div>\n\n\n<p class=\"wp-block-paragraph\">The ceremony culminated with Lucien Junkin, a robotics engineer at Johnson, traversing the simulated lunar landscape aboard NASA’s Space Exploration Vehicle as suited participants explored the surface. Historic Apollo 11 mission audio played in the background, connecting the first Moon landing with NASA’s future efforts to return astronauts to the lunar surface.&nbsp;</p>\n\n\n<div id=\"\" class=\"hds-media hds-module wp-block-image\"><div class=\"margin-left-auto margin-right-auto nasa-block-align-inline\"><div class=\"hds-media-wrapper margin-left-auto margin-right-auto\"><figure class=\"hds-media-inner hds-cover-wrapper hds-media-ratio-cover \"><a href=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427011.jpg\"><img decoding=\"async\" width=\"2048\" height=\"1365\" src=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427011.jpg?w=2048\" class=\"attachment-2048x2048 size-2048x2048\" alt=\"Group poses with spacesuit demonstrators and a Texas A&amp;M Space Institute flag inside a lunar simulation facility.\" style=\"transform: scale(1); transform-origin: 53% 57%; object-position: 53% 57%; object-fit: cover;\" block_context=\"nasa-block\" loading=\"lazy\" parallax_attr=\"\" parallax_off=\"1\" srcset=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427011.jpg 7548w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427011.jpg?resize=300,200 300w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427011.jpg?resize=768,512 768w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427011.jpg?resize=1024,683 1024w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427011.jpg?resize=1536,1024 1536w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427011.jpg?resize=2048,1365 2048w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427011.jpg?resize=400,267 400w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427011.jpg?resize=600,400 600w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427011.jpg?resize=900,600 900w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427011.jpg?resize=1200,800 1200w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427011.jpg?resize=2000,1333 2000w\" sizes=\"auto, (max-width: 2048px) 100vw, 2048px\" /></a></figure><figcaption class=\"hds-caption padding-y-2\"><div class=\"hds-caption-text p-sm margin-0\">NASA representatives, state officials, and university leaders gather on the simulated lunar surface during the grand opening of the Texas A&amp;M University Space Institute. </div><div class=\"hds-credits\">NASA/James Blair</div></figcaption></div></div></div>\n\n\n<p class=\"wp-block-paragraph\">Addressing the students, faculty, and researchers who will soon work at the institute, Wyche shared her hopes for the discoveries that lie ahead.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">“May the work you do here lead to groundbreaking science, extraordinary discoveries, and rich possibilities for exploration,” Wyche said.&nbsp;</p>\n\n\n<div id=\"\" class=\"hds-about-the-author nasa-gb-align-full width-full maxw-full padding-x-3 padding-y-6 hds-module hds-module-full alignfull wp-block-nasa-blocks-about-the-author\"><div class=\"grid-row grid-container maxw-widescreen padding-x-0 border-top-1px border-color-carbon-black padding-top-3\"><div class=\"margin-bottom-4\"><h3 class=\"heading-14\">About the Author</h3></div></div><div class=\"grid-row grid-container padding-x-0 maxw-widescreen\"><div class=\"grid-col-12 desktop:grid-col-6 desktop:padding-right-9\"><div class=\"grid-row\"><div class=\"hds-author-thumbnail mobile:circle-6 mobile:maxw-6 circle-card maxw-card thumbnail margin-right-2 desktop:margin-right-5\"><img decoding=\"async\" width=\"10rem\" height=\"10rem\" loading=\"lazy\" fetchpriority=\"low\" class=\"avatar avatar-300 photo medium\" src=\"https://secure.gravatar.com/avatar/d484812423e45fe535ff0805fd59be35b2a026cf8622c78d039642b52be0f734?s=300&#038;d=blank&#038;r=g\" alt=\"Sumer Loggins\"></div><div class=\"grid-col\"><div class=\"margin-bottom-2\"><h2 class=\"heading-29 line-height-sm\">Sumer Loggins</h2></div><div class=\"padding-y-2\"></div></div></div></div><div class=\"desktop:grid-col-6 desktop:padding-right-9\"><p class=\"margin-top-0\"></p></div></div></div>\n\n<div id=\"\" class=\"nasa-gb-align-full width-full maxw-full padding-x-3 padding-y-0 nasa_template_article_c hds-module hds-module-full alignfull wp-block-nasa-blocks-credits-and-details\">\n<section class=\"padding-x-0 padding-top-5 padding-bottom-2 desktop:padding-top-7 desktop:padding-bottom-9\">\n\t<div class=\"grid-row grid-container maxw-widescreen padding-0\">\n\t\t<div class=\"grid-col-12 desktop:grid-col-2 padding-right-4 margin-bottom-5 desktop:margin-bottom-0\">\n\t\t\t<div class=\"padding-top-3 border-top-1px border-color-carbon-black\">\n\t\t\t\t<div class=\"margin-bottom-2\">\n\t\t\t\t\t<h2 class=\"heading-14\">Share</h2>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"padding-bottom-2\">\n\t\t\t\t\t<ul class=\"social-icons social-icons-round\">\n\t\t\t\t\t\t<li class=\"social-icon social-icon-x\">\n\t\t\t\t\t\t\t<a href=\"https://x.com/intent/tweet?via=NASA&#038;text=Texas%20A%26amp%3BM%20University%20Opens%20Space%20Institute%20Near%20NASA%20Johnson&#038;url=https%3A%2F%2Fwww.nasa.gov%2Fcenters-and-facilities%2Fjohnson%2Ftexas-am-university-opens-space-institute-near-nasa-johnson%2F\" aria-label=\"Share on X.\">\n\t\t\t\t\t\t\t\t<svg width=\"1200\" height=\"1227\" viewBox=\"0 0 1200 1227\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M714.163 519.284L1160.89 0H1055.03L667.137 450.887L357.328 0H0L468.492 681.821L0 1226.37H105.866L515.491 750.218L842.672 1226.37H1200L714.137 519.284H714.163ZM569.165 687.828L521.697 619.934L144.011 79.6944H306.615L611.412 515.685L658.88 583.579L1055.08 1150.3H892.476L569.165 687.854V687.828Z\" fill=\"white\"/></svg>\n\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t</li>\n\t\t\t\t\t\t<li class=\"social-icon social-icon-facebook\">\n\t\t\t\t\t\t\t<a href=\"https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.nasa.gov%2Fcenters-and-facilities%2Fjohnson%2Ftexas-am-university-opens-space-institute-near-nasa-johnson%2F\" aria-label=\"Share on Facebook.\">\n\t\t\t\t\t\t\t\t<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z\"/></svg>\n\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t</li>\n\t\t\t\t\t\t<li class=\"social-icon social-icon-linkedin\">\n\t\t\t\t\t\t\t<a href=\"https://www.linkedin.com/shareArticle?mini=true&#038;url=https%3A%2F%2Fwww.nasa.gov%2Fcenters-and-facilities%2Fjohnson%2Ftexas-am-university-opens-space-institute-near-nasa-johnson%2F\" aria-label=\"Share on LinkedIn.\">\n\t\t\t\t\t\t\t\t<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z\"/></svg>\n\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t</li>\n\t\t\t\t\t\t<li class=\"social-icon social-icon-rss\">\n\t\t\t\t\t\t\t<a href=\"/feed/\" aria-label=\"Subscribe to RSS feed.\">\n\t\t\t\t\t\t\t\t<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 800\" aria-hidden=\"true\"><path d=\"M493 652H392c0-134-111-244-244-244V307c189 0 345 156 345 345zm71 0c0-228-188-416-416-416V132c285 0 520 235 520 520z\"/><circle cx=\"219\" cy=\"581\" r=\"71\"/></svg>\n\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t</li>\n\t\t\t\t\t</ul>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t\t<div class=\"grid-col-12 desktop:grid-col-5 padding-right-4 margin-bottom-5 desktop:margin-bottom-0\">\n\t\t\t<div class=\"padding-top-3 border-top-1px border-color-carbon-black\">\n\t\t\t\t<div class=\"margin-bottom-2\">\n\t\t\t\t\t<h2 class=\"heading-14\">Details</h2>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"grid-row margin-bottom-3\">\n\t\t\t\t\t<div class=\"grid-col-4\">\n\t\t\t\t\t\t<div class=\"subheading\">Last Updated</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t<div class=\"grid-col-8\">Dec 09, 2026</div>\n\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t</div>\n\t<div class=\"grid-col-12 desktop:grid-col-5 padding-right-4 margin-bottom-5 desktop:margin-bottom-0\"><div class=\"padding-top-3 border-top-1px border-color-carbon-black \"><div class=\"margin-bottom-2\"><h2 class=\"heading-14\">Related Terms</h2></div><ul class=\"article-tags\"><li class=\"article-tag\"><a href=\"https://www.nasa.gov/johnson/\">Johnson Space Center</a></li><li class=\"article-tag\"><a href=\"https://www.nasa.gov/general/\">General</a></li><li class=\"article-tag\"><a href=\"https://www.nasa.gov/missions/moon-base/\">Moon Base</a></li></ul></div></div>\n\t</div>\n</section>\n\t</div>\n\n<div id=\"\" class=\"nasa-gb-align-full width-full maxw-full padding-x-3 padding-y-0 hds-module hds-module-full alignfull wp-block-nasa-blocks-related-articles\">\t\t<section class=\"hds-related-articles padding-x-0 padding-y-3 desktop:padding-top-7 desktop:padding-bottom-9\">\n\t\t\t<div class=\"w-100 grid-row grid-container maxw-widescreen padding-0 text-align-left\">\n\t\t\t\t<div class=\"margin-bottom-4\"><h2 style=\"max-width: 100%;\" class=\"width-full w-full maxw-full\">Explore More</h2></div>\n\t\t\t</div>\n\t\t\t<div class=\"grid-row grid-container maxw-widescreen padding-0\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"grid-col-12 desktop:grid-col-4 margin-bottom-4 desktop:margin-bottom-0 desktop:padding-right-3\">\n\t\t\t\t\t\t<a href=\"https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/\" class=\"color-carbon-black\">\n\t\t\t\t\t\t\t<div class=\"margin-bottom-2\">\n\t\t\t\t\t\t\t\t<div class=\"hds-cover-wrapper cover-hover-zoom bg-carbon-black minh-mobile\">\n\t\t\t\t\t\t\t\t<figure class=\"hds-media-background \"><img decoding=\"async\" width=\"300\" height=\"200\" src=\"https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-03146.jpg?w=300\" class=\"attachment-medium size-medium\" alt=\"\" style=\"transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;\" block_context=\"nasa-block\" loading=\"lazy\" srcset=\"https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-03146.jpg 6000w, https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-03146.jpg?resize=300,200 300w, https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-03146.jpg?resize=768,512 768w, https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-03146.jpg?resize=1024,683 1024w, https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-03146.jpg?resize=1536,1024 1536w, https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-03146.jpg?resize=2048,1365 2048w, https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-03146.jpg?resize=400,267 400w, https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-03146.jpg?resize=600,400 600w, https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-03146.jpg?resize=900,600 900w, https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-03146.jpg?resize=1200,800 1200w, https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-03146.jpg?resize=2000,1333 2000w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></figure>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t<div class=\"padding-right-0 desktop:padding-right-10\">\n\t\t\t\t\t\t\t\t<div class=\"subheading margin-bottom-1\">3 min read</div>\n\t\t\t\t\t\t\t\t<div class=\"margin-bottom-1\"><h3 class=\"related-article-title\">First Portion of NASA Hybrid Jet Engine Project Yields Successes</h3></div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"display-flex flex-align-center label related-article-label margin-bottom-1 color-carbon-60\">\n\t\t\t\t\t\t\t\t\t<span class=\"display-flex flex-align-center margin-right-2\">\n\t\t\t\t\t\t\t\t\t\t<svg version=\"1.1\" class=\"square-2 margin-right-1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" width=\"16px\" height=\"16px\" viewBox=\"0 0 16 16\" style=\"enable-background:new 0 0 16 16;\" xml:space=\"preserve\"><g><g><path d=\"M8,0C3.5,0-0.1,3.7,0,8.2C0.1,12.5,3.6,16,8,16c4.4,0,8-3.6,8-8C16,3.5,12.4,0,8,0z M8,15.2 C4,15.2,0.8,12,0.8,8C0.8,4,4,0.8,8,0.8c3.9,0,7.2,3.2,7.2,7.1C15.2,11.9,12,15.2,8,15.2z\"/><path d=\"M5.6,12c0.8-0.8,1.6-1.6,2.4-2.4c0.8,0.8,1.6,1.6,2.4,2.4c0-2.7,0-5.3,0-8C8.8,4,7.2,4,5.6,4 C5.6,6.7,5.6,9.3,5.6,12z\"/></g></g></svg>\n\t\t\t\t\t\t\t\t\t\t<span>Article</span>\n\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t<span class=\"\">\n\t\t\t\t\t\t\t\t\t\t6 days ago\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</a>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t<div class=\"grid-col-12 desktop:grid-col-4 margin-bottom-4 desktop:margin-bottom-0 desktop:padding-right-3\">\n\t\t\t\t\t\t<a href=\"https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/\" class=\"color-carbon-black\">\n\t\t\t\t\t\t\t<div class=\"margin-bottom-2\">\n\t\t\t\t\t\t\t\t<div class=\"hds-cover-wrapper cover-hover-zoom bg-carbon-black minh-mobile\">\n\t\t\t\t\t\t\t\t<figure class=\"hds-media-background \"><img decoding=\"async\" width=\"300\" height=\"200\" src=\"https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg?w=300\" class=\"attachment-medium size-medium\" alt=\"\" style=\"transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;\" block_context=\"nasa-block\" loading=\"lazy\" srcset=\"https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg 3383w, https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg?resize=300,200 300w, https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg?resize=768,512 768w, https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg?resize=1024,683 1024w, https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg?resize=1536,1024 1536w, https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg?resize=2048,1366 2048w, https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg?resize=400,267 400w, https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg?resize=600,400 600w, https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg?resize=900,600 900w, https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg?resize=1200,800 1200w, https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg?resize=2000,1334 2000w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></figure>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t<div class=\"padding-right-0 desktop:padding-right-10\">\n\t\t\t\t\t\t\t\t<div class=\"subheading margin-bottom-1\">3 min read</div>\n\t\t\t\t\t\t\t\t<div class=\"margin-bottom-1\"><h3 class=\"related-article-title\">I Am Artemis: Patricia Ortiz</h3></div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"display-flex flex-align-center label related-article-label margin-bottom-1 color-carbon-60\">\n\t\t\t\t\t\t\t\t\t<span class=\"display-flex flex-align-center margin-right-2\">\n\t\t\t\t\t\t\t\t\t\t<svg version=\"1.1\" class=\"square-2 margin-right-1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" width=\"16px\" height=\"16px\" viewBox=\"0 0 16 16\" style=\"enable-background:new 0 0 16 16;\" xml:space=\"preserve\"><g><g><path d=\"M8,0C3.5,0-0.1,3.7,0,8.2C0.1,12.5,3.6,16,8,16c4.4,0,8-3.6,8-8C16,3.5,12.4,0,8,0z M8,15.2 C4,15.2,0.8,12,0.8,8C0.8,4,4,0.8,8,0.8c3.9,0,7.2,3.2,7.2,7.1C15.2,11.9,12,15.2,8,15.2z\"/><path d=\"M5.6,12c0.8-0.8,1.6-1.6,2.4-2.4c0.8,0.8,1.6,1.6,2.4,2.4c0-2.7,0-5.3,0-8C8.8,4,7.2,4,5.6,4 C5.6,6.7,5.6,9.3,5.6,12z\"/></g></g></svg>\n\t\t\t\t\t\t\t\t\t\t<span>Article</span>\n\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t<span class=\"\">\n\t\t\t\t\t\t\t\t\t\t6 days ago\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</a>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t<div class=\"grid-col-12 desktop:grid-col-4 margin-bottom-4 desktop:margin-bottom-0 desktop:padding-right-3\">\n\t\t\t\t\t\t<a href=\"https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/\" class=\"color-carbon-black\">\n\t\t\t\t\t\t\t<div class=\"margin-bottom-2\">\n\t\t\t\t\t\t\t\t<div class=\"hds-cover-wrapper cover-hover-zoom bg-carbon-black minh-mobile\">\n\t\t\t\t\t\t\t\t<figure class=\"hds-media-background \"><img decoding=\"async\" width=\"300\" height=\"169\" src=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg?w=300\" class=\"attachment-medium size-medium\" alt=\"\" style=\"transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;\" block_context=\"nasa-block\" loading=\"lazy\" srcset=\"https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg 7294w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg?resize=300,169 300w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg?resize=768,432 768w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg?resize=1024,576 1024w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg?resize=1536,864 1536w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg?resize=2048,1152 2048w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg?resize=400,225 400w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg?resize=600,338 600w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg?resize=900,506 900w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg?resize=1200,675 1200w, https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg?resize=2000,1125 2000w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></figure>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t<div class=\"padding-right-0 desktop:padding-right-10\">\n\t\t\t\t\t\t\t\t<div class=\"subheading margin-bottom-1\">4 min read</div>\n\t\t\t\t\t\t\t\t<div class=\"margin-bottom-1\"><h3 class=\"related-article-title\">Expedition 74 Crew Reflects on Mission, Honors Teams on Earth </h3></div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"display-flex flex-align-center label related-article-label margin-bottom-1 color-carbon-60\">\n\t\t\t\t\t\t\t\t\t<span class=\"display-flex flex-align-center margin-right-2\">\n\t\t\t\t\t\t\t\t\t\t<svg version=\"1.1\" class=\"square-2 margin-right-1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" width=\"16px\" height=\"16px\" viewBox=\"0 0 16 16\" style=\"enable-background:new 0 0 16 16;\" xml:space=\"preserve\"><g><g><path d=\"M8,0C3.5,0-0.1,3.7,0,8.2C0.1,12.5,3.6,16,8,16c4.4,0,8-3.6,8-8C16,3.5,12.4,0,8,0z M8,15.2 C4,15.2,0.8,12,0.8,8C0.8,4,4,0.8,8,0.8c3.9,0,7.2,3.2,7.2,7.1C15.2,11.9,12,15.2,8,15.2z\"/><path d=\"M5.6,12c0.8-0.8,1.6-1.6,2.4-2.4c0.8,0.8,1.6,1.6,2.4,2.4c0-2.7,0-5.3,0-8C8.8,4,7.2,4,5.6,4 C5.6,6.7,5.6,9.3,5.6,12z\"/></g></g></svg>\n\t\t\t\t\t\t\t\t\t\t<span>Article</span>\n\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t<span class=\"\">\n\t\t\t\t\t\t\t\t\t\t7 days ago\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</a>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t</div>\n\t\t</section>\n\t\t</div>\n\n<div id=\"\" class=\"hds-topic-cards nasa-gb-align-full maxw-full width-full padding-y-6 padding-x-3 color-mode-dark hds-module hds-module-full alignfull wp-block-nasa-blocks-topic-cards\">\t\t<div class=\"grid-container grid-container-block-lg padding-x-0\">\n\t\t\t<div class=\"grid-row flex-align-center margin-bottom-3\">\n\t\t\t\t<div class=\"desktop:grid-col-8 margin-bottom-2 desktop:margin-bottom-0\">\n\t\t\t\t\t<div class=\"label color-carbon-60 margin-bottom-2\">Keep Exploring</div>\n\t\t\t\t\t<h2 class=\"heading-36 line-height-sm\">Discover More Topics From NASA</h2>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\t<div class=\"grid-row grid-gap-2 hds-topic-cards-wrapper\">\n\t\t\t\t\t<a href=\"#\" class=\"mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0\">\n\t\t\t\t<div class=\"hds-topic-card hds-cover-wrapper cover-hover-zoom bg-carbon-black\">\n\t\t\t\t\t<div class=\"skrim-overlay skrim-overlay-dark skrim-left mobile-skrim-top padding-3 display-flex flex-align-end flex-justify-start z-200\">\n\t\t\t\t\t\t<div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"hds-topic-card-heading heading-29 color-spacesuit-white line-height-sm margin-top-0 margin-bottom-1\">\n\t\t\t\t\t\t\t\t<span>Missions</span>\n\t\t\t\t\t\t\t\t<svg viewBox=\"0 0 32 32\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"color-nasa-red\" cx=\"16\" cy=\"16\" r=\"16\"></circle><path d=\"M8 16.956h12.604l-3.844 4.106 1.252 1.338L24 16l-5.988-6.4-1.252 1.338 3.844 4.106H8v1.912z\" class=\"color-spacesuit-white\"></path></svg>\n\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<figure class=\"hds-media-background \"><img decoding=\"async\" loading=\"lazy\" alt=\"\" style=\"transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;\" src=\"https://www.nasa.gov/wp-content/plugins/nasa-blocks/assets/images/topic-cards/topic-card-sample-1.jpg\" ></figure>\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</a>\n\t\t\t\t\t<a href=\"#\" class=\"mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0\">\n\t\t\t\t<div class=\"hds-topic-card hds-cover-wrapper cover-hover-zoom bg-carbon-black\">\n\t\t\t\t\t<div class=\"skrim-overlay skrim-overlay-dark skrim-left mobile-skrim-top padding-3 display-flex flex-align-end flex-justify-start z-200\">\n\t\t\t\t\t\t<div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"hds-topic-card-heading heading-29 color-spacesuit-white line-height-sm margin-top-0 margin-bottom-1\">\n\t\t\t\t\t\t\t\t<span>Humans in Space</span>\n\t\t\t\t\t\t\t\t<svg viewBox=\"0 0 32 32\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"color-nasa-red\" cx=\"16\" cy=\"16\" r=\"16\"></circle><path d=\"M8 16.956h12.604l-3.844 4.106 1.252 1.338L24 16l-5.988-6.4-1.252 1.338 3.844 4.106H8v1.912z\" class=\"color-spacesuit-white\"></path></svg>\n\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<figure class=\"hds-media-background \"><img decoding=\"async\" loading=\"lazy\" alt=\"\" style=\"transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;\" src=\"https://www.nasa.gov/wp-content/plugins/nasa-blocks/assets/images/topic-cards/topic-card-sample-2.jpg\" ></figure>\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</a>\n\t\t\t\t\t<a href=\"#\" class=\"mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0\">\n\t\t\t\t<div class=\"hds-topic-card hds-cover-wrapper cover-hover-zoom bg-carbon-black\">\n\t\t\t\t\t<div class=\"skrim-overlay skrim-overlay-dark skrim-left mobile-skrim-top padding-3 display-flex flex-align-end flex-justify-start z-200\">\n\t\t\t\t\t\t<div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"hds-topic-card-heading heading-29 color-spacesuit-white line-height-sm margin-top-0 margin-bottom-1\">\n\t\t\t\t\t\t\t\t<span>Climate Change</span>\n\t\t\t\t\t\t\t\t<svg viewBox=\"0 0 32 32\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"color-nasa-red\" cx=\"16\" cy=\"16\" r=\"16\"></circle><path d=\"M8 16.956h12.604l-3.844 4.106 1.252 1.338L24 16l-5.988-6.4-1.252 1.338 3.844 4.106H8v1.912z\" class=\"color-spacesuit-white\"></path></svg>\n\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<figure class=\"hds-media-background \"><img decoding=\"async\" loading=\"lazy\" alt=\"\" style=\"transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;\" src=\"https://www.nasa.gov/wp-content/plugins/nasa-blocks/assets/images/topic-cards/topic-card-sample-3.jpg\" ></figure>\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</a>\n\t\t\t\t\t<a href=\"#\" class=\"mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0\">\n\t\t\t\t<div class=\"hds-topic-card hds-cover-wrapper cover-hover-zoom bg-carbon-black\">\n\t\t\t\t\t<div class=\"skrim-overlay skrim-overlay-dark skrim-left mobile-skrim-top padding-3 display-flex flex-align-end flex-justify-start z-200\">\n\t\t\t\t\t\t<div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"hds-topic-card-heading heading-29 color-spacesuit-white line-height-sm margin-top-0 margin-bottom-1\">\n\t\t\t\t\t\t\t\t<span>Solar System</span>\n\t\t\t\t\t\t\t\t<svg viewBox=\"0 0 32 32\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"color-nasa-red\" cx=\"16\" cy=\"16\" r=\"16\"></circle><path d=\"M8 16.956h12.604l-3.844 4.106 1.252 1.338L24 16l-5.988-6.4-1.252 1.338 3.844 4.106H8v1.912z\" class=\"color-spacesuit-white\"></path></svg>\n\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<figure class=\"hds-media-background \"><img decoding=\"async\" loading=\"lazy\" alt=\"\" style=\"transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;\" src=\"https://www.nasa.gov/wp-content/plugins/nasa-blocks/assets/images/topic-cards/topic-card-sample-4.jpg\" ></figure>\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>",
-    "hasFullContent": true,
-    "category": "science",
-    "source": "NASA",
-    "sourceLang": "en",
-    "author": "Sumer Loggins",
-    "publishedAt": "2026-12-09T19:26:45.000Z",
-    "image": null,
-    "originalUrl": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
-    "readingTime": 6,
-    "featured": false,
-    "location": {
-      "label": "Houston, United States",
-      "countryCode": "US",
-      "lat": 29.76,
-      "lon": -95.37,
-      "precision": "city",
-      "evidence": {
-        "text": "The future of space exploration is taking shape in Houston.   The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight.  The institut",
-        "sourceUrl": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/"
-      }
-    }
-  },
-  {
     "id": "protests-in-lebanon-block-roads-as-hezbollah-supporters-intensify-stando-1dbdf1",
     "slug": "protests-in-lebanon-block-roads-as-hezbollah-supporters-intensify-stando-1dbdf1",
     "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
@@ -4724,35 +4783,6 @@
     }
   },
   {
-    "id": "iran-shuts-down-to-contend-with-flu-and-energy-crisis-6a3b4e",
-    "slug": "iran-shuts-down-to-contend-with-flu-and-energy-crisis-6a3b4e",
-    "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
-    "excerpt": "The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.",
-    "bodyHtml": "<p>The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.</p><p>Brief dispatch from <strong>NYT World</strong>. Open the original link below for the complete story.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Yeganeh Torbati and Sanam Mahoozi",
-    "publishedAt": "2026-12-09T16:46:34.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Iran-Shutdown-vhkc/09int-Iran-Shutdown-vhkc-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Iran",
-      "countryCode": "IR",
-      "lat": 32.43,
-      "lon": 53.69,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Iran Shuts Down to Contend With Flu and Energy Crisis",
-        "sourceUrl": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html"
-      }
-    }
-  },
-  {
     "id": "how-did-robert-prevost-from-the-south-side-of-chicago-become-pope-leo-xi-213b2d",
     "slug": "how-did-robert-prevost-from-the-south-side-of-chicago-become-pope-leo-xi-213b2d",
     "title": "How did Robert Prevost, from the South Side of Chicago, become Pope Leo XIV?",
@@ -4863,35 +4893,6 @@
       "evidence": {
         "text": "Park Hyatt Phu Quoc opened on Tuesday, featuring a 65-hectare beachfront estate inspired by traditional Vietnamese villages, with cultural, culinary, and wellness experiences rooted in local island life.",
         "sourceUrl": "https://e.vnexpress.net/news/travel/park-hyatt-opens-first-resort-in-vietnam-on-phu-quoc-5153905.html"
-      }
-    }
-  },
-  {
-    "id": "south-korea-to-ease-visa-rules-for-three-asian-countries-319e12",
-    "slug": "south-korea-to-ease-visa-rules-for-three-asian-countries-319e12",
-    "title": "South Korea to ease visa rules for three Asian countries",
-    "excerpt": "South Korea plans to introduce visa-free entry for Filipino tourists traveling in groups from September 2027 and extend existing exemptions for Chinese and Indonesian visitors as it steps up efforts to attract foreign travelers.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/travel/visa/south-korea-to-ease-visa-rules-for-three-asian-countries-5154201.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tSouth Korea plans to introduce visa-free entry for Filipino tourists traveling in groups from September 2027 and extend existing exemptions for Chinese and Indonesian visitors as it steps up efforts to attract foreign travelers.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The measures were announced at the 12th National Tourism Strategy Meeting, chaired by President Lee Jae Myung at Incheon International Airport on Monday.</p><p>According to a government press release, the country will expand its visa-free entry program to Filipino tour groups, <em>Inquirer </em>news site reported.</p><p>The government did not specify the minimum group size, permitted length of stay or other eligibility requirements for Filipino visitors.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"A large crowd of tourists walks through Bukchon Hanok Village in Seoul, South Korea, Oct. 25, 2024. Photo by Reuters\" data-natural-h=\"648\" data-natural-width=\"1080\" src=\"https://vcdn1-english.vnecdn.net/2026/12/09/tixung2-1757056483-1757056494-5041-9716-1796801432.png?w=680&h=0&q=100&dpr=2&fit=crop&s=MYHVQoKGs9DkH4vDXZ0eKg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/09/tixung2-1757056483-1757056494-5041-9716-1796801432.png?w=680&h=0&q=100&dpr=2&fit=crop&s=MYHVQoKGs9DkH4vDXZ0eKg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/09/tixung2-1757056483-1757056494-5041-9716-1796801432.png?w=680&h=0&q=100&dpr=2&fit=crop&s=MYHVQoKGs9DkH4vDXZ0eKg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/09/tixung2-1757056483-1757056494-5041-9716-1796801432.png?w=680&h=0&q=100&dpr=2&fit=crop&s=MYHVQoKGs9DkH4vDXZ0eKg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>A large crowd of tourists walks through Bukchon Hanok Village in Seoul, South Korea, Oct. 25, 2024. Photo by Reuters</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>South Korea will also extend an existing visa exemption for Chinese and Indonesian tourists traveling in groups of at least three through December 2027, <em>The Korea Times</em> reported.</p><p>The initiatives form part of South Korea's plan to welcome 30 million international visitors annually by 2028, two years earlier than its original target.</p><p>The country surpassed 20 million foreign tourist arrivals for the first time on Nov. 12, exceeding its annual record of 18.94 million set in 2025.</p><p>To encourage visitors to explore destinations beyond Seoul, the government plans to increase international flight services at regional airports and improve local transportation networks.</p><p>Five areas served by airports in Cheongju, Muan, Yangyang, Daegu and Gimhae have been designated as priorities for tourism development next year.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress Travel",
-    "sourceLang": "en",
-    "author": "VnExpress Travel",
-    "publishedAt": "2026-12-09T09:57:58.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/09/tixung217570564831757056494726-3610-6165-1796801432.png?w=680&h=0&q=100&dpr=1&fit=crop&s=wNEEucoVjsQ4gJHBo6C1MQ",
-    "originalUrl": "https://e.vnexpress.net/news/travel/visa/south-korea-to-ease-visa-rules-for-three-asian-countries-5154201.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "South Korea",
-      "countryCode": "KR",
-      "lat": 35.91,
-      "lon": 127.77,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "South Korea to ease visa rules for three Asian countries",
-        "sourceUrl": "https://e.vnexpress.net/news/travel/visa/south-korea-to-ease-visa-rules-for-three-asian-countries-5154201.html"
       }
     }
   },
