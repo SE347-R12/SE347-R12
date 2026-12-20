@@ -1,18 +1,18 @@
 [
   {
-    "id": "thousands-join-israel-s-biggest-protest-yet-against-new-government-b805ec",
-    "slug": "thousands-join-israel-s-biggest-protest-yet-against-new-government-b805ec",
-    "title": "Thousands join Israel’s biggest protest yet against new government",
-    "excerpt": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
-    "bodyHtml": "<p>Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.</p>",
+    "id": "eisenkot-says-government-will-not-surrender-as-israel-protests-turn-viol-e50a62",
+    "slug": "eisenkot-says-government-will-not-surrender-as-israel-protests-turn-viol-e50a62",
+    "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+    "excerpt": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+    "bodyHtml": "<p>Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.</p>",
     "hasFullContent": false,
     "category": "world",
-    "source": "Al Jazeera",
+    "source": "BBC News",
     "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-20T02:13:56.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+    "author": "BBC News",
+    "publishedAt": "2026-12-20T11:14:22.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
     "readingTime": 1,
     "featured": false,
     "location": {
@@ -23,8 +23,472 @@
       "precision": "country",
       "method": "text-match",
       "evidence": {
-        "text": "Thousands join Israel’s biggest protest yet against new government",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
+        "text": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "jordan-executes-three-men-over-deadly-church-shooting-c6f228",
+    "slug": "jordan-executes-three-men-over-deadly-church-shooting-c6f228",
+    "title": "Jordan executes three men over deadly church shooting",
+    "excerpt": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+    "bodyHtml": "<p>They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-20T10:57:22.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Jordan",
+      "countryCode": "JO",
+      "lat": 30.6,
+      "lon": 36.2,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Jordan executes three men over deadly church shooting",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "huge-storm-threatening-christmas-travel-on-us-east-coast-what-to-know-4b6417",
+    "slug": "huge-storm-threatening-christmas-travel-on-us-east-coast-what-to-know-4b6417",
+    "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
+    "excerpt": "Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period.",
+    "bodyHtml": "<p>Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-20T10:05:09.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Huge storm threatening Christmas travel on US East Coast: What to know",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "war-and-poverty-put-pregnant-women-s-lives-at-risk-in-yemen-f0c5eb",
+    "slug": "war-and-poverty-put-pregnant-women-s-lives-at-risk-in-yemen-f0c5eb",
+    "title": "War and poverty put pregnant women’s lives at risk in Yemen",
+    "excerpt": "As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.",
+    "bodyHtml": "<p>As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-20T10:01:03.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Yemen",
+      "countryCode": "YE",
+      "lat": 15.55,
+      "lon": 48.52,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "War and poverty put pregnant women’s lives at risk in Yemen",
+        "sourceUrl": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "how-pride-and-politics-contributed-to-nepal-s-flood-catastrophe-7aa48a",
+    "slug": "how-pride-and-politics-contributed-to-nepal-s-flood-catastrophe-7aa48a",
+    "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+    "excerpt": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
+    "bodyHtml": "<p>A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Hannah Beech, Sajal Pradhan and Binod Ghimire",
+    "publishedAt": "2026-12-20T10:00:16.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-nepal-floods-accountability-02-vjgl/08int-nepal-floods-accountability-02-vjgl-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Nepal",
+      "countryCode": "NP",
+      "lat": 28.39,
+      "lon": 84.12,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+        "sourceUrl": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html"
+      }
+    }
+  },
+  {
+    "id": "in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over-2c71f7",
+    "slug": "in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over-2c71f7",
+    "title": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
+    "excerpt": "Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.",
+    "bodyHtml": "<p>Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-20T09:38:58.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Jerusalem",
+      "countryCode": "IL",
+      "lat": 31.77,
+      "lon": 35.21,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "iran-bans-sale-of-gta-6-over-violence-and-nudity-4c839b",
+    "slug": "iran-bans-sale-of-gta-6-over-violence-and-nudity-4c839b",
+    "title": "Iran bans sale of GTA 6 over violence and nudity",
+    "excerpt": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+    "bodyHtml": "<p>The country's gaming regulator says it also features &quot;unconventional relationships&quot; unsuitable for children.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-20T09:37:08.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Iran",
+      "countryCode": "IR",
+      "lat": 32.43,
+      "lon": 53.69,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Iran bans sale of GTA 6 over violence and nudity",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility-b6ac62",
+    "slug": "saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility-b6ac62",
+    "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+    "excerpt": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
+    "bodyHtml": "<p>Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-20T09:24:33.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Saudi Arabia",
+      "countryCode": "SA",
+      "lat": 23.89,
+      "lon": 45.08,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "rhetoric-vs-reality-israel-s-new-pr-offensive-5deca3",
+    "slug": "rhetoric-vs-reality-israel-s-new-pr-offensive-5deca3",
+    "title": "Rhetoric vs reality: Israel’s new PR offensive",
+    "excerpt": "Israel’s new government tries to rehabilitate the state’s image as violence against Palestinians continues.",
+    "bodyHtml": "<p>Israel’s new government tries to rehabilitate the state’s image as violence against Palestinians continues.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-20T09:08:59.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Israel",
+      "countryCode": "IL",
+      "lat": 31.05,
+      "lon": 34.85,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Rhetoric vs reality: Israel’s new PR offensive",
+        "sourceUrl": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "cyberattack-hits-australia-s-home-affairs-department-99d8ff",
+    "slug": "cyberattack-hits-australia-s-home-affairs-department-99d8ff",
+    "title": "Cyberattack hits Australia’s Home Affairs Department",
+    "excerpt": "Department says it is \"responding ​to a cyber incident affecting a limited number of non-core online services\".",
+    "bodyHtml": "<p>Department says it is &quot;responding ​to a cyber incident affecting a limited number of non-core online services&quot;.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-20T09:04:55.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Australia",
+      "countryCode": "AU",
+      "lat": -25.27,
+      "lon": 133.78,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Cyberattack hits Australia’s Home Affairs Department",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "thousands-demonstrate-against-eisenkot-s-government-in-israel-f8c79b",
+    "slug": "thousands-demonstrate-against-eisenkot-s-government-in-israel-f8c79b",
+    "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+    "excerpt": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
+    "bodyHtml": "<p>At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Aaron Boxerman",
+    "publishedAt": "2026-12-20T08:53:31.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19VID-ISRAEL-PROTESTS-COVER-bmjt/19VID-ISRAEL-PROTESTS-COVER-bmjt-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Israel",
+      "countryCode": "IL",
+      "lat": 31.05,
+      "lon": 34.85,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+        "sourceUrl": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
+      }
+    }
+  },
+  {
+    "id": "singapore-s-popular-hokkien-mee-stall-xiao-di-to-close-serangoon-north-o-9d1b2c",
+    "slug": "singapore-s-popular-hokkien-mee-stall-xiao-di-to-close-serangoon-north-o-9d1b2c",
+    "title": "Singapore’s popular Hokkien mee stall Xiao Di to close Serangoon North outlet after 15 years",
+    "excerpt": "Xiao Di Fried Prawn Noodle, a popular Hokkien mee stall in Singapore’s Serangoon North, is set to close its original outlet on Dec. 26 after nearly 15 years in business there and relocate to nearby Hougang.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/business/markets/singapore-s-popular-hokkien-mee-stall-xiao-di-to-close-serangoon-north-outlet-after-15-years-5158160.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tXiao Di Fried Prawn Noodle, a popular Hokkien mee stall in Singapore’s Serangoon North, is set to close its original outlet on Dec. 26 after nearly 15 years in business there and relocate to nearby Hougang.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>In a Facebook post on Dec. 18, the stall, known for its wet-style Hokkien mee, apologized for the short notice and announced its departure \"with a heavy heart.\"</p><p>Hokkien mee is a popular Singaporean dish featuring yellow noodles and rice vermicelli stir-fried with prawns, squid and seafood stock.</p><p>\"After almost 15 years at Serangoon North, it's definitely not easy to say goodbye to a place that holds so many memories for us,\" AsiaOne quoted the stall as saying.</p><p>The business confirmed that it would resume operations at Ci Yuan Hawker Centre at 51 Hougang Avenue 9. Details of its reopening date and operating hours have yet to be disclosed and will be announced on its social media accounts.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"The Xiao Di Fried Prawn Noodle at Serangoon North in Singapore. Photo from Facebook\" data-natural-h=\"803\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/20/9e901ebc2a1808b4ccdc60cf08dded-5099-7915-1797755631.png?w=680&h=0&q=100&dpr=2&fit=crop&s=53v5HIN0mL0-dqlz-wn8Vw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/20/9e901ebc2a1808b4ccdc60cf08dded-5099-7915-1797755631.png?w=680&h=0&q=100&dpr=2&fit=crop&s=53v5HIN0mL0-dqlz-wn8Vw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/20/9e901ebc2a1808b4ccdc60cf08dded-5099-7915-1797755631.png?w=680&h=0&q=100&dpr=2&fit=crop&s=53v5HIN0mL0-dqlz-wn8Vw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/20/9e901ebc2a1808b4ccdc60cf08dded-5099-7915-1797755631.png?w=680&h=0&q=100&dpr=2&fit=crop&s=53v5HIN0mL0-dqlz-wn8Vw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Xiao Di Fried Prawn Noodle’s original outlet in Singapore’s Serangoon North. Photo from Facebook</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Expressing gratitude to customers for their years of support, the stall added: \"We hope you will continue to support us at our new home. See you at Ci Yuan!\"</p><p>Several customers responded to the announcement by promising to visit the stall at its new location.</p><p>Xiao Di Fried Prawn Noodle was established in 2012 by Terence Chee, then 23, who had been working as a Hokkien mee hawker since he was 16.</p><p>In October, Chang Cheng Hokkien Mee, another fried prawn noodle stall in Serangoon, shut down after 32 years in business as its owners decided to prioritize their health.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "VnExpress Business",
+    "sourceLang": "en",
+    "author": "VnExpress Business",
+    "publishedAt": "2026-12-20T08:47:58.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/20/9e901ebc2a1808b4ccdc60cf08dded-5845-6264-1797755631.png?w=680&h=0&q=100&dpr=1&fit=crop&s=NhBWHtpUcKtrDpWsO4pHGg",
+    "originalUrl": "https://e.vnexpress.net/news/business/markets/singapore-s-popular-hokkien-mee-stall-xiao-di-to-close-serangoon-north-outlet-after-15-years-5158160.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Singapore",
+      "countryCode": "SG",
+      "lat": 1.35,
+      "lon": 103.82,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Singapore’s popular Hokkien mee stall Xiao Di to close Serangoon North outlet after 15 years",
+        "sourceUrl": "https://e.vnexpress.net/news/business/markets/singapore-s-popular-hokkien-mee-stall-xiao-di-to-close-serangoon-north-outlet-after-15-years-5158160.html"
+      }
+    }
+  },
+  {
+    "id": "three-chinese-nationals-arrested-at-vietnam-airport-over-robbery-in-debt-678152",
+    "slug": "three-chinese-nationals-arrested-at-vietnam-airport-over-robbery-in-debt-678152",
+    "title": "Three Chinese nationals arrested at Vietnam airport over robbery in debt dispute",
+    "excerpt": "Three Chinese men accused of assaulting, detaining and robbing a compatriot over a debt were arrested at Da Nang International Airport in central Vietnam as they prepared to return to China.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tThree Chinese men accused of assaulting, detaining and robbing a compatriot over a debt were arrested at Da Nang International Airport in central Vietnam as they prepared to return to China.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Da Nang police announced on Sunday that they had initiated criminal proceedings against Li Wei, 52, Zhao Shuang, 52, and Nie Junping, 56, and detained them on charges of robbery and unlawful detention under Vietnam's Penal Code.</p><p>Investigators said Zhang Yufeng, a 36-year-old Chinese national, owed Li money. On Dec. 14, Li recruited Zhao and Nie to help abduct Zhang and recover the debt, promising to divide any proceeds equally among them. Li rented a vehicle and purchased two weapons in preparation for the abduction.</p><p>The following day, he arranged to meet Zhang at a restaurant in Da Nang's Ngu Hanh Son Ward while the other two men waited nearby.</p><p>The three allegedly assaulted Zhang, inflicting injuries to his head, arms and legs, before forcing him into the vehicle.</p><p>Zhang was held captive inside the car until around 10 a.m. the next day, when he managed to escape and report the incident to police while Li was away exchanging money.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"The three suspects in police custody in Da Nang, central Vietnam. Photo by VnExpress/Son Huynh\" data-natural-h=\"573\" data-natural-width=\"994\" src=\"https://vcdn1-english.vnecdn.net/2026/12/20/1797727629154-1797729366-1118-1323-7952-1797736180.png?w=680&h=0&q=100&dpr=2&fit=crop&s=sEVfR9awTdVAS7V1DsiH4A\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/20/1797727629154-1797729366-1118-1323-7952-1797736180.png?w=680&h=0&q=100&dpr=2&fit=crop&s=sEVfR9awTdVAS7V1DsiH4A\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/20/1797727629154-1797729366-1118-1323-7952-1797736180.png?w=680&h=0&q=100&dpr=2&fit=crop&s=sEVfR9awTdVAS7V1DsiH4A\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/20/1797727629154-1797729366-1118-1323-7952-1797736180.png?w=680&h=0&q=100&dpr=2&fit=crop&s=sEVfR9awTdVAS7V1DsiH4A\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The three suspects following their arrest in Da Nang, central Vietnam. Photo by VnExpress/Son Huynh</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Police said the group had taken in cash US$425, HK$400 (US$51), 170 yuan (US$25), around 9,500 yuan</p><p>Police said the suspects had taken US$425, HK$400 (US$51) and 170 yuan (US$25) in cash, approximately 9,500 yuan from Zhang's WeChat account, an iPhone 17 Pro Max and a black leather bag.</p><p>Authorities launched a manhunt on Dec. 16 and identified the three suspects within hours.</p><p>They were apprehended at Da Nang International Airport later that day while awaiting flights to China.</p><p>Police are continuing their investigation.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "VnExpress International",
+    "sourceLang": "en",
+    "author": "VnExpress International",
+    "publishedAt": "2026-12-20T07:54:36.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/20/179772762915417977293661118179-1386-4321-1797736180.png?w=680&h=0&q=100&dpr=1&fit=crop&s=O4b2hhaN-c_KWJj8VAyI0w",
+    "originalUrl": "https://e.vnexpress.net/news/news/crime/three-chinese-nationals-arrested-at-vietnam-airport-over-robbery-in-debt-dispute-5158104.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Vietnam",
+      "countryCode": "VN",
+      "lat": 14.06,
+      "lon": 108.28,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Three Chinese nationals arrested at Vietnam airport over robbery in debt dispute",
+        "sourceUrl": "https://e.vnexpress.net/news/news/crime/three-chinese-nationals-arrested-at-vietnam-airport-over-robbery-in-debt-dispute-5158104.html"
+      }
+    }
+  },
+  {
+    "id": "india-s-deadliest-mine-blast-in-decades-came-after-safety-warnings-from--7574c6",
+    "slug": "india-s-deadliest-mine-blast-in-decades-came-after-safety-warnings-from--7574c6",
+    "title": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
+    "excerpt": "More than 40 people were killed in the explosion this month, and many other missing workers are feared dead. Miners told The New York Times they had warned their bosses for weeks about dangerous conditions.",
+    "bodyHtml": "<p>More than 40 people were killed in the explosion this month, and many other missing workers are feared dead. Miners told The New York Times they had warned their bosses for weeks about dangerous conditions.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Suhasini Raj and Pranav Baskar",
+    "publishedAt": "2026-12-20T06:00:07.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-india-mine-disaster-ktjp/20int-india-mine-disaster-ktjp-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "India",
+      "countryCode": "IN",
+      "lat": 20.59,
+      "lon": 78.96,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
+        "sourceUrl": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html"
+      }
+    }
+  },
+  {
+    "id": "australia-s-home-affairs-department-hit-in-latest-wave-of-cyber-attacks-aa4576",
+    "slug": "australia-s-home-affairs-department-hit-in-latest-wave-of-cyber-attacks-aa4576",
+    "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+    "excerpt": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+    "bodyHtml": "<p>A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-20T05:26:43.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Australia",
+      "countryCode": "AU",
+      "lat": -25.27,
+      "lon": 133.78,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "a-model-immigrant-in-south-africa-or-evidence-of-fraud-in-a-broken-syste-f4e921",
+    "slug": "a-model-immigrant-in-south-africa-or-evidence-of-fraud-in-a-broken-syste-f4e921",
+    "title": "A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?",
+    "excerpt": "A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.",
+    "bodyHtml": "<p>A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "John Eligon",
+    "publishedAt": "2026-12-20T05:01:06.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-safrica-immigration-top-photo-qpjl/20int-safrica-immigration-top-photo-qpjl-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "South Africa",
+      "countryCode": "ZA",
+      "lat": -30.56,
+      "lon": 22.94,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?",
+        "sourceUrl": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html"
+      }
+    }
+  },
+  {
+    "id": "serbia-seeks-international-help-to-investigate-factory-explosion-bf4e51",
+    "slug": "serbia-seeks-international-help-to-investigate-factory-explosion-bf4e51",
+    "title": "Serbia seeks international help to investigate factory explosion",
+    "excerpt": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+    "bodyHtml": "<p>Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-20T02:00:53.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Serbia",
+      "countryCode": "RS",
+      "lat": 44,
+      "lon": 21,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Serbia seeks international help to investigate factory explosion",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
       }
     }
   },
@@ -145,35 +609,6 @@
     }
   },
   {
-    "id": "anti-govt-protests-erupt-in-israel-0730e3",
-    "slug": "anti-govt-protests-erupt-in-israel-0730e3",
-    "title": "Anti-govt protests erupt in Israel",
-    "excerpt": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
-    "bodyHtml": "<p>Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-20T00:04:24.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Israel",
-      "countryCode": "IL",
-      "lat": 31.05,
-      "lon": 34.85,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Anti-govt protests erupt in Israel",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "why-has-nigeria-s-national-power-grid-crashed-again-c93ace",
     "slug": "why-has-nigeria-s-national-power-grid-crashed-again-c93ace",
     "title": "Why has Nigeria’s national power grid crashed again?",
@@ -207,7 +642,7 @@
     "slug": "rare-reporting-from-inside-sudan-s-darfur-region-amid-civil-war-400c5b",
     "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
     "excerpt": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"headlineaudio\">\n      <article id=\"resnx-s1-10051498\" aria-label=\"audio-module\"><div>\n      <h4>Rare reporting from inside Sudan's Darfur region amid civil war</h4>\n   \n\n   \n    <div>\n        <ul>\n                <li><a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://ondemand.npr.org/anon.npr-mp3/npr/atc/2026/12/20261219_atc_rare_reporting_from_inside_sudan_s_darfur_region_amid_civil_war.mp3?t=progseg&e=nx-s1-6042816&p=2&seg=7&d=393&size=6293256&sc=siteplayer&aw_0_1st.playerid=siteplayer\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_download&quot;,&quot;storyId&quot;:&quot;nx-s1-6081490&quot;,&quot;mediaId&quot;:&quot;nx-s1-10051498&quot;,&quot;title&quot;:&quot;Rare reporting from inside Sudan&#39;s Darfur region amid civil war&quot;,&quot;type&quot;:&quot;ondemand&quot;}\"><svg><use href=\"#icon-download\" /></svg><b>Download</b></a>\n                </li>\n\n                <li>\n                    \n\n                    <p>\n                        <label>\n                            <svg><use href=\"#icon-embed\" /></svg>\n                            <b>Embed</b>\n                            \n                        </label>\n\n                        <b>\n                            <code><b>&lt;</b>iframe src=\"https://www.npr.org/player/embed/nx-s1-6081490/nx-s1-10051498\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\"&gt;</code>\n                        </b>\n\n                    </p>\n                </li>\n\n        </ul>\n    </div>\n</div>\n</article>\n</div><div id=\"storytext\">\n      <p>NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.</p>   \n</div></DIV>",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"storytext\">\n      <p>NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.</p>   \n</div><div aria-label=\"Transcript\">\n    <p><b>\n        <span>\n          \n          <span>Transcript</span>\n        </span>\n    </b></p><p>FELIX CONTRERAS, HOST: </p><p> In a year dominated by a growing number of conflicts and humanitarian crises, Sudan remains one of the world's most severe and often underreported. Now in its fourth year, the war is being fought between Sudan's national army and the paramilitary Rapid Support Forces, or RSF, in a struggle for control of the country. The violence has been particularly intense in the western region of Darfur. In the city of El Fasher, the U.N. has described atrocities committed by the RSF as bearing, quote, \"the hallmarks of genocide.\"</p><p>Yet international journalists have extremely limited access to the region, making independent reporting from the ground exceptionally difficult. Last month, however, Associated Press correspondent Sam Mednick traveled to Darfur, where she secured a rare interview with the commander of the RSF. Welcome.</p><p>SAM MEDNICK, BYLINE: Thank you for having me.</p><p>CONTRERAS: You traveled to Darfur last month, where the war has been very brutal. What did you see?</p><p>MEDNICK: Yeah, so we managed to get access, and we traveled through a lot of the territory, and you could just tell that there had been a lot of fighting, a lot of devastation. The biggest thing that we took away was speaking to people there who were just absolutely exasperated by the conflict, that they want the war to end, and there's a dire humanitarian situation going on.</p><p>People have been displaced. They are going hungry. They're unable to feed their children, and the war is still continuing. While the crux of the fighting has moved from Darfur - it's a lot less than it has been in the last few years since the RSF has consolidated its control when it took El Fasher - there are still drones coming, and they come without warning. And they're hitting, in some cases, civilian areas. And so it is a very dire situation there. It was just very clear that people are just - they really want peace, and they want this to end.</p><p>CONTRERAS: You reached El Fasher more than a year after the RSF captured it. U.N. investigators are using words like genocide. What did you see?</p><p>MEDNICK: When we got to El Fasher when we were with the RSF, they were escorting us pretty much throughout. But we did say that we wanted to go to certain areas where we knew there had been attacks and massacres, you know, documented by the United Nations and rights groups. And it was very clear that almost every building had bullet holes or shell marks in them. There was charred (ph) on the buildings.</p><p>There were remnants of the fighting there. We saw trenches outside the city where investigative groups had said that hundreds of people were killed in those trenches trying to leave the city and that the RSF had built these trenches, you know, in their siege around the city purposefully. And we went to an area where there was a grave site. We found out later that that was essentially a mass grave. We spoke to survivors who said that they had buried bodies in that grave.</p><p>So you could very much see remnants from the massacre even while with the RSF there, they were trying to say - they were sort of trying to erase the sense that anything had ever happened there, saying that the fighting had essentially been minimal and that no civilians had been killed, anyone who killed, they said, was armed.</p><p>CONTRERAS: Let's talk a little bit more about that because you interviewed the RSF leader. When confronted with the allegations of mass killings and atrocities by his troops, exactly what did he say?</p><p>MEDNICK: So he acknowledged that there had been abuses that had happened, but he took no personal responsibility for any of it, and we pushed him a lot. I kept saying, what personal responsibility do you take for, you know, what your troops have been accused of, the atrocities - El Fasher and others that had gone on throughout the war?</p><p>And he blamed others. He primarily blamed Sudan's army. He said that in El Fasher, they used humans as human shields. They wouldn't let people leave. He said that anyone under his command who had committed anything had been punished and said that they had been detained.</p><p>Later, we had followed up on that, and he named one person who was put in jail but wouldn't give specifics on others. So essentially, really just taking no personal responsibility for what happened and blaming others and saying that this was a consequence of war.</p><p>CONTRERAS: What did that conversation tell you about his intentions for the future of Sudan? Is there any prospect for peace there?</p><p>MEDNICK: It was very hard to see that there was a prospect for peace. He did say that he wanted peace, but he also said, in the same breath - he put it on Sudan's army. He said he didn't believe that they wanted peace, and then he said the only alternative to peace is war.</p><p>CONTRERAS: Beyond El Fasher, your reporting captures the enormous human cost of this war. Which of the people that you met along the way, or their stories they told you, have stayed with you the most?</p><p>MEDNICK: Yeah, I mean, we really wanted to speak to as many people as we could to just hear what they'd been going through, and, I mean, particularly the stories of mothers who were losing children because they said they died of hunger.</p><p>We spoke to this one woman who had a really tragic story. She said that she lost three of her children within weeks of each other because of hunger. Her youngest was 11. And we went with her to where she buried the bodies, and she was, you know, obviously incredibly emotional. It was really just heartbreaking. And, you know, she's standing by the graves of her children calling out their names.</p><p>And it wasn't just her. We spoke to her and many other parents who - many of them said that they were burying children because of that. And one baby that we met, he was 2 years old. And we saw him, and the doctor said that he was brought in, and he was practically dead when he came in, and he'd been into that hospital three or four times already because every time he would get better, he would recover, and then they'd bring him back 'cause there was nothing to feed him once he left. And we learned that that baby died a few days after we left the hospital.</p><p>CONTRERAS: It's tragic. Why do you think this war has received so little international attention, given the scale that you saw there?</p><p>MEDNICK: There's a lot going on in the world, and it's hard for people, I think, to relate to things that are farther away from them and that they don't always understand. There are some contexts that get more attention than others, and Sudan just really hasn't gotten that attention. You know, there's been moments, like, when the massacres happened in El Fasher. It has received more eyeballs on it, where the world has cared.</p><p>But there's so much going on in the world, and people tend to have so much ability, I think, to take in all the tragedy, sometimes, that happens, and some people just don't understand it. They can't connect to it and say that they don't look at it. But it is definitely a context that, you know, needs more attention. And as it seems now, it doesn't seem like this war is ending anytime soon.</p><p>CONTRERAS: We've been speaking with Associated Press correspondent Sam Mednick. She reported from Darfur last month. Thank you for sharing your reporting.</p><p>MEDNICK: Thank you for having me.</p>\n\n    <p>Copyright © 2026 NPR.  All rights reserved.  Visit our website <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/about-npr/179876898/terms-of-use\">terms of use</a> and <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/about-npr/179881519/rights-and-permissions-information\">permissions</a> pages at <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/\">www.npr.org</a> for further information.</p>\n\n    <p>\n      Accuracy and availability of transcripts for NPR programming may vary. Transcript text may also be revised to correct errors or match updates to audio. Audio may be edited after its original broadcast or publication. The authoritative record of NPR’s programming is the audio record.\n      <span></span>\n      Please note that NPR platforms and products also include some programming produced by third parties; NPR cannot guarantee transcripts for that content and some transcripts may be produced using automated or other tools.&#160;\n    </p>\n</div></DIV>",
     "hasFullContent": true,
     "category": "world",
     "source": "NPR World",
@@ -216,7 +651,7 @@
     "publishedAt": "2026-12-19T22:27:10.000Z",
     "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
     "originalUrl": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
-    "readingTime": 1,
+    "readingTime": 7,
     "featured": false,
     "location": {
       "label": "Sudan",
@@ -319,35 +754,6 @@
     }
   },
   {
-    "id": "u-s-is-said-to-blame-russian-spies-for-deadly-serbian-factory-explosions-642429",
-    "slug": "u-s-is-said-to-blame-russian-spies-for-deadly-serbian-factory-explosions-642429",
-    "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-    "excerpt": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
-    "bodyHtml": "<p>The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Michael Schwirtz, Julian E. Barnes and Adam Entous",
-    "publishedAt": "2026-12-19T20:04:12.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-        "sourceUrl": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
-      }
-    }
-  },
-  {
     "id": "houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations-394691",
     "slug": "houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations-394691",
     "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
@@ -445,7 +851,7 @@
     "source": "NYT World",
     "sourceLang": "en",
     "author": "Mark Landler",
-    "publishedAt": "2026-12-19T19:21:33.000Z",
+    "publishedAt": "2026-12-19T19:21:34.000Z",
     "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X-v2.jpg",
     "originalUrl": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
     "readingTime": 1,
@@ -518,35 +924,6 @@
       "evidence": {
         "text": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
         "sourceUrl": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up-348eeb",
-    "slug": "as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up-348eeb",
-    "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-    "excerpt": "Across the US, millions of people per month receive aid from the largest food assistance programme in the country.",
-    "bodyHtml": "<p>Across the US, millions of people per month receive aid from the largest food assistance programme in the country.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-19T17:52:54.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "As the US slashes food aid, charities in its capital struggle to keep up",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss"
       }
     }
   },
@@ -787,7 +1164,7 @@
     "slug": "south-korean-tourist-slips-off-cliff-edge-trail-while-taking-photos-in-v-f30fd1",
     "title": "South Korean tourist slips off cliff-edge trail while taking photos in Vietnam",
     "excerpt": "A 50-year-old South Korean tourist fell from a trail near a cliff edge while taking photos in central Vietnam on Saturday, prompting his tour group to search for him.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/news/news/south-korean-tourist-slips-off-cliff-edge-trail-while-taking-photos-in-vietnam-5158027.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tA 50-year-old South Korean tourist fell from a trail near a cliff edge while taking photos in central Vietnam on Saturday, prompting his tour group to search for him.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>He had been touring the more than 1,200-year-old Po Sah Inu Cham towers on Ba Nai Hill in Phu Thuy Ward, Lam Dong Province, with a group of about 15 people that morning.</p><p>He then walked up to the Lau Ong Hoang ruins, more than 6 km from central Phan Thiet resort town, to take photos and fell near the cliff edge beside a watchtower blockhouse.</p><p>Tran Duc Dung, who manages the Po Sah Inu relic site, said that around 10 a.m., as the group headed down to the parking lot, the tour guide took a head count, found one member missing and asked the site's management to organize a search.</p><p>Site staff and members of the tour group went back up the hill and found the man lying under bushes beside the cliff edge, about 1.5 m from the trail that runs along the side of the blockhouse.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"The trail beside a watchtower blockhouse at the Lau Ong Hoang ruins in Lam Dong Province, where visitors often go to take in the view, in June 2026. Photo by VnExpress/Tu Huynh\" data-natural-h=\"900\" data-natural-width=\"1500\" src=\"https://vcdn1-english.vnecdn.net/2026/12/19/korean-tourist-lau-ong-hoang-t-1980-9458-1797690000.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=m92Y7ShqzFDRhPaHVz6a1g\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/19/korean-tourist-lau-ong-hoang-t-1980-9458-1797690000.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=m92Y7ShqzFDRhPaHVz6a1g\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/19/korean-tourist-lau-ong-hoang-t-1980-9458-1797690000.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=m92Y7ShqzFDRhPaHVz6a1g\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/19/korean-tourist-lau-ong-hoang-t-1980-9458-1797690000.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=m92Y7ShqzFDRhPaHVz6a1g\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The trail beside a watchtower blockhouse at the Lau Ong Hoang ruins in Lam Dong Province, where visitors often go to take in the view, in June 2026. Photo by VnExpress/Tu Huynh</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>He was put on a stretcher, carried to the foot of the hill and taken to a hospital for treatment. He was conscious when found, with scrapes on his arms and legs.</p><p>An initial assessment found that he had been walking backward while taking photos on the trail next to the watchtower when he slipped and fell toward the cliff edge.</p><p>Lau Ong Hoang sits atop Ba Nai Hill within the Po Sah Inu complex and is what remains of a villa the French Duke of Montpensier built there in 1911.</p><p>The site is tied to the love story of poet Han Mac Tu and Mong Cam, and draws many domestic and foreign visitors.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/news/south-korean-tourist-slips-off-cliff-edge-trail-while-taking-photos-in-vietnam-5158027.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tA 50-year-old South Korean tourist fell from a trail near a cliff edge while taking photos in central Vietnam on Saturday, prompting his tour group to search for him.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>He had been touring the more than 1,200-year-old Po Sah Inu Cham towers on Ba Nai Hill in Phu Thuy Ward, Lam Dong Province, with a group of about 15 people that morning.</p><p>He then walked up to the Lau Ong Hoang ruins, more than 6 km from central Phan Thiet resort town, to take photos and fell near the cliff edge beside a watchtower blockhouse.</p><p>Tran Duc Dung, who manages the Po Sah Inu relic site, said that around 10 a.m., as the group headed down to the parking lot, the tour guide took a head count, found one member missing and asked the site's management to organize a search.</p><p>Site staff and members of the tour group went back up the hill and found the man lying under bushes beside the cliff edge, about 1.5 m from the trail that runs along the side of the blockhouse.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"The trail beside a watchtower blockhouse at the Lau Ong Hoang ruins in Lam Dong Province, where visitors often go to take in the view, in June 2026. Photo by VnExpress/Tu Huynh\" data-natural-h=\"900\" data-natural-width=\"1500\" src=\"https://vcdn1-english.vnecdn.net/2026/12/19/korean-tourist-lau-ong-hoang-t-1980-9458-1797690000.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=m92Y7ShqzFDRhPaHVz6a1g\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/19/korean-tourist-lau-ong-hoang-t-1980-9458-1797690000.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=m92Y7ShqzFDRhPaHVz6a1g\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/19/korean-tourist-lau-ong-hoang-t-1980-9458-1797690000.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=m92Y7ShqzFDRhPaHVz6a1g\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/19/korean-tourist-lau-ong-hoang-t-1980-9458-1797690000.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=m92Y7ShqzFDRhPaHVz6a1g\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The trail beside a watchtower blockhouse at the Lau Ong Hoang ruins in Lam Dong Province, where visitors often go to take in the view, in June 2026. Photo by VnExpress/Tu Huynh</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>He was put on a stretcher, carried to the foot of the hill and taken to a hospital for treatment. He was conscious when found, with scrapes on his arms and legs.</p><p>An initial assessment found that he had been walking backward while taking photos on the trail next to the watchtower when he slipped and fell toward the cliff edge.</p><p>Lau Ong Hoang sits atop Ba Nai Hill within the Po Sah Inu complex and is what remains of a villa the French Duke of Montpensier built there in 1911.</p><p>The site is tied to the love story of poet Han Mac Tu and Mong Cam, and draws many domestic and foreign visitors.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
     "hasFullContent": true,
     "category": "world",
     "source": "VnExpress International",
@@ -1102,35 +1479,6 @@
     }
   },
   {
-    "id": "israel-launches-large-scale-military-operation-in-occupied-west-bank-38cd99",
-    "slug": "israel-launches-large-scale-military-operation-in-occupied-west-bank-38cd99",
-    "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-    "excerpt": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
-    "bodyHtml": "<p>Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-19T08:41:21.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Israel",
-      "countryCode": "IL",
-      "lat": 31.05,
-      "lon": 34.85,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "amid-the-rubble-gaza-s-red-gold-strawberries-grow-again-d14375",
     "slug": "amid-the-rubble-gaza-s-red-gold-strawberries-grow-again-d14375",
     "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
@@ -1156,35 +1504,6 @@
       "evidence": {
         "text": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
         "sourceUrl": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel-e20f12",
-    "slug": "white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel-e20f12",
-    "title": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
-    "excerpt": "Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
-    "bodyHtml": "<p>Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-19T07:49:57.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Israel",
-      "countryCode": "IL",
-      "lat": 31.05,
-      "lon": 34.85,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss"
       }
     }
   },
@@ -1399,9 +1718,9 @@
     "bodyHtml": "<p>Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.</p>",
     "hasFullContent": false,
     "category": "world",
-    "source": "BBC News",
+    "source": "BBC Asia",
     "sourceLang": "en",
-    "author": "BBC News",
+    "author": "BBC Asia",
     "publishedAt": "2026-12-19T01:13:58.000Z",
     "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/45c6/live/b0dffca0-f95d-11f1-a11e-7d1d67700488.jpg",
     "originalUrl": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
@@ -1446,35 +1765,6 @@
       "evidence": {
         "text": "Singapore’s first Thai food street opens in Orchard",
         "sourceUrl": "https://e.vnexpress.net/news/business/companies/singapore-s-first-thai-food-street-opens-in-orchard-5154727.html"
-      }
-    }
-  },
-  {
-    "id": "vietnam-labor-productivity-doubles-but-earnings-lag-behind-6a0f31",
-    "slug": "vietnam-labor-productivity-doubles-but-earnings-lag-behind-6a0f31",
-    "title": "Vietnam labor productivity doubles, but earnings lag behind",
-    "excerpt": "Vietnam’s labor productivity more than doubled between 2010 and 2024, but real earnings growth lagged far behind with just a 74% increase.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tVietnam’s labor productivity more than doubled between 2010 and 2024, but real earnings growth lagged far behind with just a 74% increase.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Productivity went from VND50.2 million (US$1,922.08) to nearly VND103 million per worker, according to a report released Wednesday by the National Statistics Office and the International Labor Organization (ILO).</p><p>But average real earnings rose from VND34.1 million to VND59.3 million per worker.</p><p>The ratio of earnings to labor productivity fell from 67.8% in 2010 to 56.8% in 2023, before edging up to 57.8% in 2024.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Construction workers in An Giang Province, April 2026. Photo by VnExpress/Le Tuyet\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/17/Phu-Quoc-2-JPG-1797498821-5093-1797502175.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=EWyT3R64y_Aw7R8Q53qhtQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/17/Phu-Quoc-2-JPG-1797498821-5093-1797502175.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=EWyT3R64y_Aw7R8Q53qhtQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/17/Phu-Quoc-2-JPG-1797498821-5093-1797502175.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=EWyT3R64y_Aw7R8Q53qhtQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/17/Phu-Quoc-2-JPG-1797498821-5093-1797502175.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=EWyT3R64y_Aw7R8Q53qhtQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Construction workers in An Giang Province, April 2026. Photo by VnExpress/Le Tuyet</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>But the gap varied markedly across industries. In construction, labor productivity rose by 57.3% while earnings increased only slightly, pushing the earnings-to-productivity ratio down from 72.9% to 49.5%.</p><p>In agriculture, forestry and fisheries, productivity more than doubled while earnings rose by nearly 92%.</p><p>Mining was the only industry where earnings grew faster than productivity, rising by 36% as against a productivity gain of 19%.</p><p>Felix Weidenkaff, an employment and labor market policy specialist at the ILO’s Vietnam office, said the ultimate goal of raising productivity is to help businesses become more competitive and ensure that workers also benefit from higher productivity.</p><p>Nguyen Thi Thanh Mai, acting head of the National Statistics Office’s population and labor statistics department, said capital flows have been the main driver of productivity growth in the last 15 years.</p><p>Capital investment accounted for more than 47% of productivity growth, while labor, both quality and numbers, contributed only 23%, she said.</p><p>In the two Covid pandemic years of 2020 and 2021, capital’s share ranged from 91.6% to 113%.</p><p>The contribution of labor quality fell from 30% in 2015 to 4.2% in 2024. Labor quality reflects gains in educational attainment and occupational skills, and workers’ movement into more productive industries.</p><p>Researchers from the statistics office and the ILO said Vietnam needs to keep investing in education and skills development and improve the workforce’s ability to adapt.</p><p>Pham Minh Thang, vice chairman of the Vietnam Association for Supporting Industries, said productivity at the association’s member companies varies according to the stage of production they handle when measured by gross value added.</p><p>On a VND500 billion order, for example, an assembler retains just 9% of the order’s value, but a manufacturer could retain 13.5%, he explained.</p><p>Citing this example, he suggested that regulators should use different criteria when designing business support policies based on how much value companies add.</p><p>Experts from the statistics office and the ILO also warned that population aging is rapidly limiting the scope for growth through increases in capital and the size of the workforce.</p><p>Sustaining economic growth will thus increasingly depend on innovation and stronger workforce skills to improve productivity.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress Business",
-    "sourceLang": "en",
-    "author": "VnExpress Business",
-    "publishedAt": "2026-12-19T00:46:09.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/17/phu-quoc-jpg-1797498857-2411-1797502175.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=l2g2SmPmbg00QWShDx2O5A",
-    "originalUrl": "https://e.vnexpress.net/news/business/economy/vietnam-labor-productivity-doubles-but-earnings-lag-behind-5157296.html",
-    "readingTime": 2,
-    "featured": false,
-    "location": {
-      "label": "Vietnam",
-      "countryCode": "VN",
-      "lat": 14.06,
-      "lon": 108.28,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Vietnam labor productivity doubles, but earnings lag behind",
-        "sourceUrl": "https://e.vnexpress.net/news/business/economy/vietnam-labor-productivity-doubles-but-earnings-lag-behind-5157296.html"
       }
     }
   },
@@ -2262,35 +2552,6 @@
     }
   },
   {
-    "id": "india-mine-blast-exposes-safety-lapses-as-death-toll-climbs-1ce89a",
-    "slug": "india-mine-blast-exposes-safety-lapses-as-death-toll-climbs-1ce89a",
-    "title": "India mine blast exposes safety lapses as death toll climbs",
-    "excerpt": "Six days after a coal mine explosion in eastern India, the death toll has risen to 42.",
-    "bodyHtml": "<p>Six days after a coal mine explosion in eastern India, the death toll has risen to 42.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-18T09:45:03.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "India",
-      "countryCode": "IN",
-      "lat": 20.59,
-      "lon": 78.96,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "India mine blast exposes safety lapses as death toll climbs",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "why-europe-struggles-to-stop-russia-s-shadow-war-b9dfbb",
     "slug": "why-europe-struggles-to-stop-russia-s-shadow-war-b9dfbb",
     "title": "Why Europe Struggles to Stop Russia’s Shadow War",
@@ -2581,64 +2842,6 @@
     }
   },
   {
-    "id": "is-singapore-a-walkable-city-indonesian-tourist-s-14km-trek-to-marina-ba-680581",
-    "slug": "is-singapore-a-walkable-city-indonesian-tourist-s-14km-trek-to-marina-ba-680581",
-    "title": "Is Singapore a walkable city? Indonesian tourist's 14km trek to Marina Bay Sands sparks debate",
-    "excerpt": "A 24-year-old female tourist from Indonesia described her 14-km walk from Eunos to Marina Bay Sands as an enjoyable way to explore the city state, sparking an online debate over Singapore's walkability.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tA 24-year-old female tourist from Indonesia described her 14-km walk from Eunos to Marina Bay Sands as an enjoyable way to explore the city state, sparking an online debate over Singapore's walkability.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Alfina Kadaryanto documented her three-hour trek in a TikTok video posted on Dec. 9, revealing that she had taken 28,378 steps along the way.</p><p>Her route took her from Eunos MRT station through Joo Chiat, Marine Parade, Nicoll Highway and Tanjong Rhu, before passing Marina Barrage and ending at Marina Bay Sands, a symbol of Singapore, <em>AsiaOne</em> reported.</p><p>She captioned her video, \"When a country is so walkable.\"</p><p>She praised Singapore's pedestrian infrastructure, saying the sidewalks were generally well-maintained, spacious and comfortable, with dedicated paths connecting different neighborhoods.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"People gather next to the Merlion statue in front of the Marina Bay Sands resort in Singapore on Dec. 2, 2024. Photo by AFP\" data-natural-h=\"408\" data-natural-width=\"680\" src=\"https://vcdn1-english.vnecdn.net/2026/12/17/tixung20-1762489330-5039-17624-2775-6029-1797495984.png?w=680&h=0&q=100&dpr=2&fit=crop&s=NJ4ruC365uN5JTwZ9GDJKA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/17/tixung20-1762489330-5039-17624-2775-6029-1797495984.png?w=680&h=0&q=100&dpr=2&fit=crop&s=NJ4ruC365uN5JTwZ9GDJKA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/17/tixung20-1762489330-5039-17624-2775-6029-1797495984.png?w=680&h=0&q=100&dpr=2&fit=crop&s=NJ4ruC365uN5JTwZ9GDJKA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/17/tixung20-1762489330-5039-17624-2775-6029-1797495984.png?w=680&h=0&q=100&dpr=2&fit=crop&s=NJ4ruC365uN5JTwZ9GDJKA\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>People gather next to the Merlion statue in front of the Marina Bay Sands resort in Singapore on Dec. 2, 2024. Photo by AFP</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>The video prompted mixed reactions, with some netizens praising Singapore's infrastructure and safety, while others questioned the appeal of covering such long distances in the country's hot and humid weather.</p><p>\"Singapore is walkable but the weather is not,\" a netizen wrote.</p><p>\"How to walk, it's so hot,\" another wrote.</p><p>Kadaryanto added that she was enjoying the walk too much to notice the humidity.</p><p>Singapore's temperatures peaked at around 35 degrees Celsius many days this month, but are forecast to reduce with downpours in the coming days, according to AccuWeather.</p><p>Singapore, known for its strict laws and low crime rates, is a preferred destination for foreigners seeking a safe walking experience without concerns about robbery.</p><p>The city state ranked 70th in a list of the world's top 100 cities for walking exploration in 2026, trailing behind regional neighbors such as Hanoi, Ho Chi Minh City and Kuala Lumpur, according to a rankings by travel platform GuruWalk.</p><p>In July, <a href=\"https://e.vnexpress.net/news/travel/places/3-female-tourists-walk-9-4-km-to-singapore-changi-airport-at-3-am-to-catch-flight-5099806.html\" rel=\"noopener noreferrer\" target=\"_blank\">three women also went viral after walking nearly 9.4 kilometers to Singapore's Changi Airport</a> at 3 a.m. rather than taking a 16-minute car ride.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "culture",
-    "source": "VnExpress Travel",
-    "sourceLang": "en",
-    "author": "VnExpress Travel",
-    "publishedAt": "2026-12-18T04:07:31.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/17/tixung201762489330503917624893-9891-9441-1797495984.png?w=680&h=0&q=100&dpr=1&fit=crop&s=ssL6l_VQwtFEx6zB-Dssnw",
-    "originalUrl": "https://e.vnexpress.net/news/travel/places/is-singapore-a-walkable-city-indonesian-tourist-s-14km-trek-to-marina-bay-sands-sparks-debate-5157275.html",
-    "readingTime": 2,
-    "featured": false,
-    "location": {
-      "label": "Singapore",
-      "countryCode": "SG",
-      "lat": 1.35,
-      "lon": 103.82,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Is Singapore a walkable city? Indonesian tourist's 14km trek to Marina Bay Sands sparks debate",
-        "sourceUrl": "https://e.vnexpress.net/news/travel/places/is-singapore-a-walkable-city-indonesian-tourist-s-14km-trek-to-marina-bay-sands-sparks-debate-5157275.html"
-      }
-    }
-  },
-  {
-    "id": "saudi-arabia-s-desert-rock-named-world-s-most-beautiful-hotel-ff525b",
-    "slug": "saudi-arabia-s-desert-rock-named-world-s-most-beautiful-hotel-ff525b",
-    "title": "Saudi Arabia's Desert Rock named world's most beautiful hotel",
-    "excerpt": "Desert Rock in Saudi Arabia's Hejaz Mountains has been named the world's most beautiful hotel in 2026 at global award Prix Versailles thanks to an architecture that blends with the surrounding rocky landscape.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/travel/places/saudi-arabia-s-desert-rock-named-world-s-most-beautiful-hotel-5157488.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tDesert Rock in Saudi Arabia's Hejaz Mountains has been named the world's most beautiful hotel in 2026 at global award Prix Versailles thanks to an architecture that blends with the surrounding rocky landscape.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The hotel, nestled in a secluded valley in the Hejaz Mountains, about a 20-minute drive from Red Sea International Airport, was awarded the 2026 Prix Versailles World Title in the hotel category at the UNESCO headquarters in Paris on Dec. 10.</p><p>The jury evaluates entries based on criteria such as innovation, creativity, reflection of local heritage, ecological efficiency, and social and cultural value.</p><p>The award champions sustainable architecture, where aesthetic appeal must go hand in hand with environmental and community responsibility.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Desert Rock Hotel in Saudi Arabia. Photo courtesy of the hotel\" data-natural-h=\"1616\" data-natural-width=\"2400\" src=\"https://vcdn1-english.vnecdn.net/2026/12/18/83eb4027-a994-4443-8656-287886-5711-2506-1797560600.png?w=680&h=0&q=100&dpr=2&fit=crop&s=4nRwO6F-H_WPOe3tOANuwg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/18/83eb4027-a994-4443-8656-287886-5711-2506-1797560600.png?w=680&h=0&q=100&dpr=2&fit=crop&s=4nRwO6F-H_WPOe3tOANuwg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/18/83eb4027-a994-4443-8656-287886-5711-2506-1797560600.png?w=680&h=0&q=100&dpr=2&fit=crop&s=4nRwO6F-H_WPOe3tOANuwg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/18/83eb4027-a994-4443-8656-287886-5711-2506-1797560600.png?w=680&h=0&q=100&dpr=2&fit=crop&s=4nRwO6F-H_WPOe3tOANuwg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Desert Rock Hotel in Saudi Arabia. Photo courtesy of the hotel</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>The design draws inspiration from the region's geology and the ancient Nabataean tradition of rock-cut architecture on the Arabian Peninsula. Buildings are positioned to follow the natural terrain, minimizing alterations to the mountains' original contours.</p><p>The hotel covers approximately 30,000 square meters and features 54 villas and 10 suites, as well as shared facilities including a lobby and swimming pool. According to travel platform Expedia, room rates start at around US$2,500 per night.</p><p>In September 2026, Desert Rock became the first hotel in Saudi Arabia to receive three Michelin Keys, the highest distinction in the Michelin Guide's hotel rating system.</p><p>The Prix Versailles, announced each year since 2015, is a series of architectural competitions that shine a light on the finest contemporary projects worldwide.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "culture",
-    "source": "VnExpress Travel",
-    "sourceLang": "en",
-    "author": "VnExpress Travel",
-    "publishedAt": "2026-12-18T03:52:31.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/18/83eb4027a994444386562878865b81-7279-5901-1797560600.png?w=680&h=0&q=100&dpr=1&fit=crop&s=xFW4BCAldsxxXH7WhGY8uA",
-    "originalUrl": "https://e.vnexpress.net/news/travel/places/saudi-arabia-s-desert-rock-named-world-s-most-beautiful-hotel-5157488.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Saudi Arabia",
-      "countryCode": "SA",
-      "lat": 23.89,
-      "lon": 45.08,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Saudi Arabia's Desert Rock named world's most beautiful hotel",
-        "sourceUrl": "https://e.vnexpress.net/news/travel/places/saudi-arabia-s-desert-rock-named-world-s-most-beautiful-hotel-5157488.html"
-      }
-    }
-  },
-  {
     "id": "hanoi-committee-proposes-cutting-population-in-city-center-by-36-over-20-68a24e",
     "slug": "hanoi-committee-proposes-cutting-population-in-city-center-by-36-over-20-68a24e",
     "title": "Hanoi committee proposes cutting population in city center by 36% over 20 years",
@@ -2896,35 +3099,6 @@
       "evidence": {
         "text": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
         "sourceUrl": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html"
-      }
-    }
-  },
-  {
-    "id": "iran-attacks-most-tankers-in-single-day-since-start-of-war-7553a9",
-    "slug": "iran-attacks-most-tankers-in-single-day-since-start-of-war-7553a9",
-    "title": "Iran attacks most tankers in single day since start of war",
-    "excerpt": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
-    "bodyHtml": "<p>Six ​of the eight tankers struck across the Gulf were carrying crude oil.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-17T19:44:09.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Iran",
-      "countryCode": "IR",
-      "lat": 32.43,
-      "lon": 53.69,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Iran attacks most tankers in single day since start of war",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss"
       }
     }
   },
@@ -3422,35 +3596,6 @@
     }
   },
   {
-    "id": "former-bachelor-australia-star-pleads-guilty-to-strangling-wife-aab60c",
-    "slug": "former-bachelor-australia-star-pleads-guilty-to-strangling-wife-aab60c",
-    "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-    "excerpt": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged with two domestic violence offences in October.",
-    "bodyHtml": "<p>Sam Wood, who rose to fame in 2015 on the reality TV show, was charged with two domestic violence offences in October.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC Asia",
-    "sourceLang": "en",
-    "author": "BBC Asia",
-    "publishedAt": "2026-12-17T02:00:49.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bfd8/live/f978a480-c2ad-11f1-bb9a-fd58761e0615.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Australia",
-      "countryCode": "AU",
-      "lat": -25.27,
-      "lon": 133.78,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Former Bachelor Australia star pleads guilty to strangling wife",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
     "id": "argentina-suspends-2027-primaries-boosting-milei-s-re-election-prospects-427dd5",
     "slug": "argentina-suspends-2027-primaries-boosting-milei-s-re-election-prospects-427dd5",
     "title": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
@@ -3679,35 +3824,6 @@
       "evidence": {
         "text": "Dubai airport's electric air taxi makes 32-km trip to Marina in 10 minutes",
         "sourceUrl": "https://e.vnexpress.net/news/news/traffic/dubai-airport-s-electric-air-taxi-makes-32-km-trip-to-marina-in-10-minutes-5156743.html"
-      }
-    }
-  },
-  {
-    "id": "australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safegua-b09b06",
-    "slug": "australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safegua-b09b06",
-    "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-    "excerpt": "Prime Minister Anthony Albanese calls a virtual meeting of state and federal leaders next week to discuss the breaches.",
-    "bodyHtml": "<p>Prime Minister Anthony Albanese calls a virtual meeting of state and federal leaders next week to discuss the breaches.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-16T06:40:21.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Australia",
-      "countryCode": "AU",
-      "lat": -25.27,
-      "lon": 133.78,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss"
       }
     }
   },
@@ -4292,35 +4408,6 @@
     }
   },
   {
-    "id": "bangkok-to-close-16-roads-near-grand-palace-for-queen-mother-s-cremation-ca801b",
-    "slug": "bangkok-to-close-16-roads-near-grand-palace-for-queen-mother-s-cremation-ca801b",
-    "title": "Bangkok to close 16 roads near Grand Palace for Queen Mother's cremation",
-    "excerpt": "Bangkok will close 16 roads around Sanam Luang and the Grand Palace on Dec. 15–16 as part of traffic controls for the royal cremation ceremony of Her Majesty Queen Sirikit, the Queen Mother.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tBangkok will close 16 roads around Sanam Luang and the Grand Palace on Dec. 15–16 as part of traffic controls for the royal cremation ceremony of Her Majesty Queen Sirikit, the Queen Mother.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The royal cremation is scheduled for Dec. 16 at the Royal Crematorium at Sanam Luang, with related ceremonies taking place from Dec. 15 to 19.</p><p>The Royal Palace Police Station has \"asked the public to refrain from cycling, exercising, and leisurely walking in and around the Grand Palace, Sanam Luang, and nearby areas of Rattanakosin Island in Bangkok.\"</p><p>That restriction will last from 6 p.m. on Dec. 15 to 1 p.m. on Dec. 17, the Government Public Relations Department announced on its website.</p><p>Wider traffic measures, including additional road closures, parking bans, and temporary one-way traffic arrangements, will remain in effect from Dec. 15 to 19.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"A notice  on the temporary road closure in Bangkok. Graphics by the Government Public Relations Department\" data-natural-h=\"788\" data-natural-width=\"940\" src=\"https://vcdn1-english.vnecdn.net/2026/12/15/road-closure-jpeg-1797303604-7344-1797303812.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=X27hppTP1AL2mjwTf4BX4A\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/15/road-closure-jpeg-1797303604-7344-1797303812.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=X27hppTP1AL2mjwTf4BX4A\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/15/road-closure-jpeg-1797303604-7344-1797303812.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=X27hppTP1AL2mjwTf4BX4A\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/15/road-closure-jpeg-1797303604-7344-1797303812.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=X27hppTP1AL2mjwTf4BX4A\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>A notice on the temporary road closure in Bangkok. Graphics by the Government Public Relations Department</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Under a notice issued by Bangkok’s Chief Traffic Officer, all vehicles are prohibited from traveling on 16 roads and alleys surrounding the Grand Palace and Sanam Luang from 3 p.m. on Dec. 15 to 12 a.m. on Dec. 16.</p><p>The affected routes are Na Hab Phuey, Lak Mueang, Maharaj, Thai Wang, Chetuphon, Setthakan, Phra Phipit, Sanam Chai, Ratchadamnoen Nai, Phra Chan, Na Phra That, Na Phra Lan, and Ratchini roads, along with sections of Charoen Krung and Kalayan Maitri roads, and Saranrom Alley.</p><p>All vehicles are also banned from 2 p.m. on Dec. 15 until midnight at the end of Dec. 16 on 11 routes: Na Phra That, Na Phra Lan, Na Hab Phuey, Lak Mueang, Ratchadamnoen Nai, Ratchini, Maharaj, and Phra Chan roads, sections of Sanam Chai and Kalayan Maitri roads, and Saranrom Alley.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Thailands Queen Sirikit is seen in Bangkok, Thailand, in 2012. Photo by Reuters\" data-natural-h=\"612\" data-natural-width=\"1020\" src=\"https://vcdn1-english.vnecdn.net/2026/12/15/ee150ede02fe7fbe868e77546e9114-1333-8806-1797303383.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Nc9HIMEscHD-tyVubkzl4w\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/15/ee150ede02fe7fbe868e77546e9114-1333-8806-1797303383.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Nc9HIMEscHD-tyVubkzl4w\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/15/ee150ede02fe7fbe868e77546e9114-1333-8806-1797303383.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Nc9HIMEscHD-tyVubkzl4w\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/15/ee150ede02fe7fbe868e77546e9114-1333-8806-1797303383.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Nc9HIMEscHD-tyVubkzl4w\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Thailand's Queen Sirikit is seen in Bangkok, Thailand, in 2012. Photo by Reuters</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>The Queen Mother, the widow of King Bhumibol Adulyadej and mother of King Maha Vajiralongkorn, passed away at the age of 93 on Oct. 24, 2025, at King Chulalongkorn Memorial Hospital in Bangkok.</p><p>According to the Bureau of the Royal Household, she had developed a bloodstream infection on Oct. 17 after a period of illness, and her condition gradually deteriorated despite medical treatment.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-15T03:06:37.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/15/ee150ede02fe7fbe868e77546e9114-5867-3425-1797303997.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=fQVX0zbUYP0O4JoHILMm3w",
-    "originalUrl": "https://e.vnexpress.net/news/news/bangkok-to-close-16-roads-near-grand-palace-for-queen-mother-s-cremation-5156255.html",
-    "readingTime": 2,
-    "featured": false,
-    "location": {
-      "label": "Bangkok",
-      "countryCode": "TH",
-      "lat": 13.76,
-      "lon": 100.5,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Bangkok to close 16 roads near Grand Palace for Queen Mother's cremation",
-        "sourceUrl": "https://e.vnexpress.net/news/news/bangkok-to-close-16-roads-near-grand-palace-for-queen-mother-s-cremation-5156255.html"
-      }
-    }
-  },
-  {
     "id": "qatar-s-pm-says-country-is-committed-to-being-an-investor-and-mediator-6c99bd",
     "slug": "qatar-s-pm-says-country-is-committed-to-being-an-investor-and-mediator-6c99bd",
     "title": "Qatar’s PM says country is committed to being an investor and mediator",
@@ -4404,35 +4491,6 @@
       "evidence": {
         "text": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
         "sourceUrl": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "honor-shields-and-swagger-the-legend-of-zulu-stick-fighting-in-south-afr-82c665",
-    "slug": "honor-shields-and-swagger-the-legend-of-zulu-stick-fighting-in-south-afr-82c665",
-    "title": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
-    "excerpt": "Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.",
-    "bodyHtml": "<p>Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Zanele Mji and Carl van der Linde",
-    "publishedAt": "2026-12-14T19:59:00.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00int-safrica-stickfighting-promo-mkhf/00int-safrica-stickfighting-promo-mkhf-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "South Africa",
-      "countryCode": "ZA",
-      "lat": -30.56,
-      "lon": 22.94,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
-        "sourceUrl": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html"
       }
     }
   },
@@ -4841,35 +4899,6 @@
     }
   },
   {
-    "id": "civilians-wounded-in-strikes-on-eastern-drc-91ee1c",
-    "slug": "civilians-wounded-in-strikes-on-eastern-drc-91ee1c",
-    "title": "Civilians wounded in strikes on eastern DRC",
-    "excerpt": "Strikes on Luvungi in eastern Democratic Republic of the Congo wounded civilians and damaged homes early on Tuesday.",
-    "bodyHtml": "<p>Strikes on Luvungi in eastern Democratic Republic of the Congo wounded civilians and damaged homes early on Tuesday.</p><p>Brief dispatch from <strong>Al Jazeera</strong>. Open the original link below for the complete story.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-09T17:18:52.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/9/civilians-wounded-in-strikes-on-eastern-drc?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Democratic Republic of the Congo",
-      "countryCode": "CD",
-      "lat": -4.04,
-      "lon": 21.76,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Civilians wounded in strikes on eastern DRC",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/9/civilians-wounded-in-strikes-on-eastern-drc?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "how-did-robert-prevost-from-the-south-side-of-chicago-become-pope-leo-xi-213b2d",
     "slug": "how-did-robert-prevost-from-the-south-side-of-chicago-become-pope-leo-xi-213b2d",
     "title": "How did Robert Prevost, from the South Side of Chicago, become Pope Leo XIV?",
@@ -5148,35 +5177,6 @@
       "evidence": {
         "text": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv. Before this year, Russians attacked at night with drones that were easier to intercept. Now, they are using fast-moving, jet-powered drones and missiles, hitting Kyiv day and night.",
         "sourceUrl": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv"
-      }
-    }
-  },
-  {
-    "id": "inside-one-company-s-plans-to-mass-produce-nuclear-power-d6daf2",
-    "slug": "inside-one-company-s-plans-to-mass-produce-nuclear-power-d6daf2",
-    "title": "Inside one company's plans to mass-produce nuclear power",
-    "excerpt": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"storytext\">\n      <div id=\"resg-s1-157833\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG 1800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/2400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG 2400w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG\" sizes=\"(min-width: 1350px) 953px, (min-width: 1025px) calc(100vw - 395px), (min-width: 768px) calc(100vw - 60px), calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG 1800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/2400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG 2400w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG\" sizes=\"(min-width: 1350px) 953px, (min-width: 1025px) calc(100vw - 395px), (min-width: 768px) calc(100vw - 60px), calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG\" alt=\"Employees work at Aalo Atomics, a company that designs and builds factory-manufactured nuclear power plants, in Austin, Texas. The Trump administration has been working to slash regulations for small nuclear reactors that can power military bases and data centers.\" fetchpriority=\"high\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Employees work at Aalo Atomics, a company that designs and builds factory-manufactured nuclear power plants, in Austin, Texas. The Trump administration has been working to slash regulations for small nuclear reactors that can power military bases and data centers.\n                <b aria-label=\"Image credit\">\n                    \n                    Callaghan O'Hare for NPR\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Callaghan O'Hare for NPR\n        \n    </span>\n</p></div>\n   </div>\n   <p>On the outskirts of Austin, Texas, on a road next to the highway, sits a large, beige building. From the outside, it looks like it could be just another local business — perhaps an HVAC company or electrical supplier.</p>   <p>But the front office hints at something else. Bench-like desks are crammed with rows of computers. Engineers are sitting elbow-to-elbow, and on one wall is a poster of a nuclear reactor.</p>   <p>This is Aalo Atomics, one of more than a dozen nuclear startup companies around the country. In the early morning hours of July 4, at a separate facility in Idaho, its first test reactor switched on (or \"reached criticality\" in nuclear-speak) — meeting <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/06/29/nx-s1-5847944/new-nuclear-reactors-america-250-safety-concerns\" target=\"_blank\">a Trump administration goal</a> of doing so by the nation's 250th birthday.</p>   \n   <p>The speed with which companies like Aalo built their reactors have alarmed some safety advocates, in part because the Trump administration <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/01/28/nx-s1-5677187/nuclear-safety-rules-rewritten-trump\" target=\"_blank\">slashed regulations</a> at the Department of Energy to ensure the program could succeed.</p>   \n   \n<!-- END ID=\"RESNX-S1-5980439-100\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>But in the coming years, Aalo hopes to move even faster. The company's ambition is to soon begin mass-production of nuclear reactors and deploy them around the country. The strategy, Aalo's founders believe, could radically lower the cost of nuclear power and provide cheap electricity to other industries, including data centers.</p>   <p>\"By 2030, we want to get to a point where we can make 100 reactors a year,\" Yasir Arafat, Aalo's cofounder and president, told NPR during a visit this fall.</p>   <div id=\"resg-s1-157827\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG 1800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/2400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG 2400w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG\" sizes=\"(min-width: 1350px) 953px, (min-width: 1025px) calc(100vw - 395px), (min-width: 768px) calc(100vw - 60px), calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG 1800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/2400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG 2400w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG\" sizes=\"(min-width: 1350px) 953px, (min-width: 1025px) calc(100vw - 395px), (min-width: 768px) calc(100vw - 60px), calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F55%2F875af58b46a5b07ad374d3ea9e4e%2Faalo-atomics-07.JPG\" alt=\"An employee monitors a machine that cuts holes into a steam generator at Aalo Atomics, a company that designs and builds factory-manufactured nuclear power plants, in Austin, Texas, on Thursday, Sept. 24, 2026. The Trump administration has been working to slash regulations for small nuclear reactors that can power military bases and data centers. Callaghan O’Hare for NPR\" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                An employee monitors a machine that cuts holes into a steam generator. Aalo hopes to create an assembly line that can crank out reactors and ship them nationwide like pre-fabricated homes.\n                <b aria-label=\"Image credit\">\n                    \n                    Callaghan O'Hare for NPR\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Callaghan O'Hare for NPR\n        \n    </span>\n</p></div>\n   </div>\n   <h3>Power Hungry</h3>   <p>America is seeing a surge of interest in nuclear power. The Trump administration is pushing hard for more, and the tech industry wants it for data centers. A recent <a rel=\"noopener noreferrer\" href=\"https://eta.lbl.gov/publications/united-states-data-center-energy-2025\" target=\"_blank\">government study</a> projects that data center energy consumption will more than triple in coming years, gobbling up roughly 12% of America's electricity by 2030. Tech firms want electricity that doesn't contribute to global warming — and that, in turn, has sparked renewed investment in nuclear energy.</p>   <p>Test reactors are popping up in <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/08/10/nx-s1-5884029/the-view-from-the-proving-grounds-for-next-generation-nuclear-reactors-atomic-city-idaho\" target=\"_blank\">Idaho</a>, <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/05/02/nx-s1-5798892/wyoming-celebrates-nuclear-renaissance-as-feds-approve-license-for-a-new-reactor\" target=\"_blank\">Wyoming</a> and <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/09/30/nx-s1-5983482/valar-atomic-nuclear-data-center-project-beehive-utah\" target=\"_blank\">Utah,</a> each with a promise of supplying cheap, limitless energy to data centers and other industries.</p>   \n      \n<!-- END ID=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" CLASS=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" ARIA-LABEL=\"RECOMMENDED STORIES\" -->\n   \n   \n<!-- END ID=\"RESNX-S1-5980439-101\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>Arafat, a trim nuclear engineer in a grey double-breasted blazer, is the face of this nuclear revival. Raised in Bangladesh, he became interested in nuclear power when he came to the U.S. for college. Then shortly before graduating in 2011 came the nuclear disaster in Fukushima, Japan.</p>   <p>\"Fukushima happened, and I still went straight to nuclear. I wanted to make it better,\" he said. He went on to work on advanced reactor designs that would be impervious to the type of meltdowns experienced by the reactors in Japan.</p>   <p>Arafat's vision for better nuclear power lies past the desks at the company's headquarters. A door leads to a cavernous 40,000-square-foot warehouse space filled with workers welding containers for nuclear fuel rods, operating industrial cutting equipment and driving forklifts among shelves loaded with parts.</p>   <div id=\"resg-s1-157830\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG 1800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/2400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG 2400w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG\" sizes=\"(min-width: 1350px) 953px, (min-width: 1025px) calc(100vw - 395px), (min-width: 768px) calc(100vw - 60px), calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG 1800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/2400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG 2400w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG\" sizes=\"(min-width: 1350px) 953px, (min-width: 1025px) calc(100vw - 395px), (min-width: 768px) calc(100vw - 60px), calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fbe%2Fc2acf32248e188f65a1b835e55dc%2Faalo-atomics-20.JPG\" alt=\"Yasir Arafat, the Chief Technical Officer at Aalo Atomics, a company that designs and builds factory-manufactured nuclear power plants, poses for a portrait on the factory floor in Austin, Texas, on Thursday, Sept. 24, 2026. The Trump administration has been working to slash regulations for small nuclear reactors that can power military bases and data centers. Callaghan O’Hare for NPR\" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Yasir Arafat, the Chief Technical Officer at Aalo Atomics, a company that designs and builds factory-manufactured nuclear power plants, poses for a portrait on the factory floor in Austin, Texas, on Thursday, Sept. 24, 2026. The Trump administration has been working to slash regulations for small nuclear reactors that can power military bases and data centers. Callaghan O'Hare for NPR\n                <b aria-label=\"Image credit\">\n                    \n                    Callaghan O'Hare for NPR\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Callaghan O'Hare for NPR\n        \n    </span>\n</p></div>\n   </div>\n   <p>\"Pretty much 90% of the hardware of the first reactor was built here,\" Arafat said. \"What we are building right now is for our next big program.\"</p>   <p>Aalo wants to crank out reactors at a facility like this and ship them to their final location using flatbed trucks. A single Aalo power plant would use five mass-produced reactors stacked like batteries to provide enough power for a small city or a mid-sized data center. Arafat said he hopes they'll one day be commonplace all over the country.</p>   \n   \n<!-- END ID=\"RESNX-S1-5980439-102\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>That concept has some safety advocates worried, but Arafat insists these reactors are different.</p>   <p>\"If you look at the major disasters in nuclear — Chernobyl, Three Mile Island, Fukushima — those were the early generations of nuclear reactors,\" he said.</p>   <p>Those early generations needed active safety systems to intervene in an emergency. Aalo's reactors are a different type entirely. They're cooled by liquid sodium, which naturally carries the meltdown-causing heat out of the reactor core, even when nothing is working.</p>   <p>\"We rely on the forces of nature, or physics, for safety,\" he said.</p>   \n   <p>The nuclear community generally believes designs like this are safer, but they're far from proven. Only a handful of sodium-cooled reactors are in operation worldwide. The U.S. operated a small single unit for decades before shutting it down in 1994. Aalo still needs to test its sodium-cooling technology and convince regulators it's safe before it can proceed with construction of its first full-scale unit.</p>   <h3>Nuclear assembly line</h3>   <div id=\"resg-s1-157831\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F3b%2F5d95058f45e2b550159fcf11735f%2Faalo-atomics-22.JPG 200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/300/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F3b%2F5d95058f45e2b550159fcf11735f%2Faalo-atomics-22.JPG 300w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F3b%2F5d95058f45e2b550159fcf11735f%2Faalo-atomics-22.JPG 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F3b%2F5d95058f45e2b550159fcf11735f%2Faalo-atomics-22.JPG 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F3b%2F5d95058f45e2b550159fcf11735f%2Faalo-atomics-22.JPG 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F3b%2F5d95058f45e2b550159fcf11735f%2Faalo-atomics-22.JPG 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F3b%2F5d95058f45e2b550159fcf11735f%2Faalo-atomics-22.JPG 1600w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F3b%2F5d95058f45e2b550159fcf11735f%2Faalo-atomics-22.JPG\" sizes=\"(min-width: 1350px) 298px, (min-width: 1025px) calc(((100vw - 365px)/3) - 30px), (min-width: 768px) calc(((100vw - 30px)/3) - 30px), calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F3b%2F5d95058f45e2b550159fcf11735f%2Faalo-atomics-22.JPG 200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/300/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F3b%2F5d95058f45e2b550159fcf11735f%2Faalo-atomics-22.JPG 300w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F3b%2F5d95058f45e2b550159fcf11735f%2Faalo-atomics-22.JPG 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F3b%2F5d95058f45e2b550159fcf11735f%2Faalo-atomics-22.JPG 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F3b%2F5d95058f45e2b550159fcf11735f%2Faalo-atomics-22.JPG 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F3b%2F5d95058f45e2b550159fcf11735f%2Faalo-atomics-22.JPG 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F3b%2F5d95058f45e2b550159fcf11735f%2Faalo-atomics-22.JPG 1600w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F3b%2F5d95058f45e2b550159fcf11735f%2Faalo-atomics-22.JPG\" sizes=\"(min-width: 1350px) 298px, (min-width: 1025px) calc(((100vw - 365px)/3) - 30px), (min-width: 768px) calc(((100vw - 30px)/3) - 30px), calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F3b%2F5d95058f45e2b550159fcf11735f%2Faalo-atomics-22.JPG\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F3b%2F5d95058f45e2b550159fcf11735f%2Faalo-atomics-22.JPG\" alt=\"Matt Loszak is Arafat’s partner at Aalo, and the company’s CEO.\" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Matt Loszak is Arafat's partner at Aalo, and the company's CEO.\n                <b aria-label=\"Image credit\">\n                    \n                    Callaghan O'Hare for NPR\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Callaghan O'Hare for NPR\n        \n    </span>\n</p></div>\n   </div>\n   <p>The technology inside the reactor may be revolutionary, but the concept of how it will be built is just as important to the company's plans for the future.</p>   <p>\"If you talk to a lot of nuclear experts, they will tell you that the only way to make nuclear affordable is to make it very large,\" said Matt Loszak, Arafat's partner at Aalo, and the company's CEO.</p>   <p>Bigger reactors benefit from economies of scale. The reactors burn nuclear fuel more efficiently, and they locate all the material at a single site which is easier to secure.</p>   <p>But these big plants cost well over ten billion dollars each, meaning almost nobody can afford them, Loszak said.</p>   \n   \n<!-- END ID=\"RESNX-S1-5980439-103\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>If a normal nuclear power plant is a modern-day gothic cathedral, then Aalo wants to make reactors more like prefabricated homes: all built in a factory and ready to ship wherever they're needed.</p>   <p>That approach could help control the price tag in two ways, Loszak said. First, an assembly line lowers production costs, and second, the modular design increases the speed at which the reactors can be deployed. A faster setup means the reactor begins paying itself off more quickly, even if its operating costs are higher than a conventional nuclear plant.</p>   <p>\"Those two things, we believe, counteract the loss efficiencies of scale of going larger,\" he said.</p>   <div id=\"resg-s1-157829\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG 1800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/2400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG 2400w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG\" sizes=\"(min-width: 1350px) 953px, (min-width: 1025px) calc(100vw - 395px), (min-width: 768px) calc(100vw - 60px), calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG 1800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/2400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG 2400w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG\" sizes=\"(min-width: 1350px) 953px, (min-width: 1025px) calc(100vw - 395px), (min-width: 768px) calc(100vw - 60px), calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F42%2Faedc5d9a4240a7c6f37c1424e190%2Faalo-atomics-14.JPG\" alt=\"An employees welds on the factory floor at Aalo Atomics, a company that designs and builds factory-manufactured nuclear power plants, in Austin, Texas, on Thursday, Sept. 24, 2026. The Trump administration has been working to slash regulations for small nuclear reactors that can power military bases and data centers. Callaghan O’Hare for NPR\" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                An employees welds on the factory floor.\n                <b aria-label=\"Image credit\">\n                    \n                    Callaghan O'Hare for NPR\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Callaghan O'Hare for NPR\n        \n    </span>\n</p></div>\n   </div>\n   <p>It's an untested business model, but the appeal is clear, according to Julien Dumoulin-Smith, a utilities analyst at the investment banking firm Jefferies. The last two full-sized nuclear power-stations put into operation in the U.S. cost around $35 billion in total, he said. That was over twice the originally projected budget.</p>   \n   <p>\"It's the magnitude of capital and the magnitude of cost overruns that principally keeps people at bay in investing in new nuclear,\" he said.</p>   <p>Companies like Aalo are testing new technologies, but \"you can afford to have a cost overrun of something that is a first of a kind or a second of a kind when you're 'only,' quote-unquote, talking about a thing that is hundreds of millions of dollars,\" he said.</p>   <p>Still, Dumoulin-Smith and others warn that the success of these new nuclear startups is far from assured. Developing new reactors, even small ones, requires lots of money, said Joseph Osha, a senior managing director at the investment banking firm Guggenheim Securities.</p>   <p>\"No reasonable person would look at all these companies and say, 'Hey they're all going to be successful.' Obviously they're not,\" Osha said.</p>   <p>The reactor companies are in a race against time to get their products working before they run out of cash: \"I think the question's going to be, can one of these companies banging out these 10-to-20 megawatt reactors get them cheap enough that it's viable.\"</p>   <div id=\"resg-s1-157832\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F09%2F2ba009ce4223a67c2cbc8651b245%2Faalo-atomics-30.JPG 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F09%2F2ba009ce4223a67c2cbc8651b245%2Faalo-atomics-30.JPG 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F09%2F2ba009ce4223a67c2cbc8651b245%2Faalo-atomics-30.JPG 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F09%2F2ba009ce4223a67c2cbc8651b245%2Faalo-atomics-30.JPG 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F09%2F2ba009ce4223a67c2cbc8651b245%2Faalo-atomics-30.JPG 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F09%2F2ba009ce4223a67c2cbc8651b245%2Faalo-atomics-30.JPG 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F09%2F2ba009ce4223a67c2cbc8651b245%2Faalo-atomics-30.JPG 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F09%2F2ba009ce4223a67c2cbc8651b245%2Faalo-atomics-30.JPG\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F09%2F2ba009ce4223a67c2cbc8651b245%2Faalo-atomics-30.JPG 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F09%2F2ba009ce4223a67c2cbc8651b245%2Faalo-atomics-30.JPG 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F09%2F2ba009ce4223a67c2cbc8651b245%2Faalo-atomics-30.JPG 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F09%2F2ba009ce4223a67c2cbc8651b245%2Faalo-atomics-30.JPG 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F09%2F2ba009ce4223a67c2cbc8651b245%2Faalo-atomics-30.JPG 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F09%2F2ba009ce4223a67c2cbc8651b245%2Faalo-atomics-30.JPG 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F09%2F2ba009ce4223a67c2cbc8651b245%2Faalo-atomics-30.JPG 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F09%2F2ba009ce4223a67c2cbc8651b245%2Faalo-atomics-30.JPG\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F09%2F2ba009ce4223a67c2cbc8651b245%2Faalo-atomics-30.JPG\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x4500+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F09%2F2ba009ce4223a67c2cbc8651b245%2Faalo-atomics-30.JPG\" alt=\"A nuclear reactor is seen at the factory. The company recently signed a lease for a bigger space.\" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                A mock-up of a nuclear reactor vessel is seen at the factory. The company recently signed a lease for a bigger space where it hopes to build the world's first nuclear assembly line.\n                <b aria-label=\"Image credit\">\n                    \n                    Callaghan O'Hare for NPR\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Callaghan O'Hare for NPR\n        \n    </span>\n</p></div>\n   </div>\n   <p>At Aalo, welders assembled equipment in preparation for a test loop of their sodium cooling technology, which will eventually be incorporated into their first power-producing reactor, <a rel=\"noopener noreferrer\" href=\"https://www.aalo.com/post/aalo-x-groundbreaking\" target=\"_blank\">Aalo X</a>. Meanwhile Arafat is already looking towards the future: Building his long-planned nuclear assembly line. The company just signed a lease for a much bigger space.</p>\n</div></DIV>",
-    "hasFullContent": true,
-    "category": "science",
-    "source": "NPR Science",
-    "sourceLang": "en",
-    "author": "Geoff Brumfiel",
-    "publishedAt": "2026-12-08T10:00:00.000Z",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x2531+0+276/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG",
-    "originalUrl": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
-    "readingTime": 7,
-    "featured": false,
-    "location": {
-      "label": "Austin",
-      "countryCode": "US",
-      "lat": 30.27,
-      "lon": -97.74,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
-        "sourceUrl": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump"
       }
     }
   },
