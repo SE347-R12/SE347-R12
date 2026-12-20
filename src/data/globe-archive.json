@@ -1,5 +1,469 @@
 [
   {
+    "id": "israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahu-s-policie-35e154",
+    "slug": "israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahu-s-policie-35e154",
+    "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+    "excerpt": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+    "bodyHtml": "<p>Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-20T16:17:54.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Gaza",
+      "countryCode": "PS",
+      "lat": 31.5,
+      "lon": 34.47,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "fourth-baby-dies-from-severe-cold-in-gaza-ec5eaa",
+    "slug": "fourth-baby-dies-from-severe-cold-in-gaza-ec5eaa",
+    "title": "Fourth baby dies from severe cold in Gaza",
+    "excerpt": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+    "bodyHtml": "<p>NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-20T16:02:09.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Gaza",
+      "countryCode": "PS",
+      "lat": 31.5,
+      "lon": 34.47,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Fourth baby dies from severe cold in Gaza",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "tens-of-thousands-of-hezbollah-supporters-stage-mass-protest-in-central--0f99f1",
+    "slug": "tens-of-thousands-of-hezbollah-supporters-stage-mass-protest-in-central--0f99f1",
+    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "excerpt": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+    "bodyHtml": "<p>The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-20T15:59:49.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Beirut",
+      "countryCode": "LB",
+      "lat": 33.89,
+      "lon": 35.5,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "fresh-strikes-on-putin-s-crimean-bridge-halt-rail-traffic-ukraine-says-daffa6",
+    "slug": "fresh-strikes-on-putin-s-crimean-bridge-halt-rail-traffic-ukraine-says-daffa6",
+    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "excerpt": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+    "bodyHtml": "<p>Services across the bridge have been suspended as officials inspect the structure for damage.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-20T15:50:30.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Ukraine",
+      "countryCode": "UA",
+      "lat": 48.38,
+      "lon": 31.17,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "england-beat-south-africa-by-218-runs-in-first-test-to-take-1-0-series-l-75aff2",
+    "slug": "england-beat-south-africa-by-218-runs-in-first-test-to-take-1-0-series-l-75aff2",
+    "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+    "excerpt": "Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.",
+    "bodyHtml": "<p>Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-20T15:38:12.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "South Africa",
+      "countryCode": "ZA",
+      "lat": -30.56,
+      "lon": 22.94,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+        "sourceUrl": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "cuba-warns-against-us-invasion-will-trump-topple-its-communist-governmen-7b58fe",
+    "slug": "cuba-warns-against-us-invasion-will-trump-topple-its-communist-governmen-7b58fe",
+    "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+    "excerpt": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
+    "bodyHtml": "<p>Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-20T15:29:28.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Cuba warns against US invasion: Will Trump topple its communist government?",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "trump-s-iran-dilemma-is-no-war-no-peace-working-7e458e",
+    "slug": "trump-s-iran-dilemma-is-no-war-no-peace-working-7e458e",
+    "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+    "excerpt": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be 'politically costly' at home.",
+    "bodyHtml": "<p>Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be 'politically costly' at home.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-20T15:16:10.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Iran",
+      "countryCode": "IR",
+      "lat": 32.43,
+      "lon": 53.69,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+        "sourceUrl": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "explosion-near-tehran-kills-two-in-suspected-assassination-dc943b",
+    "slug": "explosion-near-tehran-kills-two-in-suspected-assassination-dc943b",
+    "title": "Explosion near Tehran kills two in suspected assassination",
+    "excerpt": "Iran's judiciary orders an inquiry into the blast that killed 'senior expert' and his driver.",
+    "bodyHtml": "<p>Iran's judiciary orders an inquiry into the blast that killed 'senior expert' and his driver.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-20T14:58:40.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Tehran",
+      "countryCode": "IR",
+      "lat": 35.69,
+      "lon": 51.39,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Explosion near Tehran kills two in suspected assassination",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefi-77f7a1",
+    "slug": "pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefi-77f7a1",
+    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+    "excerpt": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"storytext\">\n      <div id=\"resg-s1-160584\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg\" alt=\"Pope Leo XIV delivers his blessing as he recites the Angelus noon prayer from the window of his studio overlooking St.Peter's Square, at the Vatican, Sunday, Dec. 20, 2026.\" fetchpriority=\"high\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Pope Leo XIV delivers his blessing as he recites the Angelus noon prayer from the window of his studio overlooking St.Peter's Square, at the Vatican, Sunday, Dec. 20, 2026.\n                <b aria-label=\"Image credit\">\n                    \n                    Andrew Medichini/AP\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Andrew Medichini/AP\n        \n    </span>\n</p></div>\n   </div>\n   <p>ROME — Pope Leo XIV on Sunday welcomed Cuba's decision to release hundreds of prisoners in a Christmas pardon and expressed hope that the announced Russian ceasefires in Ukraine over the holidays might lead to lasting peace.</p>   <p>Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.</p>   \n   \n<!-- END ID=\"RESG-S1-160583-100\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>The American pope welcomed the pair of ceasefires over Christmas and New Year's in Ukraine that President Donald Trump announced following a call Friday with Russian President Vladimir Putin.</p>   <p>\"I hope that the commitments made will be honored so that the guns may truly fall silent,\" Leo said. \"May the people, exhausted by the war, find some peace, and may the faithful participate in liturgical celebrations without fear.</p>   <p>\"I pray that this truce will pave the way for a permanent ceasefire and for dialogue leading to a just and lasting peace,\" he added.</p>   \n   <p>Leo also welcomed word that Cuba would grant pardons to 709 prisoners and said he hoped other countries would consider similar initiatives.</p>   <p>Christmas, which commemorates the birth of Christ, \"reminds us that no one should be denied the chance for a new beginning, which invites everyone to move forward on the path of reconciliation and peace among nations,\" he said.</p>   <p>In the past, Cuba has timed announcements of prisoner releases to coincide with important Vatican initiatives, such as a papal visit or a Jubilee year.</p>   <p>Finally, Leo expressed dismay at the latest migrant shipwreck off the Italian island of Lampedusa. The death toll has risen to 19, including nine children. The migrants had set off from Zuwara, Libya.</p>   <p>Leo offered prayers for the dead and encouraged \"all those involved in the fight against the trafficking of human beings and in the rescue of migrants in danger.\"</p>\n</div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "NPR World",
+    "sourceLang": "en",
+    "author": "The Associated Press",
+    "publishedAt": "2026-12-20T14:12:40.000Z",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1446+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
+    "originalUrl": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+    "readingTime": 2,
+    "featured": false,
+    "location": {
+      "label": "Ukraine",
+      "countryCode": "UA",
+      "lat": 48.38,
+      "lon": 31.17,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+        "sourceUrl": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+      }
+    }
+  },
+  {
+    "id": "hezbollah-supporters-stream-into-beirut-for-anti-government-protest-0831dc",
+    "slug": "hezbollah-supporters-stream-into-beirut-for-anti-government-protest-0831dc",
+    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+    "excerpt": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"storytext\">\n      <div id=\"resg-s1-160582\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg\" alt=\"Hezbollah supporters hold portraits of the late Hezbollah leader Sayyed Hassan Nasrallah as they shout slogans during ongoing protests against the Lebanese government in Beirut, Lebanon, Sunday, Dec. 20, 2026.\" fetchpriority=\"high\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Hezbollah supporters hold portraits of the late Hezbollah leader Sayyed Hassan Nasrallah as they shout slogans during ongoing protests against the Lebanese government in Beirut, Lebanon, Sunday, Dec. 20, 2026.\n                <b aria-label=\"Image credit\">\n                    \n                    Hassan Ammar/AP\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Hassan Ammar/AP\n        \n    </span>\n</p></div>\n   </div>\n   <p>BEIRUT — Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.</p>   <p>Vehicles streamed into central Beirut from across Lebanon, gathering just hundreds of meters (yards) from government buildings. It was the biggest show of support for the group since Prime Minister Nawaf Salam's government decided to refer the case of a seized Hezbollah weapons shipment to the country's highest court responsible for hearing cases involving national security crimes.</p>   \n   \n   \n<!-- END ID=\"RESG-S1-160581-100\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>The Iran-backed group says the shipment of explosives was intended for use against Israeli troops occupying parts of southern Lebanon, and demanded that the government return it. Hezbollah leaders and legislators have portrayed the demonstrations as a struggle for the survival of the Shiite Muslim community.</p>   <p>For weeks, Hezbollah supporters have blocked main highways in and around the capital, including the main road leading to the airport.</p>   <p>Salam and Lebanese President Joseph Aoun have refused to back down and have committed to disarming all non-state groups in Lebanon, including Hezbollah, while pursuing talks with Israel that Hezbollah has criticized.</p>   <p>Once the dominant force in Lebanon, Hezbollah has been weakened by two recent bruising wars with Israel that killed much of the group's senior leadership. As a result of those conflicts, the Lebanese government reversed a decades-long policy that had allowed the group to arm itself to fight Israel.</p>   <p>Protesters waved Hezbollah's yellow flags, chanted slogans against Salam and Aoun. Some carried placards bearing images of family members killed in the latest war with Israel. The Hezbollah organizers set up a stage, barricades, banners, and a sound system blasting the group's anthems. Lebanese riot police stood behind a large barricade guarding the government headquarters, the Grand Serail.</p>   \n      \n<!-- END ID=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" CLASS=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" ARIA-LABEL=\"RECOMMENDED STORIES\" -->\n   <p>Aoun said Saturday that the ongoing talks with Israel were aimed at securing Israel's withdrawal from southern Lebanon. In written comments to the Qatar-based Alaraby news network, he appealed to Hezbollah supporters to cease their protests and road closures, saying they hurt \"people from various sects, including members of the Shiite community.\"</p>   <p>Hezbollah's key political allies have stayed away from the demonstrations.</p>\n</div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "NPR World",
+    "sourceLang": "en",
+    "author": "The Associated Press",
+    "publishedAt": "2026-12-20T13:41:34.000Z",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x4411+0+587/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg",
+    "originalUrl": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+    "readingTime": 2,
+    "featured": false,
+    "location": {
+      "label": "Beirut",
+      "countryCode": "LB",
+      "lat": 33.89,
+      "lon": 35.5,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Hezbollah supporters stream into Beirut for anti-government protest",
+        "sourceUrl": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+      }
+    }
+  },
+  {
+    "id": "the-us-is-supercharging-car-dependency-b676e8",
+    "slug": "the-us-is-supercharging-car-dependency-b676e8",
+    "title": "The US is supercharging car dependency",
+    "excerpt": "Image: Getty Images | Getty Images\t\n\nThis is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for",
+    "bodyHtml": "<figure>\n\n<img alt=\"Atmospheric River Brings Soaking Rain, Threats Of Floods And Mudslides To California\" data-caption=\"Image: Getty Images | Getty Images\" data-portal-copyright=\"Getty Images\" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\tImage: Getty Images | Getty Images\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\"><em>This is</em> <a href=\"https://www.theverge.com/the-stepback-newsletter\">The Stepback</a><em>, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, <a href=\"https://www.theverge.com/authors/andrew-j-hawkins\" data-type=\"link\" data-id=\"https://www.theverge.com/authors/andrew-j-hawkins\">follow Andrew J. Hawkins</a>.</em> The Stepback <em>arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for</em> The Stepback <em><a href=\"https://www.theverge.com/newsletters\"><em>here</em></a><em>.</em> The Stepback is taking next Sunday off for the holidays. See you on January 3rd, 2027.</em></p>\n<h2 class=\"wp-block-heading\">How it started</h2>\n<p class=\"wp-block-paragraph\">Hours into his second term as president, Donald Trump went to work on one of his central campaign promises: <a href=\"https://www.whitehouse.gov/presidential-actions/2025/01/unleashing-american-energy/\">signing an executive order</a> to immediately halt federal funding for electric vehicle charging stations.</p>\n<p class=\"wp-block-paragraph\">But the order, titled \"Unleashing American Energy,\" also included anot …</p>\n<p><a href=\"https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit\">Read the full story at The Verge.</a></p>",
+    "hasFullContent": false,
+    "category": "technology",
+    "source": "The Verge",
+    "sourceLang": "en",
+    "author": "Andrew Hawkins",
+    "publishedAt": "2026-12-20T13:00:00.000Z",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "originalUrl": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "The US is supercharging car dependency",
+        "sourceUrl": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit"
+      }
+    }
+  },
+  {
+    "id": "snow-princess-eileen-gu-faces-boycott-calls-in-china-f9f70a",
+    "slug": "snow-princess-eileen-gu-faces-boycott-calls-in-china-f9f70a",
+    "title": "‘Snow Princess’ Eileen Gu faces boycott calls in China",
+    "excerpt": "Several Chinese brands have removed promotional images featuring Olympic freestyle skiing champion Eileen Gu following a backlash over her response to the death of Chinese chef Jacky Liang in New York.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tSeveral Chinese brands have removed promotional images featuring Olympic freestyle skiing champion Eileen Gu following a backlash over her response to the death of Chinese chef Jacky Liang in New York.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Chinese down jacket maker Bosideng removed promotional images featuring Gu from its official stores on Tmall and Douyin on Dec. 11. Searches for products endorsed by the skier also stopped returning results.</p><p>Three days later, promotional material featuring Gu had largely disappeared from Chinese sportswear giant Anta's official Tmall store.</p><p>Anta said the products had not been removed but were out of stock, while Bosideng directed inquiries about its brand ambassadors to its official channels, according to Chinese news outlet <em>The Paper.</em></p><p>Neither company had publicly announced the termination of its endorsement agreement with Gu as of Dec. 19.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Olympic freestyle skier Eileen Gu. Photo from Gus Instagram\" data-natural-h=\"3200\" data-natural-width=\"2400\" src=\"https://vcdn1-english.vnecdn.net/2026/12/20/gq-woman-of-the-year-thank-you-4919-8850-1797753091.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=JihMKCxfr2E8u0pxmff2OQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/20/gq-woman-of-the-year-thank-you-4919-8850-1797753091.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=JihMKCxfr2E8u0pxmff2OQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/20/gq-woman-of-the-year-thank-you-4919-8850-1797753091.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=JihMKCxfr2E8u0pxmff2OQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/20/gq-woman-of-the-year-thank-you-4919-8850-1797753091.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=JihMKCxfr2E8u0pxmff2OQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Olympic freestyle skier Eileen Gu. Photo from Gu's Instagram</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>The controversy stems from the death of Liang, a 42-year-old chef from China's Guangdong Province who was<a target=\"_blank\" href=\"https://e.vnexpress.net/news/world/fundraiser-for-family-of-chinese-chef-killed-on-new-york-subway-tops-12m-5155551.html\" rel=\"noopener noreferrer\"> assaulted at a New York subway station </a>on Nov. 25 and died of his injuries on Dec. 4. The incident sparked outrage among Chinese communities, with numerous celebrities expressing condolences, calling for justice and donating money to support Liang's family.</p><p>Many fans looked to Gu, who has represented China in international competitions since 2019. The 23-year-old enjoys widespread popularity in China, owing to both her Olympic achievements and endorsement deals with major brands.</p><p>However, Gu continued posting fashion-related content on social media without addressing Liang's death, drawing criticism from fans who felt she had failed to use her influence to speak up for the Chinese community in the U.S.</p><p>On Dec. 8, four days after Liang's death, she issued a statement condemning the violence, expressing condolences and calling for unity within the Asian community. She also <a target=\"_blank\" href=\"https://e.vnexpress.net/news/news/olympic-champion-eileen-gu-among-top-donors-as-fund-for-slain-new-york-chef-jacky-liang-passes-10-6m-5154782.html\" rel=\"noopener noreferrer\">donated $111,111</a> to a GoFundMe campaign supporting Liang's family, making her one of its largest donors, according to <em>CNN.</em></p><p>However, her response failed to quell the backlash, with some internet users accusing her of speaking out only after mounting public pressure.</p><p>The controversy intensified when Gu responded to her critics on Instagram, defending the timing of her statement. \"I gave the tragedy its proper time to mourn and process before posting a longer statement,\" Gu wrote in response to content creator Cruz Sun. She also accused him of bullying and harassment, urging him to use his platform to strengthen rather than divide the Chinese community.</p><p>While some fans defended Gu, arguing that celebrities were not obliged to comment immediately on every social issue, others said her status as a sporting icon in China came with greater responsibilities toward the community that supported her.</p><p>The backlash soon spread to companies associated with Gu, with Chinese social media users demanding that brands replace her as an ambassador and urging consumers to boycott their products. Gu has worked with Anta since 2019 and Bosideng since 2022.</p><p>Born in San Francisco in 2003, Gu became a global sports sensation at the Beijing 2022 Winter Olympics. Winning two gold medals and one silver at the age of 18, she was affectionately nicknamed the \"Snow Princess.\"</p><p>She ranks fourth on <em>Forbes</em>' 2026 list of the world's highest-paid female athletes, with estimated earnings of $25.1 million.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "culture",
+    "source": "VnExpress Life",
+    "sourceLang": "en",
+    "author": "VnExpress Life",
+    "publishedAt": "2026-12-20T11:58:26.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/20/gqwomanoftheyearthankyougqsing-8478-8739-1797753091.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=84Xu9PWnZ0g0IKT1JzU8AQ",
+    "originalUrl": "https://e.vnexpress.net/news/life/celebrities/snow-princess-eileen-gu-faces-boycott-calls-in-china-5158152.html",
+    "readingTime": 3,
+    "featured": false,
+    "location": {
+      "label": "China",
+      "countryCode": "CN",
+      "lat": 35.86,
+      "lon": 104.2,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "‘Snow Princess’ Eileen Gu faces boycott calls in China",
+        "sourceUrl": "https://e.vnexpress.net/news/life/celebrities/snow-princess-eileen-gu-faces-boycott-calls-in-china-5158152.html"
+      }
+    }
+  },
+  {
+    "id": "malaysia-posts-record-export-growth-driven-by-technology-shipments-7b63da",
+    "slug": "malaysia-posts-record-export-growth-driven-by-technology-shipments-7b63da",
+    "title": "Malaysia posts record export growth driven by technology shipments",
+    "excerpt": "Malaysia’s exports posted their fastest-ever growth in November 2026, fueled by a surge in technology shipments, according to the Ministry of Investment, Trade and Industry and the Department of Statistics Malaysia.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/business/economy/malaysia-posts-record-export-growth-driven-by-technology-shipments-5158110.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tMalaysia’s exports posted their fastest-ever growth in November 2026, fueled by a surge in technology shipments, according to the Ministry of Investment, Trade and Industry and the Department of Statistics Malaysia.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Exports surged 75.4% year on year to 236.9 billion MYR (US$56.6 billion), marking the third consecutive month that the figure exceeded 200 billion MYR.</p><p>In a statement on Friday, the ministry said exports of electrical and electronic (E&amp;E) products more than doubled from a year earlier, supported by sustained global demand for semiconductors and the accelerating adoption of artificial intelligence and digital technologies.</p><p>Malaysia recorded a trade surplus of 42 billion MYR, up 578.1% from the same month last year and above market expectations.</p><p>The Department of Statistics Malaysia said in a separate statement that November marked the country's 79th consecutive month of trade surplus since May 2020. E&amp;E products remained the main driver of export growth, accounting for more than half of total exports.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Aerial view of Kuala Lumpurs skyline highlighting the Petronas Towers. Photo from Pexels\" data-natural-h=\"1597\" data-natural-width=\"2400\" src=\"https://vcdn1-english.vnecdn.net/2026/12/20/pexels-joerg-hartmann-17977374-1287-2536-1797737502.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ebWiik_iZbhLPxtXDyy2-Q\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/20/pexels-joerg-hartmann-17977374-1287-2536-1797737502.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ebWiik_iZbhLPxtXDyy2-Q\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/20/pexels-joerg-hartmann-17977374-1287-2536-1797737502.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ebWiik_iZbhLPxtXDyy2-Q\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/20/pexels-joerg-hartmann-17977374-1287-2536-1797737502.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ebWiik_iZbhLPxtXDyy2-Q\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Aerial view of Kuala Lumpur's skyline highlighting the Petronas Towers. Photo from Pexels</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Malaysia’s economy grew faster than initially estimated in the quarter ending in September, supported by resilient domestic spending, export demand for AI-related semiconductors and a strong increase in investment in data centres. However, officials are assessing the impact of new U.S. restrictions on sales of advanced AI chips and have warned of other risks to economic growth.</p><p>In November, Malaysia’s exports to the U.S. increased by 108%, while shipments to China rose by nearly 43%. Imports also climbed by 51.3% year on year. Meanwhile, the country's consumer price index rose 1.9% from November 2025.</p><p>On the same day, the International Monetary Fund (IMF) projected Malaysia’s economy to grow 5.4% in 2026, citing stable domestic economic activity, strong investment momentum and resilience amid global uncertainties. It expects growth to moderate to around 4.6% in 2027, following a year of exceptionally strong export performance.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "VnExpress Business",
+    "sourceLang": "en",
+    "author": "VnExpress Business",
+    "publishedAt": "2026-12-20T11:45:57.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/20/pexelsjoerghartmann62638525426-5419-2425-1797737502.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=qxtHGfG1ie2iTPDIgkWRBA",
+    "originalUrl": "https://e.vnexpress.net/news/business/economy/malaysia-posts-record-export-growth-driven-by-technology-shipments-5158110.html",
+    "readingTime": 2,
+    "featured": false,
+    "location": {
+      "label": "Malaysia",
+      "countryCode": "MY",
+      "lat": 4.21,
+      "lon": 101.98,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Malaysia posts record export growth driven by technology shipments",
+        "sourceUrl": "https://e.vnexpress.net/news/business/economy/malaysia-posts-record-export-growth-driven-by-technology-shipments-5158110.html"
+      }
+    }
+  },
+  {
+    "id": "hezbollah-supporters-protest-lebanese-government-in-beirut-688a84",
+    "slug": "hezbollah-supporters-protest-lebanese-government-in-beirut-688a84",
+    "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+    "excerpt": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.",
+    "bodyHtml": "<p>The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Abdi Latif Dahir and Hwaida Saad",
+    "publishedAt": "2026-12-20T11:34:16.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/20/nyregion/20int-lebanon-hezbollah-top-345d/20int-lebanon-hezbollah-top-345d-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Beirut",
+      "countryCode": "LB",
+      "lat": 33.89,
+      "lon": 35.5,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+        "sourceUrl": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
+      }
+    }
+  },
+  {
+    "id": "jordan-executes-three-men-over-deadly-church-shooting-c6f228",
+    "slug": "jordan-executes-three-men-over-deadly-church-shooting-c6f228",
+    "title": "Jordan executes three men over deadly church shooting",
+    "excerpt": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+    "bodyHtml": "<p>They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-20T11:32:25.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Jordan",
+      "countryCode": "JO",
+      "lat": 30.6,
+      "lon": 36.2,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Jordan executes three men over deadly church shooting",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "the-us-has-a-poop-problem-and-congress-just-made-it-worse-3e1f7d",
+    "slug": "the-us-has-a-poop-problem-and-congress-just-made-it-worse-3e1f7d",
+    "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+    "excerpt": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
+    "bodyHtml": "<p>BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.</p>",
+    "hasFullContent": false,
+    "category": "technology",
+    "source": "WIRED",
+    "sourceLang": "en",
+    "author": "Kenny Torrella",
+    "publishedAt": "2026-12-20T11:30:00.000Z",
+    "image": "https://media.wired.com/photos/6b22c25be9f5edbd1c777028/master/pass/climate-animal-manure-congress.jpg",
+    "originalUrl": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "The US Has a Poop Problem, and Congress Just Made It Worse",
+        "sourceUrl": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/"
+      }
+    }
+  },
+  {
     "id": "eisenkot-says-government-will-not-surrender-as-israel-protests-turn-viol-e50a62",
     "slug": "eisenkot-says-government-will-not-surrender-as-israel-protests-turn-viol-e50a62",
     "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
@@ -25,64 +489,6 @@
       "evidence": {
         "text": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
-    "id": "jordan-executes-three-men-over-deadly-church-shooting-c6f228",
-    "slug": "jordan-executes-three-men-over-deadly-church-shooting-c6f228",
-    "title": "Jordan executes three men over deadly church shooting",
-    "excerpt": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-    "bodyHtml": "<p>They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-20T10:57:22.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Jordan",
-      "countryCode": "JO",
-      "lat": 30.6,
-      "lon": 36.2,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Jordan executes three men over deadly church shooting",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
-    "id": "huge-storm-threatening-christmas-travel-on-us-east-coast-what-to-know-4b6417",
-    "slug": "huge-storm-threatening-christmas-travel-on-us-east-coast-what-to-know-4b6417",
-    "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
-    "excerpt": "Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period.",
-    "bodyHtml": "<p>Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-20T10:05:09.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Huge storm threatening Christmas travel on US East Coast: What to know",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss"
       }
     }
   },
@@ -445,7 +851,7 @@
     "source": "NYT World",
     "sourceLang": "en",
     "author": "John Eligon",
-    "publishedAt": "2026-12-20T05:01:06.000Z",
+    "publishedAt": "2026-12-20T05:01:07.000Z",
     "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-safrica-immigration-top-photo-qpjl/20int-safrica-immigration-top-photo-qpjl-mediumSquareAt3X.jpg",
     "originalUrl": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html",
     "readingTime": 1,
@@ -489,35 +895,6 @@
       "evidence": {
         "text": "Serbia seeks international help to investigate factory explosion",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
-    "id": "why-are-us-servicemen-leaving-the-military-a3d901",
-    "slug": "why-are-us-servicemen-leaving-the-military-a3d901",
-    "title": "Why are US servicemen leaving the military?",
-    "excerpt": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
-    "bodyHtml": "<p>A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-20T01:12:41.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Why are US servicemen leaving the military?",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss"
       }
     }
   },
@@ -576,35 +953,6 @@
       "evidence": {
         "text": "Jordan to execute three men for deadly church attack, state media say",
         "sourceUrl": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "cuban-president-warns-of-hell-on-earth-if-us-invades-d821d2",
-    "slug": "cuban-president-warns-of-hell-on-earth-if-us-invades-d821d2",
-    "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
-    "excerpt": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
-    "bodyHtml": "<p>Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-20T00:05:33.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Cuban president warns of ‘Hell on Earth’ if US invades",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
       }
     }
   },
@@ -895,35 +1243,6 @@
       "evidence": {
         "text": "Anglo American copper mine in Chile ordered to suspend operations after spill",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
-    "id": "china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy-4e855f",
-    "slug": "china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy-4e855f",
-    "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-    "excerpt": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
-    "bodyHtml": "<p>Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-19T18:04:30.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "China",
-      "countryCode": "CN",
-      "lat": 35.86,
-      "lon": 104.2,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss"
       }
     }
   },
@@ -1363,35 +1682,6 @@
     }
   },
   {
-    "id": "israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter-b9ede1",
-    "slug": "israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter-b9ede1",
-    "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
-    "excerpt": "People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering.",
-    "bodyHtml": "<p>People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-19T10:35:14.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Gaza",
-      "countryCode": "PS",
-      "lat": 31.5,
-      "lon": 34.47,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Israeli air attack on central Gaza kills mother and her teenage daughter",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "powerful-floods-leave-11-dead-and-more-missing-in-ecuador-5de8ed",
     "slug": "powerful-floods-leave-11-dead-and-more-missing-in-ecuador-5de8ed",
     "title": "Powerful floods leave 11 dead and more missing in Ecuador",
@@ -1475,35 +1765,6 @@
       "evidence": {
         "text": "South Korea may bar foreign students with weak Korean from part-time jobs",
         "sourceUrl": "https://e.vnexpress.net/news/news/education/south-korea-may-bar-foreign-students-with-weak-korean-from-part-time-jobs-5157638.html"
-      }
-    }
-  },
-  {
-    "id": "amid-the-rubble-gaza-s-red-gold-strawberries-grow-again-d14375",
-    "slug": "amid-the-rubble-gaza-s-red-gold-strawberries-grow-again-d14375",
-    "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
-    "excerpt": "Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricultural spirit after years of destruction from war.",
-    "bodyHtml": "<p>Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricultural spirit after years of destruction from war.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-19T08:11:10.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Gaza",
-      "countryCode": "PS",
-      "lat": 31.5,
-      "lon": 34.47,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
-        "sourceUrl": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss"
       }
     }
   },
@@ -2349,35 +2610,6 @@
     }
   },
   {
-    "id": "garbage-piles-up-in-beirut-amid-hezbollah-protests-1bb6cb",
-    "slug": "garbage-piles-up-in-beirut-amid-hezbollah-protests-1bb6cb",
-    "title": "Garbage piles up in Beirut amid Hezbollah protests",
-    "excerpt": "Political tensions between Hezbollah and the Lebanese government have triggered a garbage crisis in Beirut.",
-    "bodyHtml": "<p>Political tensions between Hezbollah and the Lebanese government have triggered a garbage crisis in Beirut.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-18T14:22:23.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Beirut",
-      "countryCode": "LB",
-      "lat": 33.89,
-      "lon": 35.5,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Garbage piles up in Beirut amid Hezbollah protests",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "germany-gives-vast-new-powers-to-intelligence-agencies-985b46",
     "slug": "germany-gives-vast-new-powers-to-intelligence-agencies-985b46",
     "title": "Germany Gives Vast New Powers to Intelligence Agencies",
@@ -2900,35 +3132,6 @@
     }
   },
   {
-    "id": "iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll-3b7adc",
-    "slug": "iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll-3b7adc",
-    "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-    "excerpt": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
-    "bodyHtml": "<p>Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-18T00:00:00.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Iran",
-      "countryCode": "IR",
-      "lat": 32.43,
-      "lon": 53.69,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-        "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "canada-s-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattac-2ff195",
     "slug": "canada-s-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattac-2ff195",
     "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
@@ -3190,35 +3393,6 @@
     }
   },
   {
-    "id": "trump-saying-ukraine-doesn-t-want-peace-deal-is-nonsense-zelensky-says-c10984",
-    "slug": "trump-saying-ukraine-doesn-t-want-peace-deal-is-nonsense-zelensky-says-c10984",
-    "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-    "excerpt": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-    "bodyHtml": "<p>The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was &quot;taking Russia's side&quot;.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-17T14:55:05.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Ukraine",
-      "countryCode": "UA",
-      "lat": 48.38,
-      "lon": 31.17,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
     "id": "tesla-spent-2026-quietly-quitting-the-car-business-1c99de",
     "slug": "tesla-spent-2026-quietly-quitting-the-car-business-1c99de",
     "title": "Tesla spent 2026 quietly quitting the car business",
@@ -3451,35 +3625,6 @@
     }
   },
   {
-    "id": "thailand-s-king-collects-relics-from-queen-mother-s-ashes-5eb099",
-    "slug": "thailand-s-king-collects-relics-from-queen-mother-s-ashes-5eb099",
-    "title": "Thailand's King collects relics from Queen Mother's ashes",
-    "excerpt": "Thailand's King Vajiralongkorn picked fragments of bone on Thursday from his mother's ashes, preserved as royal relics, the day after her grand cremation drew thousands of mourners.",
-    "bodyHtml": "<p>Thailand's King Vajiralongkorn picked fragments of bone on Thursday from his mother's ashes, preserved as royal relics, the day after her grand cremation drew thousands of mourners.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-17T06:30:40.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/17/ap26351132832375-1797488551-6417-1797488784.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=yH8LYvbgkqjR8XicR7SDKQ",
-    "originalUrl": "https://e.vnexpress.net/news/news/thailand-s-king-collects-relics-from-queen-mother-s-ashes-5157196.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Thailand",
-      "countryCode": "TH",
-      "lat": 15.87,
-      "lon": 100.99,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Thailand's King collects relics from Queen Mother's ashes",
-        "sourceUrl": "https://e.vnexpress.net/news/news/thailand-s-king-collects-relics-from-queen-mother-s-ashes-5157196.html"
-      }
-    }
-  },
-  {
     "id": "bangkok-airport-rejects-japanese-tourist-s-claim-of-6-hour-immigration-w-acbf7f",
     "slug": "bangkok-airport-rejects-japanese-tourist-s-claim-of-6-hour-immigration-w-acbf7f",
     "title": "Bangkok airport rejects Japanese tourist's claim of 6-hour immigration wait",
@@ -3621,35 +3766,6 @@
       "evidence": {
         "text": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
         "sourceUrl": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "four-un-peacekeepers-killed-by-israeli-artillery-in-southern-syria-agenc-85d62c",
-    "slug": "four-un-peacekeepers-killed-by-israeli-artillery-in-southern-syria-agenc-85d62c",
-    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-    "excerpt": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-    "bodyHtml": "<p>The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-17T01:00:52.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Syria",
-      "countryCode": "SY",
-      "lat": 34.8,
-      "lon": 38.99,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
       }
     }
   },
@@ -4292,64 +4408,6 @@
     }
   },
   {
-    "id": "south-africa-s-poet-laureate-wally-serote-dies-aged-82-a719bb",
-    "slug": "south-africa-s-poet-laureate-wally-serote-dies-aged-82-a719bb",
-    "title": "South Africa's poet laureate Wally Serote dies aged 82",
-    "excerpt": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
-    "bodyHtml": "<p>Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.</p>",
-    "hasFullContent": false,
-    "category": "culture",
-    "source": "BBC Culture",
-    "sourceLang": "en",
-    "author": "BBC Culture",
-    "publishedAt": "2026-12-15T11:19:06.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/593e/live/cc22a280-f875-11f1-8602-43a0ec90194e.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "South Africa",
-      "countryCode": "ZA",
-      "lat": -30.56,
-      "lon": 22.94,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "South Africa's poet laureate Wally Serote dies aged 82",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
-    "id": "trump-says-it-takes-two-to-tango-to-end-war-in-ukraine-after-putin-addre-3269d4",
-    "slug": "trump-says-it-takes-two-to-tango-to-end-war-in-ukraine-after-putin-addre-3269d4",
-    "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-    "excerpt": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-    "bodyHtml": "<p>The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-15T10:24:52.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Ukraine",
-      "countryCode": "UA",
-      "lat": 48.38,
-      "lon": 31.17,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
     "id": "beijing-to-balmoral-is-uk-entering-a-new-era-with-china-3c8256",
     "slug": "beijing-to-balmoral-is-uk-entering-a-new-era-with-china-3c8256",
     "title": "Beijing to Balmoral: Is UK entering a new era with China?",
@@ -4433,64 +4491,6 @@
       "evidence": {
         "text": "Qatar’s PM says country is committed to being an investor and mediator",
         "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/14/qatars-pm-says-country-is-committed-to-being-an-investor-and-mediator?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "kodiak-launches-daily-driverless-freight-runs-in-texas-7b20c8",
-    "slug": "kodiak-launches-daily-driverless-freight-runs-in-texas-7b20c8",
-    "title": "Kodiak launches daily driverless freight runs in Texas",
-    "excerpt": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston.\nThe inaugural run took place December 5th, capping four years of supervised testing acros",
-    "bodyHtml": "<figure>\n\n<img alt=\"Front angle view of a Kodiak driverless truck on a roadway.\" data-caption=\"\" data-portal-copyright=\"Image: Kodiak\" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\"><a href=\"https://www.theverge.com/transportation/897551/kodiak-ai-self-driving-truck-ceo-interview\">Kodiak AI</a> has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston.</p>\n<p class=\"wp-block-paragraph\">The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, Kodiak aims to close the gap with Aurora, Gatik, and other better-capitalized rivals in the autonomous trucking race.</p>\n<p class=\"wp-block-paragraph\">Kodiak is starting with five driverless trucks making a single nightly trip between the two Texas cities, operating alongside a broader fleet of roughly 30 human- …</p>\n<p><a href=\"https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas\">Read the full story at The Verge.</a></p>",
-    "hasFullContent": true,
-    "category": "technology",
-    "source": "The Verge",
-    "sourceLang": "en",
-    "author": "Andrew J. Hawkins",
-    "publishedAt": "2026-12-14T22:00:00.000Z",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "originalUrl": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Houston",
-      "countryCode": "US",
-      "lat": 29.76,
-      "lon": -95.37,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston.\nThe inaugural run took place December 5th, capping four years of supervised testing acros",
-        "sourceUrl": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
-      }
-    }
-  },
-  {
-    "id": "lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible-2a6db7",
-    "slug": "lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible-2a6db7",
-    "title": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
-    "excerpt": "Embattled judge has issued multiple summonses in the highly sensitive case, six years after the devastating blast.",
-    "bodyHtml": "<p>Embattled judge has issued multiple summonses in the highly sensitive case, six years after the devastating blast.</p><p>Brief dispatch from <strong>Al Jazeera</strong>. Open the original link below for the complete story.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-14T21:30:34.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Beirut",
-      "countryCode": "LB",
-      "lat": 33.89,
-      "lon": 35.5,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss"
       }
     }
   },
