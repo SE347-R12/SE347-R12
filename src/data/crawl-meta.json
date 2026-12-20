@@ -1,27 +1,26 @@
 {
-  "lastCrawledAt": "2026-12-20T16:31:08.913Z",
+  "lastCrawledAt": "2026-12-20T20:55:32.281Z",
   "totalArticles": 180,
   "fullTextArticles": 125,
   "bySource": {
     "Al Jazeera": 12,
+    "BBC Culture": 2,
     "NYT Arts": 7,
-    "TechCrunch": 1,
-    "BBC News": 9,
-    "Space.com": 10,
     "NYT World": 6,
+    "NYT Science": 3,
+    "TechCrunch": 4,
+    "BBC Science": 3,
+    "The Verge": 6,
+    "BBC News": 8,
+    "Space.com": 10,
     "NPR World": 10,
-    "The Verge": 5,
     "NPR Culture": 8,
     "WIRED": 6,
-    "NYT Science": 3,
     "Ars Technica": 14,
     "VnExpress Life": 10,
     "VnExpress Business": 12,
-    "BBC Culture": 3,
     "VnExpress International": 14,
-    "NASA": 10,
-    "BBC Technology": 2,
-    "BBC Science": 2,
+    "NASA": 9,
     "ScienceDaily": 1,
     "VnExpress Travel": 10,
     "DEV Community": 14,
@@ -29,9 +28,9 @@
     "The Verge Culture": 1
   },
   "byCategory": {
-    "world": 63,
-    "culture": 39,
-    "technology": 42,
-    "science": 36
+    "world": 62,
+    "culture": 38,
+    "science": 36,
+    "technology": 44
   }
 }
