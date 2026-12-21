@@ -1,5 +1,498 @@
 [
   {
+    "id": "hydropower-project-threatens-one-of-india-s-richest-biodiversity-hotspot-09bf2b",
+    "slug": "hydropower-project-threatens-one-of-india-s-richest-biodiversity-hotspot-09bf2b",
+    "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+    "excerpt": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+    "bodyHtml": "<p>A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.</p>",
+    "hasFullContent": false,
+    "category": "science",
+    "source": "BBC Science",
+    "sourceLang": "en",
+    "author": "BBC Science",
+    "publishedAt": "2026-12-21T23:06:49.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "India",
+      "countryCode": "IN",
+      "lat": 20.59,
+      "lon": 78.96,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Hydropower project threatens one of India's richest biodiversity hotspots",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "why-canada-is-asking-citizens-to-keep-cash-on-hand-5c8e64",
+    "slug": "why-canada-is-asking-citizens-to-keep-cash-on-hand-5c8e64",
+    "title": "Why Canada is asking citizens to keep cash on hand",
+    "excerpt": "New cyber-attack preparedness guidelines in Canada have sparked a conversation  on how to best be ready for possible AI-enabled attacks.",
+    "bodyHtml": "<p>New cyber-attack preparedness guidelines in Canada have sparked a conversation  on how to best be ready for possible AI-enabled attacks.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-21T23:02:47.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Canada",
+      "countryCode": "CA",
+      "lat": 56.13,
+      "lon": -106.35,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Why Canada is asking citizens to keep cash on hand",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "us-congress-passes-ai-chip-export-restrictions-in-wake-of-nvidia-scandal-1ee2b4",
+    "slug": "us-congress-passes-ai-chip-export-restrictions-in-wake-of-nvidia-scandal-1ee2b4",
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "excerpt": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+    "bodyHtml": "<p>Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-21T22:52:24.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "israel-s-new-government-is-facing-massive-protests-and-violence-4aebc6",
+    "slug": "israel-s-new-government-is-facing-massive-protests-and-violence-4aebc6",
+    "title": "Israel's new government is facing massive protests and violence",
+    "excerpt": "Israel braces for further unrest as anti-government protests turn violent, with clashes exposing deepening divisions over the country's new coalition.",
+    "bodyHtml": "<p>Israel braces for further unrest as anti-government protests turn violent, with clashes exposing deepening divisions over the country's new coalition.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NPR World",
+    "sourceLang": "en",
+    "author": "Daniel Estrin",
+    "publishedAt": "2026-12-21T22:51:28.000Z",
+    "image": null,
+    "originalUrl": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Israel",
+      "countryCode": "IL",
+      "lat": 31.05,
+      "lon": 34.85,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Israel's new government is facing massive protests and violence",
+        "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence"
+      }
+    }
+  },
+  {
+    "id": "israeli-strikes-in-gaza-kill-seven-health-officials-say-after-eisenkot-m-7f0886",
+    "slug": "israeli-strikes-in-gaza-kill-seven-health-officials-say-after-eisenkot-m-7f0886",
+    "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+    "excerpt": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+    "bodyHtml": "<p>Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-21T22:44:35.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Gaza",
+      "countryCode": "PS",
+      "lat": 31.5,
+      "lon": 34.47,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "congress-just-took-the-ai-chip-war-against-china-into-its-own-hands-15c463",
+    "slug": "congress-just-took-the-ai-chip-war-against-china-into-its-own-hands-15c463",
+    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+    "excerpt": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+    "bodyHtml": "<p>Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.</p>",
+    "hasFullContent": false,
+    "category": "technology",
+    "source": "WIRED",
+    "sourceLang": "en",
+    "author": "Paresh Dave",
+    "publishedAt": "2026-12-21T21:52:38.000Z",
+    "image": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
+    "originalUrl": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "China",
+      "countryCode": "CN",
+      "lat": 35.86,
+      "lon": 104.2,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+        "sourceUrl": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
+      }
+    }
+  },
+  {
+    "id": "famine-threatens-south-sudan-as-millions-face-worsening-hunger-6fe136",
+    "slug": "famine-threatens-south-sudan-as-millions-face-worsening-hunger-6fe136",
+    "title": "Famine threatens South Sudan as millions face worsening hunger",
+    "excerpt": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
+    "bodyHtml": "<p>A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-21T21:41:29.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Sudan",
+      "countryCode": "SD",
+      "lat": 12.86,
+      "lon": 30.22,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Famine threatens South Sudan as millions face worsening hunger",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "venezuela-s-jailed-dissidents-absent-from-christmas-celebrations-0144e7",
+    "slug": "venezuela-s-jailed-dissidents-absent-from-christmas-celebrations-0144e7",
+    "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+    "excerpt": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
+    "bodyHtml": "<p>Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-21T21:37:11.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Venezuela",
+      "countryCode": "VE",
+      "lat": 6.4,
+      "lon": -66.6,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes-23cb07",
+    "slug": "israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes-23cb07",
+    "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+    "excerpt": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
+    "bodyHtml": "<p>Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-21T21:21:22.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Jerusalem",
+      "countryCode": "IL",
+      "lat": 31.77,
+      "lon": 35.21,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "four-people-killed-in-drone-attack-on-iraq-highway-d2902c",
+    "slug": "four-people-killed-in-drone-attack-on-iraq-highway-d2902c",
+    "title": "Four people killed in drone attack on Iraq highway",
+    "excerpt": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
+    "bodyHtml": "<p>At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-21T21:05:29.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Iraq",
+      "countryCode": "IQ",
+      "lat": 33.22,
+      "lon": 43.68,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Four people killed in drone attack on Iraq highway",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage-e2064b",
+    "slug": "robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage-e2064b",
+    "title": "Robots build solar farms as US solar power growth faces labor shortage",
+    "excerpt": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+    "bodyHtml": "<p>Total US solar power installations are expected to double in the next five years—and many companies are already using robots to help build new solar farms along the way.</p>\n<p>One such company, <a href=\"https://maxrobotics.ai/about\">Maximo Robotics</a>, has deployed a construction <a href=\"https://arstechnica.com/tag/physical-ai/\">physical AI</a> platform that enables large tracked robots with industrial robotic arms to automatically pick up and place heavy solar panels in rows for final installation. Such robots have supposedly helped boost manual installation rates per worker-shift hour by 2.5 times, as they allow human workers to mainly focus on attaching the panels that have been placed.</p>\n<p>“We’ve had hybrid production robot days with an operator attaching the module where we’re over 600 modules per day per robot,” said <a href=\"https://www.linkedin.com/in/chrisshelton1\">Chris Shelton</a>, CEO and co-founder of Maximo Robotics, in an interview with Ars. “We can do that with one crew member supporting the robot.”</p><p><a href=\"https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/#comments\">Comments</a></p>",
+    "hasFullContent": true,
+    "category": "technology",
+    "source": "Ars Technica",
+    "sourceLang": "en",
+    "author": "Jeremy Hsu",
+    "publishedAt": "2026-12-21T20:29:59.000Z",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
+    "originalUrl": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Robots build solar farms as US solar power growth faces labor shortage",
+        "sourceUrl": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
+      }
+    }
+  },
+  {
+    "id": "spain-s-traffic-authority-hit-by-cyberattack-services-disrupted-e6d153",
+    "slug": "spain-s-traffic-authority-hit-by-cyberattack-services-disrupted-e6d153",
+    "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+    "excerpt": "Authority says citizens' information was protected, just days after a cyberattack on Spain's rail operator.",
+    "bodyHtml": "<p>Authority says citizens' information was protected, just days after a cyberattack on Spain's rail operator.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-21T20:27:31.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Spain",
+      "countryCode": "ES",
+      "lat": 40.46,
+      "lon": -3.75,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Spain’s traffic authority hit by cyberattack, services disrupted",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "israel-boosts-security-around-minister-amid-right-wing-protests-36f0fd",
+    "slug": "israel-boosts-security-around-minister-amid-right-wing-protests-36f0fd",
+    "title": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
+    "excerpt": "Yair Golan, the new police minister, faces “credible threats” of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and they have turned violent.",
+    "bodyHtml": "<p>Yair Golan, the new police minister, faces “credible threats” of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and they have turned violent.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Aaron Boxerman",
+    "publishedAt": "2026-12-21T20:26:17.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-israel-protests-001-bzfk/21int-israel-protests-001-bzfk-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Israel",
+      "countryCode": "IL",
+      "lat": 31.05,
+      "lon": 34.85,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
+        "sourceUrl": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html"
+      }
+    }
+  },
+  {
+    "id": "survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning-5ad3f5",
+    "slug": "survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning-5ad3f5",
+    "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+    "excerpt": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.",
+    "bodyHtml": "<p>Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-21T19:35:52.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Sudan",
+      "countryCode": "SD",
+      "lat": 12.86,
+      "lon": 30.22,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+        "sourceUrl": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "thousands-without-power-in-northwest-us-as-winter-storm-threatens-christ-36ad2b",
+    "slug": "thousands-without-power-in-northwest-us-as-winter-storm-threatens-christ-36ad2b",
+    "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+    "excerpt": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+    "bodyHtml": "<p>More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.</p>",
+    "hasFullContent": false,
+    "category": "science",
+    "source": "BBC Science",
+    "sourceLang": "en",
+    "author": "BBC Science",
+    "publishedAt": "2026-12-21T19:12:03.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "iran-s-military-has-seized-the-country-s-oil-wealth-to-fund-a-war-machin-c95124",
+    "slug": "iran-s-military-has-seized-the-country-s-oil-wealth-to-fund-a-war-machin-c95124",
+    "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+    "excerpt": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
+    "bodyHtml": "<p>An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Yeganeh Torbati",
+    "publishedAt": "2026-12-21T17:47:53.000Z",
+    "image": "https://static01.nyt.com/images/2026/11/11/multimedia/00int-Iran-Budget-mfqz/00int-Iran-Budget-mfqz-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Iran",
+      "countryCode": "IR",
+      "lat": 32.43,
+      "lon": 53.69,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+        "sourceUrl": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html"
+      }
+    }
+  },
+  {
+    "id": "accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher--d114c7",
+    "slug": "accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher--d114c7",
+    "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+    "excerpt": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
+    "bodyHtml": "<p>Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.</p>",
+    "hasFullContent": false,
+    "category": "technology",
+    "source": "WIRED",
+    "sourceLang": "en",
+    "author": "Andy Greenberg",
+    "publishedAt": "2026-12-21T16:23:31.000Z",
+    "image": "https://media.wired.com/photos/6b2951c335de1bf6a27a2c11/master/pass/Security_Suspected%20ShinyHunters%20Hacker%20Accused%20of%20Hiring%20a%20Hitman%20to%20Kill%20a%20Top%20Security%20Researcher_v1.png.jpg",
+    "originalUrl": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Austin",
+      "countryCode": "US",
+      "lat": 30.27,
+      "lon": -97.74,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
+        "sourceUrl": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/"
+      }
+    }
+  },
+  {
     "id": "malaysia-s-former-badminton-world-champion-soh-wooi-yik-ties-knot-a-week-113798",
     "slug": "malaysia-s-former-badminton-world-champion-soh-wooi-yik-ties-knot-a-week-113798",
     "title": "Malaysia’s former badminton world champion Soh Wooi Yik ties knot a week after his retirement announcement",
@@ -58,35 +551,6 @@
     }
   },
   {
-    "id": "israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida-0c4c0a",
-    "slug": "israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida-0c4c0a",
-    "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
-    "excerpt": "Observers label Eisenkot's visit a photo op, but the stakes are high amid falling US support for Israel.",
-    "bodyHtml": "<p>Observers label Eisenkot's visit a photo op, but the stakes are high amid falling US support for Israel.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-21T13:13:56.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Israel",
-      "countryCode": "IL",
-      "lat": 31.05,
-      "lon": 34.85,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "european-investigators-to-help-serbia-establish-cause-of-deadly-explosio-143a2e",
     "slug": "european-investigators-to-help-serbia-establish-cause-of-deadly-explosio-143a2e",
     "title": "European investigators to help Serbia establish cause of deadly explosion",
@@ -112,35 +576,6 @@
       "evidence": {
         "text": "European investigators to help Serbia establish cause of deadly explosion",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
-    "id": "us-braces-for-storm-that-could-bring-christmas-travel-disruption-36ad2b",
-    "slug": "us-braces-for-storm-that-could-bring-christmas-travel-disruption-36ad2b",
-    "title": "US braces for storm that could bring Christmas travel disruption",
-    "excerpt": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-    "bodyHtml": "<p>Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-21T12:46:25.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "US braces for storm that could bring Christmas travel disruption",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
       }
     }
   },
@@ -290,60 +725,31 @@
     }
   },
   {
-    "id": "iran-s-military-has-seized-the-country-s-oil-wealth-to-fund-a-war-machin-c95124",
-    "slug": "iran-s-military-has-seized-the-country-s-oil-wealth-to-fund-a-war-machin-c95124",
-    "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-    "excerpt": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
-    "bodyHtml": "<p>An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.</p>",
+    "id": "how-a-singing-shark-canceled-by-the-kennedy-center-resurfaced-ec52d5",
+    "slug": "how-a-singing-shark-canceled-by-the-kennedy-center-resurfaced-ec52d5",
+    "title": "How a Singing Shark Canceled by the Kennedy Center Resurfaced",
+    "excerpt": "Two years after a major setback, “Finn” is getting a full-scale Off Broadway production at Atlantic Theater Company in New York.",
+    "bodyHtml": "<p>Two years after a major setback, “Finn” is getting a full-scale Off Broadway production at Atlantic Theater Company in New York.</p>",
     "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
+    "category": "culture",
+    "source": "NYT Arts",
     "sourceLang": "en",
-    "author": "Yeganeh Torbati",
-    "publishedAt": "2026-12-21T10:10:48.000Z",
-    "image": "https://static01.nyt.com/images/2026/11/11/multimedia/00int-Iran-Budget-mfqz/00int-Iran-Budget-mfqz-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+    "author": "Michael Paulson",
+    "publishedAt": "2026-12-21T10:02:02.000Z",
+    "image": null,
+    "originalUrl": "https://www.nytimes.com/2026/12/21/theater/finn-musical-kennedy-center-atlantic-theater.html",
     "readingTime": 1,
     "featured": false,
     "location": {
-      "label": "Iran",
-      "countryCode": "IR",
-      "lat": 32.43,
-      "lon": 53.69,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-        "sourceUrl": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html"
-      }
-    }
-  },
-  {
-    "id": "3-people-survive-u-s-strike-on-boat-in-eastern-pacific-2e370a",
-    "slug": "3-people-survive-u-s-strike-on-boat-in-eastern-pacific-2e370a",
-    "title": "3 people survive U.S. strike on boat in Eastern Pacific",
-    "excerpt": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"headlineaudio\">\n      <article id=\"resnx-s1-10052336\" aria-label=\"audio-module\"><div>\n      <h4>3 people survive U.S. strike on boat in Eastern Pacific</h4>\n   \n\n   \n    <div>\n        <ul>\n                <li><a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://ondemand.npr.org/anon.npr-mp3/npr/me/2026/12/20261221_me_3_people_survive_u.s._strike_on_boat_in_eastern_pacific.mp3?t=progseg&e=nx-s1-6063730&p=3&seg=13&d=156&size=2507800&sc=siteplayer&aw_0_1st.playerid=siteplayer\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_download&quot;,&quot;storyId&quot;:&quot;nx-s1-6086968&quot;,&quot;mediaId&quot;:&quot;nx-s1-10052336&quot;,&quot;title&quot;:&quot;3 people survive U.S. strike on boat in Eastern Pacific&quot;,&quot;type&quot;:&quot;ondemand&quot;}\"><svg><use href=\"#icon-download\" /></svg><b>Download</b></a>\n                </li>\n\n                <li>\n                    \n\n                    <p>\n                        <label>\n                            <svg><use href=\"#icon-embed\" /></svg>\n                            <b>Embed</b>\n                            \n                        </label>\n\n                        <b>\n                            <code><b>&lt;</b>iframe src=\"https://www.npr.org/player/embed/nx-s1-6086968/nx-s1-10052336\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\"&gt;</code>\n                        </b>\n\n                    </p>\n                </li>\n\n        </ul>\n    </div>\n</div>\n</article>\n</div><div id=\"storytext\">\n      <p>Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"</p>   \n</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "NPR World",
-    "sourceLang": "en",
-    "author": "Carrie Kahn",
-    "publishedAt": "2026-12-21T09:51:22.000Z",
-    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-    "originalUrl": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
+      "label": "New York",
       "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
+      "lat": 40.71,
+      "lon": -74.01,
+      "precision": "city",
       "method": "text-match",
       "evidence": {
-        "text": "3 people survive U.S. strike on boat in Eastern Pacific",
-        "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific"
+        "text": "Two years after a major setback, “Finn” is getting a full-scale Off Broadway production at Atlantic Theater Company in New York.",
+        "sourceUrl": "https://www.nytimes.com/2026/12/21/theater/finn-musical-kennedy-center-atlantic-theater.html"
       }
     }
   },
@@ -555,16 +961,16 @@
     "slug": "chinese-sea-goddess-flies-to-thailand-as-vip-passenger-with-her-own-boar-331bf9",
     "title": "Chinese sea goddess flies to Thailand as VIP passenger with her own boarding pass",
     "excerpt": "A statue of Mazu, the Chinese goddess of the sea, flew from Xiamen to Bangkok on Friday last week with her own boarding pass, issued under the birth name of the woman believed to have become the deity.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tA statue of Mazu, the Chinese goddess of the sea, flew from Xiamen to Bangkok on Friday last week with her own boarding pass, issued under the birth name of the woman believed to have become the deity.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The statue, brought from Mazu's ancestral temple on Meizhou Island in China's Fujian Province, traveled on Xiamen Airlines flight MF853 in seat 11A with a boarding pass reading \"LIN MO,\" the original name of the woman revered as Mazu, <em>Khaosod English</em> reported.</p><p>In a social media post, the airline called Mazu a \"special passenger\" and said she received VIP treatment, including fast-track customs clearance, a dedicated boarding pass and a reinforced cabin setup to keep her safe during the flight.</p><p>\"Over 300 years ago, her story sailed to Thailand. Today, she flies,\" the airline said, describing the trip as a chance to turn its flights into a \"mobile cultural exhibition hall\" that highlights ties forged along the ancient Maritime Silk Road.</p><p>The roughly 2,190-kilometer flight takes about three and a half hours, aviation news site <em>AeroTime</em> reported.</p><p>The six-day visit is held under the theme \"China-Thailand Family: A New Golden 50 Years,\" a nod to a new half-century in relations after the two countries marked 50 years of diplomatic ties in 2025.</p><p>It is the statue's second trip to Thailand. The first, in November 2019, was made to Bangkok via a Boeing 787 Dreamliner with a row of three seats removed to make room for Mazu and two smaller guardian figures that traditionally travel with her.</p><p>Mazu is a frequent flier with Xiamen Airlines. In 2017, she and her two guardians flew business class from Xiamen to Kuala Lumpur at the start of her first Southeast Asian tour, and in March 2025, two Mazu statues flew to Taiwan with boarding passes also issued under the name Lin Mo, <em>AeroTime</em> said.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"A statue of Mazu, the Chinese goddess of the sea, aboard Xiamen Airlines flight MF853 from Xiamen to Bangkok on Dec. 18, 2026. Photo courtesy of Xiamen Airlines\" data-natural-h=\"900\" data-natural-width=\"1500\" src=\"https://vcdn1-english.vnecdn.net/2026/12/21/mazu-boarding-pass-thumb-1500x-8149-7603-1797838336.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=sWEZ8Wp7m1VktvXboWuN-Q\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/21/mazu-boarding-pass-thumb-1500x-8149-7603-1797838336.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=sWEZ8Wp7m1VktvXboWuN-Q\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/21/mazu-boarding-pass-thumb-1500x-8149-7603-1797838336.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=sWEZ8Wp7m1VktvXboWuN-Q\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/21/mazu-boarding-pass-thumb-1500x-8149-7603-1797838336.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=sWEZ8Wp7m1VktvXboWuN-Q\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>A statue of Mazu, the Chinese goddess of the sea, aboard Xiamen Airlines flight MF853 from Xiamen to Bangkok on Dec. 18, 2026. Photo courtesy of Xiamen Airlines</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>In Bangkok, Governor Chadchart Sittipunt opened the event on Saturday and paid respects to the deity at the headquarters of the Teochew Association of Thailand, which co-hosts the visit with the Meizhou Mazu Ancestral Temple and the Thai-Chinese Chamber of Commerce, <em>Xinhua</em> reported.</p><p>Chadchart said Mazu culture is a treasured part of Chinese heritage, embodying virtue, kindness and great love long rooted among overseas Chinese and Thais of Chinese descent, and that Bangkok has long blended Thai and Chinese culture into daily life.</p><p>On Sunday last week, the statue was carried through Bangkok's Chinatown in a procession of about 2 kilometers presided over by Chadchart, starting from the Thian Fah Foundation Hospital and winding along Yaowarat and Charoen Krung roads, Thai news site <em>MGR Online</em> reported.</p><p>Monday is the last day of public worship at the association, and the statue is due to return to China on Tuesday, the Bangkok Metropolitan Administration said in a statement carried by <em>Xinhua</em>.</p><p>Lin Mo was a young woman from Meizhou Island said to have lived in the 10th century and died trying to rescue shipwreck victims.</p><p>Revered as a protector of sailors, fishermen and travelers, she has more than 300 million followers worldwide, according to a Chinese state media estimate.</p><p>Her following reached Thailand with Chinese migrants who prayed to her for safe passage on their voyages from southern China, and many Thai-Chinese communities trace their ancestry to such crossings, <em>Khaosod English</em> reported. Numerous shrines to Mazu now stand across the country.</p><p>Mazu beliefs and customs were inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2009.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
+    "bodyHtml": "<p>A statue of Mazu, the Chinese goddess of the sea, flew from Xiamen to Bangkok on Friday last week with her own boarding pass, issued under the birth name of the woman believed to have become the deity.</p>",
+    "hasFullContent": false,
     "category": "world",
     "source": "VnExpress International",
     "sourceLang": "en",
     "author": "VnExpress International",
     "publishedAt": "2026-12-21T07:39:08.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/21/mazuboardingpassthumb1500x900-5088-4879-1797838336.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=08ESD2Ark1epqWOefOjGYw",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/21/mazuboardingpassthumb1500x900-5088-4879-1797838336.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=T_OQYH6ELno8gLnuS2xdZQ",
     "originalUrl": "https://e.vnexpress.net/news/news/chinese-sea-goddess-flies-to-thailand-as-vip-passenger-with-her-own-boarding-pass-5158484.html",
-    "readingTime": 3,
+    "readingTime": 1,
     "featured": false,
     "location": {
       "label": "Thailand",
@@ -841,35 +1247,6 @@
     }
   },
   {
-    "id": "us-senate-passes-chip-export-controls-amid-nvidia-scandal-af2842",
-    "slug": "us-senate-passes-chip-export-controls-amid-nvidia-scandal-af2842",
-    "title": "US Senate passes chip export controls amid Nvidia scandal",
-    "excerpt": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
-    "bodyHtml": "<p>The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-21T01:46:28.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "US Senate passes chip export controls amid Nvidia scandal",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai-53b50c",
     "slug": "in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai-53b50c",
     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -895,64 +1272,6 @@
       "evidence": {
         "text": "In India, astrology apps have overtaken dating apps, with a boost from AI",
         "sourceUrl": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
-      }
-    }
-  },
-  {
-    "id": "hezbollah-chief-naim-qassem-says-10-000-killed-by-israel-03ff89",
-    "slug": "hezbollah-chief-naim-qassem-says-10-000-killed-by-israel-03ff89",
-    "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-    "excerpt": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
-    "bodyHtml": "<p>Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-21T00:51:23.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Israel",
-      "countryCode": "IL",
-      "lat": 31.05,
-      "lon": 34.85,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "drug-carrying-drones-leave-india-s-punjab-gripped-by-fear-and-addiction-c9413b",
-    "slug": "drug-carrying-drones-leave-india-s-punjab-gripped-by-fear-and-addiction-c9413b",
-    "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-    "excerpt": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-    "bodyHtml": "<p>As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-21T00:12:22.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8ad7/live/c531a1d0-fd19-11f1-83aa-1be806eb3ef7.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "India",
-      "countryCode": "IN",
-      "lat": 20.59,
-      "lon": 78.96,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss"
       }
     }
   },
@@ -1798,35 +2117,6 @@
     }
   },
   {
-    "id": "china-s-biggest-automaker-byd-sues-jaguar-land-rover-in-uk-to-defend-rig-5365c4",
-    "slug": "china-s-biggest-automaker-byd-sues-jaguar-land-rover-in-uk-to-defend-rig-5365c4",
-    "title": "China’s biggest automaker BYD sues Jaguar Land Rover in UK to defend right to sell Ti7 SUV",
-    "excerpt": "BYD, China's largest automaker, has sued Jaguar Land Rover (JLR) in the U.K. over an intellectual property dispute that prompted a ban on sales of its premium new energy SUV in Europe.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/business/companies/china-s-biggest-automaker-byd-sues-jaguar-land-rover-in-uk-to-defend-right-to-sell-ti7-suv-5157869.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tBYD, China's largest automaker, has sued Jaguar Land Rover (JLR) in the U.K. over an intellectual property dispute that prompted a ban on sales of its premium new energy SUV in Europe.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The Shenzhen-based company filed the case in the Patents Court, part of the U.K.’s High Court, seeking to invalidate Jaguar Land Rover’s design rights for its Defender sport utility vehicle, BYD said in a statement to the <em>South China Morning Post.</em></p><p>The move follows a Dutch court ruling that barred sales of BYD's seven-seater Ti7 SUV in the EU until a European case is resolved, after finding that its design infringed on that of Jaguar Land Rover best-selling Defender.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"BYD Ti 7. Photo via Wikipedia/JustAnotherCarDesigner\" data-natural-h=\"900\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/19/Fangchengbao-Ti7-004-179765073-5902-8211-1797650877.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=zeQJG_DgjAcG1-pKkSq3fg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/19/Fangchengbao-Ti7-004-179765073-5902-8211-1797650877.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=zeQJG_DgjAcG1-pKkSq3fg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/19/Fangchengbao-Ti7-004-179765073-5902-8211-1797650877.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=zeQJG_DgjAcG1-pKkSq3fg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/19/Fangchengbao-Ti7-004-179765073-5902-8211-1797650877.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=zeQJG_DgjAcG1-pKkSq3fg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>BYD Ti 7. Photo via Wikipedia/JustAnotherCarDesigner</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>BYD's filing came after Jaguar Land Rover, a unit of Tata Motors, sent the Chinese company a cease-and-desist letter over plans to sell ⁠the Ti7 in Britain, sources familiar with the matter told <em>Reuters.</em></p><p>\"BYD categorically rejects any suggestion that the BYD Ti7 infringes Jaguar Land Rover’s intellectual property rights,\" BYD said in a statement. \"We have consistently stated that we would pursue every legal avenue available to defend our position.\"</p><p>Jaguar Land Rover defended its products. \"Jaguar Land Rover continues to invest in creativity and innovation,\" the company said in a statement. \"We ‌protect ⁠our intellectual property and take legal action when necessary.\"</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Jaguar Land Rover Defender. Photo via Wikipedia/Damian B Oh\" data-natural-h=\"741\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/19/land-rover-defender-d40-se-l-1-5895-1145-1797650877.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=hPreEwBFtbqOefz7celPCQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/19/land-rover-defender-d40-se-l-1-5895-1145-1797650877.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=hPreEwBFtbqOefz7celPCQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/19/land-rover-defender-d40-se-l-1-5895-1145-1797650877.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=hPreEwBFtbqOefz7celPCQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/19/land-rover-defender-d40-se-l-1-5895-1145-1797650877.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=hPreEwBFtbqOefz7celPCQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Jaguar Land Rover Defender. Photo via Wikipedia/Damian B Oh</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>The dispute is the first intellectual property battle between a Chinese automaker and a European rival as Chinese carmakers expand aggressively into Europe.</p><p>Established automakers have long accused Chinese rivals of copying vehicle designs, ⁠although few such allegations have been proven in court.</p><p>In 2005, General Motors and China's Chery settled a dispute over the Chery QQ, which the U.S. automaker alleged was a copy of its Chevrolet ⁠Spark.</p><p>Jaguar Land Rover launched its European intellectual property case earlier this year after BYD announced on its U.K. website that the Ti7 was available to order, with deliveries starting in January ⁠2027.</p><p>BYD has expanded rapidly in Europe since launching sales in late 2022. It has outsold Ford, Tesla and Nissan in the region so far this year, according to data from European auto industry group ACEA.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress Business",
-    "sourceLang": "en",
-    "author": "VnExpress Business",
-    "publishedAt": "2026-12-20T01:12:00.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/19/fangchengbao-ti7-1797650835-8373-1797650877.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=BYMEpfThpYK2oskZPml1XQ",
-    "originalUrl": "https://e.vnexpress.net/news/business/companies/china-s-biggest-automaker-byd-sues-jaguar-land-rover-in-uk-to-defend-right-to-sell-ti7-suv-5157869.html",
-    "readingTime": 2,
-    "featured": false,
-    "location": {
-      "label": "China",
-      "countryCode": "CN",
-      "lat": 35.86,
-      "lon": 104.2,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "China’s biggest automaker BYD sues Jaguar Land Rover in UK to defend right to sell Ti7 SUV",
-        "sourceUrl": "https://e.vnexpress.net/news/business/companies/china-s-biggest-automaker-byd-sues-jaguar-land-rover-in-uk-to-defend-right-to-sell-ti7-suv-5157869.html"
-      }
-    }
-  },
-  {
     "id": "jordan-to-execute-three-men-for-deadly-church-attack-state-media-say-deb6ea",
     "slug": "jordan-to-execute-three-men-for-deadly-church-attack-state-media-say-deb6ea",
     "title": "Jordan to execute three men for deadly church attack, state media say",
@@ -2121,14 +2411,14 @@
     "slug": "wait-wait-for-december-19-2026-with-not-my-job-guest-freida-pinto-328d8b",
     "title": "'Wait Wait' for December 19, 2026: With Not My Job guest Freida Pinto",
     "excerpt": "This week, Wait Wait is live in Chicago with host Peter Sagal, guest judge and scorekeeper Bill Kurtis, special guest Freida Pinto and panelists Shantira Jackson  , Tom Papa, and Sureni Weerasekera",
-    "bodyHtml": "<p>This week, Wait Wait is live in Chicago with host Peter Sagal, guest judge and scorekeeper Bill Kurtis, special guest Freida Pinto and panelists Shantira Jackson  , Tom Papa, and Sureni Weerasekera</p>",
-    "hasFullContent": false,
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"headlineaudio\">\n      <article id=\"resnx-s1-10051282\" aria-label=\"audio-module\"><div>\n      <h4>‘Wait Wait’ for December 19, 2026: With Not My Job guest Freida Pinto</h4>\n   \n\n   \n    <div>\n            <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/transcripts/g-s1-160346\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_click_transcript&quot;,&quot;storyId&quot;:&quot;g-s1-160346&quot;,&quot;mediaId&quot;:&quot;nx-s1-10051282&quot;,&quot;title&quot;:&quot;&#39;Wait Wait&#39; for December 19, 2026: With Not My Job guest Freida Pinto&quot;,&quot;type&quot;:&quot;ondemand&quot;}\">\n                <svg><use href=\"#icon-transcript\" /></svg>\n                <b>Transcript</b>\n            </a>\n        <ul>\n                <li><a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://ondemand.npr.org/anon.npr-mp3/npr/specials/2026/12/20261219_specials_wait_wait_for_december_19_2026_with_not_my_job_guest_freida_pinto.mp3?t=fullprog&e=g-s1-160388&p=35&seg=0&d=2710&size=43368324&sc=siteplayer&aw_0_1st.playerid=siteplayer\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_download&quot;,&quot;storyId&quot;:&quot;g-s1-160346&quot;,&quot;mediaId&quot;:&quot;nx-s1-10051282&quot;,&quot;title&quot;:&quot;&#39;Wait Wait&#39; for December 19, 2026: With Not My Job guest Freida Pinto&quot;,&quot;type&quot;:&quot;ondemand&quot;}\"><svg><use href=\"#icon-download\" /></svg><b>Download</b></a>\n                </li>\n\n                <li>\n                    \n\n                    <p>\n                        <label>\n                            <svg><use href=\"#icon-embed\" /></svg>\n                            <b>Embed</b>\n                            \n                        </label>\n\n                        <b>\n                            <code><b>&lt;</b>iframe src=\"https://www.npr.org/player/embed/g-s1-160346/nx-s1-10051282\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\"&gt;</code>\n                        </b>\n\n                    </p>\n                </li>\n\n                <li>\n                  <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/transcripts/g-s1-160346\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_click_transcript&quot;,&quot;storyId&quot;:&quot;g-s1-160346&quot;,&quot;mediaId&quot;:&quot;nx-s1-10051282&quot;,&quot;title&quot;:&quot;&#39;Wait Wait&#39; for December 19, 2026: With Not My Job guest Freida Pinto&quot;,&quot;type&quot;:&quot;ondemand&quot;}\">\n                    <svg><use href=\"#icon-transcript\" /></svg>\n                    <b>Transcript</b>\n                  </a>\n                </li>\n        </ul>\n    </div>\n</div>\n</article>\n</div><div id=\"storytext\">\n      <div id=\"resg-s1-160348\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg\" alt=\"Freida Pinto attends the Opening Night screening of &quot;HWJN&quot; at the Red Sea International Film Festival 2023 on November 30, 2023 in Jeddah, Saudi Arabia. (Photo by Tim P. Whitby/Getty Images for The Red Sea International Film Festival)\" fetchpriority=\"high\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Freida Pinto attends the Opening Night screening of \"HWJN\" at the Red Sea International Film Festival 2023 on November 30, 2023 in Jeddah, Saudi Arabia. (Photo by Tim P. Whitby/Getty Images for The Red Sea International Film Festival)\n                <b aria-label=\"Image credit\">\n                    \n                    Tim P. Whitby/Getty Images\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Tim P. Whitby/Getty Images\n        \n    </span>\n</p></div>\n   </div>\n   <p>This week's show was recorded in Chicago with host Peter Sagal, guest judge and scorekeeper Bill Kurtis, Not My Job guest Freida Pinto and panelists Shantira Jackson, Tom Papa, and Sureni Weerasekera. Click the audio link above to hear the whole show.</p>   <p><strong>Who's Bill This Time</strong></p>   <p>Dunesday is Here!; The Strategic Defense Monument; Benefits of Being Bootylicious</p>   <p><strong>Panel Questions</strong></p>   <p>A Four-legged Advisor</p>   <p><strong>Bluff The Listener</strong></p>   <p>Our panelists tell three stories about stores trying to attract customers, only one of which is true</p>   <p><strong>Not My Job: Award-winning actor Freida Pinto joins us to talk about <em>Unaccustomed Earth</em> and very rich dogs</strong></p>   <p>Peter talks to Freida Pinto, star of <em>Slumdog Millionaire</em> and the new series <em>Unaccustomed Earth</em>. Freida plays our game called, \"Slumdog Millionaire, meet some dog millionaires.\" Three questions about rich dogs</p>   \n   <p><strong>Panel Questions</strong></p>   <p>Be A Good Party Guest S'il Vous Plait; Girl Dinner Goes Pro</p>   <p><strong>Limericks</strong></p>   <p>Bill Kurtis reads three news-related limericks: The Must Have Gift for Dad's This Seaon; Mile High Beauty Myths; A Houseguest Gets Too Organized</p>   <p><strong>Lightning Fill In The Blank</strong></p>   <p>All the news we couldn't fit anywhere else</p>   <p><strong>Predictions</strong></p>   <p>Our panelists predict, what will be the biggest Christmas gift of 2026?<br></p>\n</div></DIV>",
+    "hasFullContent": true,
     "category": "culture",
     "source": "NPR Culture",
     "sourceLang": "en",
     "author": "NPR Culture",
     "publishedAt": "2026-12-19T17:30:00.000Z",
-    "image": null,
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fe3%2F86b327fd40c8ab3640d98a15c0ef%2Fwait-wait-template-1.jpg",
     "originalUrl": "https://www.npr.org/2026/12/19/g-s1-160346/wait-wait-for-december-19-2026-with-not-my-job-guest-freida-pinto",
     "readingTime": 1,
     "featured": false,
@@ -2142,35 +2432,6 @@
       "evidence": {
         "text": "This week, Wait Wait is live in Chicago with host Peter Sagal, guest judge and scorekeeper Bill Kurtis, special guest Freida Pinto and panelists Shantira Jackson  , Tom Papa, and Sureni Weerasekera",
         "sourceUrl": "https://www.npr.org/2026/12/19/g-s1-160346/wait-wait-for-december-19-2026-with-not-my-job-guest-freida-pinto"
-      }
-    }
-  },
-  {
-    "id": "gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike-a37bd5",
-    "slug": "gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike-a37bd5",
-    "title": "Gaza family mourns mother and daughter killed in Israeli strike",
-    "excerpt": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
-    "bodyHtml": "<p>A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-19T17:20:20.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Gaza",
-      "countryCode": "PS",
-      "lat": 31.5,
-      "lon": 34.47,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Gaza family mourns mother and daughter killed in Israeli strike",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss"
       }
     }
   },
@@ -2200,35 +2461,6 @@
       "evidence": {
         "text": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
-    "id": "jerusalem-daily-israel-tightens-grip-on-occupied-west-bank-f2246d",
-    "slug": "jerusalem-daily-israel-tightens-grip-on-occupied-west-bank-f2246d",
-    "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-    "excerpt": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
-    "bodyHtml": "<p>Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-19T15:11:58.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Jerusalem",
-      "countryCode": "IL",
-      "lat": 31.77,
-      "lon": 35.21,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss"
       }
     }
   },
@@ -2755,35 +2987,6 @@
     }
   },
   {
-    "id": "aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un-4dbfa0",
-    "slug": "aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un-4dbfa0",
-    "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
-    "excerpt": "Chad on 'the front line of the world's largest displacement crisis', UN Refugee Agency official warns.",
-    "bodyHtml": "<p>Chad on 'the front line of the world's largest displacement crisis', UN Refugee Agency official warns.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-18T20:47:38.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Sudan",
-      "countryCode": "SD",
-      "lat": 12.86,
-      "lon": 30.22,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "chinese-chef-liang-jie-cai-who-was-killed-in-subway-attack-remembered-at-9b3776",
     "slug": "chinese-chef-liang-jie-cai-who-was-killed-in-subway-attack-remembered-at-9b3776",
     "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
@@ -2954,35 +3157,6 @@
       "evidence": {
         "text": "5,000 Years of London History in 12 Objects",
         "sourceUrl": "https://www.nytimes.com/2026/12/18/arts/design/london-museum-highlights.html"
-      }
-    }
-  },
-  {
-    "id": "guggenheim-slashes-new-york-staff-after-abu-dhabi-museum-opens-05159b",
-    "slug": "guggenheim-slashes-new-york-staff-after-abu-dhabi-museum-opens-05159b",
-    "title": "Guggenheim Slashes New York Staff After Abu Dhabi Museum Opens",
-    "excerpt": "Nearly 14 percent of New York employees will lose their jobs, affecting 36 people. The Guggenheim’s finances are in precarious shape despite its bet on the Middle East.",
-    "bodyHtml": "<p>Nearly 14 percent of New York employees will lose their jobs, affecting 36 people. The Guggenheim’s finances are in precarious shape despite its bet on the Middle East.</p>",
-    "hasFullContent": false,
-    "category": "culture",
-    "source": "NYT Arts",
-    "sourceLang": "en",
-    "author": "Zachary Small",
-    "publishedAt": "2026-12-18T17:25:36.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18cul-guggenheim-layoff-lwhp/18cul-guggenheim-layoff-lwhp-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/18/arts/design/guggenheim-layoffs-new-york-abu-dhabi-museum.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "New York",
-      "countryCode": "US",
-      "lat": 40.71,
-      "lon": -74.01,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Guggenheim Slashes New York Staff After Abu Dhabi Museum Opens",
-        "sourceUrl": "https://www.nytimes.com/2026/12/18/arts/design/guggenheim-layoffs-new-york-abu-dhabi-museum.html"
       }
     }
   },
@@ -3215,35 +3389,6 @@
       "evidence": {
         "text": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
         "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "ho-chi-minh-city-braces-for-35-c-heat-this-christmas-as-el-nino-intensif-e4db72",
-    "slug": "ho-chi-minh-city-braces-for-35-c-heat-this-christmas-as-el-nino-intensif-e4db72",
-    "title": "Ho Chi Minh City braces for 35 C heat this Christmas as El Nino intensifies",
-    "excerpt": "Intensifying El Nino conditions are expected to bring hot, humid weather to Ho Chi Minh City and southern Vietnam over Christmas, replacing the cooler temperatures seen in previous years.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/news/environment/ho-chi-minh-city-braces-for-35-c-heat-this-christmas-as-el-nino-intensifies-5157650.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tIntensifying El Nino conditions are expected to bring hot, humid weather to Ho Chi Minh City and southern Vietnam over Christmas, replacing the cooler temperatures seen in previous years.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Outdoor temperatures in the city have frequently hit 35–36 Celsius degrees in recent days, with prolonged dry and sweltering conditions leaving commuters uncomfortable.</p><p>Le Dinh Quyet, head of the forecasting division at the Southern Regional Hydro-Meteorological Center, said temperatures in the city have been unusually high since early December, exceeding 35 C on many days.</p><p>Data from Dec. 1 to 15 showed that temperatures were nearly 4 C above the multi-year average.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"People take photos of a Christmas display outside Diamond Plaza shopping mall in Sai Gon Ward under 35 C heat at noon on Dec. 18. Photo by VnExpress/Dinh Van\" data-natural-h=\"574\" data-natural-width=\"1020\" src=\"https://i1-english.vnecdn.net/2026/12/18/1797572105722c7d5e58d534a47911-4699-6186-1797579947.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=gfSQ5XX_f2U70yPjGGmlxg\" data-original-2x=\"https://i1-english.vnecdn.net/2026/12/18/1797572105722c7d5e58d534a47911-4699-6186-1797579947.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=gfSQ5XX_f2U70yPjGGmlxg\" data-original-video=\"\" data-vertical=\"https://i1-english.vnecdn.net/2026/12/18/1797572105722c7d5e58d534a47911-4699-6186-1797579947.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=gfSQ5XX_f2U70yPjGGmlxg\" data-horizontal=\"https://i1-english.vnecdn.net/2026/12/18/1797572105722c7d5e58d534a47911-4699-6186-1797579947.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=gfSQ5XX_f2U70yPjGGmlxg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>People take photos with a Christmas display outside Diamond Plaza shopping mall in HCMC center under 35 C heat at noon on Dec. 18, 2026. Photo by VnExpress/Dinh Van</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Quyet said a cold air mass moving south from northern Vietnam between Dec. 21 and 23 could lower temperatures by 1–2 C before they climb again, potentially exceeding 34 C over Christmas. He noted that these figures are measured in standard meteorological shelters, meaning perceived outdoor temperatures could feel 1–2 C higher.</p><p>The forecast marks a sharp contrast with previous years, when Ho Chi Minh City was typically cooler over Christmas, with lows commonly ranging from 20 C to 24 C and occasionally dipping to 19 C. In early January 2026, the city even recorded temperatures below 18 C, its lowest in a decade, as cold air pushed deep into the south.</p><p>Beyond Christmas, El Nino is forecast to keep southern Vietnam hotter than usual throughout the 2026–2027 dry season. According to the Southern Regional Hydro-Meteorological Center, average temperatures in the region could sit 1–2 C above the multi-year average by January 2027.</p><p>From February to April 2027, above-average temperatures are expected across much of the country, with some areas potentially exceeding the average by more than 2 C. Peak temperatures and the total number of hot days could match or break historical records.</p><p>In southeastern Vietnam, which includes HCMC, hot weather could arrive earlier than usual in February 2027 before intensifying in March and April. High temperatures combined with below-average rainfall could heighten the risk of drought, water shortages, and saltwater intrusion in parts of southern Vietnam.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n            \t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-18T08:00:42.000Z",
-    "image": "https://i1-english.vnecdn.net/2026/12/18/1797572105722c7d5e58d534a47911-8829-4738-1797579947.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=qLjtE24HKoaWkb8mrm5m0A",
-    "originalUrl": "https://e.vnexpress.net/news/news/environment/ho-chi-minh-city-braces-for-35-c-heat-this-christmas-as-el-nino-intensifies-5157650.html",
-    "readingTime": 2,
-    "featured": false,
-    "location": {
-      "label": "Ho Chi Minh City",
-      "countryCode": "VN",
-      "lat": 10.82,
-      "lon": 106.63,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Ho Chi Minh City braces for 35 C heat this Christmas as El Nino intensifies",
-        "sourceUrl": "https://e.vnexpress.net/news/news/environment/ho-chi-minh-city-braces-for-35-c-heat-this-christmas-as-el-nino-intensifies-5157650.html"
       }
     }
   },
@@ -3621,64 +3766,6 @@
       "evidence": {
         "text": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab.\nOne is a wedge-shaped, cold-gas-thruster-equipped party trick with lots of",
         "sourceUrl": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab"
-      }
-    }
-  },
-  {
-    "id": "france-s-far-right-joins-memorial-to-holocaust-survivor-spurring-furor-a990c4",
-    "slug": "france-s-far-right-joins-memorial-to-holocaust-survivor-spurring-furor-a990c4",
-    "title": "France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor",
-    "excerpt": "The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend. But the party refused, igniting a painful debate over antisemitism.",
-    "bodyHtml": "<p>The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend. But the party refused, igniting a painful debate over antisemitism.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Mark Landler",
-    "publishedAt": "2026-12-17T11:37:15.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17france-memorial-tmbf/17france-memorial-tmbf-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "France",
-      "countryCode": "FR",
-      "lat": 46.23,
-      "lon": 2.21,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor",
-        "sourceUrl": "https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html"
-      }
-    }
-  },
-  {
-    "id": "police-search-spain-s-vox-party-offices-as-part-of-eu-probe-into-fraud-2dd1e8",
-    "slug": "police-search-spain-s-vox-party-offices-as-part-of-eu-probe-into-fraud-2dd1e8",
-    "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
-    "excerpt": "The far-right party is being investigated for alleged misappropriation of public funds and forgery.",
-    "bodyHtml": "<p>The far-right party is being investigated for alleged misappropriation of public funds and forgery.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-17T10:58:02.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Spain",
-      "countryCode": "ES",
-      "lat": 40.46,
-      "lon": -3.75,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Police search Spain’s Vox party offices as part of EU probe into fraud",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss"
       }
     }
   },
@@ -4263,35 +4350,6 @@
     }
   },
   {
-    "id": "watch-trying-out-south-korea-s-free-official-ai-chatbot-5815e6",
-    "slug": "watch-trying-out-south-korea-s-free-official-ai-chatbot-5815e6",
-    "title": "Watch: Trying out South Korea's free official AI chatbot",
-    "excerpt": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
-    "bodyHtml": "<p>Seoul correspondent Jake Kwon gives the government-backed &quot;AI for All&quot; service a go.</p>",
-    "hasFullContent": false,
-    "category": "technology",
-    "source": "BBC Technology",
-    "sourceLang": "en",
-    "author": "BBC Technology",
-    "publishedAt": "2026-12-15T23:08:57.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a46e/live/04846050-f920-11f1-a177-cdd300155b36.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "South Korea",
-      "countryCode": "KR",
-      "lat": 35.91,
-      "lon": 127.77,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Watch: Trying out South Korea's free official AI chatbot",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
     "id": "filming-of-beast-games-at-colosseum-in-rome-irks-italian-officials-d03eaf",
     "slug": "filming-of-beast-games-at-colosseum-in-rome-irks-italian-officials-d03eaf",
     "title": "Filming of ‘Beast Games’ at Colosseum in Rome Irks Italian Officials",
@@ -4433,35 +4491,6 @@
       "evidence": {
         "text": "Apple begins shipping Mac Minis assembled in Houston",
         "sourceUrl": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston"
-      }
-    }
-  },
-  {
-    "id": "archaeologists-are-unearthing-a-massive-1-000-year-old-cathedral-in-suda-b984af",
-    "slug": "archaeologists-are-unearthing-a-massive-1-000-year-old-cathedral-in-suda-b984af",
-    "title": "Archaeologists Are Unearthing a Massive 1,000-Year-Old Cathedral in Sudan That May Have Been a Medieval Seat of Christian Power Along the Nile",
-    "excerpt": "After a nearly three-year hiatus imposed by Sudan's civil war, researchers have resumed their excavations of the Great Church of Jesus. Their most recent dig uncovered a large staircase that allowed them to access the cathedral's original floor level for the first time",
-    "bodyHtml": "<p>After a nearly three-year hiatus imposed by Sudan's civil war, researchers have resumed their excavations of the Great Church of Jesus. Their most recent dig uncovered a large staircase that allowed them to access the cathedral's original floor level for the first time</p>",
-    "hasFullContent": false,
-    "category": "culture",
-    "source": "Smithsonian Magazine",
-    "sourceLang": "en",
-    "author": "Smithsonian Magazine",
-    "publishedAt": "2026-12-15T13:15:00.000Z",
-    "image": "https://th-thumbnailer.cdn-si-edu.com/EwFgWbAB3EMgen_4P2JuiL34IA4=/420x240/filters:focal(500x376:501x377)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c2/35/c235b8cf-ddc3-41e7-95fd-0dc315b129f0/hwc-cccwaaad-7a.jpg",
-    "originalUrl": "https://www.smithsonianmag.com/smart-news/archaeologists-are-unearthing-a-massive-1000-year-old-cathedral-in-sudan-a-medieval-seat-of-christian-power-along-the-nile-180990052/",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Sudan",
-      "countryCode": "SD",
-      "lat": 12.86,
-      "lon": 30.22,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Archaeologists Are Unearthing a Massive 1,000-Year-Old Cathedral in Sudan That May Have Been a Medieval Seat of Christian Power Along the Nile",
-        "sourceUrl": "https://www.smithsonianmag.com/smart-news/archaeologists-are-unearthing-a-massive-1000-year-old-cathedral-in-sudan-a-medieval-seat-of-christian-power-along-the-nile-180990052/"
       }
     }
   },
@@ -4953,35 +4982,6 @@
       "evidence": {
         "text": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
         "sourceUrl": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "how-did-robert-prevost-from-the-south-side-of-chicago-become-pope-leo-xi-213b2d",
-    "slug": "how-did-robert-prevost-from-the-south-side-of-chicago-become-pope-leo-xi-213b2d",
-    "title": "How did Robert Prevost, from the South Side of Chicago, become Pope Leo XIV?",
-    "excerpt": "NPR's Scott Detrow and Daniel Burke talk about how Leo differs from Pope Francis, his relatively liberal education, and his family's mixed-race background. Their biography is called American Pope.",
-    "bodyHtml": "<p>NPR's Scott Detrow and Daniel Burke talk about how Leo differs from Pope Francis, his relatively liberal education, and his family's mixed-race background. Their biography is called American Pope.</p><p>Brief dispatch from <strong>NPR Culture</strong>. Open the original link below for the complete story.</p>",
-    "hasFullContent": false,
-    "category": "culture",
-    "source": "NPR Culture",
-    "sourceLang": "en",
-    "author": "Terry Gross",
-    "publishedAt": "2026-12-09T16:34:04.000Z",
-    "image": null,
-    "originalUrl": "https://www.npr.org/2026/12/09/nx-s1-6070617/how-did-robert-prevost-from-the-south-side-of-chicago-become-pope-leo-xiv",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Chicago",
-      "countryCode": "US",
-      "lat": 41.88,
-      "lon": -87.63,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "How did Robert Prevost, from the South Side of Chicago, become Pope Leo XIV?",
-        "sourceUrl": "https://www.npr.org/2026/12/09/nx-s1-6070617/how-did-robert-prevost-from-the-south-side-of-chicago-become-pope-leo-xiv"
       }
     }
   },
