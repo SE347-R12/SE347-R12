@@ -1,5 +1,324 @@
 [
   {
+    "id": "17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides-29f125",
+    "slug": "17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides-29f125",
+    "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
+    "excerpt": "Ecuadorian minister says the deaths occurred in two cantons in Esmeraldas province.",
+    "bodyHtml": "<p>Ecuadorian minister says the deaths occurred in two cantons in Esmeraldas province.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-26T03:31:11.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Ecuador",
+      "countryCode": "EC",
+      "lat": -1.8,
+      "lon": -78.2,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "17 dead in Ecuador after El Nino-linked floods and landslides",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "fire-engulfs-commercial-stores-in-the-philippines-as-fireworks-explode-9e32b1",
+    "slug": "fire-engulfs-commercial-stores-in-the-philippines-as-fireworks-explode-9e32b1",
+    "title": "Fire engulfs commercial stores in the Philippines as fireworks explode",
+    "excerpt": "A fire engulfed several commercial establishments in Sogod, Southern Leyte, in the Philippines on Christmas Day.",
+    "bodyHtml": "<p>A fire engulfed several commercial establishments in Sogod, Southern Leyte, in the Philippines on Christmas Day.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-26T03:30:33.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Philippines",
+      "countryCode": "PH",
+      "lat": 12.88,
+      "lon": 121.77,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Fire engulfs commercial stores in the Philippines as fireworks explode",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "kyiv-attacked-by-missiles-as-christmas-ceasefire-ends-2cc85b",
+    "slug": "kyiv-attacked-by-missiles-as-christmas-ceasefire-ends-2cc85b",
+    "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+    "excerpt": "Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended.",
+    "bodyHtml": "<p>Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-26T03:26:31.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Kyiv",
+      "countryCode": "UA",
+      "lat": 50.45,
+      "lon": 30.52,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Kyiv attacked by missiles as Christmas ceasefire ends",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "families-in-dr-congo-grieve-over-christmas-after-deadly-floods-e33d8f",
+    "slug": "families-in-dr-congo-grieve-over-christmas-after-deadly-floods-e33d8f",
+    "title": "Families in DR Congo grieve over Christmas after deadly floods",
+    "excerpt": "Families in Kinshasa spent Christmas Day mourning loved ones killed in floods triggered by torrential rains.",
+    "bodyHtml": "<p>Families in Kinshasa spent Christmas Day mourning loved ones killed in floods triggered by torrential rains.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-26T02:48:15.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Democratic Republic of the Congo",
+      "countryCode": "CD",
+      "lat": -4.04,
+      "lon": 21.76,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Families in DR Congo grieve over Christmas after deadly floods",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow-9d0288",
+    "slug": "us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow-9d0288",
+    "title": "US warship spotted off Cuban coast as fears of strike grow",
+    "excerpt": "Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.",
+    "bodyHtml": "<p>Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-26T02:38:16.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "US warship spotted off Cuban coast as fears of strike grow",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor-b11f8a",
+    "slug": "russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor-b11f8a",
+    "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+    "excerpt": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
+    "bodyHtml": "<p>Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-26T01:27:27.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Kyiv",
+      "countryCode": "UA",
+      "lat": 50.45,
+      "lon": 30.52,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "iranians-mark-christmas-amid-war-and-economic-hardship-80912d",
+    "slug": "iranians-mark-christmas-amid-war-and-economic-hardship-80912d",
+    "title": "Iranians mark Christmas amid war and economic hardship",
+    "excerpt": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.",
+    "bodyHtml": "<p>Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-26T01:01:03.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Tehran",
+      "countryCode": "IR",
+      "lat": 35.69,
+      "lon": 51.39,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "thailand-jails-5-over-school-bus-fire-that-killed-23-f6e178",
+    "slug": "thailand-jails-5-over-school-bus-fire-that-killed-23-f6e178",
+    "title": "Thailand jails 5 over school bus fire that killed 23",
+    "excerpt": "Five people were sentenced to prison over falsified vehicle safety inspections linked to a Thai school bus fire that killed 23 people, mostly children.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/news/news/traffic/thailand-jails-5-over-school-bus-fire-that-killed-23-5160383.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tFive people were sentenced to prison over falsified vehicle safety inspections linked to a Thai school bus fire that killed 23 people, mostly children.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The coach erupted into flames after hitting a barrier on a highway just north of Bangkok in 2024 and the accident, one of the Thailand's deadliest road accidents, sparked widespread public anger over vehicle safety standards in the country, which has long had a poor road safety record.</p><p>Thousands gathered for the mass cremation of the 20 children and three teachers who died, with grieving families placing portraits and toys beside their coffins.</p><p>A government vehicle inspector was jailed for three years and nine months for certifying the CNG-powered vehicle as safe without inspecting it, according to a court statement seen by <em>AFP </em>Friday.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Thai rescuers bring bodies out of a burned school bus in Bangkok, Oct. 1, 2024. Photo by AFP\" data-natural-h=\"453\" data-natural-width=\"680\" src=\"https://vcdn1-english.vnecdn.net/2026/12/26/ap24275310812786-1727792203-71-5576-2031-1798243093.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=C3D7GY8GAiUSxoRVzNpMDA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/26/ap24275310812786-1727792203-71-5576-2031-1798243093.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=C3D7GY8GAiUSxoRVzNpMDA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/26/ap24275310812786-1727792203-71-5576-2031-1798243093.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=C3D7GY8GAiUSxoRVzNpMDA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/26/ap24275310812786-1727792203-71-5576-2031-1798243093.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=C3D7GY8GAiUSxoRVzNpMDA\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Thai rescuers bring bodies out of a burned school bus in Bangkok, Oct. 1, 2024. Photo by AFP</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>The bus had 11 gas tanks, not six as stated in its safety certificate, the investigation found, and five of them were overdue for replacement. The false certification allowed the bus to remain on the road, the court said.</p><p>Four other defendants, including the bus company's managing director, a garage owner and an engineer, were each jailed for two years and six months. A vehicle inspection company was fined 60,000 baht (US$1,800).</p><p>The bus driver survived the blaze and was convicted last year of reckless driving causing death and failing to help the victims, but was given a suspended sentence.</p><p><a target=\"_blank\" href=\"https://e.vnexpress.net/news/news/at-least-23-killed-in-thailand-s-school-bus-fire-4799001.html\" rel=\"noopener noreferrer\">The incident</a> prompted the government to order safety checks on over 13,000 gas-fueled buses nationwide.</p><p>But \"no punishment or amount of money is more important than my son's life,\" a father who lost his nine-year-old son told <em>AFP </em>at the time.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "VnExpress International",
+    "sourceLang": "en",
+    "author": "VnExpress International",
+    "publishedAt": "2026-12-26T00:00:11.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/26/ap24275310812786-1798242627-4164-1798243093.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=jFVfzXazcZMox01JorkzhA",
+    "originalUrl": "https://e.vnexpress.net/news/news/traffic/thailand-jails-5-over-school-bus-fire-that-killed-23-5160383.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Thailand",
+      "countryCode": "TH",
+      "lat": 15.87,
+      "lon": 100.99,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Thailand jails 5 over school bus fire that killed 23",
+        "sourceUrl": "https://e.vnexpress.net/news/news/traffic/thailand-jails-5-over-school-bus-fire-that-killed-23-5160383.html"
+      }
+    }
+  },
+  {
+    "id": "malaysia-s-king-sultan-ibrahim-orders-ministers-to-remain-in-government-f46280",
+    "slug": "malaysia-s-king-sultan-ibrahim-orders-ministers-to-remain-in-government-f46280",
+    "title": "Malaysia's King Sultan Ibrahim orders ministers to remain in government",
+    "excerpt": "Malaysia's king ordered ministers and deputy ministers seeking to resign from Prime Minister Anwar Ibrahim's government to remain in office Thursday in a bid to ensure political stability.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tMalaysia's king ordered ministers and deputy ministers seeking to resign from Prime Minister Anwar Ibrahim's government to remain in office Thursday in a bid to ensure political stability.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The royal decree came after former allies from the Barisan Nasional coalition and its leading United Malays National Organization (UMNO) party on Monday withdrew support for Anwar's unity government, saying they no longer had confidence in him, and that all its ministers would quit the cabinet.</p><p>Anwar on Tuesday insisted he still commanded a \"comfortable majority\" in parliament despite the collapse of the alliance.</p><p>The national palace said in a statement Thursday that King Sultan Ibrahim had received from Anwar a list of ministers and deputy ministers who had expressed their intention to resign.</p><p>\"However, to ensure the stability and continuity of the federal government administration, as well as the smooth and orderly running of the country's affairs, His Majesty has decreed that all ministers and deputy ministers remain in the federal administration,\" the statement said.</p><p>\"His Majesty said the decree would also enable the government to continue serving until the end of its stipulated term.</p><p>\"Every member of the administration must carry out the trust and responsibilities entrusted to them with full commitment and integrity, while prioritizing the people's welfare for the well-being of the country.\"</p><p>Anwar's Pakatan Harapan coalition failed to secure enough seats to form a government in Malaysia's 2022 general elections, prompting him to form an alliance with former political rivals Barisan Nasional and UMNO with the king's blessing.</p><p>That alliance showed signs of unravelling during recent state elections in which Barisan Nasional and UMNO fielded their own candidates against those from the ruling coalition.</p><p>General elections are not due until February 2028.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Malaysias Prime Minister Anwar Ibrahim speaks in Jakarta, Indonesia, June 27, 2025. Photo by AFP\" data-natural-h=\"1360\" data-natural-width=\"2040\" src=\"https://vcdn1-english.vnecdn.net/2026/12/26/Anwar-June-8621-1763108945-179-8068-3809-1798241306.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=aDxEb3eGZ1XmfJXU2JWZgw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/26/Anwar-June-8621-1763108945-179-8068-3809-1798241306.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=aDxEb3eGZ1XmfJXU2JWZgw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/26/Anwar-June-8621-1763108945-179-8068-3809-1798241306.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=aDxEb3eGZ1XmfJXU2JWZgw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/26/Anwar-June-8621-1763108945-179-8068-3809-1798241306.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=aDxEb3eGZ1XmfJXU2JWZgw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Malaysia's Prime Minister Anwar Ibrahim speaks in Jakarta, Indonesia, June 27, 2025. Photo by AFP</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>UMNO and Barisan Nasional were ousted from more than six decades of uninterrupted rule in Malaysia in the 2018 general elections, mainly due to the fallout from the massive 1MDB corruption scandal that embroiled then-prime minister Najib Razak.</p><p>The royal decree effectively forces a political stalemate, political analyst James Chin told <em>AFP</em>.</p><p>\"The King's decree basically means that there is now a 'freeze'. Anwar cannot sack UMNO from the government and UMNO cannot withdraw from the government,\" said Chin, professor of Asian studies at the University of Tasmania.</p><p>Most Barisan Nasional and UMNO ministers were likely to comply with the king's order because remaining in the cabinet would allow them to continue exerting pressure on Anwar from within the government, Chin said.</p><p>\"So basically, what we have is the pre-crisis situation,\" he said.</p><p>Malaysia is a constitutional monarchy where the king wields important powers during political crises, including appointing a prime minister he believes commands a parliamentary majority.</p><p>UMNO said on Thursday it will hold a special general assembly on Jan. 9 to determine its position following the king's decree.</p><p>Secretary-general Asyraf Wajdi Dusuki said in a statement while the party's supreme council had decided against its leaders remaining in the government, the general assembly is the party's highest decision-making body on policy matters.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "VnExpress International",
+    "sourceLang": "en",
+    "author": "VnExpress International",
+    "publishedAt": "2026-12-25T23:22:00.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/26/anwar-june-1798241277-3643-1798241306.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=m0UokMo27cEtM-URNFeUlg",
+    "originalUrl": "https://e.vnexpress.net/news/news/malaysia-s-king-sultan-ibrahim-orders-ministers-to-remain-in-government-5159361.html",
+    "readingTime": 3,
+    "featured": false,
+    "location": {
+      "label": "Malaysia",
+      "countryCode": "MY",
+      "lat": 4.21,
+      "lon": 101.98,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Malaysia's King Sultan Ibrahim orders ministers to remain in government",
+        "sourceUrl": "https://e.vnexpress.net/news/news/malaysia-s-king-sultan-ibrahim-orders-ministers-to-remain-in-government-5159361.html"
+      }
+    }
+  },
+  {
+    "id": "biometric-gates-ct-scanners-and-high-tech-brain-to-power-vietnam-s-large-eb487f",
+    "slug": "biometric-gates-ct-scanners-and-high-tech-brain-to-power-vietnam-s-large-eb487f",
+    "title": "Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh",
+    "excerpt": "Automated biometric systems, baggage and cargo scanners and AI technology were put to work at Long Thanh International Airport in the southern city of Dong Nai in a trial exercise on Friday.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/photo/traffic/biometric-gates-ct-scanners-and-high-tech-brain-to-power-vietnams-largest-airport-long-thanh-5160255.html\">\n        \n    \n    \n    <p>\n        Automated biometric systems, baggage and cargo scanners and AI technology were put to work at Long Thanh International Airport in the southern city of Dong Nai in a trial exercise on Friday.    </p>\n            <article>\n            <div id=\"article_content\">\n                                                                                                                <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh\" data-reference-id=\"35244265\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-sanbaylongthanh-phuoctuan-c13-1798185514-1798185546.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=k9BS-y0w5mvHgeH9XhY_uw\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-sanbaylongthanh-phuoctuan-c13-1798185514-1798185546.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=k9BS-y0w5mvHgeH9XhY_uw\" data-component-caption=\"<p class=&quot;Normal&quot;>The Airports Corporation of Vietnam (ACV) and the Incheon Airport consulting consortium (IAC) hold an Operational Readiness and Airport Transfer (ORAT) exercise at Long Thanh International Airport on Friday morning.</p>\n\n<p class=&quot;Normal&quot;>The program assesses coordination among the teams involved and how well equipment and operating procedures work together, from the terminal to the airfield, before the airport opens.</p>\" id=\"vne_slide_image_0\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p>The Airports Corporation of Vietnam (ACV) and the Incheon Airport consulting consortium (IAC) hold an Operational Readiness and Airport Transfer (ORAT) exercise at Long Thanh International Airport on Friday morning.</p>\n\n<p>The program assesses coordination among the teams involved and how well equipment and operating procedures work together, from the terminal to the airfield, before the airport opens.</p></div>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh\" data-reference-id=\"35244266\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-anh-9-jpg-1798171486-1798171583.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=HMXTE0kmmxiM4FB5xJWRWA\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-anh-9-jpg-1798171486-1798171583.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=HMXTE0kmmxiM4FB5xJWRWA\" data-component-caption=\"<p class=&quot;Normal&quot;>Carry-on baggage screening is strictly controlled and follows real procedures so that errors in the operating process can be detected.</p>\n\n<p class=&quot;Normal&quot;>The baggage handling system moves each bag individually, combining CT scanning with a network of automated conveyors. The airport also has an intelligent docking guidance system that helps pilots bring aircraft into the correct position on the apron.</p>\" id=\"vne_slide_image_1\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p>Carry-on baggage screening is strictly controlled and follows real procedures so that errors in the operating process can be detected.</p>\n\n<p>The baggage handling system moves each bag individually, combining CT scanning with a network of automated conveyors. The airport also has an intelligent docking guidance system that helps pilots bring aircraft into the correct position on the apron.</p></div>\n                                                                            </div>\n                                                                                                                                    <div data-type=\"214\">\n                                <div>\n                                    <div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-6t1a9011-1798175093-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f-yO-cbSsyXf1f00Oqh4Sw\" data-component-value2=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-6t1a9011-1798175093-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f-yO-cbSsyXf1f00Oqh4Sw\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-6t1a9011-1798175093-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f-yO-cbSsyXf1f00Oqh4Sw\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-6t1a9011-1798175093-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f-yO-cbSsyXf1f00Oqh4Sw\" data-mobile-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-6t1a9011-1798175093-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f-yO-cbSsyXf1f00Oqh4Sw\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;>During the ORAT exercise on Friday, the airport puts into operation a range of modern equipment for security screening, biometric identification and check-in.</p>\n\n<p class=&quot;Normal&quot;>According to ACV, the airport has automated systems that use biometrics throughout the passenger process, from kiosk check-in and baggage drop-off to security screening and boarding.</p>\">\n                                            </span></p>\n                                        </div><div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-df7368041c529f0cc643-1798185759-1798185910.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=46wehHWFibeGQ9Erg2p_-Q\" data-component-value2=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-df7368041c529f0cc643-1798185759-1798185910.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=46wehHWFibeGQ9Erg2p_-Q\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-df7368041c529f0cc643-1798185759-1798185910.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=46wehHWFibeGQ9Erg2p_-Q\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-df7368041c529f0cc643-1798185759-1798185910.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=46wehHWFibeGQ9Erg2p_-Q\" data-mobile-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-df7368041c529f0cc643-1798185759-1798185910.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=46wehHWFibeGQ9Erg2p_-Q\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;>During the ORAT exercise on Friday, the airport puts into operation a range of modern equipment for security screening, biometric identification and check-in.</p>\n\n<p class=&quot;Normal&quot;>According to ACV, the airport has automated systems that use biometrics throughout the passenger process, from kiosk check-in and baggage drop-off to security screening and boarding.</p>\">\n                                            </span></p>\n                                        </div><div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-longthanh-phtuan-jpeg-1798175078-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8ZX1i25cam-I0R38l6WxAQ\" data-component-value2=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-longthanh-phtuan-jpeg-1798175078-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8ZX1i25cam-I0R38l6WxAQ\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-longthanh-phtuan-jpeg-1798175078-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8ZX1i25cam-I0R38l6WxAQ\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-longthanh-phtuan-jpeg-1798175078-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8ZX1i25cam-I0R38l6WxAQ\" data-mobile-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-longthanh-phtuan-jpeg-1798175078-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8ZX1i25cam-I0R38l6WxAQ\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;>During the ORAT exercise on Friday, the airport puts into operation a range of modern equipment for security screening, biometric identification and check-in.</p>\n\n<p class=&quot;Normal&quot;>According to ACV, the airport has automated systems that use biometrics throughout the passenger process, from kiosk check-in and baggage drop-off to security screening and boarding.</p>\">\n                                            </span></p>\n                                        </div>                                </div>\n                                                                    <div><p>During the ORAT exercise on Friday, the airport puts into operation a range of modern equipment for security screening, biometric identification and check-in.</p>\n\n<p>According to ACV, the airport has automated systems that use biometrics throughout the passenger process, from kiosk check-in and baggage drop-off to security screening and boarding.</p></div>\n                                                            </div>\n                                                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/anh-jpg-1798172149-1798172310-1798178568-1798178932.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qpaTvcyHvwJq528u8AS3sw\"></p>\n                                                                                                                                            <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh\" data-reference-id=\"35244269\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-6t1a8933-jpg-1798185817-1798185910.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=lsddm8SJrbE7SCTTPKLY-w\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-6t1a8933-jpg-1798185817-1798185910.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=lsddm8SJrbE7SCTTPKLY-w\" data-component-caption=\"<p class=&quot;Normal&quot;>Mock passengers stand in the baggage claim area after their aircraft's arrival at Long Thanh International Airport earlier in the exercise.</p>\n\n<p class=&quot;Normal&quot;>According to ACV, the baggage handling system moves each bag individually, combining CT scanning with a network of automated conveyors. The airport also has an intelligent docking guidance system that helps pilots bring aircraft into the correct position on the apron.</p>\" id=\"vne_slide_image_4\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p>Mock passengers stand in the baggage claim area after their aircraft's arrival at Long Thanh International Airport earlier in the exercise.</p>\n\n<p>According to ACV, the baggage handling system moves each bag individually, combining CT scanning with a network of automated conveyors. The airport also has an intelligent docking guidance system that helps pilots bring aircraft into the correct position on the apron.</p></div>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh\" data-reference-id=\"35244270\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-anh-21-jpg-1798171503-1798171598.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=WDO4FsiVM0-yKmvgYb8v4Q\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-anh-21-jpg-1798171503-1798171598.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=WDO4FsiVM0-yKmvgYb8v4Q\" data-component-caption=\"<p class=&quot;Normal&quot;>The airport operations center, likened to a &quot;brain,&quot; brings together authorities and operating units. It is also equipped with a range of modern technology to keep operations running smoothly and handle emergencies promptly.</p>\" id=\"vne_slide_image_5\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <p>The airport operations center, likened to a \"brain,\" brings together authorities and operating units. It is also equipped with a range of modern technology to keep operations running smoothly and handle emergencies promptly.</p>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh\" data-reference-id=\"35244271\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-599a0772-jpg-1798184607-1798184646.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=2lppnAh0ALFM1n58OGlCSg\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-599a0772-jpg-1798184607-1798184646.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=2lppnAh0ALFM1n58OGlCSg\" data-component-caption=\"<p class=&quot;Normal&quot;>Airport staff monitor operations at the Airport Operations Center (APOC).</p>\" id=\"vne_slide_image_6\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <p>Airport staff monitor operations at the Airport Operations Center (APOC).</p>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh\" data-reference-id=\"35244272\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-anh-12-jpg-1798172054-1798172309-1798178902.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=d_XM6rFbjRqHVGhD-DWLwA\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-anh-12-jpg-1798172054-1798172309-1798178902.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=d_XM6rFbjRqHVGhD-DWLwA\" data-component-caption=\"<p class=&quot;Normal&quot;>A landscaped garden inside the central terminal, where passengers can rest, is largely complete.</p>\n\n<p class=&quot;Normal&quot;>In the final days of the year, ACV is asking contractors to add workers and speed up construction so the project can open soon.</p>\" id=\"vne_slide_image_7\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p>A landscaped garden inside the central terminal, where passengers can rest, is largely complete.</p>\n\n<p>In the final days of the year, ACV is asking contractors to add workers and speed up construction so the project can open soon.</p></div>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh\" data-reference-id=\"35244273\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-2aoborlvscsto3bw9g76n0opevzmlihbqui5lsuo-1798179877-1798179976.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=BhRNRS7qDBXOjaSy8b2t3w\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-2aoborlvscsto3bw9g76n0opevzmlihbqui5lsuo-1798179877-1798179976.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=BhRNRS7qDBXOjaSy8b2t3w\" data-component-caption=\"<p class=&quot;Normal&quot;>The central section and west wing of the passenger terminal are now largely complete.</p>\n\n<p class=&quot;Normal&quot;>Long Thanh, set to become Vietnam's largest airport, covers about 5,000 hectares and is being developed in three phases at a total cost of VND336.63 trillion (US$12.9 billion). Work on the first phase began in early 2021, with a designed annual capacity of 25 million passengers and 1.2 million metric tons of cargo.</p>\" id=\"vne_slide_image_8\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p>The central section and west wing of the passenger terminal are now largely complete.</p>\n\n<p>Long Thanh, set to become Vietnam's largest airport, covers about 5,000 hectares and is being developed in three phases at a total cost of VND336.63 trillion (US$12.9 billion). Work on the first phase began in early 2021, with a designed annual capacity of 25 million passengers and 1.2 million metric tons of cargo.</p></div>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh\" data-reference-id=\"35244274\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-anh-1-jpg-1798176029-1798176086.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=G--NsViFGaYRjGN9hd_MEQ\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-anh-1-jpg-1798176029-1798176086.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=G--NsViFGaYRjGN9hd_MEQ\" data-component-caption=\"<p class=&quot;Normal&quot;>Long Thanh was originally scheduled to open for commercial flights on Dec. 24, 2026. With some facilities unfinished, ACV proposed a later opening in a report on Dec. 4 that followed conclusions by Permanent Deputy Prime Minister Pham Gia Tuc.</p>\n\n<p class=&quot;Normal&quot;>Under the new timeline, domestic flights at Long Thanh are expected to begin in October 2027, coinciding with the start of the 2027-2028 winter flight schedule.</p>\" id=\"vne_slide_image_9\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p>Long Thanh was originally scheduled to open for commercial flights on Dec. 24, 2026. With some facilities unfinished, ACV proposed a later opening in a report on Dec. 4 that followed conclusions by Permanent Deputy Prime Minister Pham Gia Tuc.</p>\n\n<p>Under the new timeline, domestic flights at Long Thanh are expected to begin in October 2027, coinciding with the start of the 2027-2028 winter flight schedule.</p></div>\n                                                                            </div>\n                                                                                                                                    </div>\n        </article>\n\n        \n \n        \n            \n    \n    <!--<div id=\"box_newsletters\" style=\"width:100%\"></div>-->\n     \n    \n    \n    </div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "VnExpress International",
+    "sourceLang": "en",
+    "author": "VnExpress International",
+    "publishedAt": "2026-12-25T23:17:43.000Z",
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-sanbaylongthanh-phuoctuan-c13-1798186848.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=zApR9ENQ7BVERkakfuUPqQ",
+    "originalUrl": "https://e.vnexpress.net/photo/traffic/biometric-gates-ct-scanners-and-high-tech-brain-to-power-vietnams-largest-airport-long-thanh-5160255.html",
+    "readingTime": 5,
+    "featured": false,
+    "location": {
+      "label": "Vietnam",
+      "countryCode": "VN",
+      "lat": 14.06,
+      "lon": 108.28,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh",
+        "sourceUrl": "https://e.vnexpress.net/photo/traffic/biometric-gates-ct-scanners-and-high-tech-brain-to-power-vietnams-largest-airport-long-thanh-5160255.html"
+      }
+    }
+  },
+  {
+    "id": "hong-kong-to-welcome-2027-with-largest-ever-fireworks-display-c7b72b",
+    "slug": "hong-kong-to-welcome-2027-with-largest-ever-fireworks-display-c7b72b",
+    "title": "Hong Kong to welcome 2027 with largest-ever fireworks display",
+    "excerpt": "Hong Kong will ring in 2027 with its largest-ever New Year's Eve fireworks display, featuring more than 50,000 fireworks, dancing robots and performances by Cantopop stars along Victoria Harbor.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tHong Kong will ring in 2027 with its largest-ever New Year's Eve fireworks display, featuring more than 50,000 fireworks, dancing robots and performances by Cantopop stars along Victoria Harbor.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Organized by the Hong Kong Tourism Board (HKTB), the countdown event will run for 15 minutes across a 1.3-kilometer stretch of Victoria Harbor, with fireworks launched from 23 barges and pontoons, <em>China Daily</em> reported.</p><p>The display will feature a newly arranged soundtrack by music producer Chiu Tsang-hei, synchronized lighting effects and innovative pyrotechnics, offering visitors a larger spectacle than previous editions.</p><p>For the first time, dancing robots will perform ahead of the fireworks, adding a technological element to the annual celebration.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Fireworks explode over Victoria Harbour to celebrate the New Year in Hong Kong, January 1, 2025. Photo by Reuters\" data-natural-h=\"1280\" data-natural-width=\"1920\" src=\"https://vcdn1-english.vnecdn.net/2026/12/24/4TS6LCRIYJMVHP2RYSTSJFRYFA-179-3122-8342-1798096316.png?w=680&h=0&q=100&dpr=2&fit=crop&s=4VmVT523JoZMMoka1ej4DQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/24/4TS6LCRIYJMVHP2RYSTSJFRYFA-179-3122-8342-1798096316.png?w=680&h=0&q=100&dpr=2&fit=crop&s=4VmVT523JoZMMoka1ej4DQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/24/4TS6LCRIYJMVHP2RYSTSJFRYFA-179-3122-8342-1798096316.png?w=680&h=0&q=100&dpr=2&fit=crop&s=4VmVT523JoZMMoka1ej4DQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/24/4TS6LCRIYJMVHP2RYSTSJFRYFA-179-3122-8342-1798096316.png?w=680&h=0&q=100&dpr=2&fit=crop&s=4VmVT523JoZMMoka1ej4DQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Fireworks explode over Victoria Harbor to celebrate the New Year in Hong Kong, Jan. 1, 2025. Photo by Reuters</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>The show will incorporate designs inspired by Hong Kong, including fireworks shaped like the city's Bauhinia emblem, as well as bursts of gold, silver and red. Butterfly-shaped fireworks will also feature, symbolizing transformation, renewal and hope.</p><p>Visitors can watch the spectacle from eight recommended locations along both sides of Victoria Harbor: West Kowloon Cultural District, Hong Kong Cultural Center Piazza, Avenue of Stars, Tsim Sha Tsui Promenade, Central Harborfront, Golden Bauhinia Square, Wan Chai Temporary Promenade and East Coast Park Precinct.</p><p>The Hong Kong Cultural Center Viewing Deck will serve as a countdown performance stage before the fireworks, featuring Cantopop singer Kelly Chen, artist Julian Cheung, vocalists Esther Yau and Nelson Cheng, and girl group MYNT.</p><p>Additional New Year's Eve celebrations will include countdown light shows at Statue Square in Central and on the façade of the Hong Kong Cultural Center in Tsim Sha Tsui. A giant countdown clock will also be displayed on the Hong Kong Convention and Exhibition Center.</p><p>Hong Kong is on track to welcome 55 million visitors in 2026, higher than its earlier forecast of 53.8 million, Secretary for Culture, Sports and Tourism Rosanna Law said as quoted by the <em>South China Morning Post</em>.</p><p>The city received 50.4 million visitors in the first 11 months, up 12% year-on-year and exceeding last year's total, and is expected to receive another 4-5 million visitors in December, driven by holiday installations and New Year's Eve concerts.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "culture",
+    "source": "VnExpress Travel",
+    "sourceLang": "en",
+    "author": "VnExpress Travel",
+    "publishedAt": "2026-12-25T23:17:10.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/24/4ts6lcriyjmvhp2rystsjfryfa-179-7966-8584-1798096316.png?w=680&h=0&q=100&dpr=1&fit=crop&s=SFgfhkIeXXESs9Z-xM4Szg",
+    "originalUrl": "https://e.vnexpress.net/news/travel/places/hong-kong-to-welcome-2027-with-largest-ever-fireworks-display-5159613.html",
+    "readingTime": 2,
+    "featured": false,
+    "location": {
+      "label": "Hong Kong",
+      "countryCode": "HK",
+      "lat": 22.32,
+      "lon": 114.17,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Hong Kong to welcome 2027 with largest-ever fireworks display",
+        "sourceUrl": "https://e.vnexpress.net/news/travel/places/hong-kong-to-welcome-2027-with-largest-ever-fireworks-display-5159613.html"
+      }
+    }
+  },
+  {
     "id": "analyst-criticises-closure-of-al-jazeera-in-pakistan-853adc",
     "slug": "analyst-criticises-closure-of-al-jazeera-in-pakistan-853adc",
     "title": "Analyst criticises closure of Al Jazeera in Pakistan",
@@ -754,35 +1073,6 @@
     }
   },
   {
-    "id": "tourist-jailed-for-taking-550-iphone-left-in-singapore-airport-restroom-5eb3bf",
-    "slug": "tourist-jailed-for-taking-550-iphone-left-in-singapore-airport-restroom-5eb3bf",
-    "title": "Tourist jailed for taking $550 iPhone left in Singapore airport restroom",
-    "excerpt": "An Indonesian tourist who took an iPhone left behind in a Singapore's Jewel Changi Airport toilet was fined S$1,800 (US$1,385) but will serve five days in jail because he cannot afford to pay.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/travel/tourist-jailed-for-taking-550-iphone-left-in-singapore-airport-restroom-5160160.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tAn Indonesian tourist who took an iPhone left behind in a Singapore's Jewel Changi Airport toilet was fined S$1,800 (US$1,385) but will serve five days in jail because he cannot afford to pay.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Panji Rizki, 41, pleaded guilty to one count of dishonest misappropriation at a Singapore court on Thursday, <em>Channel News Asia</em> reported.</p><p>The court heard that a 49-year-old man had left his iPhone 15 Pro, valued at $550, in a cubicle at the men's toilet on the first floor of Jewel Changi Airport on Nov. 7.</p><p>Rizki spotted the unattended phone on top of the toilet cistern at around 6:55 a.m. and took it before leaving the toilet.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Passengers queue at the check-in departure counter at Changi Airport in Singapore. Photo by AFP\" data-natural-h=\"429\" data-natural-width=\"714\" src=\"https://vcdn1-english.vnecdn.net/2026/12/25/image-1798181129-7331-1798181137.png?w=680&h=0&q=100&dpr=2&fit=crop&s=LxJxjqrUDlzYLovkBcdTwg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/25/image-1798181129-7331-1798181137.png?w=680&h=0&q=100&dpr=2&fit=crop&s=LxJxjqrUDlzYLovkBcdTwg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/25/image-1798181129-7331-1798181137.png?w=680&h=0&q=100&dpr=2&fit=crop&s=LxJxjqrUDlzYLovkBcdTwg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/25/image-1798181129-7331-1798181137.png?w=680&h=0&q=100&dpr=2&fit=crop&s=LxJxjqrUDlzYLovkBcdTwg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Passengers queue at the check-in departure counter at Changi Airport in Singapore. Photo by AFP</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>He initially hid the device behind a seat on the fifth floor before returning minutes later to conceal it behind some potted plants, intending to retrieve it later, Singapore news site <em>8world</em> reported.</p><p>The victim contacted the Airport Police Command Center to report that he had left his phone in one of the airport's toilets.</p><p>Police tracked down Rizki at around 8 a.m. the same day using footage from closed-circuit television cameras. He admitted taking the phone, which was recovered intact and returned to its owner.</p><p>Under Singapore's law, an offender can be jailed for up to two years, fined, or both for dishonest misappropriation.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "culture",
-    "source": "VnExpress Travel",
-    "sourceLang": "en",
-    "author": "VnExpress Travel",
-    "publishedAt": "2026-12-25T07:30:49.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/25/image-1798181108-6806-1798181137.png?w=680&h=0&q=100&dpr=1&fit=crop&s=pOUcS7VNrY5fXyzAsw7eNA",
-    "originalUrl": "https://e.vnexpress.net/news/travel/tourist-jailed-for-taking-550-iphone-left-in-singapore-airport-restroom-5160160.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Singapore",
-      "countryCode": "SG",
-      "lat": 1.35,
-      "lon": 103.82,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Tourist jailed for taking $550 iPhone left in Singapore airport restroom",
-        "sourceUrl": "https://e.vnexpress.net/news/travel/tourist-jailed-for-taking-550-iphone-left-in-singapore-airport-restroom-5160160.html"
-      }
-    }
-  },
-  {
     "id": "woman-dies-after-abdominal-liposuction-at-hanoi-hospital-58598f",
     "slug": "woman-dies-after-abdominal-liposuction-at-hanoi-hospital-58598f",
     "title": "Woman dies after abdominal liposuction at Hanoi hospital",
@@ -932,14 +1222,14 @@
     "slug": "malaysian-squash-star-sivasangari-gets-engaged-to-france-s-baptiste-maso-ce4cb7",
     "title": "Malaysian squash star Sivasangari gets engaged to France’s Baptiste Masotti",
     "excerpt": "Malaysian squash star S. Sivasangari and French player Baptiste Masotti have announced their engagement, just days after both reached the World Squash Team Championships finals with their respective national teams.",
-    "bodyHtml": "<p>Malaysian squash star S. Sivasangari and French player Baptiste Masotti have announced their engagement, just days after both reached the World Squash Team Championships finals with their respective national teams.</p>",
-    "hasFullContent": false,
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/news/life/celebrities/malaysian-squash-star-sivasangari-gets-engaged-to-france-s-baptiste-masotti-5159791.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tMalaysian squash star S. Sivasangari and French player Baptiste Masotti have announced their engagement, just days after both reached the World Squash Team Championships finals with their respective national teams.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Sivasangari, 27, ranked world No. 4 in women’s squash, shared the news on social media alongside a series of photographs of herself and Masotti, 31, at the Château de Chambord in France, showing off her engagement ring.</p><p>\"To the person who made me believe in soulmates, it would be a yes in every lifetime. It’s a forever thing,\" <em>The Star </em>quoted Sivasangari as writing.</p><p>The announcement was met with an outpouring of congratulations from fans and fellow athletes, Malaysian newspaper <em>Berita Harian </em>reported.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"S. Sivasangari shows off her engagement ring with fiancé Baptiste Masotti at Château de Chambord in France on Dec. 23, 2026. Photo from Instagram/@sivasangari_\" data-natural-h=\"1440\" data-natural-width=\"1080\" src=\"https://vcdn1-english.vnecdn.net/2026/12/24/SaveInta-com-972856339-1866778-7045-7480-1798100160.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Yslmu0Cj4xq7WdO3l9EcXw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/24/SaveInta-com-972856339-1866778-7045-7480-1798100160.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Yslmu0Cj4xq7WdO3l9EcXw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/24/SaveInta-com-972856339-1866778-7045-7480-1798100160.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Yslmu0Cj4xq7WdO3l9EcXw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/24/SaveInta-com-972856339-1866778-7045-7480-1798100160.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Yslmu0Cj4xq7WdO3l9EcXw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>S. Sivasangari displays her engagement ring alongside her fiancé, Baptiste Masotti, at the Château de Chambord in France on Dec. 23, 2026. Photo from Instagram/@sivasangari_</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Among those sending their well-wishes were Malaysian track cycling legend Datuk Azizulhasni Awang and former squash great Datuk Nicol David, as well as other Malaysian and international players.</p><p>The engagement came shortly after both athletes achieved significant milestones in their sporting careers.</p><p>Sivasangari helped Malaysia advance to its first women’s World Team Championships final since 2014, defeating American player Amanda Sobhy in a semifinal that saw Malaysia overcome the United States 2-1.</p><p>Meanwhile, Masotti, ranked world No. 17 in men’s squash, helped France secure its first appearance in the men’s final in 17 years with a 2-1 semifinal victory over India, improving on the team’s bronze-medal finishes at the previous three editions.</p><p>Both Malaysia and France faced international squash powerhouse Egypt in their respective finals on Dec. 20.</p><p>The two teams suffered identical 2-0 defeats, securing silver medals just days before Sivasangari and Masotti announced their engagement, according to Malaysian newspaper <em>Sarawak Tribune</em>.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
+    "hasFullContent": true,
     "category": "culture",
     "source": "VnExpress Life",
     "sourceLang": "en",
     "author": "VnExpress Life",
     "publishedAt": "2026-12-25T04:46:38.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/25/saveinta-com-1798173994-8599-1798173998.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=io2v0JviPYN05NVWaVIIxA",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/25/saveinta-com-1798173994-8599-1798173998.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=4372uoHdXf7bcAJFn7FCjQ",
     "originalUrl": "https://e.vnexpress.net/news/life/celebrities/malaysian-squash-star-sivasangari-gets-engaged-to-france-s-baptiste-masotti-5159791.html",
     "readingTime": 1,
     "featured": false,
@@ -953,64 +1243,6 @@
       "evidence": {
         "text": "Malaysian squash star Sivasangari gets engaged to France’s Baptiste Masotti",
         "sourceUrl": "https://e.vnexpress.net/news/life/celebrities/malaysian-squash-star-sivasangari-gets-engaged-to-france-s-baptiste-masotti-5159791.html"
-      }
-    }
-  },
-  {
-    "id": "supermoon-lights-up-vietnam-s-skies-on-christmas-eve-e3f2df",
-    "slug": "supermoon-lights-up-vietnam-s-skies-on-christmas-eve-e3f2df",
-    "title": "Supermoon lights up Vietnam's skies on Christmas Eve",
-    "excerpt": "The Cold Moon appeared on Christmas Eve across much of the world, with favorable weather conditions allowing people in many parts of Vietnam to observe the celestial event.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/photo/environment/supermoon-lights-up-vietnams-skies-on-christmas-eve-5159972.html\">\n        \n    \n    \n    <p>\n        The Cold Moon appeared on Christmas Eve across much of the world, with favorable weather conditions allowing people in many parts of Vietnam to observe the celestial event.    </p>\n            <article>\n            <div id=\"article_content\">\n                                                                                                                <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Supermoon lights up Vietnam's skies on Christmas Eve\" data-reference-id=\"35243233\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/super-moon-1798168771.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=Cg0xXseYHsMCnMFtmY8vwA\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/super-moon-1798168771.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=Cg0xXseYHsMCnMFtmY8vwA\" data-component-caption=\"<p class=&quot;Normal&quot;>At 5:45 a.m. on Thursday, the full moon appeared behind the statue of the Lady Buddha atop Ba Den Mountain. The photograph was taken from a location more than five kilometers from the 986-meter peak, the highest mountain in southern Vietnam.</p>\n\n<p class=&quot;Normal&quot;>According to <em>Live Science,</em> the December 2026 Cold Moon was a supermoon that reached its peak on Dec. 23-24, appearing as the closest, largest and brightest full moon since January 2018. It came within approximately 221,667 miles (356,740 km) of Earth and marked the second of four consecutive supermoons. Photo by Nguyen Hai Trieu</p>\" id=\"vne_slide_image_0\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p>At 5:45 a.m. on Thursday, the full moon appeared behind the statue of the Lady Buddha atop Ba Den Mountain. The photograph was taken from a location more than five kilometers from the 986-meter peak, the highest mountain in southern Vietnam.</p>\n\n<p>According to <em>Live Science,</em> the December 2026 Cold Moon was a supermoon that reached its peak on Dec. 23-24, appearing as the closest, largest and brightest full moon since January 2018. It came within approximately 221,667 miles (356,740 km) of Earth and marked the second of four consecutive supermoons. Photo by Nguyen Hai Trieu</p></div>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Supermoon lights up Vietnam's skies on Christmas Eve\" data-reference-id=\"35242793\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-dsc03564-hdr-1798127889-1798127930.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=VASqCgyB9BDLVwiPIwjsMA\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-dsc03564-hdr-1798127889-1798127930.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=VASqCgyB9BDLVwiPIwjsMA\" data-component-caption=\"<p class=&quot;Normal&quot;><span><span><span><span><span>Trieu said thin clouds and mist covered the area, but the moon's movement remained visible to the naked eye. The moon was about to set at the time. </span></span></span></span></span><span><span><span><span><span>Photo by Nguyen Hai Trieu</span></span></span></span></span></p>\" id=\"vne_slide_image_1\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <p><span><span><span><span><span>Trieu said thin clouds and mist covered the area, but the moon's movement remained visible to the naked eye. The moon was about to set at the time. </span></span></span></span></span><span><span><span><span><span>Photo by Nguyen Hai Trieu</span></span></span></span></span></p>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Supermoon lights up Vietnam's skies on Christmas Eve\" data-reference-id=\"35242794\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/1798120680683-8983529001748784705-g4159565373208310099-f128d8d7bb1cb5fb5b64aa8fed581593-1798122094.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=H-r6aWhC8riI8ihtqksgiA\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/1798120680683-8983529001748784705-g4159565373208310099-f128d8d7bb1cb5fb5b64aa8fed581593-1798122094.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=H-r6aWhC8riI8ihtqksgiA\" data-component-caption=\"<p class=&quot;Normal&quot;>In Ho Chi Minh City, the supermoon appeared behind the Sacred Heart of Jesus statue at Tan Dinh Church on Hai Ba Trung Street. Photo by Quynh Tran</p>\" id=\"vne_slide_image_2\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <p>In Ho Chi Minh City, the supermoon appeared behind the Sacred Heart of Jesus statue at Tan Dinh Church on Hai Ba Trung Street. Photo by Quynh Tran</p>\n                                                                            </div>\n                                                                                                                                    <div data-type=\"214\">\n                                    <div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/t-1798127551-1798127653.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WSDSrHXK7yFx3nwWLlHatg\" data-component-value2=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/t-1798127551-1798127653.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WSDSrHXK7yFx3nwWLlHatg\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/t-1798127551-1798127653.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WSDSrHXK7yFx3nwWLlHatg\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/t-1798127551-1798127653.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WSDSrHXK7yFx3nwWLlHatg\" data-mobile-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/t-1798127551-1798127653.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WSDSrHXK7yFx3nwWLlHatg\" alt=\"\" data-caption=\"At 6:40 p.m., the supermoon rose behind tree branches on Luong Dinh Cua Street in HCMC. Photo by Thanh Tung\">\n                                            </span></p><p>At 6:40 p.m., the supermoon rose behind tree branches on Luong Dinh Cua Street in HCMC. Photo by Thanh Tung</p>\n                                        </div><div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-sieu-trang-1798140683-1798140891.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5CB2jrvdKLE45N0Jj-R5YQ\" data-component-value2=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-sieu-trang-1798140683-1798140891.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5CB2jrvdKLE45N0Jj-R5YQ\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-sieu-trang-1798140683-1798140891.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5CB2jrvdKLE45N0Jj-R5YQ\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-sieu-trang-1798140683-1798140891.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5CB2jrvdKLE45N0Jj-R5YQ\" data-mobile-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-sieu-trang-1798140683-1798140891.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5CB2jrvdKLE45N0Jj-R5YQ\" alt=\"\" data-caption=\"<p>The supermoon at 11 p.m., photographed from an apartment building in HCMC's Duc Nhuan Ward. Persistent cloud cover made observation difficult.</p>\n\n<p>According to <em>Live Science</em>, this was the year's largest and brightest moon. It also appeared higher in the night sky than other full moons for much of the Northern Hemisphere. Photo by Duc Dong</p>\">\n                                            </span></p><div><p>The supermoon at 11 p.m., photographed from an apartment building in HCMC's Duc Nhuan Ward. Persistent cloud cover made observation difficult.</p>\n\n<p>According to <em>Live Science</em>, this was the year's largest and brightest moon. It also appeared higher in the night sky than other full moons for much of the Northern Hemisphere. Photo by Duc Dong</p></div>\n                                        </div>                                </div>\n                                                                                                                                            <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Supermoon lights up Vietnam's skies on Christmas Eve\" data-reference-id=\"35242796\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/cccc-1798123841.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=m0quIuPk9l-y6PZCHxDYLw\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/cccc-1798123841.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=m0quIuPk9l-y6PZCHxDYLw\" data-component-caption=\"<p class=&quot;Normal&quot;>In Da Nang in central Vietnam, the full moon rose behind a Bodhisattva statue on the Son Tra Peninsula, as seen from the Da Nang Golden Bay hotel area. Photo by Moon Black</p>\n\n<p class=&quot;Normal&quot;>The moon reached its fullest phase at 8:28 a.m. on Dec. 24. The Cold Moon rose in the east around sunset, remaining full and bright throughout Christmas Eve.</p>\" id=\"vne_slide_image_4\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p>In Da Nang in central Vietnam, the full moon rose behind a Bodhisattva statue on the Son Tra Peninsula, as seen from the Da Nang Golden Bay hotel area. Photo by Moon Black</p>\n\n<p>The moon reached its fullest phase at 8:28 a.m. on Dec. 24. The Cold Moon rose in the east around sunset, remaining full and bright throughout Christmas Eve.</p></div>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Supermoon lights up Vietnam's skies on Christmas Eve\" data-reference-id=\"35242797\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-dsc04518-1798126854-1798127122.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=B1WQ3dcQ6iezvcsY8YShWA\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-dsc04518-1798126854-1798127122.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=B1WQ3dcQ6iezvcsY8YShWA\" data-component-caption=\"<p class=&quot;Normal&quot;><span><span><span><span><span><span>The moon appeared behind the cross atop Chinh Trach Parish Church on Hoang Hoa Tham Street in Thanh Khe Ward, Da Nang, at 8 p.m. Photo by Nguyen Dong</span></span></span></span></span></span></p>\" id=\"vne_slide_image_5\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <p><span><span><span><span><span><span>The moon appeared behind the cross atop Chinh Trach Parish Church on Hoang Hoa Tham Street in Thanh Khe Ward, Da Nang, at 8 p.m. Photo by Nguyen Dong</span></span></span></span></span></span></p>\n                                                                            </div>\n                                                                                                                                    <div data-type=\"214\">\n                                    <div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-t-jpeg-1798122475-1798124012.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=j1wl37U-R_el1fllpp49rw\" data-component-value2=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-t-jpeg-1798122475-1798124012.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=j1wl37U-R_el1fllpp49rw\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-t-jpeg-1798122475-1798124012.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=j1wl37U-R_el1fllpp49rw\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-t-jpeg-1798122475-1798124012.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=j1wl37U-R_el1fllpp49rw\" data-mobile-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-t-jpeg-1798122475-1798124012.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=j1wl37U-R_el1fllpp49rw\" alt=\"\" data-caption=\"<p>In Dien Bien in northern Vietnam, the supermoon rose behind the Victory Monument on D1 Hill.</p>\n\n<p>The phenomenon occurs when a full moon coincides with the Moon reaching its closest point to Earth in its orbit, known as perigee. Photo by Thien Nguyen</p>\">\n                                            </span></p><div><p>In Dien Bien in northern Vietnam, the supermoon rose behind the Victory Monument on D1 Hill.</p>\n\n<p>The phenomenon occurs when a full moon coincides with the Moon reaching its closest point to Earth in its orbit, known as perigee. Photo by Thien Nguyen</p></div>\n                                        </div><div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-thien-jpeg-1798121963-1798122357.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QLzx5X6_xwyIdwKclYLGXw\" data-component-value2=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-thien-jpeg-1798121963-1798122357.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QLzx5X6_xwyIdwKclYLGXw\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-thien-jpeg-1798121963-1798122357.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QLzx5X6_xwyIdwKclYLGXw\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-thien-jpeg-1798121963-1798122357.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QLzx5X6_xwyIdwKclYLGXw\" data-mobile-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-thien-jpeg-1798121963-1798122357.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QLzx5X6_xwyIdwKclYLGXw\" alt=\"\" data-caption=\"Thien, the photographer, said the weather in the northwestern mountainous region was sunny, with clear skies during the day, creating favorable conditions for watching the supermoon rise around sunset. Photo by Thien Nguyen\">\n                                            </span></p><p>Thien, the photographer, said the weather in the northwestern mountainous region was sunny, with clear skies during the day, creating favorable conditions for watching the supermoon rise around sunset. Photo by Thien Nguyen</p>\n                                        </div>                                </div>\n                                                                        <div data-type=\"214\">\n                                    <div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-sieu-trang-vung-tau-2026-2-1798120696-1798121526.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1a2TKYKXi-4y9HH81av87g\" data-component-value2=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-sieu-trang-vung-tau-2026-2-1798120696-1798121526.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1a2TKYKXi-4y9HH81av87g\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-sieu-trang-vung-tau-2026-2-1798120696-1798121526.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1a2TKYKXi-4y9HH81av87g\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-sieu-trang-vung-tau-2026-2-1798120696-1798121526.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1a2TKYKXi-4y9HH81av87g\" data-mobile-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-sieu-trang-vung-tau-2026-2-1798120696-1798121526.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1a2TKYKXi-4y9HH81av87g\" alt=\"\" data-caption=\"The moon rose above the Minh Dam mountain range at 6 p.m., as seen from Nghinh Phong Cape in Vung Tau Ward, Ho Chi Minh City. It quickly cleared the mountain peak, casting an orange-yellow glow over the sea. Photo by Dang Khoa\">\n                                            </span></p><p>The moon rose above the Minh Dam mountain range at 6 p.m., as seen from Nghinh Phong Cape in Vung Tau Ward, Ho Chi Minh City. It quickly cleared the mountain peak, casting an orange-yellow glow over the sea. Photo by Dang Khoa</p>\n                                        </div><div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-sieu-trang-vung-tau-2026-7-1798120697-1798121526.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=raSc-WWGasVhkqLIo52WsQ\" data-component-value2=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-sieu-trang-vung-tau-2026-7-1798120697-1798121526.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=raSc-WWGasVhkqLIo52WsQ\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-sieu-trang-vung-tau-2026-7-1798120697-1798121526.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=raSc-WWGasVhkqLIo52WsQ\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-sieu-trang-vung-tau-2026-7-1798120697-1798121526.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=raSc-WWGasVhkqLIo52WsQ\" data-mobile-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-sieu-trang-vung-tau-2026-7-1798120697-1798121526.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=raSc-WWGasVhkqLIo52WsQ\" alt=\"\" data-caption=\"The supermoon shone beside the Mr. Fish (an honorable way to call a whale) statue at Back Beach in Vung Tau Ward. Strong coastal winds caused some camera shake and blurring when the image was enlarged, but witnessing the year's largest and brightest moon remained a memorable experience. Photo by Dang Khoa\">\n                                            </span></p><p>The supermoon shone beside the Mr. Fish (an honorable way to call a whale) statue at Back Beach in Vung Tau Ward. Strong coastal winds caused some camera shake and blurring when the image was enlarged, but witnessing the year's largest and brightest moon remained a memorable experience. Photo by Dang Khoa</p>\n                                        </div>                                </div>\n                                                                                                                                            <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Supermoon lights up Vietnam's skies on Christmas Eve\" data-reference-id=\"35242800\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-957156237-n-1798126922-1798127123.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=-MxPwWsvfXOAJqINKz4DoQ\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-957156237-n-1798126922-1798127123.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=-MxPwWsvfXOAJqINKz4DoQ\" data-component-caption=\"<p class=&quot;Normal&quot;><span><span><span><span><span><span>The moon appeared behind the cross atop Vung Tau Church's bell tower at 8 p.m. Photo by Dang Khoa</span></span></span></span></span></span></p>\" id=\"vne_slide_image_8\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <p><span><span><span><span><span><span>The moon appeared behind the cross atop Vung Tau Church's bell tower at 8 p.m. Photo by Dang Khoa</span></span></span></span></span></span></p>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Supermoon lights up Vietnam's skies on Christmas Eve\" data-reference-id=\"35242801\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-958277044-n-1798154472-1798154586.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=pGnZgUX14mAnBkwMbH_JTw\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-958277044-n-1798154472-1798154586.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=pGnZgUX14mAnBkwMbH_JTw\" data-component-caption=\"<p class=&quot;Normal&quot;><span><span><span><span><span>The supermoon appeared beside the arm of the Christ the King statue in Vung Tau at 4:55 a.m. on Dec. 25.</span></span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span><span>The 32-meter-tall statue stands atop Tao Phung Mountain, about 170 m above sea level, facing the sea. It was inaugurated in 1994. Photo by Dang Khoa</span></span></span></span></span></p>\" id=\"vne_slide_image_9\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p><span><span><span><span><span>The supermoon appeared beside the arm of the Christ the King statue in Vung Tau at 4:55 a.m. on Dec. 25.</span></span></span></span></span></p>\n\n<p><span><span><span><span><span>The 32-meter-tall statue stands atop Tao Phung Mountain, about 170 m above sea level, facing the sea. It was inaugurated in 1994. Photo by Dang Khoa</span></span></span></span></span></p></div>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Supermoon lights up Vietnam's skies on Christmas Eve\" data-reference-id=\"35242802\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/cantho-1798126109.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=X_wa408In3TXlWp4Ntogvg\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/24/cantho-1798126109.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=X_wa408In3TXlWp4Ntogvg\" data-component-caption=\"<p class=&quot;Normal&quot;><span><span><span><span><span>The moon over Ninh Kieu Wharf in Can Tho on Thursday evening.</span></span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span><span>The </span></span></span></span></span>December 2026's Cold Moon was the closest supermoon to Earth since January 2018.</p>\" id=\"vne_slide_image_10\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p><span><span><span><span><span>The moon over Ninh Kieu Wharf in Can Tho on Thursday evening.</span></span></span></span></span></p>\n\n<p><span><span><span><span><span>The </span></span></span></span></span>December 2026's Cold Moon was the closest supermoon to Earth since January 2018.</p></div>\n                                                                            </div>\n                                                                                                                                    </div>\n        </article>\n\n                    \n         \n        \n            \n    \n    <!--<div id=\"box_newsletters\" style=\"width:100%\"></div>-->\n     \n    \n    \n    </div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-25T03:40:04.000Z",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/dsc03564-hdr-1798127992.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=_f2GrUBfhiUnEzVjZqHypQ",
-    "originalUrl": "https://e.vnexpress.net/photo/environment/supermoon-lights-up-vietnams-skies-on-christmas-eve-5159972.html",
-    "readingTime": 5,
-    "featured": false,
-    "location": {
-      "label": "Vietnam",
-      "countryCode": "VN",
-      "lat": 14.06,
-      "lon": 108.28,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Supermoon lights up Vietnam's skies on Christmas Eve",
-        "sourceUrl": "https://e.vnexpress.net/photo/environment/supermoon-lights-up-vietnams-skies-on-christmas-eve-5159972.html"
-      }
-    }
-  },
-  {
-    "id": "christmas-eve-storms-bring-flight-chaos-and-flood-warnings-to-us-853ba8",
-    "slug": "christmas-eve-storms-bring-flight-chaos-and-flood-warnings-to-us-853ba8",
-    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-    "excerpt": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-    "bodyHtml": "<p>Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.</p>",
-    "hasFullContent": false,
-    "category": "science",
-    "source": "BBC Science",
-    "sourceLang": "en",
-    "author": "BBC Science",
-    "publishedAt": "2026-12-25T01:21:15.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Christmas Eve storms bring flight chaos and flood warnings to US",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
       }
     }
   },
@@ -1218,35 +1450,6 @@
     }
   },
   {
-    "id": "could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine-0d2848",
-    "slug": "could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine-0d2848",
-    "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-    "excerpt": "Zelenskyy and EU call for short pauses to become long-term peace.",
-    "bodyHtml": "<p>Zelenskyy and EU call for short pauses to become long-term peace.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-24T20:19:29.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Ukraine",
-      "countryCode": "UA",
-      "lat": 48.38,
-      "lon": 31.17,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-        "sourceUrl": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "explosion-hits-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq-21948a",
     "slug": "explosion-hits-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq-21948a",
     "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
@@ -1402,7 +1605,7 @@
     "source": "NYT Arts",
     "sourceLang": "en",
     "author": "Rachel Sherman and Yuvraj Khanna",
-    "publishedAt": "2026-12-24T17:30:44.000Z",
+    "publishedAt": "2026-12-24T17:30:45.000Z",
     "image": "https://static01.nyt.com/images/2026/12/24/multimedia/23cul-gazillion-bubbles-tqlf/23cul-gazillion-bubbles-tqlf-mediumSquareAt3X.jpg",
     "originalUrl": "https://www.nytimes.com/2026/12/23/theater/gazillion-bubble-show-new-york-fan-yang.html",
     "readingTime": 1,
@@ -1620,35 +1823,6 @@
       "evidence": {
         "text": "From Phu Quoc to Phong Nha-Ke Bang: Vietnamese destinations honored by international media in 2026",
         "sourceUrl": "https://e.vnexpress.net/photo/places/from-phu-quoc-to-phong-nha-ke-bang-vietnamese-destinations-honored-by-international-media-in-2026-5159631.html"
-      }
-    }
-  },
-  {
-    "id": "death-toll-from-nepal-flood-disaster-rises-to-4-568-bcaa12",
-    "slug": "death-toll-from-nepal-flood-disaster-rises-to-4-568-bcaa12",
-    "title": "Death toll from Nepal flood disaster rises to 4,568",
-    "excerpt": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
-    "bodyHtml": "<p>At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-24T08:57:40.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Nepal",
-      "countryCode": "NP",
-      "lat": 28.39,
-      "lon": 84.12,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Death toll from Nepal flood disaster rises to 4,568",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss"
       }
     }
   },
@@ -2958,35 +3132,6 @@
     }
   },
   {
-    "id": "gasoline-ride-hailing-motorbikes-banned-in-hanoi-s-old-quarter-from-2027-8e69ff",
-    "slug": "gasoline-ride-hailing-motorbikes-banned-in-hanoi-s-old-quarter-from-2027-8e69ff",
-    "title": "Gasoline ride-hailing motorbikes banned in Hanoi's Old Quarter from 2027",
-    "excerpt": "Hanoi will ban gasoline motorbikes used for app-based ride-hailing and delivery from an expanded low-emission zone in its center starting Jan. 1, 2027, and tighten emission rules for cars.",
-    "bodyHtml": "<p>Hanoi will ban gasoline motorbikes used for app-based ride-hailing and delivery from an expanded low-emission zone in its center starting Jan. 1, 2027, and tighten emission rules for cars.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-22T14:21:37.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/22/hanoiridehailingbanthumb1500x9-6663-5244-1797947758.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=i1259cVltFGEE8V2mfm9Zw",
-    "originalUrl": "https://e.vnexpress.net/news/news/traffic/gasoline-ride-hailing-motorbikes-banned-in-hanoi-s-old-quarter-from-2027-5159060.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Hanoi",
-      "countryCode": "VN",
-      "lat": 21.03,
-      "lon": 105.85,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Gasoline ride-hailing motorbikes banned in Hanoi's Old Quarter from 2027",
-        "sourceUrl": "https://e.vnexpress.net/news/news/traffic/gasoline-ride-hailing-motorbikes-banned-in-hanoi-s-old-quarter-from-2027-5159060.html"
-      }
-    }
-  },
-  {
     "id": "japan-to-charge-64-per-5-minutes-for-mount-fuji-helicopter-rescues-a446f1",
     "slug": "japan-to-charge-64-per-5-minutes-for-mount-fuji-helicopter-rescues-a446f1",
     "title": "Japan to charge $64 per 5 minutes for Mount Fuji helicopter rescues",
@@ -3161,35 +3306,6 @@
     }
   },
   {
-    "id": "experts-stress-early-detection-of-linked-heart-kidney-and-diabetes-compl-982e77",
-    "slug": "experts-stress-early-detection-of-linked-heart-kidney-and-diabetes-compl-982e77",
-    "title": "Experts stress early detection of linked heart, kidney and diabetes complications",
-    "excerpt": "Medical experts at a Ho Chi Minh City symposium emphasized early detection, integrated disease management and treatment advances to reduce cardiovascular and kidney complications among high-risk patients.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tMedical experts at a Ho Chi Minh City symposium emphasized early detection, integrated disease management and treatment advances to reduce cardiovascular and kidney complications among high-risk patients.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The Vietnam National Heart Association, with support from Bayer Vietnam, organized a scientific symposium this month to discuss advances in managing chronic kidney disease (CKD) associated with type 2 diabetes and heart failure.</p><p>Experts from Vietnam, Japan and Taiwan shared clinical evidence and treatment strategies, focusing on cardiovascular and kidney protection in adults with diabetes-related CKD and patients with heart failure and a left ventricular ejection fraction (LVEF) of 40% or higher.</p><p>LVEF measures the percentage of blood pumped out of the heart's left ventricle with each contraction and helps physicians assess cardiac function.</p><p>The symposium also reviewed evidence for a treatment recently approved in Vietnam for both patient groups, according to the organizers.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Medical experts at the scientific symposium on cardiovascular and kidney protection in Ho Chi Minh City, Dec. 13, 2026. Photo by Minh Hoang\" data-natural-h=\"479\" data-natural-width=\"968\" src=\"https://vcdn1-english.vnecdn.net/2026/12/22/gaui-huiah-1797922499-8896-1797922511.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=A7bbce649WljXh85iE_vHg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/22/gaui-huiah-1797922499-8896-1797922511.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=A7bbce649WljXh85iE_vHg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/22/gaui-huiah-1797922499-8896-1797922511.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=A7bbce649WljXh85iE_vHg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/22/gaui-huiah-1797922499-8896-1797922511.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=A7bbce649WljXh85iE_vHg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Medical experts at the scientific symposium on cardiovascular and kidney protection in Ho Chi Minh City, Dec. 13, 2026. Photo by Minh Hoang</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p><strong>Interconnected burden of cardiovascular, kidney and metabolic diseases</strong></p><p>The heart, kidneys and metabolic system are closely linked. The heart supplies blood to the kidneys, while the kidneys regulate fluid, electrolyte balance and blood pressure. Impaired function in one organ can affect the others, increasing the risk of complications.</p><p>Inflammation and fibrosis, or the buildup of scar tissue, contribute to cardiovascular and kidney damage. In people with type 2 diabetes, prolonged high blood glucose can accelerate these processes, impairing kidney function and increasing cardiovascular risks.</p><p>More than 600,000 people in Vietnam are living with heart failure, according to figures presented at the symposium. The Report-HF study found that 25.8% of Vietnamese patients discharged alive after hospitalization for heart failure died within one year.</p><p>Early detection remains challenging, particularly among older adults, whose heart failure symptoms may be mistaken for normal aging or respiratory conditions.</p><p>CKD also often progresses without noticeable symptoms. Research indicates that about 40% of people with type 2 diabetes develop the condition, increasing their risk of kidney failure and cardiovascular complications if left inadequately managed.</p><p>Associate Professor Dr. Chau Ngoc Hoa, vice president of the Vietnam National Heart Association, said physicians should assess cardiovascular health, kidney function and metabolic disorders together rather than treating them as separate conditions.</p><p>This integrated approach helps identify risk factors earlier, tailor treatment and reduce long-term complications, she said.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Associate Professor Dr. Chau Ngoc Hoa, vice president of the Vietnam National Heart Association, speaks at the symposium. Photo by Minh Hoang\" data-natural-h=\"763\" data-natural-width=\"1378\" src=\"https://vcdn1-english.vnecdn.net/2026/12/22/6t89278tf-1797922375-7429-1797922511.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pLvnS7_MiiOOPaYzE4yQbQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/22/6t89278tf-1797922375-7429-1797922511.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pLvnS7_MiiOOPaYzE4yQbQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/22/6t89278tf-1797922375-7429-1797922511.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pLvnS7_MiiOOPaYzE4yQbQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/22/6t89278tf-1797922375-7429-1797922511.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pLvnS7_MiiOOPaYzE4yQbQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Associate Professor Dr. Chau Ngoc Hoa, vice president of the Vietnam National Heart Association, speaks at the symposium. Photo by Minh Hoang</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p><strong>Advances in cardiovascular and kidney disease management</strong></p><p>Some patients with heart failure or diabetes-related CKD remain at risk of disease progression and hospitalization despite receiving guideline-recommended treatment.</p><p>Research into mineralocorticoid receptors, which are involved in inflammation and fibrosis, has opened additional treatment options for these conditions.</p><p>At the symposium, experts reviewed large-scale clinical trials evaluating a therapy targeting these receptors in adults with diabetes-related CKD and those with heart failure and an LVEF of 40% or higher.</p><p>The findings offer additional evidence for physicians to consider alongside existing treatments. Decisions should account for individual conditions, kidney function, blood potassium levels, coexisting diseases and potential side effects.</p><p>Professor Dr. Naoki Sato, director of the Department of Cardiology and general manager of Internal Medicine at Kawaguchi Cardiovascular and Respiratory Hospital in Japan, highlighted the challenges of treating heart failure in aging populations.</p><p>Older patients often have multiple conditions, including hypertension, diabetes and CKD, requiring comprehensive, individualized treatment to reduce long-term complications, he said.</p><p>Associate Professor Dr. Nguyen Thi Bich Dao, vice president of the Vietnam Association of Diabetes and Endocrinology, said many people with type 2 diabetes have CKD without knowing it because early symptoms are often absent.</p><p>Even with guideline-based treatment, patients may remain at risk of declining kidney function and cardiovascular events. Early detection, risk assessment and individualized treatment are therefore essential to slowing disease progression, she said.</p><p>James Alexander, country head of Bayer Vietnam's Pharmaceuticals Division, said the company would continue supporting scientific exchange and research in cardiovascular, kidney and metabolic health.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"James Alexander, country head of Bayer Vietnams Pharmaceuticals Division, speaks at the symposium. Photo by Minh Hoang\" data-natural-h=\"919\" data-natural-width=\"1379\" src=\"https://vcdn1-english.vnecdn.net/2026/12/22/8t697wihg-1797922397-9322-1797922511.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=6E4Oeo8h8mj_b12qY1SLIg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/22/8t697wihg-1797922397-9322-1797922511.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=6E4Oeo8h8mj_b12qY1SLIg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/22/8t697wihg-1797922397-9322-1797922511.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=6E4Oeo8h8mj_b12qY1SLIg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/22/8t697wihg-1797922397-9322-1797922511.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=6E4Oeo8h8mj_b12qY1SLIg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>James Alexander, country head of Bayer Vietnam's Pharmaceuticals Division, speaks at the symposium. Photo by Minh Hoang</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p><strong>Early detection and proactive healthcare</strong></p><p>Experts recommend that people understand their risk factors, undergo regular health assessments and seek medical advice when potential warning signs appear.</p><p>Possible symptoms of advanced kidney disease include persistent fatigue, loss of appetite, nausea, itchy skin, foamy urine and swelling in the legs.</p><p>Heart failure may cause shortness of breath during physical activity or when lying down, unusual fatigue, a rapid or irregular heartbeat and ankle swelling. These symptoms can also indicate other conditions and require professional assessment.</p><p>People with type 2 diabetes, hypertension or a family history of cardiovascular or kidney disease should discuss regular screening with their physicians.</p><p>The American Diabetes Association's 2026 Standards of Care recommends annual kidney assessments for people with type 2 diabetes using two indicators: estimated glomerular filtration rate (eGFR), which measures how well the kidneys filter blood, and urine albumin-to-creatinine ratio (UACR), which helps detect kidney damage.</p><p>Experts also recommend maintaining blood glucose, blood pressure and cholesterol within physician-recommended targets. Healthy habits include reducing salt, processed foods and refined sugar; exercising regularly; maintaining a healthy weight; and avoiding smoking.</p><p>Patients should follow prescribed treatment plans and consult healthcare professionals before stopping medication or taking additional medicines and supplements.</p><p>Early detection, individualized treatment and coordinated management of cardiovascular, kidney and metabolic conditions can help reduce complications and improve long-term health and quality of life.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-22T07:00:00.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/22/8t697wihg-1797922900-6118-1797922905.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=qZ4V67JHmV4s6_q36vdZOQ",
-    "originalUrl": "https://e.vnexpress.net/news/news/experts-stress-early-detection-of-linked-heart-kidney-and-diabetes-complications-5155790.html",
-    "readingTime": 5,
-    "featured": false,
-    "location": {
-      "label": "Ho Chi Minh City",
-      "countryCode": "VN",
-      "lat": 10.82,
-      "lon": 106.63,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Medical experts at a Ho Chi Minh City symposium emphasized early detection, integrated disease management and treatment advances to reduce cardiovascular and kidney complications among high-risk patients.",
-        "sourceUrl": "https://e.vnexpress.net/news/news/experts-stress-early-detection-of-linked-heart-kidney-and-diabetes-complications-5155790.html"
-      }
-    }
-  },
-  {
     "id": "australia-s-spy-agency-blames-opportunistic-criminals-for-cyberattacks-2b4bbf",
     "slug": "australia-s-spy-agency-blames-opportunistic-criminals-for-cyberattacks-2b4bbf",
     "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
@@ -3215,35 +3331,6 @@
       "evidence": {
         "text": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
         "sourceUrl": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira-d472a7",
-    "slug": "kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira-d472a7",
-    "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
-    "excerpt": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
-    "bodyHtml": "<p>South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-22T02:17:27.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Democratic Republic of the Congo",
-      "countryCode": "CD",
-      "lat": -4.04,
-      "lon": 21.76,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss"
       }
     }
   },
@@ -3683,35 +3770,6 @@
     }
   },
   {
-    "id": "students-narrowly-escape-university-fire-in-hama-syria-fb1d7a",
-    "slug": "students-narrowly-escape-university-fire-in-hama-syria-fb1d7a",
-    "title": "Students narrowly escape university fire in Hama, Syria",
-    "excerpt": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
-    "bodyHtml": "<p>Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-20T23:46:22.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Syria",
-      "countryCode": "SY",
-      "lat": 34.8,
-      "lon": 38.99,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Students narrowly escape university fire in Hama, Syria",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "lula-names-close-adviser-audo-faleiro-as-brazil-s-next-foreign-minister-4b95d0",
     "slug": "lula-names-close-adviser-audo-faleiro-as-brazil-s-next-foreign-minister-4b95d0",
     "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
@@ -4027,64 +4085,6 @@
       "evidence": {
         "text": "This week, Wait Wait is live in Chicago with host Peter Sagal, guest judge and scorekeeper Bill Kurtis, special guest Freida Pinto and panelists Shantira Jackson  , Tom Papa, and Sureni Weerasekera",
         "sourceUrl": "https://www.npr.org/2026/12/19/g-s1-160346/wait-wait-for-december-19-2026-with-not-my-job-guest-freida-pinto"
-      }
-    }
-  },
-  {
-    "id": "ukraine-says-it-has-identified-suspect-in-kyiv-car-bomb-that-killed-seni-099878",
-    "slug": "ukraine-says-it-has-identified-suspect-in-kyiv-car-bomb-that-killed-seni-099878",
-    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-    "excerpt": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-    "bodyHtml": "<p>Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-19T15:59:59.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Kyiv",
-      "countryCode": "UA",
-      "lat": 50.45,
-      "lon": 30.52,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
-    "id": "france-deploys-police-nationwide-ahead-of-cost-of-living-protests-a42428",
-    "slug": "france-deploys-police-nationwide-ahead-of-cost-of-living-protests-a42428",
-    "title": "France deploys police nationwide ahead of cost-of-living protests",
-    "excerpt": "Interior Ministry bans protests in key cities following October 17 clashes and looting incidents.",
-    "bodyHtml": "<p>Interior Ministry bans protests in key cities following October 17 clashes and looting incidents.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-19T13:26:57.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "France",
-      "countryCode": "FR",
-      "lat": 46.23,
-      "lon": 2.21,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "France deploys police nationwide ahead of cost-of-living protests",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss"
       }
     }
   },
