@@ -9,7 +9,7 @@
     "globe:refresh": "node scripts/globe-archive.mjs",
     "test": "vitest run",
     "check": "astro sync && tsc --noEmit --runExternalCode",
-    "build": "tsc --noEmit --runExternalCode && node scripts/build-search.mjs",
+    "build": "astro build && node scripts/build-search.mjs",
     "preview": "astro preview",
     "sync": "astro sync",
     "astro": "astro",
