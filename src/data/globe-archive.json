@@ -1,17 +1,75 @@
 [
   {
-    "id": "thousands-set-to-heed-netanyahu-s-call-for-new-antigovernment-rally-in-i-7945a4",
-    "slug": "thousands-set-to-heed-netanyahu-s-call-for-new-antigovernment-rally-in-i-7945a4",
-    "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
-    "excerpt": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
-    "bodyHtml": "<p>Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.</p>",
+    "id": "mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast-f619a6",
+    "slug": "mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast-f619a6",
+    "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+    "excerpt": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+    "bodyHtml": "<p>Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-26T20:47:28.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Mexico",
+      "countryCode": "MX",
+      "lat": 23.63,
+      "lon": -102.55,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "crowd-crush-kills-21-people-waiting-for-food-and-christmas-gifts-in-nige-cc276c",
+    "slug": "crowd-crush-kills-21-people-waiting-for-food-and-christmas-gifts-in-nige-cc276c",
+    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+    "excerpt": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+    "bodyHtml": "<p>The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-26T20:45:16.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Nigeria",
+      "countryCode": "NG",
+      "lat": 9.08,
+      "lon": 8.68,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "thousands-heed-netanyahu-s-call-for-new-antigovernment-rally-in-israel-7945a4",
+    "slug": "thousands-heed-netanyahu-s-call-for-new-antigovernment-rally-in-israel-7945a4",
+    "title": "Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+    "excerpt": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
+    "bodyHtml": "<p>Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.</p>",
     "hasFullContent": false,
     "category": "world",
     "source": "NYT World",
     "sourceLang": "en",
-    "author": "Aaron Boxerman",
-    "publishedAt": "2026-12-26T11:49:48.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-jbcm/26int-israel-protests-jbcm-mediumSquareAt3X.jpg",
+    "author": "Aaron Boxerman and Natan Odenheimer",
+    "publishedAt": "2026-12-26T20:26:42.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-top-photo-SUB-kzvl/26int-israel-protests-top-photo-SUB-kzvl-mediumSquareAt3X.jpg",
     "originalUrl": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
     "readingTime": 1,
     "featured": false,
@@ -23,8 +81,501 @@
       "precision": "country",
       "method": "text-match",
       "evidence": {
-        "text": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+        "text": "Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
         "sourceUrl": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
+      }
+    }
+  },
+  {
+    "id": "paraguay-announces-evacuation-of-town-before-anticipated-el-nino-floodin-2afc31",
+    "slug": "paraguay-announces-evacuation-of-town-before-anticipated-el-nino-floodin-2afc31",
+    "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+    "excerpt": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+    "bodyHtml": "<p>Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-26T19:31:34.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Paraguay",
+      "countryCode": "PY",
+      "lat": -23.44,
+      "lon": -58.44,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "hezbollah-protests-hit-airport-again-after-christmas-pause-in-beirut-836ed3",
+    "slug": "hezbollah-protests-hit-airport-again-after-christmas-pause-in-beirut-836ed3",
+    "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+    "excerpt": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+    "bodyHtml": "<p>Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-26T18:27:47.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Beirut",
+      "countryCode": "LB",
+      "lat": 33.89,
+      "lon": 35.5,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news-996780",
+    "slug": "israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news-996780",
+    "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+    "excerpt": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"storytext\">\n      <div id=\"resg-s1-161183\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg\" alt=\"A masked Hezbollah supporter gestures as passengers pull their luggage past burning tires on their way to Beirut International Airport during ongoing protests against the Lebanese government in Beirut, Lebanon, Saturday, Dec. 26, 2026.\" fetchpriority=\"high\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                A masked Hezbollah supporter gestures as passengers pull their luggage past burning tires on their way to Beirut International Airport during ongoing protests against the Lebanese government in Beirut, Lebanon, Saturday, Dec. 26, 2026.\n                <b aria-label=\"Image credit\">\n                    \n                    Hassan Ammar/AP\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Hassan Ammar/AP\n        \n    </span>\n</p></div>\n   </div>\n   <p>At least four Palestinians were killed by Israeli gunfire and strikes in Gaza, according to health officials.</p>   <p>Two men, aged 19 and 21, were shot and killed in Beit Lahiya in northern Gaza, and a 12-year-old girl was wounded, officials at Shifa Hospital said. Two other Palestinians were killed in a strike on the al-Shati refugee camp in western Gaza City, health officials said.</p>   <p>Israel's military said it struck a militant in Beit Lahiya and killed two others who crossed the so-called yellow line and approached its troops in a manner that posed an \"immediate threat.\" It did not mention the fourth person.</p>   \n   <p>The army identified one of the people killed as Alaa' Rafat Ghaban, saying he was a fighter in the rocket unit of the Islamic Jihad militant group.</p>   <p>At least 1,820 Palestinians have been killed in Gaza since a ceasefire was reached between Israel and the Hamas militant group in October 2025, according to Gaza's Health Ministry.</p>   <p>Here's a round-up of more news from the Middle East:</p>   <h3>Iran-backed group in Iraq appears to threaten US Embassy</h3>   <p>The Iran-backed Iraqi militia Kataib Hezbollah issued an apparent threat to the U.S. Embassy in Baghdad after the group said several members were arrested by Iraqi authorities.</p>   <p>The group urged residents within 250 meters (820 feet) of the embassy to leave the area. Kataib Hezbollah has accused the U.S. of carrying out airstrikes targeting its officials in recent days. The U.S. has not claimed responsibility.</p>   <p>Iraq's Interior Ministry ordered security forces to deploy across Baghdad, while the Defense Ministry and Counterterrorism Service said they would respond firmly to threats.</p>   <p>The government has cracked down on Kataib Hezbollah, ordering three affiliated brigades to disband and bring their weapons and facilities under state control.</p>   <div id=\"resg-s1-161182\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8446x5631+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F23%2Ff5cd6b3c4021b73932ce7e7b3596%2Fap26360391255310.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8446x5631+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F23%2Ff5cd6b3c4021b73932ce7e7b3596%2Fap26360391255310.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8446x5631+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F23%2Ff5cd6b3c4021b73932ce7e7b3596%2Fap26360391255310.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8446x5631+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F23%2Ff5cd6b3c4021b73932ce7e7b3596%2Fap26360391255310.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8446x5631+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F23%2Ff5cd6b3c4021b73932ce7e7b3596%2Fap26360391255310.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8446x5631+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F23%2Ff5cd6b3c4021b73932ce7e7b3596%2Fap26360391255310.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8446x5631+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F23%2Ff5cd6b3c4021b73932ce7e7b3596%2Fap26360391255310.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8446x5631+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F23%2Ff5cd6b3c4021b73932ce7e7b3596%2Fap26360391255310.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8446x5631+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F23%2Ff5cd6b3c4021b73932ce7e7b3596%2Fap26360391255310.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8446x5631+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F23%2Ff5cd6b3c4021b73932ce7e7b3596%2Fap26360391255310.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8446x5631+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F23%2Ff5cd6b3c4021b73932ce7e7b3596%2Fap26360391255310.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8446x5631+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F23%2Ff5cd6b3c4021b73932ce7e7b3596%2Fap26360391255310.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8446x5631+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F23%2Ff5cd6b3c4021b73932ce7e7b3596%2Fap26360391255310.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8446x5631+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F23%2Ff5cd6b3c4021b73932ce7e7b3596%2Fap26360391255310.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/8446x5631+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F23%2Ff5cd6b3c4021b73932ce7e7b3596%2Fap26360391255310.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8446x5631+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F23%2Ff5cd6b3c4021b73932ce7e7b3596%2Fap26360391255310.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8446x5631+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F23%2Ff5cd6b3c4021b73932ce7e7b3596%2Fap26360391255310.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8446x5631+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F23%2Ff5cd6b3c4021b73932ce7e7b3596%2Fap26360391255310.jpg\" alt=\"Palestinian mourners sit inside a vehicle with the shrouded bodies of cousins Mujahed Ghaban, 19, right, and Allam Ghaban, 23, who were killed by Israeli fire, during their funeral outside Al-Shifa Hospital in Gaza City, Saturday, Dec. 26, 2026.\" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Palestinian mourners sit inside a vehicle with the shrouded bodies of cousins Mujahed Ghaban, 19, right, and Allam Ghaban, 23, who were killed by Israeli fire, during their funeral outside Al-Shifa Hospital in Gaza City, Saturday, Dec. 26, 2026.\n                <b aria-label=\"Image credit\">\n                    \n                    Abdel Kareem Hana/AP\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Abdel Kareem Hana/AP\n        \n    </span>\n</p></div>\n   </div>\n   <p>Iran's top diplomat, Abbas Araghchi, said he expressed concern and called for restraint by all parties in Iraq during a call with his Iraqi counterpart.</p>   \n      \n<!-- END ID=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" CLASS=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" ARIA-LABEL=\"RECOMMENDED STORIES\" -->\n   <h3>Debris from intercepted missile kills 2 in Saudi capital</h3>   <p>Saudi Arabia said two women were killed in Riyadh by debris from an intercepted missile that the kingdom blamed on the Houthis.</p>   <p>The Saudi Civil Defense said the dead were an Egyptian and a Syrian national. It said 24 other people of several nationalities were hurt and civilian facilities in Riyadh were damaged.</p>   <p>The Houthis earlier said they struck two power stations in Riyadh, damaging one and starting a fire at the other. The Saudi capital has come under repeated attacks since hostilities escalated over the summer.</p>   <h3>Strikes in Yemen kill at least 6</h3>   <p>The latest strikes in Yemen killed at least six people, the Houthi-run Health Ministry said. It blamed Saudi Arabia, which did not immediately respond to a request for comment. The Associated Press could not independently verify the claims.</p>   <p>The deadliest strike hit a home in the Sabir al-Mawadim district of Taiz province, killing two women and a child, the ministry said.</p>   <p>A girl was killed in Taiz's Salah district, ministry spokesman Anees al-Asbahi said. And outside the capital of Sanaa, an airstrike hit a storage tank factory and a residential building in Bani Hushaysh district, killing a child, the ministry said.</p>   <p>A strike Friday night hit a residential area in the Salah district of Taiz, killing one person, according to al-Asbahi. Another struck a power station in Amran city, north of the rebel-held capital, Sanaa, killing one person, he said.</p>   <h3>Pro-Hezbollah demonstrations resume in Lebanon's capital</h3>   <p>Hezbollah supporters erected roadblocks in Beirut after a two-day pause for Christmas, blocking roads leading to the capital's international airport with piles of sand and stones and disrupting holiday travel.</p>   <p>People arriving in Beirut were forced to walk along the highway with their luggage to reach relatives waiting to pick them up.</p>   <p>The protests began earlier this month over a government decision to refer a case involving a shipment of explosives belonging to Hezbollah to Lebanon's highest national security court. The Iran-backed group has rejected government attempts to bring its weapons under state control, accusing authorities of bowing to U.S. and Israeli pressure.</p>   \n   <p>The protests drew outrage earlier this week after a large Christmas tree in central Beirut's Martyrs' Square was set ablaze. Hezbollah's protest committee denied responsibility for the fire.</p>\n</div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "NPR World",
+    "sourceLang": "en",
+    "author": "The Associated Press",
+    "publishedAt": "2026-12-26T17:13:16.000Z",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+313/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg",
+    "originalUrl": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+    "readingTime": 4,
+    "featured": false,
+    "location": {
+      "label": "Gaza",
+      "countryCode": "PS",
+      "lat": 31.5,
+      "lon": 34.47,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+        "sourceUrl": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
+      }
+    }
+  },
+  {
+    "id": "iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz-b09d9e",
+    "slug": "iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz-b09d9e",
+    "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+    "excerpt": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
+    "bodyHtml": "<p>An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-26T16:55:29.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Iran",
+      "countryCode": "IR",
+      "lat": 32.43,
+      "lon": 53.69,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-c-8a31a8",
+    "slug": "us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-c-8a31a8",
+    "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+    "excerpt": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+    "bodyHtml": "<p>President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-26T16:39:26.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "unrest-grows-in-bangladesh-border-town-ahead-of-sheikh-hasina-s-planned--c01ece",
+    "slug": "unrest-grows-in-bangladesh-border-town-ahead-of-sheikh-hasina-s-planned--c01ece",
+    "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+    "excerpt": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+    "bodyHtml": "<p>Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-26T16:14:23.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Bangladesh",
+      "countryCode": "BD",
+      "lat": 23.68,
+      "lon": 90.36,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "al-jazeera-responds-to-pakistan-s-closure-of-its-islamabad-bureau-091887",
+    "slug": "al-jazeera-responds-to-pakistan-s-closure-of-its-islamabad-bureau-091887",
+    "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+    "excerpt": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+    "bodyHtml": "<p>Al Jazeera responds to Pakistan’s closure of its Islamabad bureau</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-26T15:46:05.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Islamabad",
+      "countryCode": "PK",
+      "lat": 33.69,
+      "lon": 73.05,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "at-least-19-killed-during-christmas-day-stampede-in-nigeria-1b39e0",
+    "slug": "at-least-19-killed-during-christmas-day-stampede-in-nigeria-1b39e0",
+    "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+    "excerpt": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and holiday packages.",
+    "bodyHtml": "<p>The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and holiday packages.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Yonette Joseph",
+    "publishedAt": "2026-12-26T15:45:54.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Nigeria",
+      "countryCode": "NG",
+      "lat": 9.08,
+      "lon": 8.68,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+        "sourceUrl": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+      }
+    }
+  },
+  {
+    "id": "at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days-fc6dc6",
+    "slug": "at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days-fc6dc6",
+    "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+    "excerpt": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
+    "bodyHtml": "<p>A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-26T15:43:43.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Nigeria",
+      "countryCode": "NG",
+      "lat": 9.08,
+      "lon": 8.68,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "christians-have-lived-in-gaza-for-about-2-000-years-they-wonder-how-much-39a482",
+    "slug": "christians-have-lived-in-gaza-for-about-2-000-years-they-wonder-how-much-39a482",
+    "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
+    "excerpt": "Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.",
+    "bodyHtml": "<p>Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Adam Rasgon, Iyad Abuheweila and Abu Bakr Bashir",
+    "publishedAt": "2026-12-26T15:33:20.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-gaza-christians01-photo-khjc/26int-gaza-christians01-photo-khjc-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Gaza",
+      "countryCode": "PS",
+      "lat": 31.5,
+      "lon": 34.47,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
+        "sourceUrl": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html"
+      }
+    }
+  },
+  {
+    "id": "us-storm-continues-to-disrupt-holiday-travel-95a6ef",
+    "slug": "us-storm-continues-to-disrupt-holiday-travel-95a6ef",
+    "title": "US storm continues to disrupt holiday travel",
+    "excerpt": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+    "bodyHtml": "<p>The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.</p>",
+    "hasFullContent": false,
+    "category": "science",
+    "source": "BBC Science",
+    "sourceLang": "en",
+    "author": "BBC Science",
+    "publishedAt": "2026-12-26T15:12:08.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "US storm continues to disrupt holiday travel",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "in-russia-the-human-cost-of-putin-s-war-is-borne-far-from-moscow-2ae0ca",
+    "slug": "in-russia-the-human-cost-of-putin-s-war-is-borne-far-from-moscow-2ae0ca",
+    "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+    "excerpt": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
+    "bodyHtml": "<p>In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Steven Lee Myers and Nanna Heitmann",
+    "publishedAt": "2026-12-26T14:20:05.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-russia-toll-01-bqvp/26int-russia-toll-01-bqvp-mediumSquareAt3X-v2.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Moscow",
+      "countryCode": "RU",
+      "lat": 55.76,
+      "lon": 37.62,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+        "sourceUrl": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html"
+      }
+    }
+  },
+  {
+    "id": "what-to-know-about-the-anti-government-protests-in-israel-35aad3",
+    "slug": "what-to-know-about-the-anti-government-protests-in-israel-35aad3",
+    "title": "What to Know About the Anti-Government Protests in Israel",
+    "excerpt": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
+    "bodyHtml": "<p>Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Natan Odenheimer and Leo Sands",
+    "publishedAt": "2026-12-26T13:32:54.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-protests-wwk-01-zmtw/22int-israel-protests-wwk-01-zmtw-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Israel",
+      "countryCode": "IL",
+      "lat": 31.05,
+      "lon": 34.85,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "What to Know About the Anti-Government Protests in Israel",
+        "sourceUrl": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
+      }
+    }
+  },
+  {
+    "id": "zelensky-warns-of-potential-massive-russian-strikes-ahead-of-next-ceasef-c89fbb",
+    "slug": "zelensky-warns-of-potential-massive-russian-strikes-ahead-of-next-ceasef-c89fbb",
+    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+    "excerpt": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+    "bodyHtml": "<p>His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-26T13:05:14.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Kyiv",
+      "countryCode": "UA",
+      "lat": 50.45,
+      "lon": 30.52,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "vietnamese-student-wins-370-000-aid-from-us-university-with-8-acceptance-d21361",
+    "slug": "vietnamese-student-wins-370-000-aid-from-us-university-with-8-acceptance-d21361",
+    "title": "Vietnamese student wins $370,000 aid from US university with 8% acceptance rate",
+    "excerpt": "Without a national academic award to testify to his abilities, Vu Viet Anh wrote in his personal essay about his love of machines and tinkering with them as a child, and ended getting financial aid worth more than US$370,000 from a top American university.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tWithout a national academic award to testify to his abilities, Vu Viet Anh wrote in his personal essay about his love of machines and tinkering with them as a child, and ended getting financial aid worth more than US$370,000 from a top American university.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>On Dec. 12, while hanging out with friends at Lam Son Square near his home in Thanh Hoa Province, Anh opened an email to check the result of his application to Rice University in Texas State.</p><p>Though he had known when the admission decisions would be released, he had not told his parents about that because he wanted to receive the news on his own.</p><p>When he saw the acceptance notice, he began trembling. Worried that he might have misread it, he asked a friend who is good at English to check. Only after confirming the good news did he call his family.</p><p>Rice University ranks among the top 16 schools in the United States, according to <em>U.S. News</em>. On its website, the university says its acceptance rate in the previous admissions cycle was just 8% from out of more than 38,600 applicants.</p><p>Anh has received aid worth some $93,000 a year over four years.</p><p>It will cover more than 90% of his tuitions, accommodation, and living expenses.</p><p>Nguyen Ba Tu, Anh’s homeroom teacher in 12th grade, became emotional when he heard the news.</p><p>According to Tu, it is among the largest aid amounts ever offered to a student at Lam Son High School for the Gifted.</p><p>Anh plans to major in mechanical engineering, a field he has loved since childhood.</p><p>Before applying, he considered several American universities known for their engineering programs, including Cornell. He eventually chose Rice because he believed it would offer opportunities to conduct research and develop projects involving mechanical engineering and robotics.</p><p>His father is a construction engineer and mother an accountant.</p><p>As a child, he loved taking apart electronic devices and using everyday objects to build things. That curiosity was one of the reasons he decided to apply for the school's specialized physics program.</p><p>Toward the end of 10th grade, after discussing his career plans with his parents, he decided to pursue mechanical engineering and began preparing applications to American universities.</p><p>Grade 11 was his busiest year. He had to maintain his grades, prepare for provincial academic competitions, study English, and work toward international language qualifications.</p><p>Rather than trying to do everything at once, he organized his work according to priority.</p><p>That approach helped him manage the pressure while still finding time to meet friends and play sports, especially football.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Vu Viet Anh, a student from Lam Son High School for the Gifted in Thanh Hoa Province. Photo courtesy of Viet Anh\" data-natural-h=\"510\" data-natural-width=\"851\" src=\"https://vcdn1-english.vnecdn.net/2026/12/22/1797350882-5793-1797352625-179-5129-3907-1797912343.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=uab0yIrwlhxz1J4Uj3zSAQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/22/1797350882-5793-1797352625-179-5129-3907-1797912343.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=uab0yIrwlhxz1J4Uj3zSAQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/22/1797350882-5793-1797352625-179-5129-3907-1797912343.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=uab0yIrwlhxz1J4Uj3zSAQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/22/1797350882-5793-1797352625-179-5129-3907-1797912343.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=uab0yIrwlhxz1J4Uj3zSAQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Vu Viet Anh, a student from Lam Son High School for the Gifted in Thanh Hoa Province. Photo courtesy of Viet Anh</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Tu says Anh did not particularly stand out when he first came to high school, but his determination helped him make steady progress.</p><p>In 11th grade, he won second prize in a provincial academic competition. He then achieved an IELTS score of 7.5 and actively participated in scientific research.</p><p>Beyond his dedication to studying, teachers also describe Anh as energetic and good at organizing group activities.</p><p>He once headed the organizing committee for a school event held during the Lunar New Year holidays to celebrate traditional culture and raise money for charity.</p><p>Without a prize in a national academic competition, Anh felt his grades and academic achievements alone would not make his application stand out.</p><p>So he put great effort into his personal essay, hoping to give admissions officers a clearer sense of who he was.</p><p>Instead of listing his accomplishments, he wrote about growing up as a mischievous boy who loved experimenting with machines and making things.</p><p>His childhood antics sometimes caused trouble for people around him. As he grew older, however, he realized that his curiosity and passion for engineering could be put to good use in helping others.</p><p>Writing the essay also gave him a chance to reflect on himself.</p><p>When he first began preparing to study abroad, he felt shy and diffident, especially after meeting other students his age with impressive credentials.</p><p>But gradually, he realized that everyone has different strengths, and what matters is making the most of one's abilities rather than simply follow what others are doing.</p><p>In the coming months, besides preparing for the high school graduation exam, Anh plans to learn more about life in the United States and improve his communications skills.</p><p>After completing his four-year undergraduate degree, he hopes to pursue a master's degree and find opportunities to work in engineering and robotics.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "VnExpress International",
+    "sourceLang": "en",
+    "author": "VnExpress International",
+    "publishedAt": "2026-12-26T13:00:00.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/22/1797350882-1797912329-3158-1797912343.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=7ZtXBuOegOCCIrdfclYyMg",
+    "originalUrl": "https://e.vnexpress.net/news/news/education/vietnamese-student-wins-370-000-aid-from-us-university-with-8-acceptance-rate-5158827.html",
+    "readingTime": 4,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Vietnamese student wins $370,000 aid from US university with 8% acceptance rate",
+        "sourceUrl": "https://e.vnexpress.net/news/news/education/vietnamese-student-wins-370-000-aid-from-us-university-with-8-acceptance-rate-5158827.html"
+      }
+    }
+  },
+  {
+    "id": "unesco-adds-jerusalem-s-iconic-sesame-bread-ka-ak-al-quds-to-world-herit-8385e2",
+    "slug": "unesco-adds-jerusalem-s-iconic-sesame-bread-ka-ak-al-quds-to-world-herit-8385e2",
+    "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
+    "excerpt": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><b data-is-speakable=\"\">UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list</b>   <b data-is-speakable=\"\">UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.</b>\n</p><section id=\"wrapper\"><article><a id=\"mainContent\"></a><P>\n\n    <h3>\n        <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/sections/world/\">World</a>\n    </h3>\n</P>\n\n\n<!-- END CLASS=\"STORYTITLE\" -->\n<div id=\"story-meta\">\n                  <p><time datetime=\"2026-12-26T07:38:11-05:00\">\n            <span>December 26, 2026</span><span>7:38 AM ET</span>\n    </time>\n</p>         \n         \n<!-- END CLASS=\"PROGRAM-BLOCK\" -->\n      </div>\n\n<!-- END ID=\"STORY-META\" CLASS=\"STORY-META HAS-BYLINE\" -->\n<div id=\"headlineaudio\">\n      <article id=\"resnx-s1-10058945\" aria-label=\"audio-module\"><div>\n      <h4>UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list</h4>\n   \n\n   \n    <div>\n            <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/transcripts/nx-s1-6078171\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_click_transcript&quot;,&quot;storyId&quot;:&quot;nx-s1-6078171&quot;,&quot;mediaId&quot;:&quot;nx-s1-10058945&quot;,&quot;title&quot;:&quot;UNESCO adds Jerusalem&#39;s iconic sesame bread, ka&#39;ak al-Quds, to world heritage list&quot;,&quot;type&quot;:&quot;ondemand&quot;}\">\n                <svg><use href=\"#icon-transcript\" /></svg>\n                <b>Transcript</b>\n            </a>\n        <ul>\n                <li><a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://ondemand.npr.org/anon.npr-mp3/npr/wesat/2026/12/20261226_wesat_unesco_adds_jerusalem_s_iconic_sesame_bread_ka_ak_al-quds_to_world_heritage_list.mp3?t=progseg&e=nx-s1-6042566&p=7&seg=13&d=230&size=3688952&sc=siteplayer&aw_0_1st.playerid=siteplayer\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_download&quot;,&quot;storyId&quot;:&quot;nx-s1-6078171&quot;,&quot;mediaId&quot;:&quot;nx-s1-10058945&quot;,&quot;title&quot;:&quot;UNESCO adds Jerusalem&#39;s iconic sesame bread, ka&#39;ak al-Quds, to world heritage list&quot;,&quot;type&quot;:&quot;ondemand&quot;}\"><svg><use href=\"#icon-download\" /></svg><b>Download</b></a>\n                </li>\n\n                <li>\n                    \n\n                    <p>\n                        <label>\n                            <svg><use href=\"#icon-embed\" /></svg>\n                            <b>Embed</b>\n                            \n                        </label>\n\n                        <b>\n                            <code><b>&lt;</b>iframe src=\"https://www.npr.org/player/embed/nx-s1-6078171/nx-s1-10058945\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\"&gt;</code>\n                        </b>\n\n                    </p>\n                </li>\n\n                <li>\n                  <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/transcripts/nx-s1-6078171\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_click_transcript&quot;,&quot;storyId&quot;:&quot;nx-s1-6078171&quot;,&quot;mediaId&quot;:&quot;nx-s1-10058945&quot;,&quot;title&quot;:&quot;UNESCO adds Jerusalem&#39;s iconic sesame bread, ka&#39;ak al-Quds, to world heritage list&quot;,&quot;type&quot;:&quot;ondemand&quot;}\">\n                    <svg><use href=\"#icon-transcript\" /></svg>\n                    <b>Transcript</b>\n                  </a>\n                </li>\n        </ul>\n    </div>\n</div>\n</article>\n</div>\n<div id=\"storytext\">\n      <p>UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.</p>   \n</div>\n<div aria-label=\"Transcript\">\n    <p><b>\n        <span>\n          \n          <span>Transcript</span>\n        </span>\n    </b></p><p>SCOTT SIMON, HOST: </p><p> In Jerusalem, Palestinian vendors sell a long golden bread covered in sesame seeds. UNESCO has now added the bread to its list of intangible cultural heritage - same recognition the French baguette received in 2022. Nuha Musleh reports from Jerusalem on why that city's bread is so beloved.</p><p>(SOUNDBITE OF ARCHIVED RECORDING)</p><p>UNIDENTIFIED REPORTER: (Speaking Arabic).</p><p>NUHA MUSLEH, BYLINE: It's a sunny, cold day in Jerusalem, and Osama Razem's bread stand at the entrance to the Old City is busy. He's playing the news on the radio and selling ka'ak.</p><p>OSAMA RAZEM: (Speaking Arabic).</p><p>MUSLEH: \"Everybody loves ka'ak, so it's good to be recognized by the UNESCO. But it doesn't need that recognition, because it is famous anyway in many ways. It's the food of the poor. It's the food of the rich.\"</p><p>The bread looks a little like a bagel stretched into an oval.</p><p>TALA NASHASHIBI: It tastes like home. It tastes like heaven. Have you ever tasted heaven?</p><p>MUSLEH: Tala Nashashibi is a Palestinian from Jerusalem.</p><p>NASHASHIBI: It's the dish that represents us as a Palestinian people in Jerusalem, actually. And it's really important for us because it's, like, through our identity, through our history. You can taste the history when you taste ka'ak.</p><p>MUSLEH: It's a very popular kind of food that Palestinians from Jerusalem have chosen to have for breakfast, for snacks, since a very long time. I personally went to this school. Right here, Schmidt's Girls College. And for 13 years, my breakfast was ka'ak. Let's go now to show you how ka'ak is made in the old bakeries of Jerusalem.</p><p>(SOUNDBITE OF DOOR SQUEAKING OPEN)</p><p>MUSLEH: (Speaking Arabic).</p><p>We are in a very old bakery in the Old City of Jerusalem. I see big pieces of olive wood. I see lots of sacks of flour. The atmosphere here is warm because they're baking all the time.</p><p>Atef Abu Sneineh, the baker, inherited this bakery from his father and grandfather. He gets up around 5 in the morning and comes to the old stone bakery with domed ceilings.</p><p>ATEF ABU SNEINEH: (Speaking Arabic).</p><p>MUSLEH: \"We start with the flour. We add to it some sugar, some yeast, and then we mix it. We bring it here, and we splash some sesame on it. Then we let it sit for, like, six hours until it rises. And then we start the baking.\"</p><p>He uses a stone oven with an olive-wood fire that gives the bread its aroma. The oven is 120 years old.</p><p>SNEINEH: (Speaking Arabic).</p><p>MUSLEH: \"The bread of Jerusalem is improving every day, but it started long time ago, and it's connected to Jerusalem.\"</p><p>Time to try it.</p><p>Ah. This is so good. Ka'ak al-Quds. It reminds me of my childhood. It reminds me of my love, great love, for the city of Jerusalem. Now I'm crying.</p><p>For NPR News, I'm Nuha Musleh in Jerusalem.</p><p>(SOUNDBITE OF MUSIC)</p>\n\n    <p>Copyright © 2026 NPR.  All rights reserved.  Visit our website <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/about-npr/179876898/terms-of-use\">terms of use</a> and <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/about-npr/179881519/rights-and-permissions-information\">permissions</a> pages at <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/\">www.npr.org</a> for further information.</p>\n\n    <p>\n      Accuracy and availability of transcripts for NPR programming may vary. Transcript text may also be revised to correct errors or match updates to audio. Audio may be edited after its original broadcast or publication. The authoritative record of NPR’s programming is the audio record.\n      <span></span>\n      Please note that NPR platforms and products also include some programming produced by third parties; NPR cannot guarantee transcripts for that content and some transcripts may be produced using automated or other tools.&#160;\n    </p>\n</div>\n<div>\n   <svg xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"trueish\" width=\"85\" height=\"5\" viewBox=\"0 0 85 5\" fill=\"none\">\n                  <rect width=\"28\" height=\"5\" fill=\"#D62021\" />\n                  <rect x=\"28\" width=\"29\" height=\"5\" fill=\"#031F45\" />\n                  <rect x=\"57\" width=\"28\" height=\"5\" fill=\"#0A61DB\" />\n                </svg>\n                <p><strong>NPR does not offer or accept money for coverage or interviews.</strong><br>\n                Anyone who makes such an offer or request is not an NPR employee and does not represent NPR.\n                </p>\n</div>\n\n\n<!-- END CLASS=\"SHARE-TOOLS SHARE-TOOLS--SECONDARY\" ARIA-LABEL=\"SHARE TOOLS\" -->\n\n\n<!-- END ID=\"NEWSLETTER-ACQUISITION-CALLOUT-DATA\" DATA-NEWSLETTER=\"{&QUOT;NEWSLETTERID&QUOT;:&QUOT;NEWS&QUOT;,&QUOT;TITLE&QUOT;:&QUOT;UP FIRST&QUOT;,&QUOT;MARKETINGHEADER&QUOT;:&QUOT;SIGN UP FOR NPR&#039;S UP FIRST NEWSLETTER&QUOT;,&QUOT;FREQUENCY&QUOT;:&QUOT;EVERY DAY&QUOT;,&QUOT;SHORTDESCRIPTION&QUOT;:&QUOT;THE STORIES YOU NEED TO START YOUR DAY, HAND-PICKED FOR YOU EVERY WEEKDAY. PLUS, THE BEST OF NPR EVERY SUNDAY.&QUOT;,&QUOT;STICKYDESCRIPTION&QUOT;:&QUOT;SIGN UP FOR THE NPR&#039;S UP FIRST NEWSLETTER FOR THE LATEST HEADLINES AND UNIQUE STORIES FROM THE NPR NETWORK.&QUOT;,&QUOT;CONTENTIMAGE&QUOT;:&QUOT;HTTPS:\\/\\/NPR.BRIGHTSPOTCDN.COM\\/E1\\/16\\/E7434747460F8691603795B6FF1C\\/SCREEN-SHOT-2025-08-20-AT-1-47-26-PM.PNG&QUOT;,&QUOT;STATICMARKUPDIR&QUOT;:&QUOT;\\/BUCKETS\\/TOPICS\\/HEADER1001.HTML&QUOT;,&QUOT;BRANDINGDIR&QUOT;:&QUOT;\\/BRANDING\\/SECTIONS\\/NEWS\\/&QUOT;,&QUOT;BRANDINGLINK&QUOT;:&QUOT;HTTPS:\\/\\/WWW.NPR.ORG\\/SECTIONS\\/NEWS\\/&QUOT;,&QUOT;RECAPTCHASITEKEY&QUOT;:&QUOT;6LDK8DOUAAAAAL0QWQCY71MSBY-MSTYSKU838OPK&QUOT;}\" -->\n\n\n<!-- END ID=\"CALLOUT-END-OF-STORY-MOUNT\" -->\n\n\n<!-- END ID=\"CALLOUT-END-OF-STORY-MOUNT-PIANO-WRAP\" CLASS=\"CALLOUT-END-OF-STORY-MOUNT-PIANO-WRAP\" -->\n\n<!-- END ID=\"END-OF-STORY-RECOMMENDATIONS-MOUNT-PIANO\" CLASS=\"RECOMMENDED-STORIES RECOMMENDED-STORIES--PIANO\" ARIA-LABEL=\"RECOMMENDED STORIES\" -->\n\n<!-- END ID=\"END-OF-STORY-RECOMMENDATIONS-MOUNT\" CLASS=\"RECOMMENDED-STORIES\" ARIA-LABEL=\"RECOMMENDED STORIES\" -->\n</article>\n\n</section></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "NPR World",
+    "sourceLang": "en",
+    "author": "Nuha Musleh",
+    "publishedAt": "2026-12-26T12:38:11.000Z",
+    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+    "originalUrl": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
+    "readingTime": 3,
+    "featured": false,
+    "location": {
+      "label": "Jerusalem",
+      "countryCode": "IL",
+      "lat": 31.77,
+      "lon": 35.21,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
+        "sourceUrl": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list"
+      }
+    }
+  },
+  {
+    "id": "at-least-14-elderly-people-killed-in-retirement-home-fire-in-brazil-f8ff97",
+    "slug": "at-least-14-elderly-people-killed-in-retirement-home-fire-in-brazil-f8ff97",
+    "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+    "excerpt": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+    "bodyHtml": "<p>A number of others were rescued from the facility in the southern Santa Catarina state, officials say.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-26T12:10:29.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Brazil",
+      "countryCode": "BR",
+      "lat": -14.24,
+      "lon": -51.93,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "At least 14 elderly people killed in retirement home fire in Brazil",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
       }
     }
   },
@@ -141,93 +692,6 @@
       "evidence": {
         "text": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
         "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "christians-have-lived-in-gaza-for-about-2-000-years-they-wonder-how-much-39a482",
-    "slug": "christians-have-lived-in-gaza-for-about-2-000-years-they-wonder-how-much-39a482",
-    "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
-    "excerpt": "Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.",
-    "bodyHtml": "<p>Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Adam Rasgon, Iyad Abuheweila and Abu Bakr Bashir",
-    "publishedAt": "2026-12-26T10:01:56.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-gaza-christians01-photo-khjc/26int-gaza-christians01-photo-khjc-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Gaza",
-      "countryCode": "PS",
-      "lat": 31.5,
-      "lon": 34.47,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
-        "sourceUrl": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html"
-      }
-    }
-  },
-  {
-    "id": "in-russia-the-human-cost-of-putin-s-war-is-borne-far-from-moscow-2ae0ca",
-    "slug": "in-russia-the-human-cost-of-putin-s-war-is-borne-far-from-moscow-2ae0ca",
-    "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-    "excerpt": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
-    "bodyHtml": "<p>In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Steven Lee Myers and Nanna Heitmann",
-    "publishedAt": "2026-12-26T10:01:33.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-russia-toll-01-bqvp/26int-russia-toll-01-bqvp-mediumSquareAt3X-v2.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Moscow",
-      "countryCode": "RU",
-      "lat": 55.76,
-      "lon": 37.62,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-        "sourceUrl": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html"
-      }
-    }
-  },
-  {
-    "id": "us-warship-seen-near-cuba-after-trump-s-latest-threat-what-we-know-so-fa-e0ef41",
-    "slug": "us-warship-seen-near-cuba-after-trump-s-latest-threat-what-we-know-so-fa-e0ef41",
-    "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-    "excerpt": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
-    "bodyHtml": "<p>USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-26T09:35:41.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss"
       }
     }
   },
@@ -493,35 +957,6 @@
     }
   },
   {
-    "id": "at-least-14-elderly-killed-in-retirement-home-fire-in-southern-brazil-f8ff97",
-    "slug": "at-least-14-elderly-killed-in-retirement-home-fire-in-southern-brazil-f8ff97",
-    "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-    "excerpt": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
-    "bodyHtml": "<p>A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-26T05:23:39.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Brazil",
-      "countryCode": "BR",
-      "lat": -14.24,
-      "lon": -51.93,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "At least 14 elderly killed in retirement home fire in southern Brazil",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
     "id": "harvard-s-vietnam-program-is-first-step-to-engage-fully-with-increasingl-82c4a1",
     "slug": "harvard-s-vietnam-program-is-first-step-to-engage-fully-with-increasingl-82c4a1",
     "title": "Harvard's Vietnam program is first step to engage fully with 'increasingly important' Southeast Asia: vice provost Mark C. Elliott",
@@ -725,35 +1160,6 @@
     }
   },
   {
-    "id": "us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow-9d0288",
-    "slug": "us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow-9d0288",
-    "title": "US warship spotted off Cuban coast as fears of strike grow",
-    "excerpt": "Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.",
-    "bodyHtml": "<p>Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-26T02:38:16.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "US warship spotted off Cuban coast as fears of strike grow",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor-b11f8a",
     "slug": "russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor-b11f8a",
     "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
@@ -812,6 +1218,35 @@
     }
   },
   {
+    "id": "love-is-blind-south-africa-fuels-debate-over-paying-bride-prices-07d5cf",
+    "slug": "love-is-blind-south-africa-fuels-debate-over-paying-bride-prices-07d5cf",
+    "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+    "excerpt": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+    "bodyHtml": "<p>While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-26T00:02:20.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2883/live/b458ef40-ffca-11f1-857b-116d6e26972c.png",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "South Africa",
+      "countryCode": "ZA",
+      "lat": -30.56,
+      "lon": 22.94,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Love Is Blind South Africa fuels debate over paying bride prices",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
     "id": "thailand-jails-5-over-school-bus-fire-that-killed-23-f6e178",
     "slug": "thailand-jails-5-over-school-bus-fire-that-killed-23-f6e178",
     "title": "Thailand jails 5 over school bus fire that killed 23",
@@ -841,35 +1276,6 @@
     }
   },
   {
-    "id": "at-least-19-killed-during-christmas-day-stampede-in-nigeria-1b39e0",
-    "slug": "at-least-19-killed-during-christmas-day-stampede-in-nigeria-1b39e0",
-    "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-    "excerpt": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
-    "bodyHtml": "<p>The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Yonette Joseph",
-    "publishedAt": "2026-12-25T23:55:28.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Nigeria",
-      "countryCode": "NG",
-      "lat": 9.08,
-      "lon": 8.68,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-        "sourceUrl": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
-      }
-    }
-  },
-  {
     "id": "malaysia-s-king-sultan-ibrahim-orders-ministers-to-remain-in-government-f46280",
     "slug": "malaysia-s-king-sultan-ibrahim-orders-ministers-to-remain-in-government-f46280",
     "title": "Malaysia's King Sultan Ibrahim orders ministers to remain in government",
@@ -895,35 +1301,6 @@
       "evidence": {
         "text": "Malaysia's King Sultan Ibrahim orders ministers to remain in government",
         "sourceUrl": "https://e.vnexpress.net/news/news/malaysia-s-king-sultan-ibrahim-orders-ministers-to-remain-in-government-5159361.html"
-      }
-    }
-  },
-  {
-    "id": "biometric-gates-ct-scanners-and-high-tech-brain-to-power-vietnam-s-large-eb487f",
-    "slug": "biometric-gates-ct-scanners-and-high-tech-brain-to-power-vietnam-s-large-eb487f",
-    "title": "Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh",
-    "excerpt": "Automated biometric systems, baggage and cargo scanners and AI technology were put to work at Long Thanh International Airport in the southern city of Dong Nai in a trial exercise on Friday.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/photo/traffic/biometric-gates-ct-scanners-and-high-tech-brain-to-power-vietnams-largest-airport-long-thanh-5160255.html\">\n        \n    \n    \n    <p>\n        Automated biometric systems, baggage and cargo scanners and AI technology were put to work at Long Thanh International Airport in the southern city of Dong Nai in a trial exercise on Friday.    </p>\n            <article>\n            <div id=\"article_content\">\n                                                                                                                <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh\" data-reference-id=\"35244265\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-sanbaylongthanh-phuoctuan-c13-1798185514-1798185546.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=k9BS-y0w5mvHgeH9XhY_uw\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-sanbaylongthanh-phuoctuan-c13-1798185514-1798185546.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=k9BS-y0w5mvHgeH9XhY_uw\" data-component-caption=\"<p class=&quot;Normal&quot;>The Airports Corporation of Vietnam (ACV) and the Incheon Airport consulting consortium (IAC) hold an Operational Readiness and Airport Transfer (ORAT) exercise at Long Thanh International Airport on Friday morning.</p>\n\n<p class=&quot;Normal&quot;>The program assesses coordination among the teams involved and how well equipment and operating procedures work together, from the terminal to the airfield, before the airport opens.</p>\" id=\"vne_slide_image_0\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p>The Airports Corporation of Vietnam (ACV) and the Incheon Airport consulting consortium (IAC) hold an Operational Readiness and Airport Transfer (ORAT) exercise at Long Thanh International Airport on Friday morning.</p>\n\n<p>The program assesses coordination among the teams involved and how well equipment and operating procedures work together, from the terminal to the airfield, before the airport opens.</p></div>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh\" data-reference-id=\"35244266\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-anh-9-jpg-1798171486-1798171583.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=HMXTE0kmmxiM4FB5xJWRWA\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-anh-9-jpg-1798171486-1798171583.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=HMXTE0kmmxiM4FB5xJWRWA\" data-component-caption=\"<p class=&quot;Normal&quot;>Carry-on baggage screening is strictly controlled and follows real procedures so that errors in the operating process can be detected.</p>\n\n<p class=&quot;Normal&quot;>The baggage handling system moves each bag individually, combining CT scanning with a network of automated conveyors. The airport also has an intelligent docking guidance system that helps pilots bring aircraft into the correct position on the apron.</p>\" id=\"vne_slide_image_1\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p>Carry-on baggage screening is strictly controlled and follows real procedures so that errors in the operating process can be detected.</p>\n\n<p>The baggage handling system moves each bag individually, combining CT scanning with a network of automated conveyors. The airport also has an intelligent docking guidance system that helps pilots bring aircraft into the correct position on the apron.</p></div>\n                                                                            </div>\n                                                                                                                                    <div data-type=\"214\">\n                                <div>\n                                    <div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-6t1a9011-1798175093-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f-yO-cbSsyXf1f00Oqh4Sw\" data-component-value2=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-6t1a9011-1798175093-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f-yO-cbSsyXf1f00Oqh4Sw\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-6t1a9011-1798175093-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f-yO-cbSsyXf1f00Oqh4Sw\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-6t1a9011-1798175093-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f-yO-cbSsyXf1f00Oqh4Sw\" data-mobile-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-6t1a9011-1798175093-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f-yO-cbSsyXf1f00Oqh4Sw\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;>During the ORAT exercise on Friday, the airport puts into operation a range of modern equipment for security screening, biometric identification and check-in.</p>\n\n<p class=&quot;Normal&quot;>According to ACV, the airport has automated systems that use biometrics throughout the passenger process, from kiosk check-in and baggage drop-off to security screening and boarding.</p>\">\n                                            </span></p>\n                                        </div><div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-df7368041c529f0cc643-1798185759-1798185910.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=46wehHWFibeGQ9Erg2p_-Q\" data-component-value2=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-df7368041c529f0cc643-1798185759-1798185910.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=46wehHWFibeGQ9Erg2p_-Q\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-df7368041c529f0cc643-1798185759-1798185910.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=46wehHWFibeGQ9Erg2p_-Q\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-df7368041c529f0cc643-1798185759-1798185910.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=46wehHWFibeGQ9Erg2p_-Q\" data-mobile-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-df7368041c529f0cc643-1798185759-1798185910.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=46wehHWFibeGQ9Erg2p_-Q\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;>During the ORAT exercise on Friday, the airport puts into operation a range of modern equipment for security screening, biometric identification and check-in.</p>\n\n<p class=&quot;Normal&quot;>According to ACV, the airport has automated systems that use biometrics throughout the passenger process, from kiosk check-in and baggage drop-off to security screening and boarding.</p>\">\n                                            </span></p>\n                                        </div><div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-longthanh-phtuan-jpeg-1798175078-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8ZX1i25cam-I0R38l6WxAQ\" data-component-value2=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-longthanh-phtuan-jpeg-1798175078-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8ZX1i25cam-I0R38l6WxAQ\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-longthanh-phtuan-jpeg-1798175078-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8ZX1i25cam-I0R38l6WxAQ\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-longthanh-phtuan-jpeg-1798175078-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8ZX1i25cam-I0R38l6WxAQ\" data-mobile-src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-longthanh-phtuan-jpeg-1798175078-1798175233.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8ZX1i25cam-I0R38l6WxAQ\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;>During the ORAT exercise on Friday, the airport puts into operation a range of modern equipment for security screening, biometric identification and check-in.</p>\n\n<p class=&quot;Normal&quot;>According to ACV, the airport has automated systems that use biometrics throughout the passenger process, from kiosk check-in and baggage drop-off to security screening and boarding.</p>\">\n                                            </span></p>\n                                        </div>                                </div>\n                                                                    <div><p>During the ORAT exercise on Friday, the airport puts into operation a range of modern equipment for security screening, biometric identification and check-in.</p>\n\n<p>According to ACV, the airport has automated systems that use biometrics throughout the passenger process, from kiosk check-in and baggage drop-off to security screening and boarding.</p></div>\n                                                            </div>\n                                                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/anh-jpg-1798172149-1798172310-1798178568-1798178932.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qpaTvcyHvwJq528u8AS3sw\"></p>\n                                                                                                                                            <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh\" data-reference-id=\"35244269\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-6t1a8933-jpg-1798185817-1798185910.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=lsddm8SJrbE7SCTTPKLY-w\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-6t1a8933-jpg-1798185817-1798185910.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=lsddm8SJrbE7SCTTPKLY-w\" data-component-caption=\"<p class=&quot;Normal&quot;>Mock passengers stand in the baggage claim area after their aircraft's arrival at Long Thanh International Airport earlier in the exercise.</p>\n\n<p class=&quot;Normal&quot;>According to ACV, the baggage handling system moves each bag individually, combining CT scanning with a network of automated conveyors. The airport also has an intelligent docking guidance system that helps pilots bring aircraft into the correct position on the apron.</p>\" id=\"vne_slide_image_4\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p>Mock passengers stand in the baggage claim area after their aircraft's arrival at Long Thanh International Airport earlier in the exercise.</p>\n\n<p>According to ACV, the baggage handling system moves each bag individually, combining CT scanning with a network of automated conveyors. The airport also has an intelligent docking guidance system that helps pilots bring aircraft into the correct position on the apron.</p></div>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh\" data-reference-id=\"35244270\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-anh-21-jpg-1798171503-1798171598.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=WDO4FsiVM0-yKmvgYb8v4Q\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-anh-21-jpg-1798171503-1798171598.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=WDO4FsiVM0-yKmvgYb8v4Q\" data-component-caption=\"<p class=&quot;Normal&quot;>The airport operations center, likened to a &quot;brain,&quot; brings together authorities and operating units. It is also equipped with a range of modern technology to keep operations running smoothly and handle emergencies promptly.</p>\" id=\"vne_slide_image_5\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <p>The airport operations center, likened to a \"brain,\" brings together authorities and operating units. It is also equipped with a range of modern technology to keep operations running smoothly and handle emergencies promptly.</p>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh\" data-reference-id=\"35244271\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-599a0772-jpg-1798184607-1798184646.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=2lppnAh0ALFM1n58OGlCSg\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-599a0772-jpg-1798184607-1798184646.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=2lppnAh0ALFM1n58OGlCSg\" data-component-caption=\"<p class=&quot;Normal&quot;>Airport staff monitor operations at the Airport Operations Center (APOC).</p>\" id=\"vne_slide_image_6\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <p>Airport staff monitor operations at the Airport Operations Center (APOC).</p>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh\" data-reference-id=\"35244272\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-anh-12-jpg-1798172054-1798172309-1798178902.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=d_XM6rFbjRqHVGhD-DWLwA\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-anh-12-jpg-1798172054-1798172309-1798178902.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=d_XM6rFbjRqHVGhD-DWLwA\" data-component-caption=\"<p class=&quot;Normal&quot;>A landscaped garden inside the central terminal, where passengers can rest, is largely complete.</p>\n\n<p class=&quot;Normal&quot;>In the final days of the year, ACV is asking contractors to add workers and speed up construction so the project can open soon.</p>\" id=\"vne_slide_image_7\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p>A landscaped garden inside the central terminal, where passengers can rest, is largely complete.</p>\n\n<p>In the final days of the year, ACV is asking contractors to add workers and speed up construction so the project can open soon.</p></div>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh\" data-reference-id=\"35244273\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-2aoborlvscsto3bw9g76n0opevzmlihbqui5lsuo-1798179877-1798179976.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=BhRNRS7qDBXOjaSy8b2t3w\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-2aoborlvscsto3bw9g76n0opevzmlihbqui5lsuo-1798179877-1798179976.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=BhRNRS7qDBXOjaSy8b2t3w\" data-component-caption=\"<p class=&quot;Normal&quot;>The central section and west wing of the passenger terminal are now largely complete.</p>\n\n<p class=&quot;Normal&quot;>Long Thanh, set to become Vietnam's largest airport, covers about 5,000 hectares and is being developed in three phases at a total cost of VND336.63 trillion (US$12.9 billion). Work on the first phase began in early 2021, with a designed annual capacity of 25 million passengers and 1.2 million metric tons of cargo.</p>\" id=\"vne_slide_image_8\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p>The central section and west wing of the passenger terminal are now largely complete.</p>\n\n<p>Long Thanh, set to become Vietnam's largest airport, covers about 5,000 hectares and is being developed in three phases at a total cost of VND336.63 trillion (US$12.9 billion). Work on the first phase began in early 2021, with a designed annual capacity of 25 million passengers and 1.2 million metric tons of cargo.</p></div>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh\" data-reference-id=\"35244274\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-anh-1-jpg-1798176029-1798176086.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=G--NsViFGaYRjGN9hd_MEQ\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-anh-1-jpg-1798176029-1798176086.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=G--NsViFGaYRjGN9hd_MEQ\" data-component-caption=\"<p class=&quot;Normal&quot;>Long Thanh was originally scheduled to open for commercial flights on Dec. 24, 2026. With some facilities unfinished, ACV proposed a later opening in a report on Dec. 4 that followed conclusions by Permanent Deputy Prime Minister Pham Gia Tuc.</p>\n\n<p class=&quot;Normal&quot;>Under the new timeline, domestic flights at Long Thanh are expected to begin in October 2027, coinciding with the start of the 2027-2028 winter flight schedule.</p>\" id=\"vne_slide_image_9\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p>Long Thanh was originally scheduled to open for commercial flights on Dec. 24, 2026. With some facilities unfinished, ACV proposed a later opening in a report on Dec. 4 that followed conclusions by Permanent Deputy Prime Minister Pham Gia Tuc.</p>\n\n<p>Under the new timeline, domestic flights at Long Thanh are expected to begin in October 2027, coinciding with the start of the 2027-2028 winter flight schedule.</p></div>\n                                                                            </div>\n                                                                                                                                    </div>\n        </article>\n\n        \n \n        \n            \n    \n    <!--<div id=\"box_newsletters\" style=\"width:100%\"></div>-->\n     \n    \n    \n    </div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-25T23:17:43.000Z",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-sanbaylongthanh-phuoctuan-c13-1798186848.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=zApR9ENQ7BVERkakfuUPqQ",
-    "originalUrl": "https://e.vnexpress.net/photo/traffic/biometric-gates-ct-scanners-and-high-tech-brain-to-power-vietnams-largest-airport-long-thanh-5160255.html",
-    "readingTime": 5,
-    "featured": false,
-    "location": {
-      "label": "Vietnam",
-      "countryCode": "VN",
-      "lat": 14.06,
-      "lon": 108.28,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh",
-        "sourceUrl": "https://e.vnexpress.net/photo/traffic/biometric-gates-ct-scanners-and-high-tech-brain-to-power-vietnams-largest-airport-long-thanh-5160255.html"
       }
     }
   },
@@ -982,35 +1359,6 @@
       "evidence": {
         "text": "Analyst criticises closure of Al Jazeera in Pakistan",
         "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "us-storms-leave-thousands-without-power-and-travel-disrupted-on-christma-95a6ef",
-    "slug": "us-storms-leave-thousands-without-power-and-travel-disrupted-on-christma-95a6ef",
-    "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-    "excerpt": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-    "bodyHtml": "<p>The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-25T21:15:05.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "US storms leave thousands without power and travel disrupted on Christmas Day",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
       }
     }
   },
@@ -1189,64 +1537,6 @@
     }
   },
   {
-    "id": "al-jazeera-strongly-condemns-pakistan-move-to-close-its-islamabad-bureau-08e0df",
-    "slug": "al-jazeera-strongly-condemns-pakistan-move-to-close-its-islamabad-bureau-08e0df",
-    "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-    "excerpt": "Authorities had previously tightened controls for international media outlets.",
-    "bodyHtml": "<p>Authorities had previously tightened controls for international media outlets.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-25T18:23:08.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Islamabad",
-      "countryCode": "PK",
-      "lat": 33.69,
-      "lon": 73.05,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "stampede-at-nigeria-christmas-charity-event-kills-19-666f66",
-    "slug": "stampede-at-nigeria-christmas-charity-event-kills-19-666f66",
-    "title": "Stampede at Nigeria Christmas charity event kills 19",
-    "excerpt": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
-    "bodyHtml": "<p>Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-25T17:57:12.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Nigeria",
-      "countryCode": "NG",
-      "lat": 9.08,
-      "lon": 8.68,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Stampede at Nigeria Christmas charity event kills 19",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "finland-says-downed-object-was-likely-a-russian-cruise-missile-1f2949",
     "slug": "finland-says-downed-object-was-likely-a-russian-cruise-missile-1f2949",
     "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
@@ -1301,35 +1591,6 @@
       "evidence": {
         "text": "London’s Biggest Christmas Tradition Is Turning Everything Off",
         "sourceUrl": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html"
-      }
-    }
-  },
-  {
-    "id": "gaza-s-widows-between-motherhood-trauma-and-endless-responsibilities-bbc496",
-    "slug": "gaza-s-widows-between-motherhood-trauma-and-endless-responsibilities-bbc496",
-    "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
-    "excerpt": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
-    "bodyHtml": "<p>Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-25T12:05:58.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Gaza",
-      "countryCode": "PS",
-      "lat": 31.5,
-      "lon": 34.47,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
-        "sourceUrl": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss"
       }
     }
   },
@@ -1392,35 +1653,6 @@
     }
   },
   {
-    "id": "sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return-3e6816",
-    "slug": "sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return-3e6816",
-    "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-    "excerpt": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
-    "bodyHtml": "<p>Tensions mount as authorities reinforce border security over possible return of ousted PM from India.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-25T10:48:41.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Bangladesh",
-      "countryCode": "BD",
-      "lat": 23.68,
-      "lon": 90.36,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "after-musician-s-death-national-opera-of-ukraine-debuts-new-ballet-b6c199",
     "slug": "after-musician-s-death-national-opera-of-ukraine-debuts-new-ballet-b6c199",
     "title": "After musician's death, National Opera of Ukraine debuts new ballet",
@@ -1475,35 +1707,6 @@
       "evidence": {
         "text": "The language of Jesus, on the lips of Syria’s children",
         "sourceUrl": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "everyday-life-in-ho-chi-minh-city-in-the-1980s-and-1990s-through-the-len-685a1b",
-    "slug": "everyday-life-in-ho-chi-minh-city-in-the-1980s-and-1990s-through-the-len-685a1b",
-    "title": "Everyday life in Ho Chi Minh City in the 1980s and 1990s through the lens",
-    "excerpt": "From the New World Hotel under construction in 1991 to people buying newspapers on sidewalks, these photographs offer a glimpse into everyday life in Ho Chi Minh City during the 1980s and 1990s.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n                        \n                \n                \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/photo/arts/everyday-life-in-ho-chi-minh-city-in-the-1980s-and-1990s-through-the-lens-5160129.html\">\n        \n    \n    <p>\n        From the New World Hotel under construction in 1991 to people buying newspapers on sidewalks, these photographs offer a glimpse into everyday life in Ho Chi Minh City during the 1980s and 1990s.    </p>\n            <article>\n            <div id=\"article_content\">\n                                            <div data-type=\"214\">\n                                <div>\n                                    <div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/anh-tp-hcm-1-1768291871-1798076340-1798077441.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1qYe6L3oX8bzfX4QlZHqPA\" data-component-value2=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/anh-tp-hcm-1-1768291871-1798076340-1798077441.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1qYe6L3oX8bzfX4QlZHqPA\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/anh-tp-hcm-1-1768291871-1798076340-1798077441.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1qYe6L3oX8bzfX4QlZHqPA\" src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/anh-tp-hcm-1-1768291871-1798076340-1798077441.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1qYe6L3oX8bzfX4QlZHqPA\" data-mobile-src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/anh-tp-hcm-1-1768291871-1798076340-1798077441.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1qYe6L3oX8bzfX4QlZHqPA\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;>A view of Ho Chi Minh City Hall from the Nguyen Hue roundabout in the mid-1990s alongside a present-day image of the same location.</p>\n\n<p class=&quot;Normal&quot;>The building seen under construction in the older photograph is now Metropolitan Tower on Dong Khoi Street, opposite the Saigon Notre-Dame Basilica.</p>\n\n<p class=&quot;Normal&quot;>The archival image is featured in &quot;Saigon - Ho Chi Minh City: Transformation Through The Frame (1975-2025),&quot; a book by photographer Tam Thai released by the Ho Chi Minh City General Publishing House.</p>\n\n<p class=&quot;Normal&quot;>The publication features hundreds of photographs taken throughout his five-decade career.</p>\">\n                                            </span></p>\n                                        </div><div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-983026d1329bb1c5e88a-1798077310-1798077441.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zB7Ah4W43jgKP4pqIwq_0A\" data-component-value2=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-983026d1329bb1c5e88a-1798077310-1798077441.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zB7Ah4W43jgKP4pqIwq_0A\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-983026d1329bb1c5e88a-1798077310-1798077441.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zB7Ah4W43jgKP4pqIwq_0A\" src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-983026d1329bb1c5e88a-1798077310-1798077441.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zB7Ah4W43jgKP4pqIwq_0A\" data-mobile-src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-983026d1329bb1c5e88a-1798077310-1798077441.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zB7Ah4W43jgKP4pqIwq_0A\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;>A view of Ho Chi Minh City Hall from the Nguyen Hue roundabout in the mid-1990s alongside a present-day image of the same location.</p>\n\n<p class=&quot;Normal&quot;>The building seen under construction in the older photograph is now Metropolitan Tower on Dong Khoi Street, opposite the Saigon Notre-Dame Basilica.</p>\n\n<p class=&quot;Normal&quot;>The archival image is featured in &quot;Saigon - Ho Chi Minh City: Transformation Through The Frame (1975-2025),&quot; a book by photographer Tam Thai released by the Ho Chi Minh City General Publishing House.</p>\n\n<p class=&quot;Normal&quot;>The publication features hundreds of photographs taken throughout his five-decade career.</p>\">\n                                            </span></p>\n                                        </div>                                </div>\n                                                                    <div><p>A view of Ho Chi Minh City Hall from the Nguyen Hue roundabout in the mid-1990s alongside a present-day image of the same location.</p>\n\n<p>The building seen under construction in the older photograph is now Metropolitan Tower on Dong Khoi Street, opposite the Saigon Notre-Dame Basilica.</p>\n\n<p>The archival image is featured in \"Saigon - Ho Chi Minh City: Transformation Through The Frame (1975-2025),\" a book by photographer Tam Thai released by the Ho Chi Minh City General Publishing House.</p>\n\n<p>The publication features hundreds of photographs taken throughout his five-decade career.</p></div>\n                                                            </div>\n                                                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/khachsanNew-World-1798079446-1798079623.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=_mHPo8h5i0AR1InRc1NcGA\"></p>\n                                                                        <div data-type=\"214\">\n                                <div>\n                                    <div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/Cau-Cha-Va-1798077341-1798077444.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=J19cCjG3czy5hKvxPMy_WQ\" data-component-value2=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/Cau-Cha-Va-1798077341-1798077444.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=J19cCjG3czy5hKvxPMy_WQ\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/Cau-Cha-Va-1798077341-1798077444.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=J19cCjG3czy5hKvxPMy_WQ\" src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/Cau-Cha-Va-1798077341-1798077444.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=J19cCjG3czy5hKvxPMy_WQ\" data-mobile-src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/Cau-Cha-Va-1798077341-1798077444.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=J19cCjG3czy5hKvxPMy_WQ\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;><span><span><span><span><span><span>Traffic moves across Cha Va Bridge in the 1990s and today. More than a century old, the bridge spans the Tau Hu Canal, connecting the former Districts 5 and 8.</span></span></span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span><span><span>Historical records indicate that the surrounding area was once a trading street where Indian merchants sold textiles.</span></span></span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span><span><span>Local residents mistakenly believed the merchants came from Java, Indonesia, with the name Java gradually evolving into Cha Va.</span></span></span></span></span></span></p>\">\n                                            </span></p>\n                                        </div><div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-CauChaVa2-1-1798099909-1798099936.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cupXMam7NsSOljAyD6Y3qg\" data-component-value2=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-CauChaVa2-1-1798099909-1798099936.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cupXMam7NsSOljAyD6Y3qg\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-CauChaVa2-1-1798099909-1798099936.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cupXMam7NsSOljAyD6Y3qg\" src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-CauChaVa2-1-1798099909-1798099936.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cupXMam7NsSOljAyD6Y3qg\" data-mobile-src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-CauChaVa2-1-1798099909-1798099936.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cupXMam7NsSOljAyD6Y3qg\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;><span><span><span><span><span><span>Traffic moves across Cha Va Bridge in the 1990s and today. More than a century old, the bridge spans the Tau Hu Canal, connecting the former Districts 5 and 8.</span></span></span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span><span><span>Historical records indicate that the surrounding area was once a trading street where Indian merchants sold textiles.</span></span></span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span><span><span>Local residents mistakenly believed the merchants came from Java, Indonesia, with the name Java gradually evolving into Cha Va.</span></span></span></span></span></span></p>\">\n                                            </span></p>\n                                        </div>                                </div>\n                                                                    <div><p><span><span><span><span><span><span>Traffic moves across Cha Va Bridge in the 1990s and today. More than a century old, the bridge spans the Tau Hu Canal, connecting the former Districts 5 and 8.</span></span></span></span></span></span></p>\n\n<p><span><span><span><span><span><span>Historical records indicate that the surrounding area was once a trading street where Indian merchants sold textiles.</span></span></span></span></span></span></p>\n\n<p><span><span><span><span><span><span>Local residents mistakenly believed the merchants came from Java, Indonesia, with the name Java gradually evolving into Cha Va.</span></span></span></span></span></span></p></div>\n                                                            </div>\n                                                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/Du-o-ng-Ba-Hom-qua-n-6-jpeg-1798079187-1798079414.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=KeYU2e-W_xJBUoyoiRHHCA\"></p>\n                                                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/Bie-t-thu-co-tre-n-du-o-ng-Vo-Va-n-Ta-n-1798079465-1798079623.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=uhk8rqMYHT5OIQ1RG44BUQ\"></p>\n                                                                        <div data-type=\"214\">\n                                <div>\n                                    <div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/Ben-xe-Me-Co-c-1798078549-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BdJGj44Y0tgflYkE25aspw\" data-component-value2=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/Ben-xe-Me-Co-c-1798078549-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BdJGj44Y0tgflYkE25aspw\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/Ben-xe-Me-Co-c-1798078549-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BdJGj44Y0tgflYkE25aspw\" src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/Ben-xe-Me-Co-c-1798078549-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BdJGj44Y0tgflYkE25aspw\" data-mobile-src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/Ben-xe-Me-Co-c-1798078549-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BdJGj44Y0tgflYkE25aspw\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;><span><span><span><span><span><span>Me Coc Wharf in the late 1990s and today.</span></span></span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span><span><span>The name Me Coc derives from a Sino-Vietnamese term referring to rice and grains, reflecting the area's history as one of the busiest waterway trading centers in Saigon - Cho Lon, in the former District 8.</span></span></span></span></span></span></p>\">\n                                            </span></p>\n                                        </div><div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-00facd0bcd414e1f1750-1798078574-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9KF9wE6OX-rfw77C575ENQ\" data-component-value2=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-00facd0bcd414e1f1750-1798078574-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9KF9wE6OX-rfw77C575ENQ\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-00facd0bcd414e1f1750-1798078574-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9KF9wE6OX-rfw77C575ENQ\" src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-00facd0bcd414e1f1750-1798078574-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9KF9wE6OX-rfw77C575ENQ\" data-mobile-src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-00facd0bcd414e1f1750-1798078574-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9KF9wE6OX-rfw77C575ENQ\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;><span><span><span><span><span><span>Me Coc Wharf in the late 1990s and today.</span></span></span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span><span><span>The name Me Coc derives from a Sino-Vietnamese term referring to rice and grains, reflecting the area's history as one of the busiest waterway trading centers in Saigon - Cho Lon, in the former District 8.</span></span></span></span></span></span></p>\">\n                                            </span></p>\n                                        </div>                                </div>\n                                                                    <div><p><span><span><span><span><span><span>Me Coc Wharf in the late 1990s and today.</span></span></span></span></span></span></p>\n\n<p><span><span><span><span><span><span>The name Me Coc derives from a Sino-Vietnamese term referring to rice and grains, reflecting the area's history as one of the busiest waterway trading centers in Saigon - Cho Lon, in the former District 8.</span></span></span></span></span></span></p></div>\n                                                            </div>\n                                                                        <div data-type=\"214\">\n                                <div>\n                                    <div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/Du-o-ng-Me-Co-c-1798078908-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0DZLsDhxlcBe7hPCwz34Zw\" data-component-value2=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/Du-o-ng-Me-Co-c-1798078908-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0DZLsDhxlcBe7hPCwz34Zw\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/Du-o-ng-Me-Co-c-1798078908-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0DZLsDhxlcBe7hPCwz34Zw\" src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/Du-o-ng-Me-Co-c-1798078908-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0DZLsDhxlcBe7hPCwz34Zw\" data-mobile-src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/Du-o-ng-Me-Co-c-1798078908-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0DZLsDhxlcBe7hPCwz34Zw\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;><span><span><span><span><span><span>Me Coc Street in 1986, flanked by a bustling canal on one side and Chinese shophouses on the other. The street is now part of Phu Dinh Ward.</span></span></span></span></span></span></p>\">\n                                            </span></p><p><span><span><span><span><span><span>Me Coc Street in 1986, flanked by a bustling canal on one side and Chinese shophouses on the other. The street is now part of Phu Dinh Ward.</span></span></span></span></span></span></p>\n                                        </div><div data-component=\"true\" data-component-type=\"gallery\" data-component-value1=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-382557385472d72c8e63-1798078921-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=acL4JbvjMf-tU4Ga-Ju9sA\" data-component-value2=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-382557385472d72c8e63-1798078921-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=acL4JbvjMf-tU4Ga-Ju9sA\">\n                                            <p><span>\n                                                <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-desktop-src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-382557385472d72c8e63-1798078921-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=acL4JbvjMf-tU4Ga-Ju9sA\" src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-382557385472d72c8e63-1798078921-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=acL4JbvjMf-tU4Ga-Ju9sA\" data-mobile-src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/wm1-382557385472d72c8e63-1798078921-1798079413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=acL4JbvjMf-tU4Ga-Ju9sA\" alt=\"\" data-caption=\"<p class=&quot;Normal&quot;><span><span><span><span><span><span>Me Coc Street in 1986, flanked by a bustling canal on one side and Chinese shophouses on the other. The street is now part of Phu Dinh Ward.</span></span></span></span></span></span></p>\">\n                                            </span></p><p><span><span><span><span><span><span>Me Coc Street in 1986, flanked by a bustling canal on one side and Chinese shophouses on the other. The street is now part of Phu Dinh Ward.</span></span></span></span></span></span></p>\n                                        </div>                                </div>\n                                                                    <div>\n                                        <p><span><span><span><span><span><span>Me Coc Street in 1986, flanked by a bustling canal on one side and Chinese shophouses on the other. The street is now part of Phu Dinh Ward.</span></span></span></span></span></span></p>\n                                    </div>\n                                                            </div>\n                                                                                                                                            <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Everyday life in Ho Chi Minh City in the 1980s and 1990s through the lens\" data-reference-id=\"35243581\" src=\"https://vcdn1-giaitri.vnecdn.net/2026/01/13/anh-tp-hcm-2-1768291871.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=3_Sp620p_QrEdbywkaOI4g\" data-original-2x=\"https://vcdn1-giaitri.vnecdn.net/2026/01/13/anh-tp-hcm-2-1768291871.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=3_Sp620p_QrEdbywkaOI4g\" data-component-caption=\"<p class=&quot;Normal&quot;><span><span><span><span><span><span>A sidewalk newsstand offers newspapers and magazines on Nguyen Thi Minh Khai Street in the former District 1, a common sight in the city during the 1980s and 1990s.</span></span></span></span></span></span></p>\" id=\"vne_slide_image_7\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <p><span><span><span><span><span><span>A sidewalk newsstand offers newspapers and magazines on Nguyen Thi Minh Khai Street in the former District 1, a common sight in the city during the 1980s and 1990s.</span></span></span></span></span></span></p>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Everyday life in Ho Chi Minh City in the 1980s and 1990s through the lens\" data-reference-id=\"35243582\" src=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/anh-tp-hcm-1798079801-1798079851.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=CjZUfkvWdJ0lxSum_FpMxQ\" data-original-2x=\"https://vcdn1-giaitri.vnecdn.net/2026/12/24/anh-tp-hcm-1798079801-1798079851.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=CjZUfkvWdJ0lxSum_FpMxQ\" data-component-caption=\"<p class=&quot;Normal&quot;><span><span><span><span><span><span>Titled &quot;Afternoon through the Old Town,&quot; this photograph was taken in 1993 at the former Saigon Railway Station near Ben Thanh Market.</span></span></span></span></span></span></p>\" id=\"vne_slide_image_8\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <p><span><span><span><span><span><span>Titled \"Afternoon through the Old Town,\" this photograph was taken in 1993 at the former Saigon Railway Station near Ben Thanh Market.</span></span></span></span></span></span></p>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Everyday life in Ho Chi Minh City in the 1980s and 1990s through the lens\" data-reference-id=\"35243583\" src=\"https://vcdn1-giaitri.vnecdn.net/2026/01/13/anh-tp-hcm-12-1768291878.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=6hjHDth63XUby6YhC7VmgA\" data-original-2x=\"https://vcdn1-giaitri.vnecdn.net/2026/01/13/anh-tp-hcm-12-1768291878.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=6hjHDth63XUby6YhC7VmgA\" data-component-caption=\"<p class=&quot;Normal&quot;><span><span><span><span><span><span>People make their way across an old iron bridge.</span></span></span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span><span><span>According to the photographer, the bridge was constructed in the late 19th century and stood for more than 100 years before being demolished in the 2000s.</span></span></span></span></span></span></p>\" id=\"vne_slide_image_9\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p><span><span><span><span><span><span>People make their way across an old iron bridge.</span></span></span></span></span></span></p>\n\n<p><span><span><span><span><span><span>According to the photographer, the bridge was constructed in the late 19th century and stood for more than 100 years before being demolished in the 2000s.</span></span></span></span></span></span></p></div>\n                                                                            </div>\n                                                                                                                                                                                                        <div>\n                                        <p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Everyday life in Ho Chi Minh City in the 1980s and 1990s through the lens\" data-reference-id=\"35243584\" src=\"https://vcdn1-giaitri.vnecdn.net/2026/01/13/anh-tp-hcm-3-1768291872.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=41j9lozoly9ofsa_XSu76g\" data-original-2x=\"https://vcdn1-giaitri.vnecdn.net/2026/01/13/anh-tp-hcm-3-1768291872.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=41j9lozoly9ofsa_XSu76g\" data-component-caption=\"<p class=&quot;Normal&quot;><span><span><span><span><span><span>Go Vap flower village prepares for the Lunar New Year in 1987.</span></span></span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span><span><span>The photographer recalls that the village attracted large crowds every spring before the 2000s, when urban expansion began to reduce the area occupied by flower fields.</span></span></span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span><span><span>Phan Tam Thai, 73, is a freelance journalist and photography lecturer originally from Da Nang.</span></span></span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span><span><span>His solo exhibitions include &quot;Sky Of Childhood&quot; (1993), &quot;Saigon - Past And Present Silhouettes&quot; (1997), &quot;Saigon - 9,000 m² Of Reflection&quot; (2015), &quot;Saigon - 100 Years Of Development And Construction&quot; (2016), and &quot;Saigon Through The Realm Of Memory&quot; (2017).</span></span></span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span><span><span>In 2013, he received the title of Outstanding Photographic Artist from the Vietnam Association of Photographic Artists.</span></span></span></span></span></span></p>\n\n<p class=&quot;Normal&quot;><span><span><span><span><span><span>Archival photographs courtesy of the Ho Chi Minh City General Publishing House.</span></span></span></span></span></span></p>\" id=\"vne_slide_image_10\">\n                                            \n                                                                                            <span><i></i></span>\n                                                                                    </p>\n                                                                                    <div><p><span><span><span><span><span><span>Go Vap flower village prepares for the Lunar New Year in 1987.</span></span></span></span></span></span></p>\n\n<p><span><span><span><span><span><span>The photographer recalls that the village attracted large crowds every spring before the 2000s, when urban expansion began to reduce the area occupied by flower fields.</span></span></span></span></span></span></p>\n\n<p><span><span><span><span><span><span>Phan Tam Thai, 73, is a freelance journalist and photography lecturer originally from Da Nang.</span></span></span></span></span></span></p>\n\n<p><span><span><span><span><span><span>His solo exhibitions include \"Sky Of Childhood\" (1993), \"Saigon - Past And Present Silhouettes\" (1997), \"Saigon - 9,000 m² Of Reflection\" (2015), \"Saigon - 100 Years Of Development And Construction\" (2016), and \"Saigon Through The Realm Of Memory\" (2017).</span></span></span></span></span></span></p>\n\n<p><span><span><span><span><span><span>In 2013, he received the title of Outstanding Photographic Artist from the Vietnam Association of Photographic Artists.</span></span></span></span></span></span></p>\n\n<p><span><span><span><span><span><span>Archival photographs courtesy of the Ho Chi Minh City General Publishing House.</span></span></span></span></span></span></p></div>\n                                                                            </div>\n                                                                                                                                    </div>\n        </article>\n\n                    \n         \n        \n            \n    \n    <!--<div id=\"box_newsletters\" style=\"width:100%\"></div>-->\n     \n    \n    \n    </div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
-    "hasFullContent": true,
-    "category": "culture",
-    "source": "VnExpress Life",
-    "sourceLang": "en",
-    "author": "VnExpress Life",
-    "publishedAt": "2026-12-25T09:17:44.000Z",
-    "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/25/nhip-song-o-tp-hcm-thap-nien-1980-1798160057.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=6rbJmJd4cZOcv7s3Wbn3Yw",
-    "originalUrl": "https://e.vnexpress.net/photo/arts/everyday-life-in-ho-chi-minh-city-in-the-1980s-and-1990s-through-the-lens-5160129.html",
-    "readingTime": 6,
-    "featured": false,
-    "location": {
-      "label": "Ho Chi Minh City",
-      "countryCode": "VN",
-      "lat": 10.82,
-      "lon": 106.63,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Everyday life in Ho Chi Minh City in the 1980s and 1990s through the lens",
-        "sourceUrl": "https://e.vnexpress.net/photo/arts/everyday-life-in-ho-chi-minh-city-in-the-1980s-and-1990s-through-the-lens-5160129.html"
       }
     }
   },
@@ -1972,35 +2175,6 @@
     }
   },
   {
-    "id": "suicide-bombing-kills-at-least-21-at-funeral-in-pakistan-4dc485",
-    "slug": "suicide-bombing-kills-at-least-21-at-funeral-in-pakistan-4dc485",
-    "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-    "excerpt": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
-    "bodyHtml": "<p>There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Zia ur-Rehman",
-    "publishedAt": "2026-12-24T17:44:40.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24int-pakistan-bombing-new1-wcvg/24int-pakistan-bombing-new1-wcvg-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Pakistan",
-      "countryCode": "PK",
-      "lat": 30.38,
-      "lon": 69.35,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-        "sourceUrl": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html"
-      }
-    }
-  },
-  {
     "id": "after-gazillions-of-bubbles-a-long-running-show-bids-farewell-fa361b",
     "slug": "after-gazillions-of-bubbles-a-long-running-show-bids-farewell-fa361b",
     "title": "After Gazillions of Bubbles, a Long-Running Show Bids Farewell",
@@ -2407,35 +2581,6 @@
     }
   },
   {
-    "id": "malaysia-s-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahea-5f8cf9",
-    "slug": "malaysia-s-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahea-5f8cf9",
-    "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-    "excerpt": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
-    "bodyHtml": "<p>Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-24T00:01:20.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Malaysia",
-      "countryCode": "MY",
-      "lat": 4.21,
-      "lon": 101.98,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue-010692",
     "slug": "myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue-010692",
     "title": "Myanmar to pause offensives over Christmas as air strikes continue",
@@ -2610,35 +2755,6 @@
     }
   },
   {
-    "id": "protests-bring-beirut-to-near-standstill-as-hezbollah-supporters-escalat-c25fa3",
-    "slug": "protests-bring-beirut-to-near-standstill-as-hezbollah-supporters-escalat-c25fa3",
-    "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-    "excerpt": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
-    "bodyHtml": "<p>The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Abdi Latif Dahir and Hwaida Saad",
-    "publishedAt": "2026-12-23T20:25:24.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-lebanon-new1-mpkv/23int-lebanon-new1-mpkv-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Beirut",
-      "countryCode": "LB",
-      "lat": 33.89,
-      "lon": 35.5,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-        "sourceUrl": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
-      }
-    }
-  },
-  {
     "id": "mass-urinal-the-backpacker-christmas-parties-leaving-sydney-beaches-with-e77713",
     "slug": "mass-urinal-the-backpacker-christmas-parties-leaving-sydney-beaches-with-e77713",
     "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
@@ -2751,35 +2867,6 @@
       "evidence": {
         "text": "Who can put a price on friendship? | Image: Friend\t\n\nAI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a n",
         "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
-      }
-    }
-  },
-  {
-    "id": "what-to-know-about-the-anti-government-protests-in-israel-35aad3",
-    "slug": "what-to-know-about-the-anti-government-protests-in-israel-35aad3",
-    "title": "What to Know About the Anti-Government Protests in Israel",
-    "excerpt": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
-    "bodyHtml": "<p>Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Natan Odenheimer and Leo Sands",
-    "publishedAt": "2026-12-23T12:39:32.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-protests-wwk-01-zmtw/22int-israel-protests-wwk-01-zmtw-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Israel",
-      "countryCode": "IL",
-      "lat": 31.05,
-      "lon": 34.85,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "What to Know About the Anti-Government Protests in Israel",
-        "sourceUrl": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
       }
     }
   },
@@ -3654,35 +3741,6 @@
     }
   },
   {
-    "id": "survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning-5ad3f5",
-    "slug": "survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning-5ad3f5",
-    "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-    "excerpt": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.",
-    "bodyHtml": "<p>Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-21T19:35:52.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Sudan",
-      "countryCode": "SD",
-      "lat": 12.86,
-      "lon": 30.22,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-        "sourceUrl": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher--d114c7",
     "slug": "accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher--d114c7",
     "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
@@ -3940,35 +3998,6 @@
       "evidence": {
         "text": "Jordan executes nine convicted of ‘terrorist’ crimes",
         "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "england-beat-south-africa-by-218-runs-in-first-test-to-take-1-0-series-l-75aff2",
-    "slug": "england-beat-south-africa-by-218-runs-in-first-test-to-take-1-0-series-l-75aff2",
-    "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
-    "excerpt": "Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.",
-    "bodyHtml": "<p>Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-20T15:38:12.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "South Africa",
-      "countryCode": "ZA",
-      "lat": -30.56,
-      "lon": 22.94,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
-        "sourceUrl": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss"
       }
     }
   },
@@ -5187,35 +5216,6 @@
       "evidence": {
         "text": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
         "sourceUrl": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
-      }
-    }
-  },
-  {
-    "id": "da-nang-airport-to-let-travelers-see-immigration-wait-times-7ff441",
-    "slug": "da-nang-airport-to-let-travelers-see-immigration-wait-times-7ff441",
-    "title": "Da Nang airport to let travelers see immigration wait times",
-    "excerpt": "Passengers traveling through Da Nang airport's international terminal will be able to see estimated immigration waiting times on AI-powered displays and rate services at the air hub.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/news/news/traffic/da-nang-airport-to-let-travelers-see-immigration-wait-times-5155611.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tPassengers traveling through Da Nang airport's international terminal will be able to see estimated immigration waiting times on AI-powered displays and rate services at the air hub.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>AI-powered cameras in immigration and customs areas will measure passenger density and queue flow to estimate waiting times in minutes and display them on screens in the queuing areas, allowing passengers to better manage their time, as part of the \"Building a Culture of Hospitality\" initiative launched on Saturday.</p><p>Passengers will also be able to rate services provided by agencies and businesses at the airport, such as check-in counters, immigration, security screening, baggage claim, and shopping and dining areas.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Passengers checking in at the Da Nang International Airport in 2025. Photo by VnExpress/Nguyen Dong\" data-natural-h=\"680\" data-natural-width=\"1020\" src=\"https://vcdn1-english.vnecdn.net/2026/12/13/wm1-hanhkhach-1797068810-8608-7644-6818-1797139116.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=hIZBW0XsXkLUOZiK44ZaNA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/13/wm1-hanhkhach-1797068810-8608-7644-6818-1797139116.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=hIZBW0XsXkLUOZiK44ZaNA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/13/wm1-hanhkhach-1797068810-8608-7644-6818-1797139116.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=hIZBW0XsXkLUOZiK44ZaNA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/13/wm1-hanhkhach-1797068810-8608-7644-6818-1797139116.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=hIZBW0XsXkLUOZiK44ZaNA\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Passengers checking in at the Da Nang International Airport in 2025. Photo by VnExpress/Nguyen Dong</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Under the initiative, which runs through the end of 2030, Airports Terminal Investment and Operation (AHT), which operates the airport, and 13 government agencies and businesses at the hub agreed to share real-time data to coordinate staffing during passenger surges and use the feedback and waiting-time estimates to improve services.</p><p>They set a target of keeping waiting times below 30 minutes for arrivals and 35 minutes for departures in 2026. The initiative also aims to maintain security while reducing passenger stress at checkpoints.</p><p>Ho The Anh, AHT's CEO, said on Saturday that his firm is committed to ensuring adequate infrastructure, using technology to measure customer satisfaction, and providing dedicated pathways and assistance to seniors, pregnant women, children and people with disabilities.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-13T05:23:27.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/13/hanhkhach-1797138664-5103-1797139116.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=Pg6y6KP-r1ARdvk-8CCOhw",
-    "originalUrl": "https://e.vnexpress.net/news/news/traffic/da-nang-airport-to-let-travelers-see-immigration-wait-times-5155611.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Da Nang",
-      "countryCode": "VN",
-      "lat": 16.05,
-      "lon": 108.2,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Da Nang airport to let travelers see immigration wait times",
-        "sourceUrl": "https://e.vnexpress.net/news/news/traffic/da-nang-airport-to-let-travelers-see-immigration-wait-times-5155611.html"
       }
     }
   }
