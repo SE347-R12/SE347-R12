@@ -1,17 +1,17 @@
 [
   {
-    "id": "live-updates-trump-speaks-at-mar-a-lago-after-u-s-attack-on-cuba-00b3e1",
-    "slug": "live-updates-trump-speaks-at-mar-a-lago-after-u-s-attack-on-cuba-00b3e1",
-    "title": "Live Updates: Trump Speaks at Mar-a-Lago After U.S. Attack on Cuba",
-    "excerpt": "President Trump has said the strike was in response to “a large accumulation” of weapons in Cuba. Analysts, though, said it was unclear how much of a threat they posed.",
-    "bodyHtml": "<p>President Trump has said the strike was in response to “a large accumulation” of weapons in Cuba. Analysts, though, said it was unclear how much of a threat they posed.</p>",
+    "id": "live-updates-trump-claims-u-s-faced-direct-threat-while-warning-cuba-s-l-00b3e1",
+    "slug": "live-updates-trump-claims-u-s-faced-direct-threat-while-warning-cuba-s-l-00b3e1",
+    "title": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+    "excerpt": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
+    "bodyHtml": "<p>The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.</p>",
     "hasFullContent": false,
     "category": "world",
     "source": "NYT World",
     "sourceLang": "en",
     "author": "The New York Times",
-    "publishedAt": "2026-12-28T15:05:01.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-promo-930am-et/28cuba-live-carousel-0-new-plkw-mediumSquareAt3X.jpg",
+    "publishedAt": "2026-12-29T01:10:49.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-promo630-hlbw/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
     "originalUrl": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
     "readingTime": 1,
     "featured": false,
@@ -23,25 +23,83 @@
       "precision": "country",
       "method": "text-match",
       "evidence": {
-        "text": "Live Updates: Trump Speaks at Mar-a-Lago After U.S. Attack on Cuba",
+        "text": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
         "sourceUrl": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
       }
     }
   },
   {
-    "id": "cubans-in-miami-celebrate-us-strikes-on-cuba-702c96",
-    "slug": "cubans-in-miami-celebrate-us-strikes-on-cuba-702c96",
-    "title": "Cubans in Miami celebrate US strikes on Cuba",
-    "excerpt": "Cubans in Miami celebrate US strikes on Cuba",
-    "bodyHtml": "<p>Cubans in Miami celebrate US strikes on Cuba</p>",
+    "id": "southern-australia-warned-of-catastrophic-bushfire-risk-52e577",
+    "slug": "southern-australia-warned-of-catastrophic-bushfire-risk-52e577",
+    "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+    "excerpt": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
+    "bodyHtml": "<p>Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.</p>",
     "hasFullContent": false,
     "category": "world",
     "source": "Al Jazeera",
     "sourceLang": "en",
     "author": "Al Jazeera",
-    "publishedAt": "2026-12-28T14:45:39.000Z",
+    "publishedAt": "2026-12-29T00:56:13.000Z",
     "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Australia",
+      "countryCode": "AU",
+      "lat": -25.27,
+      "lon": 133.78,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "how-berlin-is-trying-to-get-ahead-of-new-year-s-eve-fireworks-accidents-6bb903",
+    "slug": "how-berlin-is-trying-to-get-ahead-of-new-year-s-eve-fireworks-accidents-6bb903",
+    "title": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
+    "excerpt": "New Year's Eve in Berlin descends into explosive chaos every year. Emergency responders are calling for a fireworks ban, and a hospital has launched a program to educate kids about fireworks safety.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"headlineaudio\">\n      <article id=\"resnx-s1-10060823\" aria-label=\"audio-module\"><div>\n      <h4>GERMANY NYE FIREWORKS DANGER</h4>\n   \n\n   \n    <div>\n        <ul>\n                <li><a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://ondemand.npr.org/anon.npr-mp3/npr/atc/2026/12/20261228_atc_germany_nye_fireworks_danger.mp3?t=progseg&e=nx-s1-6068494&p=2&seg=8&d=239&size=3831058&sc=siteplayer&aw_0_1st.playerid=siteplayer\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_download&quot;,&quot;storyId&quot;:&quot;nx-s1-6087803&quot;,&quot;mediaId&quot;:&quot;nx-s1-10060823&quot;,&quot;title&quot;:&quot;How Berlin is trying to get ahead of New Year&#39;s Eve fireworks accidents&quot;,&quot;type&quot;:&quot;ondemand&quot;}\"><svg><use href=\"#icon-download\" /></svg><b>Download</b></a>\n                </li>\n\n                <li>\n                    \n\n                    <p>\n                        <label>\n                            <svg><use href=\"#icon-embed\" /></svg>\n                            <b>Embed</b>\n                            \n                        </label>\n\n                        <b>\n                            <code><b>&lt;</b>iframe src=\"https://www.npr.org/player/embed/nx-s1-6087803/nx-s1-10060823\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\"&gt;</code>\n                        </b>\n\n                    </p>\n                </li>\n\n        </ul>\n    </div>\n</div>\n</article>\n</div><div id=\"storytext\">\n      <p>New Year's Eve in Berlin descends into explosive chaos every year. Emergency responders are calling for a fireworks ban, and a hospital has launched a program to educate kids about fireworks safety.</p>   \n</div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "NPR World",
+    "sourceLang": "en",
+    "author": "Esme Nicholson",
+    "publishedAt": "2026-12-29T00:44:56.000Z",
+    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+    "originalUrl": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Berlin",
+      "countryCode": "DE",
+      "lat": 52.52,
+      "lon": 13.41,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
+        "sourceUrl": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents"
+      }
+    }
+  },
+  {
+    "id": "why-did-the-us-attack-cuba-f2806c",
+    "slug": "why-did-the-us-attack-cuba-f2806c",
+    "title": "Why did the US attack Cuba?",
+    "excerpt": "Al Jazeera’s Hala Al Shami explains why the US attacked Cuba now.",
+    "bodyHtml": "<p>Al Jazeera’s Hala Al Shami explains why the US attacked Cuba now.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-29T00:09:28.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
     "readingTime": 1,
     "featured": false,
     "location": {
@@ -52,8 +110,269 @@
       "precision": "country",
       "method": "text-match",
       "evidence": {
-        "text": "Cubans in Miami celebrate US strikes on Cuba",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss"
+        "text": "Why did the US attack Cuba?",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "us-strikes-cuba-live-havana-slams-imperial-aggression-vows-no-concession-ec304b",
+    "slug": "us-strikes-cuba-live-havana-slams-imperial-aggression-vows-no-concession-ec304b",
+    "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+    "excerpt": "Cuba cuts ties with US as President Miguel Diaz-Canel says his government will not make concessions despite pressure.",
+    "bodyHtml": "<p>Cuba cuts ties with US as President Miguel Diaz-Canel says his government will not make concessions despite pressure.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-29T00:00:00.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+        "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "british-couple-imprisoned-in-iran-plead-for-international-help-417030",
+    "slug": "british-couple-imprisoned-in-iran-plead-for-international-help-417030",
+    "title": "British couple imprisoned in Iran plead for international help",
+    "excerpt": "Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them.",
+    "bodyHtml": "<p>Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-28T23:34:13.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Iran",
+      "countryCode": "IR",
+      "lat": 32.43,
+      "lon": 53.69,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "British couple imprisoned in Iran plead for international help",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "gunmen-kill-at-least-21-in-nigeria-s-northwest-ahead-of-election-rally-4dfa1f",
+    "slug": "gunmen-kill-at-least-21-in-nigeria-s-northwest-ahead-of-election-rally-4dfa1f",
+    "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+    "excerpt": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.",
+    "bodyHtml": "<p>A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-28T23:01:08.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Nigeria",
+      "countryCode": "NG",
+      "lat": 9.08,
+      "lon": 8.68,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "hcmc-s-100-year-plan-to-ease-downtown-congestion-5171fa",
+    "slug": "hcmc-s-100-year-plan-to-ease-downtown-congestion-5171fa",
+    "title": "HCMC's 100-year plan to ease downtown congestion",
+    "excerpt": "To reduce traffic entering its downtown area, Ho Chi Minh City's master plan, with a 100-year vision, proposes a transport network extending in multiple directions so vehicles no longer have to pass through the urban core.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"warpper\">\r\n    <!-- Top Nav -->\r\n    \r\n\r\n    <!-- End Top Nav -->\r\n\r\n    <!-- Menu -->\r\n\r\n    <nav id=\"main_menu\" data-campaign=\"Sidebar\">\r\n      \r\n    </nav><!-- End Menu --><!-- Main Content -->\r\n    <section>\r\n      <!-- Bài \"'Giải nén' cho giao thông TP HCM\": mở bài -> nội đô (cuộn A) -> bảng vành đai -> 5 hướng (cuộn B) -> tra cứu (vne-vt). Code: assets/js/gn.js, assets/js/vt.js -->\r\n      <div>\r\n        <!-- Mở bài: nền trắng, đường hiện có màu xanh, tít và sapo hiện ngay; cuộn thì hộp tít đẩy lên trên, các tuyến quy hoạch mới tỏa ra từ lõi -->\r\n        <div id=\"vne-gn-hk\">\r\n          <div>\r\n              <ul>\r\n                <li data-md5=\"39ed26f336ae538df4d2dc8a75a01282\"><i></i>Currently</li>\r\n                <li data-md5=\"774ec2c7488890420e9ff476fc7f360d\"><i></i>2050 projections</li>\r\n              </ul>\r\n            </div>\r\n          <div>\r\n            \r\n            <p data-md5=\"ee64daac54e2fa4bee584a1bed42c50c\">To reduce traffic entering its downtown area, Ho Chi Minh City's master\r\n              plan, with a 100-year vision, proposes a transport network extending in multiple directions so vehicles no\r\n              longer have to pass through the urban core.</p>\r\n          </div>\r\n        </div>\r\n        <div>\r\n          <p data-md5=\"83e5e4cb042ece7594805607a7730831\">Following its merger with neighboring provinces, HCMC now comprises three distinct\r\n            economic areas: the old Saigon core, a commercial and services hub; the former Binh Duong Province, an\r\n            industrial manufacturing center; and the former Ba Ria–Vung Tau Province, home to a cluster of deep-water\r\n            seaports. Each area faces its own transport challenges.</p>\r\n          <p data-md5=\"2e373ce839df1d289a9fc9c28d491bab\">At Cat Lai, Hiep Phuoc and Cai Mep ports, for example, more than 90% of cargo still\r\n            leaves by road, while no railway directly connects to the deep-water container ports. In the former Binh\r\n            Duong Province, industrial parks have expanded rapidly, but there is still no high-capacity public transport\r\n            connection to HCMC center. Workers and freight vehicles consequently crowd onto National Highway 13.</p>\r\n          <p data-md5=\"5967031cc9279117b0982c91647f3e00\">Within the urban area, road transport remains the only way to reach Tan Son Nhat\r\n            International Airport, causing frequent congestion on Truong Son, Cong Hoa and Truong Chinh streets.</p>\r\n          <p data-md5=\"65908ad6b0e684f0ce0bb824ca39ebda\">HCMC's master plan, looking 100 years ahead, aims to ease pressure on the city center\r\n            through two approaches.</p>\r\n          <p data-md5=\"ea0fd2e779b183814600be0ff5eb1bc5\"><b>Within the urban core,</b> the plan seeks to reduce through traffic, relocate\r\n            interprovincial bus terminals to the city's gateways, and place new roads either above or below ground.\r\n            <b>Beyond the core,</b> each direction will gain additional expressways, ring roads and cross-city routes,\r\n            allowing vehicles to travel between different areas without entering downtown HCMC.</p>\r\n        </div>\r\n\r\n        <!-- Cuộn A: nội đô -->\r\n        <div id=\"vne-gn-a\">\r\n            <div data-s=\"s1\">\r\n              <p data-md5=\"31df05c1c72fa5feb1da3f636b4ef48a\">After the merger, HCMC covers nearly 6,800 square kilometers. Yet its road network\r\n                  still resembles a fan, with <span>nine national highways</span>\r\n                  totaling about 334 kilometers, most radiating directly from the old urban core.</p>\r\n            </div>\r\n            <div data-s=\"s1b\">\r\n              <p data-md5=\"c0db3f5ee2b3fd616ef823d06c2afaad\"><span>National Highways 1, 13, 22 and 51</span>,\r\n                  which serve four of the city's five main gateways, regularly experience their worst congestion during\r\n                  rush hour.</p>\r\n            </div>\r\n            <div data-s=\"s2\">\r\n              <p data-md5=\"a614c821ffdf30dc8577024c1c0cb1b1\">The HCMC urban core currently has <span>three\r\n                    expressways</span>: two connecting the city to Long Thanh–Dau Giay and Trung Luong, and the Ben\r\n                  Luc–Long Thanh Expressway, which became fully operational on Oct. 1, 2026, allowing vehicles to travel\r\n                  from the Mekong Delta to Dong Nai without passing through the city center.</p>\r\n            </div>\r\n            <div data-s=\"s2b\">\r\n              <p data-md5=\"a72b087a9672af95dbf9d778525fdaa0\"><span>Ring Road 2</span>, the innermost orbital\r\n                  route, still has a <span>13.75-kilometer gap</span>. Without a\r\n                  completed ring road, vehicles passing through the city and freight trucks must share roads with local\r\n                  traffic, leaving the network's average travel speed at just 34.9 kilometers per hour.</p>\r\n            </div>\r\n            <div data-s=\"s3\">\r\n              <p data-md5=\"a6652788c3f921202674bfabc002dfb3\">Under the new plan, <span>three urban expressway\r\n                    corridors</span> crossing the core will connect the inner-city road network with gateways on\r\n                  opposite sides of the city. <span>The first</span> will run from the\r\n                  northern gateway at National Highway 13, pass through downtown HCMC and Thu Thiem, continue south to\r\n                  Can Gio, then cross the sea to Vung Tau.</p>\r\n            </div>\r\n            <div data-s=\"s3b\">\r\n              <p data-md5=\"ec890143245f62335bc67ae389ace582\"><span>The second</span> will extend from the Moc\r\n                  Bai Expressway in the northwest, through downtown and Cho Lon, to National Highway 1 in the southwest.\r\n                  <span>The third</span> will connect two sections of National Highway 1\r\n                  at Linh Xuan and Binh Tri Dong, passing Tan Son Nhat Airport. Each corridor will have at least four\r\n                  lanes, with many sections running underground.</p>\r\n            </div>\r\n            <div data-s=\"s31\">\r\n              <p data-md5=\"8f96d9f1b291c4e46e5e7f7fb6d95146\">The planned routes will pass through areas that are currently residential\r\n                  neighborhoods, including corridors along Xo Viet Nghe Tinh, Nguyen Thi Minh Khai, Pham Van Dong and\r\n                  Lac Long Quan streets.</p>\r\n            </div>\r\n            <div data-s=\"s4\">\r\n              <p data-md5=\"962036d45c65e60cdb3605437081bc0e\">Around the urban core, <span>Ring Road 2</span> is\r\n                  expected to be completed before 2030. The plan also introduces <span>Ring Road 2.5</span>, between Ring Roads 2 and 3. The city is\r\n                  studying underground routes along the Saigon River, beneath the Ben Thanh–Ham Nghi and Bach Dang–Ton\r\n                  Duc Thang areas, and around the entrance to Tan Son Nhat Airport. Some could combine underground roads\r\n                  with drainage infrastructure to help prevent flooding.</p>\r\n            </div>\r\n            <div data-s=\"s5\">\r\n              <p data-md5=\"1103ee43e4c426fd2ef7a27c95f73c2d\">The plan also limits large bus terminals in densely populated areas, relocating\r\n                  them to the city's gateways and connecting them with metro and bus services. This would reduce the\r\n                  number of interprovincial buses traveling deep into the city. Within the core, HCMC intends to shift\r\n                  from widening roads to managing travel demand. Measures under consideration include gradually\r\n                  establishing low-emission zones and charging private vehicles to enter downtown areas, provided public\r\n                  transport becomes good enough to offer residents a practical alternative.</p>\r\n            </div>\r\n            <div data-s=\"s6\">\r\n              <p data-md5=\"01bbdcaf10fb47160bd10c9a803bfd0c\">From two unfinished ring roads, HCMC plans to develop <span>a network of seven</span>. The three main routes, Ring Roads 2, 3 and\r\n                  4, are prioritized for completion between now and 2030. Two intermediate routes, Ring Roads 2.5 and\r\n                  3.5, are newly proposed. The two outermost routes, Ring Roads 4.5 and 5, will connect HCMC with Tay\r\n                  Ninh, Dong Nai, Lam Dong and the Central Highlands.</p>\r\n            </div>\r\n            <div data-s=\"s6b\">\r\n              <p data-md5=\"52d2b0dc5e544b18ff5a5a7247401d68\">Supporting this network will be extended routes along <span>National Highway 51C</span> and the <span>Bien Hoa–Vung Tau</span> corridor. Once the ring roads form complete\r\n                  loops, traffic passing through downtown HCMC is expected to fall substantially.</p>\r\n            </div>\r\n          </div>\r\n\r\n        <div>\r\n          <p data-md5=\"66659c81a1665d40347d29ef48f0a175\">HCMC connects with surrounding regions in five main directions: north toward the former\r\n            Binh Duong Province, Binh Phuoc and the Central Highlands; northwest toward Tay Ninh and the Moc Bai border\r\n            crossing; southwest toward the Mekong Delta; east toward Dong Nai, Long Thanh Airport and Da Lat; and\r\n            southeast toward Ba Ria, Vung Tau and Cai Mep Port.</p>\r\n          <p data-md5=\"9871e6f5c263cb5225b79be45df51ab1\">Travel between these directions currently depends largely on existing national highways,\r\n            including National Highways 13, 22, 1, 50 and 51, along with Hanoi Highway. Many journeys still require\r\n            vehicles to pass through or near the city center.</p>\r\n          <p data-md5=\"4a13dd84d36724628e35be4990890e19\">Only the southwestern and eastern corridors have expressways directly connected by the\r\n            newly operational Ben Luc–Long Thanh Expressway, allowing traffic to bypass the urban core.</p>\r\n          <p data-md5=\"a373e48665868d5957dc5632027cd00a\">Because most national highways radiate from the center, vehicles traveling between\r\n            different regions, such as from Tay Ninh to Cai Mep Port or from industrial parks in Binh Duong to Long\r\n            Thanh Airport, often have to pass through or skirt downtown HCMC.</p>\r\n          <p data-md5=\"e4215f6a66ddbfb09ad1458b4e804acf\">As a result, National Highways 1, 13, 22 and 51 regularly suffer severe congestion, with\r\n            traffic conditions deteriorating to the lowest service levels during peak hours.</p>\r\n          <p data-md5=\"8552225514308720aaa6cc0519b92524\">In the southeast, vehicles heading to Vung Tau and Ho Tram share National Highway 51 with\r\n            container trucks traveling to and from the Cai Mep–Thi Vai port complex.</p>\r\n          <p data-md5=\"54b5d3e1845db3200c8d83279333fa4f\">The new plan addresses these problems through three layers of infrastructure.</p>\r\n          <p data-md5=\"55a9224fed3a3bfe3066feb9f87b48c2\"><b><i>The first layer</i></b> is expressways. Each direction will receive at least one\r\n            additional route, including the HCMC–Chon Thanh–Hoa Lu Expressway to the north, HCMC–Moc Bai to the\r\n            northwest, a route through Tien Giang, Ben Tre and Tra Vinh to Soc Trang in the Mekong Delta, and the Bien\r\n            Hoa–Vung Tau and Long Thanh–Ho Tram expressways to the southeast.</p>\r\n          <p data-md5=\"5a67c03593e5e063fb47f15fda87e9fe\"><b><i>The second layer</i></b> consists of roads connecting different directions. Seven\r\n            ring roads and cross-regional corridors, such as the Tay Ninh–Cu Chi–Ben Cat–Tan Uyen–Dong Nai route, will\r\n            allow vehicles to move between regions without entering the urban core.</p>\r\n          <p data-md5=\"887e785e95a6aa040e6ef9791111f819\"><b><i>The third layer</i></b> is dedicated freight infrastructure. Examples include the\r\n            Cat Lai–Phu Huu interport road, which will connect directly to the expressway network, and the Go Gia\r\n            corridor, designed to carry containers from Cai Mep Port to Ring Road 4.</p>\r\n        </div>\r\n\r\n        <!-- Cuộn B: năm hướng -->\r\n        <div id=\"vne-gn-b\">\r\n          <div>\r\n              \r\n              <p><span></span><span data-md5=\"39ed26f336ae538df4d2dc8a75a012821\">Currently</span><span data-md5=\"4dc96e9e1d76b2a716920fa41c1630fa\">Planned</span>\r\n              \r\n            </p></div>\r\n          <div>\r\n            <div data-s=\"s7\">\r\n                <h3 data-md5=\"073ae09772be6d5cd2f874e3bd2025cf\"><span>Northern corridor:</span> Former\r\n                  Binh Duong Province, Binh Phuoc and the Central Highlands</h3>\r\n                <p data-md5=\"cdf932d9301090bfb62341b64688d274\">In the city’s north, millions of workers and container trucks rely on a single\r\n                  major route: <span>National Highway 13</span>. The plan adds <span>an expressway toward Chon Thanh and Hoa Lu</span>, along with a new\r\n                  corridor running directly from Tay Ninh through Cu Chi, Ben Cat, Binh Duong New City and Tan Uyen to\r\n                  Dong Nai. These routes are intended to ease traffic pressure in the northern part of the city.\r\n                  Additional <span>orbital connections</span> will link Cu Chi, Thu Dau\r\n                  Mot and Tan Uyen without requiring vehicles to pass through downtown HCMC. Several new bridges are\r\n                  also planned.</p>\r\n              </div>\r\n            <div data-s=\"s8\">\r\n                <h3 data-md5=\"2c812cb887b09e4319c2f06281a82ce1\"><span>Northwestern corridor:</span>\r\n                  Tay Ninh and Moc Bai Border Gate</h3>\r\n                <p data-md5=\"dd296d055587b41ec718a1d00f245a8f\">At present, <span>National Highway 22</span> is the\r\n                  only main road connecting HCMC to the northwest. The new plan retains the <span>HCMC–Moc Bai Expressway</span>, extending toward the Cambodian\r\n                  border, with its approach road reaching <span>Ring Road 2</span>. The\r\n                  expressway's endpoint will also serve as the starting point of one of the three <span>urban expressway corridors</span> crossing the city center. This\r\n                  means vehicles from Tay Ninh could travel continuously through Gia Dinh, downtown HCMC and Cho Lon\r\n                  before reaching National Highway 1 in the southwest.</p>\r\n              </div>\r\n            <div data-s=\"s9\">\r\n                <h3 data-md5=\"c49fd3c2bbc185eb18fb1a16961766ca\"><span>Southwestern corridor:</span>\r\n                  The Mekong Delta</h3>\r\n                <p data-md5=\"eef2256be2ab4b23fb8adc1bf2ae1ef3\">Traffic heading toward the Mekong Delta currently depends heavily on the <span>Trung Luong Expressway</span> and <span>National Highway 1</span>, leaving HCMC's southwestern gateway\r\n                  frequently gridlocked during major holidays and the Lunar New Year. The plan proposes another coastal\r\n                  route: <span>an expressway running through Tien Giang</span>, Ben Tre\r\n                  and Tra Vinh to Soc Trang, alongside a coastal highway. The recently opened <span>Ben Luc–Long Thanh Expressway</span> allows vehicles from the Mekong\r\n                  Delta to travel directly to Dong Nai, Long Thanh Airport and the port region without entering the city\r\n                  center. At the southwestern entrance, two <span>urban expressway\r\n                    corridors</span> crossing the core will connect with National Highway 1 at An Lac and Binh Tri Dong.\r\n                </p>\r\n              </div>\r\n            <div data-s=\"s10\">\r\n                <h3 data-md5=\"319d27f1e6ae863392b04c8456f0448e\"><span>Eastern corridor:</span> Dong Nai,\r\n                  Long Thanh Airport and Da Lat</h3>\r\n                <p data-md5=\"c7aed74dbe61733138c7d771de12dae0\">The eastern corridor already has the city's most developed expressway network, so\r\n                  the new plan focuses on removing bottlenecks. The <span>HCMC–Long\r\n                    Thanh–Dau Giay Expressway</span> is being expanded, with additional access roads planned. A new\r\n                  <span>interport road</span> will connect Cat Lai–Phu Huu directly to the\r\n                  interchange between this expressway and <span>Ring Road 3</span>,\r\n                  allowing container trucks leaving the ports to avoid local streets.</p>\r\n              </div>\r\n            <div data-s=\"s10c\">\r\n              <p data-md5=\"b174f9a21d99aee9bb6a8596d383e082\"><span>National Highway 1K</span> will be converted\r\n                  into an urban road. The <span>New Eastern Bus Station</span> will become\r\n                  a transfer hub where passengers arriving from central Vietnam and the Central Highlands can continue\r\n                  their journeys by metro. Other planned projects include the <span>An Phu\r\n                    Interchange</span> and a road linking Ring Road 3 with <span>Bien Hoa\r\n                    Airport</span>.</p>\r\n            </div>\r\n            <div data-s=\"s11\">\r\n                <h3 data-md5=\"bc4c92f2713929a18bdcba8d0314c85c\"><span>Southeastern corridor:</span> Ba\r\n                  Ria, Vung Tau, Cai Mep Port and Ho Tram</h3>\r\n                <p data-md5=\"a159b9afbf0ddf530d5804ba25461544\">The southeastern corridor carries two major traffic flows: passenger vehicles\r\n                  traveling to Vung Tau and Ho Tram, and container trucks entering and leaving the Cai Mep–Thi Vai port\r\n                  complex. Both currently converge on <span>National Highway 51</span>.\r\n                  The plan aims to separate these traffic flows. The newly operational <span>Bien Hoa–Vung Tau Expressway</span>, the <span>Long Thanh–Ho Tram Expressway</span>, and an <span>urban expressway connecting Ba Ria with Vung Tau</span> will\r\n                  primarily serve passenger traffic.</p>\r\n              </div>\r\n            <div data-s=\"s11c\">\r\n              <p data-md5=\"00c8a63c7110d229cb7dae2ed6cc019f\">Freight vehicles will have dedicated routes, including <span>a bridge or tunnel across Go Gia Island</span> and a high-speed\r\n                  corridor carrying containers directly from Cai Mep to <span>Ring Road\r\n                    4</span>, opening another route toward the Mekong Delta.</p>\r\n            </div>\r\n            <div data-s=\"s111\">\r\n              <p data-md5=\"88a538ec0ed0164fd287029d3f8c566c\">Further ahead, the plan proposes a <span>corridor\r\n                    crossing the urban core</span> southward to Can Gio before <span>crossing the sea to Vung Tau</span>. It also includes a bypass for\r\n                  National Highway 51 through Ba Ria, a parallel road alongside National Highway 51, the East Ba Ria–Tam\r\n                  Long–National Highway 56 corridor, and a sea-crossing bridge along the coastal route. The precise\r\n                  alignments of some of these projects have yet to be determined.</p>\r\n            </div>\r\n            <div data-s=\"s12\">\r\n              <p data-md5=\"f752097620f0183b3ce52ed076d8a94d\">The new plan would transform HCMC's fan-shaped road system into an interconnected\r\n                  network. Each direction would gain additional expressways linked by <span>ring roads</span>. Cross-regional routes would directly connect\r\n                  satellite urban areas, while traffic passing through the city center would be diverted onto elevated\r\n                  or underground roads.</p>\r\n            </div>\r\n            <div data-s=\"s13\">\r\n              <p data-md5=\"84a859705a9be7bb7419f9ffd94a6df7\">Drag the vertical slider to compare the existing road network (left) with the\r\n                  proposed network (right). Dashed lines indicate new routes.</p>\r\n            </div>\r\n          </div>\r\n        </div>\r\n\r\n      </div>\r\n      <!-- Dẫn vào bản đồ tra cứu -->\r\n      <!-- Đoạn nối: đường sắt, đường sông, trước phần tra cứu -->\r\n      <div>\r\n        <p data-md5=\"bf708639562e9aeac17e44b61359f834\">Roads are only one part of the city's future transport system. The plan also identifies\r\n          urban rail as the backbone of public transport. From just one metro line currently in operation, HCMC aims to\r\n          develop 18 lines totaling approximately 960 kilometers by 2050, together with around 450 kilometers of light\r\n          rail and tramways connecting the city center with Binh Duong and Vung Tau.</p>\r\n        <p data-md5=\"ef2e16e51a702fcc871df95bddf3f9e9\">To ease pressure from nearly 13 million cars and motorbikes, the city aims for public\r\n          transport to account for 35–50% of travel demand by 2030, rising to 55–65% between 2045 and 2050.</p>\r\n        <p data-md5=\"df9d309c071e47671d53fdfda9e98b64\">Housing and services will be prioritized within 400–800 meters of stations, allowing\r\n          residents to walk to trains.</p>\r\n        <p data-md5=\"c025870ec044fc8e565bcb4ba8031297\">Freight transport will also shift partly to railways and waterways.</p>\r\n        <p data-md5=\"64c60e839cdafdc217f9d60c8a6d4dca\">Dedicated railway lines will connect to Hiep Phuoc, Cai Mep–Thi Vai and Can Gio ports,\r\n          while river ports will serve as cargo consolidation points for shipments heading to Cai Mep.</p>\r\n        <p data-md5=\"bebdb76b50b040a425f2dea64ef53bfc\">The Cat Lai–Phu Huu port area will not be expanded further, and port terminals along the\r\n          Saigon River will be relocated or converted to other uses.</p>\r\n      </div>\r\n      <div>\r\n        <h2 data-md5=\"ffeb4f6015a048a62e1004ae123a7647\">Where are you in HCMC’s future plan?</h2>\r\n        <p data-md5=\"1ec6af88b95fd0a6392ebbed3d1c065e\">Readers can check their location in HCMC’s future transport network using the map below.\r\n        </p>\r\n      </div>\r\n      <!-- Bản đồ vệ tinh giao thông: một bản đồ full màn hình, chuyển Hiện trạng / Quy hoạch. Code: assets/js/vt.js, dữ liệu vt-*-data.js -->\r\n      \r\n      <div>\r\n        <p data-md5=\"e010f7fe9a8252dbfe21ee10363699ed\">By Hoang Khanh, Gia Minh, Thanh Ha</p>\r\n        <p data-md5=\"e01366077afcca829207d0f2c1bc43ae\"><i>Data sources and methodology:</i></p>\r\n        <ul>\r\n          <li data-md5=\"43851fbad305dbf59b35c5f6350200ec\">Planning information is based on the HCMC Master Plan for the 2025–2050 period, with a\r\n            100-year vision: Explanatory Report, Volume 3 (technical infrastructure) and Volume 5 (implementation and\r\n            project list), and drawings QH03, QH22 and QH34. The documents were prepared by the VIUP–BCG–Nikken Sekkei\r\n            consortium and submitted by the HCMC People's Committee to the municipal People's Council in October 2026.\r\n          </li>\r\n          <li data-md5=\"2b9e2055ed3006873684c14c247361f7\">Road lane configurations are based on the statistical table in drawing QH22, which cites\r\n            the Road Infrastructure Master Plan for the 2025–2030 period, with a vision to 2050 (Decision No.\r\n            2470/QD-BXD dated Dec. 30, 2025).</li>\r\n          <li data-md5=\"e9d0c186a6955ed542ab10bb63ecea6c\">Road alignments, transport hubs and HCMC boundaries shown on the maps are taken from the\r\n            project's transport planning drawing HTKT-GT-2A0, converted from the VN-2000 coordinate system to satellite\r\n            coordinates. Ring roads 2.5, 3.5, 4.5 and 5, National Highway 51C, the Ba Ria–Vung Tau corridor, the Go Gia\r\n            corridor and the Can Gio–Vung Tau sea-crossing tunnel are illustrated based on the QH22 schematic. The\r\n            national highway map at the beginning of the Inner City section follows alignments on OpenStreetMap, with\r\n            each route represented by a single line and connected to the urban core via the Truong Chinh, Cach Mang\r\n            Thang Tam, Kinh Duong Vuong, Hong Bang, Dien Bien Phu, Xo Viet Nghe Tinh, Vo Nguyen Giap (Hanoi Highway) and\r\n            Hung Vuong corridors. National Highway 51 connects to central Vung Tau via April 30 Street. Only sections\r\n            within HCMC's administrative boundaries are shown. These maps are illustrative and do not represent precise\r\n            road alignments.</li>\r\n          <li data-md5=\"9b21029939f2713fc8b949c8c0613d32\">The boundaries of the 168 wards and communes follow the administrative map after the\r\n            reorganization. Address searches use the OpenStreetMap Nominatim service. Base maps use OpenFreeMap,\r\n            OpenMapTiles and OpenStreetMap data, with provincial and municipal boundaries reflecting the new\r\n            administrative divisions effective July 1, 2025. Satellite imagery is provided by Esri, Maxar and Earthstar\r\n            Geographics.</li>\r\n        </ul>\r\n      </div>\r\n    </section><!-- End Main Content --><!-- TIN XEM THEM -->\r\n    <!-- END COMMENTS BOX --><!-- BÀI CÙNG CHUYÊN MỤC -->\r\n    <!-- END BÀI CÙNG CHUYÊN MỤC --> <!-- Core Script -->\r\n    \r\n    \r\n    \r\n    \r\n    \r\n    \r\n    \r\n    <!--  -->\r\n    <!-- Bản đồ vệ tinh giao thông: thư viện, dữ liệu nạp trước, logic nạp sau -->\r\n    \r\n    \r\n    \r\n    \r\n    \r\n    \r\n    \r\n    \r\n    \r\n    \r\n    \r\n    <!-- Theo dõi độc giả (cấu hình trước, rồi theo-doi.js) -->\r\n    \r\n    \r\n  </div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "VnExpress International",
+    "sourceLang": "en",
+    "author": "VnExpress International",
+    "publishedAt": "2026-12-28T23:00:32.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/28/tphcm17877224911787723185-1798-8230-9025-1798430105.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=v1777HA_1AGYXv_kgfNC5g",
+    "originalUrl": "https://e.vnexpress.net/news/traffic/hcmcs-100-year-plan-to-ease-downtown-congestion-5160891.html",
+    "readingTime": 12,
+    "featured": false,
+    "location": {
+      "label": "Ho Chi Minh City",
+      "countryCode": "VN",
+      "lat": 10.82,
+      "lon": 106.63,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "HCMC's 100-year plan to ease downtown congestion",
+        "sourceUrl": "https://e.vnexpress.net/news/traffic/hcmcs-100-year-plan-to-ease-downtown-congestion-5160891.html"
+      }
+    }
+  },
+  {
+    "id": "hotels-fill-up-as-new-year-crowds-head-for-phu-quoc-northern-mountain-de-f60fd5",
+    "slug": "hotels-fill-up-as-new-year-crowds-head-for-phu-quoc-northern-mountain-de-f60fd5",
+    "title": "Hotels fill up as New Year crowds head for Phu Quoc, northern mountain destinations",
+    "excerpt": "Hotels and homestays in Phu Quoc and some popular mountain destinations are reporting occupancy rates of above 90% for the 2027 New Year holiday, with some already fully booked.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tHotels and homestays in Phu Quoc and some popular mountain destinations are reporting occupancy rates of above 90% for the 2027 New Year holiday, with some already fully booked.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>A survey by Mustgo, a booking platform for travel agents with more than 2,000 hotel partners in Vietnam, found Phu Quoc to be among the most popular destinations for the three-day holidays from Jan. 1 to 3.</p><p>Occupancy at many hotels and resorts on the island has exceeded 90%, and some have even stopped accepting reservations.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Tourists on Phu Quoc Island, southern Vietnam. Photo by Mai Trung\" data-natural-h=\"1800\" data-natural-width=\"2400\" src=\"https://vcdn1-english.vnecdn.net/2026/12/28/img-jpg-1798381645-2454-179838-1483-9112-1798446779.png?w=680&h=0&q=100&dpr=2&fit=crop&s=DdmfpqmQLS0VsaX52n5fXg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/28/img-jpg-1798381645-2454-179838-1483-9112-1798446779.png?w=680&h=0&q=100&dpr=2&fit=crop&s=DdmfpqmQLS0VsaX52n5fXg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/28/img-jpg-1798381645-2454-179838-1483-9112-1798446779.png?w=680&h=0&q=100&dpr=2&fit=crop&s=DdmfpqmQLS0VsaX52n5fXg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/28/img-jpg-1798381645-2454-179838-1483-9112-1798446779.png?w=680&h=0&q=100&dpr=2&fit=crop&s=DdmfpqmQLS0VsaX52n5fXg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Tourists on Phu Quoc Island, southern Vietnam. Photo by Mai Trung</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>The holiday coincides with Phu Quoc's peak international tourism season from December through March. Foreign visitors account for around 60% of bookings, with many choosing five-star hotels and resorts.</p><p>Room tariffs at some properties are two to three times up from summer.</p><p>Several hill towns are also running out of accommodation.</p><p>In Lo Lo Chai Village in Tuyen Quang Province in the northern highlands, all 800 rooms at its 72 homestays are booked, with some reaching full occupancy as early as in November.</p><p>Ta Xua in Son La Province is also approaching full capacity, while in Sa Pa, occupancy is expected to reach 75-90%, peaking on Dec. 31 and Jan. 1. Hotels and homestays in the center of the latter, particularly those offering views of the sea of clouds, are nearly full. Holiday surcharges there range from 20% to 30%.</p><p>In Mang Den in Kon Tum Province in the Central Highlands, more than 170 establishments with 1,600 rooms were fully booked by Dec. 21, Nguyen Thi Quyet, head of the local Culture and Social Affairs Division, said.</p><p>The holiday coincides with Mang Den Culture and Tourism Week and the cherry blossom season, which also attract visitors.</p><p>In Da Lat, occupancy is expected to reach 80-90%, and room rates have risen by 40-50% from regular days, according to Mustgo.</p><p>Da Nang and Khanh Hoa in central Vietnam are expecting occupancy rates of 70-80%.</p><p>Four- and five-star beachfront hotels and resorts in Da Nang are expected to achieve 85-90% occupancy. Prices of three- and four-star rooms have increased by an average of 15%, and by more than 40% at some luxury resorts.</p><p>In Hanoi and Ho Chi Minh City, demand is concentrated around New Year's Eve, particularly at hotels offering views of fireworks displays.</p><p>The Majestic Saigon Hotel in central HCMC has sold out its rooms, with Saigon River-facing rooms overlooking the fireworks reserved three to six months in advance, it said.</p><p>At the Sheraton Saigon Grand Opera, average occupancy during the holiday period is 55-60%, rising above 70% on Dec. 31.</p><p>In Ho Tram near Vung Tau beach town, more than 70% of rooms at The Grand Ho Tram had been taken for New Year's Eve as of Dec. 22. Around 80% of guests are booked for at least two nights. Two- and three-bedroom villas, averaging VND30 million (US$1,180) per night, are popular with families.</p><p>In Hanoi, Novotel Hanoi Thai Ha reported occupancy of around 80%, similar to the same period last year. Room rates have remained unchanged, Nguyen Thi Viet Thu, its deputy general manager, said.</p><p>Demand is moderate at some other coastal destinations.</p><p>Vung Tau and Phan Thiet are expecting occupancy rates of 60-70%, while Ha Long is forecasting 50-60%. Many hotels in Ha Long have opted to keep room rates unchanged during the holidays due to subdued domestic demand.</p><p>Nevertheless, Ha Long Bay and Lan Ha Bay cruises remain popular with foreign visitors.</p><p>Cruise tour operator Paradise Grand said foreign tourists account for the majority of New Year cruise bookings, especially Indians.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "culture",
+    "source": "VnExpress Travel",
+    "sourceLang": "en",
+    "author": "VnExpress Travel",
+    "publishedAt": "2026-12-28T23:00:13.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/28/imgjpg179838164524541798381650-9105-3025-1798446780.png?w=680&h=0&q=100&dpr=1&fit=crop&s=s1paYDB-knlo2Obuq3cTNw",
+    "originalUrl": "https://e.vnexpress.net/news/travel/places/hotels-fill-up-as-new-year-crowds-head-for-phu-quoc-northern-mountain-destinations-5160900.html",
+    "readingTime": 3,
+    "featured": false,
+    "location": {
+      "label": "Phu Quoc",
+      "countryCode": "VN",
+      "lat": 10.22,
+      "lon": 103.96,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Hotels fill up as New Year crowds head for Phu Quoc, northern mountain destinations",
+        "sourceUrl": "https://e.vnexpress.net/news/travel/places/hotels-fill-up-as-new-year-crowds-head-for-phu-quoc-northern-mountain-destinations-5160900.html"
+      }
+    }
+  },
+  {
+    "id": "singapore-airlines-scoot-ban-power-banks-above-100wh-from-jan-1-a2d944",
+    "slug": "singapore-airlines-scoot-ban-power-banks-above-100wh-from-jan-1-a2d944",
+    "title": "Singapore Airlines, Scoot ban power banks above 100Wh from Jan 1",
+    "excerpt": "Singapore Airlines (SIA) and Scoot will ban passengers from carrying power banks with capacities exceeding 100 watt-hours (Wh) from Jan. 1, following updated international aviation guidelines.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/travel/singapore-airlines-scoot-ban-power-banks-above-100wh-from-jan-1-5161062.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tSingapore Airlines (SIA) and Scoot will ban passengers from carrying power banks with capacities exceeding 100 watt-hours (Wh) from Jan. 1, following updated international aviation guidelines.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>According to an advisory published on Monday, both airlines will adopt the updated International Air Transport Association (IATA) guidelines on power bank carriage.</p><p>Under the new rules, passengers may carry up to two power banks, each with a capacity of no more than 100Wh, without prior airline approval.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"A Singapore Airlines plane lands at Hanois Noi Bai Airport. Photo by VnExpress/Giang Huy\" data-natural-h=\"408\" data-natural-width=\"680\" src=\"https://vcdn1-english.vnecdn.net/2026/12/28/huy754576111708688712170876152-5019-3100-1798443031.png?w=680&h=0&q=100&dpr=2&fit=crop&s=7EeJWfO5OrtpFuwHOAgOhg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/28/huy754576111708688712170876152-5019-3100-1798443031.png?w=680&h=0&q=100&dpr=2&fit=crop&s=7EeJWfO5OrtpFuwHOAgOhg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/28/huy754576111708688712170876152-5019-3100-1798443031.png?w=680&h=0&q=100&dpr=2&fit=crop&s=7EeJWfO5OrtpFuwHOAgOhg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/28/huy754576111708688712170876152-5019-3100-1798443031.png?w=680&h=0&q=100&dpr=2&fit=crop&s=7EeJWfO5OrtpFuwHOAgOhg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>A Singapore Airlines plane lands at Hanoi's Noi Bai Airport. Photo by VnExpress/Giang Huy</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>SIA said passengers must dispose of any power banks exceeding the permitted limit before boarding. It also requires all power banks to be carried in cabin baggage rather than checked luggage.</p><p>The airline reminded passengers that they should not use or charge power banks in-flight due to safety reasons.</p><p>Power banks have reportedly overheated on several international flights, prompting airlines to tighten restrictions on their use and carriage.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "culture",
+    "source": "VnExpress Travel",
+    "sourceLang": "en",
+    "author": "VnExpress Travel",
+    "publishedAt": "2026-12-28T22:59:57.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/28/huy754576111708688712170876152-4079-6618-1798443032.png?w=680&h=0&q=100&dpr=1&fit=crop&s=bzy1Wa33c0rs6Nb5nUm-Fg",
+    "originalUrl": "https://e.vnexpress.net/news/travel/singapore-airlines-scoot-ban-power-banks-above-100wh-from-jan-1-5161062.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Singapore",
+      "countryCode": "SG",
+      "lat": 1.35,
+      "lon": 103.82,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Singapore Airlines, Scoot ban power banks above 100Wh from Jan 1",
+        "sourceUrl": "https://e.vnexpress.net/news/travel/singapore-airlines-scoot-ban-power-banks-above-100wh-from-jan-1-5161062.html"
+      }
+    }
+  },
+  {
+    "id": "france-woke-up-to-nicolas-demorand-for-years-then-he-revealed-his-secret-089c57",
+    "slug": "france-woke-up-to-nicolas-demorand-for-years-then-he-revealed-his-secret-089c57",
+    "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
+    "excerpt": "One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.",
+    "bodyHtml": "<p>One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Ségolène Le Stradic",
+    "publishedAt": "2026-12-28T22:39:54.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-france-anchor-profile-01-tvlz/28int-france-anchor-profile-01-tvlz-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "France",
+      "countryCode": "FR",
+      "lat": 46.23,
+      "lon": 2.21,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
+        "sourceUrl": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html"
+      }
+    }
+  },
+  {
+    "id": "megaspeed-now-faces-criminal-charges-in-singapore-4aeca8",
+    "slug": "megaspeed-now-faces-criminal-charges-in-singapore-4aeca8",
+    "title": "Megaspeed now faces criminal charges in Singapore",
+    "excerpt": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+    "bodyHtml": "<p>Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.</p>",
+    "hasFullContent": false,
+    "category": "technology",
+    "source": "TechCrunch",
+    "sourceLang": "en",
+    "author": "Connie Loizos",
+    "publishedAt": "2026-12-28T21:24:37.000Z",
+    "image": null,
+    "originalUrl": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Singapore",
+      "countryCode": "SG",
+      "lat": 1.35,
+      "lon": 103.82,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Megaspeed now faces criminal charges in Singapore",
+        "sourceUrl": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+      }
+    }
+  },
+  {
+    "id": "who-are-january-s-top-10-transfer-window-targets-vinicius-nusa-rashford-b2aa08",
+    "slug": "who-are-january-s-top-10-transfer-window-targets-vinicius-nusa-rashford-b2aa08",
+    "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+    "excerpt": "Manchester United expected to dominate the transfer window, but Real Madrid, Barcelona and Arsenal are also on the move.",
+    "bodyHtml": "<p>Manchester United expected to dominate the transfer window, but Real Madrid, Barcelona and Arsenal are also on the move.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-28T20:42:01.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Madrid",
+      "countryCode": "ES",
+      "lat": 40.42,
+      "lon": -3.7,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Manchester United expected to dominate the transfer window, but Real Madrid, Barcelona and Arsenal are also on the move.",
+        "sourceUrl": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss"
       }
     }
   },
@@ -83,64 +402,6 @@
       "evidence": {
         "text": "Can Sudan’s war finally end in 2027?",
         "sourceUrl": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba-8c0f35",
-    "slug": "how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba-8c0f35",
-    "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-    "excerpt": "Trump warned Cuba repeatedly in 2026, calling it a 'failed state' and hinting at military action throughout the year.",
-    "bodyHtml": "<p>Trump warned Cuba repeatedly in 2026, calling it a 'failed state' and hinting at military action throughout the year.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-28T14:33:25.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "maybank-singapore-customers-wait-for-hours-to-check-accounts-following-c-bac05b",
-    "slug": "maybank-singapore-customers-wait-for-hours-to-check-accounts-following-c-bac05b",
-    "title": "Maybank Singapore customers wait for hours to check accounts following cyber breach",
-    "excerpt": "Anxious Maybank customers waited for hours at the bank’s Nex shopping mall branch in Singapore on Monday to check on their accounts following a cyberattack affecting over 1,100 customers.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tAnxious Maybank customers waited for hours at the bank’s Nex shopping mall branch in Singapore on Monday to check on their accounts following a cyberattack affecting over 1,100 customers.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>An employee at the Serangoon Central mall branch attributed the unusually long waiting times to the cybersecurity incident, explaining that many customers visiting the outlet either did not have access to online banking or were unfamiliar with the service, according to <em>The Straits Times.</em></p><p>The waiting area was filled with customers, while around 12 people were lining up to obtain queue tickets at 11:45 a.m., 45 minutes after the branch opened.</p><p>A notice posted near the entrance informed customers that the branch was experiencing a surge in visitors, with estimated waiting times of up to three hours.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"A Maybank branch at Nex shopping mall, Serangoon Central, Singapore. Photo via Google Maps/Stephen\" data-natural-h=\"900\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/28/AL4-8WgRZ6gBu05fKdWRYpKzqSN-Tv-8707-1630-1798448618.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=8BJKX16eyXP1VCz2Dkb81Q\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/28/AL4-8WgRZ6gBu05fKdWRYpKzqSN-Tv-8707-1630-1798448618.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=8BJKX16eyXP1VCz2Dkb81Q\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/28/AL4-8WgRZ6gBu05fKdWRYpKzqSN-Tv-8707-1630-1798448618.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=8BJKX16eyXP1VCz2Dkb81Q\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/28/AL4-8WgRZ6gBu05fKdWRYpKzqSN-Tv-8707-1630-1798448618.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=8BJKX16eyXP1VCz2Dkb81Q\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>A Maybank branch at Nex shopping mall, Serangoon Central, Singapore. Photo via Google Maps/Stephen</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>A couple in their 60s leaving the Nex branch said that they typically conduct banking transactions at ATMs twice a month on their respective paydays and prefer to avoid internet banking.</p><p>After learning about the cyberattack from their daughter, they visited the Nex branch, the closest to their home, to check their accounts, and found that their funds were safe.</p><p>Although relieved, the couple intend to open accounts with other banks as a precautionary measure.</p><p><a target=\"_blank\" href=\"https://e.vnexpress.net/news/business/companies/maybank-singapore-cyberattack-triggers-174-000-in-unauthorized-transfers-5161041.html\" rel=\"noopener noreferrer\">Around 1,160 users</a> of the Maybank2u SG web banking platform were affected by unauthorized activities during the cyberattack, with 138 customers experiencing unauthorized fund transfers totaling S$227,000 (US$174,500).</p><p>A male customer at the Nex shopping mall branch left after waiting in line for around 10 minutes. He said that he was running late for work.</p><p>He had hoped to understand what was happening at the bank and \"check in person if my account is safe.\"</p><p>Outside Maybank’s HDB Hub branch in Toa Payoh, around 10 customers had lined up before it opened at 9:15 a.m.</p><p>At Maybank’s Ang Mo Kio branch, fewer than 20 customers were inside the outlet at around 11 a.m.</p><p>Access to the bank’s web banking platform has been restricted since Dec. 25, after Maybank identified unusual activities and transactions involving some customer accounts the previous day.</p><p>In a notice published on its website on Dec. 27, Maybank said it had implemented immediate precautionary measures, including temporarily suspending access to its web banking platform.</p><p>Maybank said it has reached out to customers whose accounts were affected and will reimburse those affected by unauthorized fund transfers.</p><p>The bank said mobile banking, debit and credit card services, ATMs and self-service terminals remained operational.</p><p>A Grab driver who identified himself as Richard said he had attempted to transfer money over the weekend but could not log in to Maybank’s web banking platform.</p><p>\"Then this morning I could sign in but noticed about S$250 missing from the account,\" he said. He was also unable to transfer around S$2,500 to cover his rent, which was due, he added.</p><p>Richard subsequently requested an extension from his landlord. He said he could only contact the bank later in the afternoon because he needed to continue driving to meet his daily earnings target.</p><p>The Monetary Authority of Singapore (MAS) is aware of the cybersecurity breach. \"MAS is following up closely with Maybank on its investigations, containment and remediation measures, as well as the assistance provided to affected customers,\" a spokesperson told <em>Channel News Asia.</em></p><p>\"MAS will continue to work with Maybank to safeguard customers’ interests and strengthen the security and resilience of its banking services.\"</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress Business",
-    "sourceLang": "en",
-    "author": "VnExpress Business",
-    "publishedAt": "2026-12-28T14:28:08.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/28/al4wgrz6gbu05fkdwrypkzqsn-tvhi-5515-8476-1798448618.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=79ScIDM72Fl2fbsgucAEdg",
-    "originalUrl": "https://e.vnexpress.net/news/business/companies/maybank-singapore-customers-wait-for-hours-to-check-accounts-following-cyber-breach-5161093.html",
-    "readingTime": 3,
-    "featured": false,
-    "location": {
-      "label": "Singapore",
-      "countryCode": "SG",
-      "lat": 1.35,
-      "lon": 103.82,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Maybank Singapore customers wait for hours to check accounts following cyber breach",
-        "sourceUrl": "https://e.vnexpress.net/news/business/companies/maybank-singapore-customers-wait-for-hours-to-check-accounts-following-cyber-breach-5161093.html"
       }
     }
   },
@@ -348,35 +609,6 @@
     }
   },
   {
-    "id": "ousted-pm-sheikh-hasina-vows-to-try-again-after-failed-attempt-to-return-3c442e",
-    "slug": "ousted-pm-sheikh-hasina-vows-to-try-again-after-failed-attempt-to-return-3c442e",
-    "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-    "excerpt": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-    "bodyHtml": "<p>Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-28T10:58:53.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Bangladesh",
-      "countryCode": "BD",
-      "lat": 23.68,
-      "lon": 90.36,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
     "id": "why-adorable-self-driving-trash-cans-have-been-unleashed-in-japan-s-busi-e26e58",
     "slug": "why-adorable-self-driving-trash-cans-have-been-unleashed-in-japan-s-busi-e26e58",
     "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
@@ -464,35 +696,6 @@
     }
   },
   {
-    "id": "i-m-embarrassed-singapore-lawmaker-reminds-residents-to-use-government-v-c48735",
-    "slug": "i-m-embarrassed-singapore-lawmaker-reminds-residents-to-use-government-v-c48735",
-    "title": "'I'm embarrassed': Singapore lawmaker reminds residents to use government vouchers but overlooks her own parents",
-    "excerpt": "Singapore lawmaker Valerie Lee admitted feeling embarrassed after learning that her parents still had SGD300 (US$231) in unused government vouchers despite her repeated reminders to residents to spend theirs before they expire.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/life/trend/i-m-embarrassed-singapore-lawmaker-reminds-residents-to-use-government-vouchers-but-overlooks-her-own-parents-5161058.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tSingapore lawmaker Valerie Lee admitted feeling embarrassed after learning that her parents still had SGD300 (US$231) in unused government vouchers despite her repeated reminders to residents to spend theirs before they expire.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>In a Facebook post on Dec. 26, Lee revealed that her parents had yet to spend their Community Development Council (CDC) vouchers, with just days remaining before the Dec. 31 deadline.</p><p>The government-funded digital vouchers are designed to help Singaporean households manage everyday living expenses while supporting local businesses.</p><p>Lee, a Member of Parliament for Pasir Ris-Changi GRC representing the ruling People’s Action Party, posted a screenshot of her parents’ voucher redemption portal.</p><p>Their remaining balance comprised SGD150 for spending at participating local businesses and another SGD150 for supermarket purchases.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"A screenshot shows S$300 (US$231) in unused Community Development Council vouchers on Dec. 26, 2026, days before the Dec. 31 deadline. Photo from Facebook/Valerie Lee\" data-natural-h=\"2000\" data-natural-width=\"1080\" src=\"https://vcdn1-english.vnecdn.net/2026/12/28/980962799-1788315882272930-726-5156-8577-1798442730.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=KVVDSOJeapHzxaJe_ZZvfQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/28/980962799-1788315882272930-726-5156-8577-1798442730.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=KVVDSOJeapHzxaJe_ZZvfQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/28/980962799-1788315882272930-726-5156-8577-1798442730.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=KVVDSOJeapHzxaJe_ZZvfQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/28/980962799-1788315882272930-726-5156-8577-1798442730.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=KVVDSOJeapHzxaJe_ZZvfQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>A screenshot shows SGD300 (US$231) in unused Community Development Council vouchers on Dec. 26, 2026, days before the Dec. 31 deadline. Photo from Facebook/Valerie Lee</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>\"To my horror, this was the screen... when they asked for help with 'finding' the link for their vouchers,\" Lee wrote on Facebook. \"I am embarrassed. Should have helped them with it earlier.\"</p><p>Throughout December, Lee had been encouraging residents at community events to use their vouchers before they expired, <em>AsiaOne </em>reported.</p><p>Referring to her parents’ unused balance, she said it \"should not look like this at this point\" and encouraged residents to assist elderly family members.</p><p>\"Do check on your own or give a friendly reminder to your elderly relatives about this,\" she advised.</p><p>Her post prompted a flurry of lighthearted comments and practical suggestions from social media users.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Valerie Lee in a photo posted on her Facebook account on Dec. 22, 2024. Photo from Facebook/Valerie Lee\" data-natural-h=\"1180\" data-natural-width=\"1179\" src=\"https://vcdn1-english.vnecdn.net/2026/12/28/471148535-122130776426535597-3-9623-4387-1798442730.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=opSZMHCu-tQfmv7bYxtB9Q\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/28/471148535-122130776426535597-3-9623-4387-1798442730.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=opSZMHCu-tQfmv7bYxtB9Q\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/28/471148535-122130776426535597-3-9623-4387-1798442730.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=opSZMHCu-tQfmv7bYxtB9Q\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/28/471148535-122130776426535597-3-9623-4387-1798442730.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=opSZMHCu-tQfmv7bYxtB9Q\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Singapore lawmaker Valerie Lee. Photo from Facebook/Valerie Lee</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>One commenter recommended dining out to use up the general spending vouchers within two days and purchasing canned abalone at supermarkets in preparation for the 2027 Lunar New Year.</p><p>Another calculated that her parents would need to spend \"S$50 to S$100 per day,\" suggesting they stock up on toiletries, beverages and canned goods or visit food courts, optical shops and salons.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "culture",
-    "source": "VnExpress Life",
-    "sourceLang": "en",
-    "author": "VnExpress Life",
-    "publishedAt": "2026-12-28T08:40:42.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/28/471148535-n-1798442662-8814-1798442730.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=dsyPIOalO9ObOjVGxmRCRw",
-    "originalUrl": "https://e.vnexpress.net/news/life/trend/i-m-embarrassed-singapore-lawmaker-reminds-residents-to-use-government-vouchers-but-overlooks-her-own-parents-5161058.html",
-    "readingTime": 2,
-    "featured": false,
-    "location": {
-      "label": "Singapore",
-      "countryCode": "SG",
-      "lat": 1.35,
-      "lon": 103.82,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "'I'm embarrassed': Singapore lawmaker reminds residents to use government vouchers but overlooks her own parents",
-        "sourceUrl": "https://e.vnexpress.net/news/life/trend/i-m-embarrassed-singapore-lawmaker-reminds-residents-to-use-government-vouchers-but-overlooks-her-own-parents-5161058.html"
-      }
-    }
-  },
-  {
     "id": "late-actress-barbie-hsu-s-luxury-taipei-penthouse-sells-at-over-600k-los-41f4d5",
     "slug": "late-actress-barbie-hsu-s-luxury-taipei-penthouse-sells-at-over-600k-los-41f4d5",
     "title": "Late actress Barbie Hsu’s luxury Taipei penthouse sells at over $600K loss after a decade",
@@ -551,35 +754,6 @@
     }
   },
   {
-    "id": "maybank-singapore-cyberattack-triggers-174-000-in-unauthorized-transfers-743c8d",
-    "slug": "maybank-singapore-cyberattack-triggers-174-000-in-unauthorized-transfers-743c8d",
-    "title": "Maybank Singapore cyberattack triggers $174,000 in unauthorized transfers",
-    "excerpt": "Maybank’s Singapore web banking platform has been hit by a cybersecurity incident, with 138 customers experiencing unauthorized fund transfers totaling S$227,000 (US$174,000).",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tMaybank’s Singapore web banking platform has been hit by a cybersecurity incident, with 138 customers experiencing unauthorized fund transfers totaling S$227,000 (US$174,000).\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>They were among 1,160 customers affected by the breach, the bank said in a notice published on its Singapore website on Sunday.</p><p>Maybank said it has contacted affected customers and will reimburse those who suffered losses from unauthorized fund transfers.</p><p>The bank is working with the Monetary Authority of Singapore (MAS), the Cyber Security Agency of Singapore (CSA) and the police to investigate the incident while reviewing its security safeguards.</p><p>In a statement issued shortly after midnight, an MAS spokesperson said it is \"following up closely with Maybank on its investigations, containment and remediation measures, as well as the assistance provided to affected customers.\"</p><p>MAS added that Maybank is extending operating hours at selected branches to offer additional support to customers.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"The company signage of Maybank is seen on a building facade at Raffles Place financial business district in Singapore on March 18, 2024. Photo by AFP\" data-natural-h=\"408\" data-natural-width=\"680\" src=\"https://vcdn1-english.vnecdn.net/2026/12/28/AAFP2024031834LQ8X8v1HighResSi-9321-2650-1798441969.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=r1JifcqMIYbrsl804FYItQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/28/AAFP2024031834LQ8X8v1HighResSi-9321-2650-1798441969.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=r1JifcqMIYbrsl804FYItQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/28/AAFP2024031834LQ8X8v1HighResSi-9321-2650-1798441969.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=r1JifcqMIYbrsl804FYItQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/28/AAFP2024031834LQ8X8v1HighResSi-9321-2650-1798441969.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=r1JifcqMIYbrsl804FYItQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The company signage of Maybank is seen on a building facade at Raffles Place financial business district in Singapore on March 18, 2024. Photo by AFP</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Singapore’s central bank has also warned all financial institutions to take precautionary measures against similar attacks and urged them to remain highly vigilant.</p><p>Maybank Singapore said it first detected unusual activities and transactions involving the accounts of some individual customers on Dec. 24.</p><p>The bank immediately implemented precautionary measures, including temporarily suspending access to its Maybank2u SG web banking platform. Mobile banking, card and ATM services remain operational.</p><p>In an earlier notice on its website, Maybank said it had \"temporarily adjusted the online funds transfer limits for individual customers using the Maybank2u SG app, until further notice.\"</p><p>Transaction limits for payments via Fast, PayNow, Scan &amp; Pay, telegraphic transfers and overseas transfers were reduced to S$800.</p><p>The daily online fund transfer limit was lowered to S$50,000. \"This temporary measure also applies to corporate customers using Maybank Business Internet Banking,\" the bank said.</p><p>\"We aim to restore affected services as soon as it is safe to do so,\" it added.</p><p>The incident marks the latest in a series of cyberattacks and data breaches affecting Singapore and Malaysia. It follows a series of cybersecurity breaches across Asia, including recent attacks targeting settlement accounts linked to more than 50 payment institutions in China and Japan Post Bank’s international money transfer system, according to <em>Bloomberg.</em></p><p>Singapore’s police and CSA said on Sunday that recent data breaches targeting organizations in the city-state involved the use of artificial intelligence tools, including Artex. Authorities found that hackers had employed tools such as agentic offensive frameworks in the attacks.</p><p>The announcement followed CSA’s decision to raise Singapore’s national cyberthreat alert to a heightened level as a \"precautionary measure\" in response to the evolving threat landscape and a recent surge in incidents.</p><p>Malaysia has similarly elevated its national cyberthreat level from \"moderate\" to \"caution\".</p><p>On Dec. 19, the Association of Banks in Malaysia, the Association of Islamic Banking and Financial Institutions Malaysia, and the Association of Development Finance Institutions of Malaysia announced a temporary transaction limit of RM10,000 ($2,400) across all banks and financial institutions until further notice.</p><p><a target=\"_blank\" href=\"https://e.vnexpress.net/news/business/companies/maybank-becomes-first-bank-in-singapore-to-offer-ringgit-current-account-for-businesses-5138380.html\" rel=\"noopener noreferrer\">Maybank</a> is Malaysia’s largest bank by assets and one of Southeast Asia’s leading financial services groups. Founded in 1960 and headquartered in Kuala Lumpur, the bank offers retail, corporate and investment banking, insurance and financial services. It has operated in Singapore since 1960, with the city-state serving as one of its key markets alongside Malaysia and Indonesia.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress Business",
-    "sourceLang": "en",
-    "author": "VnExpress Business",
-    "publishedAt": "2026-12-28T07:59:13.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/28/aafp2024031834lq8x8v1highressi-9696-6530-1798441969.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=0AWVpZJG8rvYdFKw-wySGw",
-    "originalUrl": "https://e.vnexpress.net/news/business/companies/maybank-singapore-cyberattack-triggers-174-000-in-unauthorized-transfers-5161041.html",
-    "readingTime": 3,
-    "featured": false,
-    "location": {
-      "label": "Singapore",
-      "countryCode": "SG",
-      "lat": 1.35,
-      "lon": 103.82,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Maybank Singapore cyberattack triggers $174,000 in unauthorized transfers",
-        "sourceUrl": "https://e.vnexpress.net/news/business/companies/maybank-singapore-cyberattack-triggers-174-000-in-unauthorized-transfers-5161041.html"
-      }
-    }
-  },
-  {
     "id": "photo-of-food-delivery-worker-cycling-through-japan-blizzard-goes-viral-466203",
     "slug": "photo-of-food-delivery-worker-cycling-through-japan-blizzard-goes-viral-466203",
     "title": "Photo of food delivery worker cycling through Japan blizzard goes viral",
@@ -605,35 +779,6 @@
       "evidence": {
         "text": "Photo of food delivery worker cycling through Japan blizzard goes viral",
         "sourceUrl": "https://e.vnexpress.net/news/travel/photo-of-food-delivery-worker-cycling-through-japan-blizzard-goes-viral-5161038.html"
-      }
-    }
-  },
-  {
-    "id": "vietnam-welcomes-record-24-million-foreign-visitors-in-2026-d6e0da",
-    "slug": "vietnam-welcomes-record-24-million-foreign-visitors-in-2026-d6e0da",
-    "title": "Vietnam welcomes record 24 million foreign visitors in 2026",
-    "excerpt": "Vietnam received an estimated 24 million international visitors in 2026, up 13% from the previous year and a record high, the Vietnam National Authority of Tourism said at a year-end review conference.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tVietnam received an estimated 24 million international visitors in 2026, up 13% from the previous year and a record high, the Vietnam National Authority of Tourism said at a year-end review conference.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The number meets 96% of the country's target of 25 million foreign visitors this year.</p><p>Domestic tourism reached approximately 152 million trips, up nearly 11% year-on-year, while total tourism revenue exceeded VND1.1 quadrillion (US$43.3 billion).</p><p>China and South Korea continued to be the top sources of international tourists, accounting for around 40% of all arrivals. However, Chinese visitor numbers increased by just 0.6% year-on-year, while arrivals from South Korea fell 7%.</p><p>Europe recorded the strongest regional growth, with arrivals rising more than 45%. Russian visitors led the expansion, surging 131% from last year.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Foreign tourists in downtown Ho Chi Minh City, December 2026. Photo by VnExpress/Quynh Tran\" data-natural-h=\"1600\" data-natural-width=\"2400\" src=\"https://vcdn1-english.vnecdn.net/2026/12/28/233a7519-1798437285-8351-1798437294.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=B_qf8zrdnO3On-slnSHsLA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/28/233a7519-1798437285-8351-1798437294.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=B_qf8zrdnO3On-slnSHsLA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/28/233a7519-1798437285-8351-1798437294.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=B_qf8zrdnO3On-slnSHsLA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/28/233a7519-1798437285-8351-1798437294.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=B_qf8zrdnO3On-slnSHsLA\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Foreign tourists in downtown Ho Chi Minh City, December 2026. Photo by VnExpress/Quynh Tran</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>The tourism sector aims to welcome 28–29 million international visitors next year, an increase of 17–21% compared to this year—with total revenue from tourists projected to exceed VND1.2 quadrillion.</p><p>Tourism authorities plan to revive growth in traditional markets, including China, South Korea and Japan, while expanding promotion efforts in Russia, India, Southeast Asia, Europe, Australia and the United States.</p><p>To boost international arrivals, Vietnam's tourism sector is continuing to simplify immigration procedures, expand air connectivity and strengthen promotional campaigns in markets with high spending potential.</p><p>Minister of Culture, Sports and Tourism Lam Thi Phuong Thanh has called for a shift in the sector's development strategy from attracting more visitors to improving tourism quality.</p><p>Promotional and marketing performance should be assessed based on both visitor numbers and the revenue they generate, she said.</p><p>The sector is prioritizing three major tourism growth hubs: Hanoi, Ho Chi Minh City and Da Nang, while developing Phu Quoc as a new growth center.</p><p>Hosting APEC 2027 in Phu Quoc and organizing the National Tourism Year in Quang Tri are expected to provide opportunities to showcase Vietnam to international visitors.</p><p>Vietnam welcomed 21.2 million foreign tourists in 2025, up 20.4% from the previous year.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "culture",
-    "source": "VnExpress Travel",
-    "sourceLang": "en",
-    "author": "VnExpress Travel",
-    "publishedAt": "2026-12-28T06:04:37.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/28/233a7519-1798437247-1122-1798437294.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=nuALQI3JHSo4F65Qhl-7rQ",
-    "originalUrl": "https://e.vnexpress.net/news/travel/vietnam-welcomes-record-24-million-foreign-visitors-in-2026-5161019.html",
-    "readingTime": 2,
-    "featured": false,
-    "location": {
-      "label": "Vietnam",
-      "countryCode": "VN",
-      "lat": 14.06,
-      "lon": 108.28,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Vietnam welcomes record 24 million foreign visitors in 2026",
-        "sourceUrl": "https://e.vnexpress.net/news/travel/vietnam-welcomes-record-24-million-foreign-visitors-in-2026-5161019.html"
       }
     }
   },
@@ -692,35 +837,6 @@
       "evidence": {
         "text": "Thailand's 102-year-old beachfront palace closes indefinitely over lack of repair fund",
         "sourceUrl": "https://e.vnexpress.net/news/travel/places/thailand-s-102-year-old-beachfront-palace-closes-indefinitely-over-lack-of-repair-fund-5160946.html"
-      }
-    }
-  },
-  {
-    "id": "france-woke-up-to-nicolas-demorand-for-years-then-he-revealed-his-secret-089c57",
-    "slug": "france-woke-up-to-nicolas-demorand-for-years-then-he-revealed-his-secret-089c57",
-    "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
-    "excerpt": "One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.",
-    "bodyHtml": "<p>One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Ségolène Le Stradic",
-    "publishedAt": "2026-12-28T05:01:08.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-france-anchor-profile-01-tvlz/28int-france-anchor-profile-01-tvlz-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "France",
-      "countryCode": "FR",
-      "lat": 46.23,
-      "lon": 2.21,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
-        "sourceUrl": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html"
       }
     }
   },
@@ -1657,7 +1773,7 @@
     "slug": "fire-destroys-hcmc-beer-club-days-before-grand-opening-10016b",
     "title": "Fire destroys HCMC beer club days before grand opening",
     "excerpt": "A fire broke out at a 250-sq.m beer club in Hoc Mon Commune on Ho Chi Minh City outskirts on Sunday morning, triggering panic among nearby residents just days before the venue's planned grand opening.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/news/news/fire-destroys-hcmc-beer-club-days-before-grand-opening-5160664.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tA fire broke out at a 250-sq.m beer club in Hoc Mon Commune on Ho Chi Minh City outskirts on Sunday morning, triggering panic among nearby residents just days before the venue's planned grand opening.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The blaze started at around 8:20 a.m. in a storage area of the club on Song Hanh Street, roughly one kilometer from Hoc Mon General Hospital. The venue was closed and unoccupied at the time.</p><p>Fueled by numerous tables and chairs, soundproofing foam, and other flammable materials inside the enclosed space, the flames spread rapidly.</p><div>\n<figure>\n                                <!--start video embed-->\n                                \n                                <!--end video embed-->\n                                <figcaption><p>Fire engulfs a beer club in Hoc Mon Commune, HCMC, Dec. 27, 2026. Video by a local resident</p></figcaption></figure>\n</div><p>Thuan, a nearby resident, said the fire engulfed the venue within minutes.</p><p>\"Several people brought portable fire extinguishers and tried to put out the flames, but the intense heat and multiple explosions forced them to move away,\" he said.</p><p>The club featured an interior outfitted with tables, chairs, and sofas, along with an LED lighting system, decorative spherical lights, and a small stage for DJ performances.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Quán beer club cháy ngùn ngụt. Ảnh: Văn Thuận\" data-natural-h=\"1350\" data-natural-width=\"2400\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/27/2aobormlfapg6gqnxf2mtvecdzywak-7999-8162-1798339435.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=zivqm3ujYTbS3cuNog1JQw\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/27/2aobormlfapg6gqnxf2mtvecdzywak-7999-8162-1798339435.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=zivqm3ujYTbS3cuNog1JQw\" data-original-video=\"\" data-vertical=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/27/2aobormlfapg6gqnxf2mtvecdzywak-7999-8162-1798339435.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=zivqm3ujYTbS3cuNog1JQw\" data-horizontal=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/27/2aobormlfapg6gqnxf2mtvecdzywak-7999-8162-1798339435.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=zivqm3ujYTbS3cuNog1JQw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Fire destroys a beer club in Hoc Mon Commune, HCMC. Photo by Van Thuan</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Four fire engines and 28 firefighters were dispatched to the scene, using water hoses to extinguish the blaze and stop it from spreading to neighboring properties.</p><p>No casualties were reported, though the intense heat collapsed the roof, severely warping its corrugated metal sheets and steel frames. Much of the interior, including decorations, furniture, speakers, and equipment, was reduced to ashes.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Cháy khiến phần mái phía trước quán đổ sụp. Ảnh: Đình Văn\" data-natural-h=\"1800\" data-natural-width=\"2400\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/27/2aobormmckeogslz8kq1bces3lyii3-6670-8148-1798341064.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=wmWI92O_kB-F77l4gAv3ww\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/27/2aobormmckeogslz8kq1bces3lyii3-6670-8148-1798341064.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=wmWI92O_kB-F77l4gAv3ww\" data-original-video=\"\" data-vertical=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/27/2aobormmckeogslz8kq1bces3lyii3-6670-8148-1798341064.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=wmWI92O_kB-F77l4gAv3ww\" data-horizontal=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/27/2aobormmckeogslz8kq1bces3lyii3-6670-8148-1798341064.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=wmWI92O_kB-F77l4gAv3ww\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The remains of a beer club in HCMC's Hoc Mon Commune after the fire on Dec. 27, 2026. Photo by VnExpress/Dinh Van</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>A representative of the Hoc Mon Commune People's Committee said the fire destroyed 80 square meters, or nearly a third of the property, adding that authorities responded in time to keep the flames from spreading to two adjacent houses.</p><p>The club's owner, Nguyen Ngoc Loi, said the fire may have been sparked by an electrical short circuit. The venue had only recently completed construction and launched trial operations on Dec. 20.</p><p>\"I planned to run trial operations for a few days before officially opening early next year. Now we have to suspend operations and carry out repairs because of the incident,\" he said.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tA fire broke out at a 250-sq.m beer club in Hoc Mon Commune on Ho Chi Minh City outskirts on Sunday morning, triggering panic among nearby residents just days before the venue's planned grand opening.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The blaze started at around 8:20 a.m. in a storage area of the club on Song Hanh Street, roughly one kilometer from Hoc Mon General Hospital. The venue was closed and unoccupied at the time.</p><p>Fueled by numerous tables and chairs, soundproofing foam, and other flammable materials inside the enclosed space, the flames spread rapidly.</p><div>\n<figure>\n                                <!--start video embed-->\n                                \n                                <!--end video embed-->\n                                <figcaption><p>Fire engulfs a beer club in Hoc Mon Commune, HCMC, Dec. 27, 2026. Video by a local resident</p></figcaption></figure>\n</div><p>Thuan, a nearby resident, said the fire engulfed the venue within minutes.</p><p>\"Several people brought portable fire extinguishers and tried to put out the flames, but the intense heat and multiple explosions forced them to move away,\" he said.</p><p>The club featured an interior outfitted with tables, chairs, and sofas, along with an LED lighting system, decorative spherical lights, and a small stage for DJ performances.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Quán beer club cháy ngùn ngụt. Ảnh: Văn Thuận\" data-natural-h=\"1350\" data-natural-width=\"2400\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/27/2aobormlfapg6gqnxf2mtvecdzywak-7999-8162-1798339435.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=zivqm3ujYTbS3cuNog1JQw\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/27/2aobormlfapg6gqnxf2mtvecdzywak-7999-8162-1798339435.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=zivqm3ujYTbS3cuNog1JQw\" data-original-video=\"\" data-vertical=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/27/2aobormlfapg6gqnxf2mtvecdzywak-7999-8162-1798339435.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=zivqm3ujYTbS3cuNog1JQw\" data-horizontal=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/27/2aobormlfapg6gqnxf2mtvecdzywak-7999-8162-1798339435.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=zivqm3ujYTbS3cuNog1JQw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Fire destroys a beer club in Hoc Mon Commune, HCMC. Photo by Van Thuan</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Four fire engines and 28 firefighters were dispatched to the scene, using water hoses to extinguish the blaze and stop it from spreading to neighboring properties.</p><p>No casualties were reported, though the intense heat collapsed the roof, severely warping its corrugated metal sheets and steel frames. Much of the interior, including decorations, furniture, speakers, and equipment, was reduced to ashes.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Cháy khiến phần mái phía trước quán đổ sụp. Ảnh: Đình Văn\" data-natural-h=\"1800\" data-natural-width=\"2400\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/27/2aobormmckeogslz8kq1bces3lyii3-6670-8148-1798341064.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=wmWI92O_kB-F77l4gAv3ww\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/27/2aobormmckeogslz8kq1bces3lyii3-6670-8148-1798341064.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=wmWI92O_kB-F77l4gAv3ww\" data-original-video=\"\" data-vertical=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/27/2aobormmckeogslz8kq1bces3lyii3-6670-8148-1798341064.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=wmWI92O_kB-F77l4gAv3ww\" data-horizontal=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/27/2aobormmckeogslz8kq1bces3lyii3-6670-8148-1798341064.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=wmWI92O_kB-F77l4gAv3ww\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The remains of a beer club in HCMC's Hoc Mon Commune after the fire on Dec. 27, 2026. Photo by VnExpress/Dinh Van</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>A representative of the Hoc Mon Commune People's Committee said the fire destroyed 80 square meters, or nearly a third of the property, adding that authorities responded in time to keep the flames from spreading to two adjacent houses.</p><p>The club's owner, Nguyen Ngoc Loi, said the fire may have been sparked by an electrical short circuit. The venue had only recently completed construction and launched trial operations on Dec. 20.</p><p>\"I planned to run trial operations for a few days before officially opening early next year. Now we have to suspend operations and carry out repairs because of the incident,\" he said.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
     "hasFullContent": true,
     "category": "world",
     "source": "VnExpress International",
@@ -2171,35 +2287,6 @@
       "evidence": {
         "text": "Tens of thousands of travelers stranded at Malaysia's border checkpoints due to immigration system outage",
         "sourceUrl": "https://e.vnexpress.net/news/travel/tens-of-thousands-of-travelers-stranded-at-malaysia-s-border-checkpoints-due-to-immigration-system-outage-5160511.html"
-      }
-    }
-  },
-  {
-    "id": "sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of-war-dc260f",
-    "slug": "sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of-war-dc260f",
-    "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-    "excerpt": "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state.",
-    "bodyHtml": "<p>Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-26T07:55:15.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Sudan",
-      "countryCode": "SD",
-      "lat": 12.86,
-      "lon": 30.22,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
       }
     }
   },
@@ -3596,35 +3683,6 @@
     }
   },
   {
-    "id": "meet-the-eu-s-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-bcee4e",
-    "slug": "meet-the-eu-s-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-bcee4e",
-    "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-    "excerpt": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-    "bodyHtml": "<p>Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.</p>",
-    "hasFullContent": false,
-    "category": "technology",
-    "source": "WIRED",
-    "sourceLang": "en",
-    "author": "Isabella Ward",
-    "publishedAt": "2026-12-23T07:00:00.000Z",
-    "image": "https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg",
-    "originalUrl": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Russia",
-      "countryCode": "RU",
-      "lat": 61.52,
-      "lon": 105.32,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-        "sourceUrl": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/"
-      }
-    }
-  },
-  {
     "id": "philippines-named-world-s-leading-dive-destination-1dd150",
     "slug": "philippines-named-world-s-leading-dive-destination-1dd150",
     "title": "Philippines named world's leading dive destination",
@@ -3650,35 +3708,6 @@
       "evidence": {
         "text": "Philippines named world's leading dive destination",
         "sourceUrl": "https://e.vnexpress.net/news/travel/places/philippines-named-world-s-leading-dive-destination-5159211.html"
-      }
-    }
-  },
-  {
-    "id": "phu-quoc-strengthens-administrative-structure-prepares-personnel-for-ape-5b77d9",
-    "slug": "phu-quoc-strengthens-administrative-structure-prepares-personnel-for-ape-5b77d9",
-    "title": "Phu Quoc strengthens administrative structure, prepares personnel for APEC 2027",
-    "excerpt": "Phu Quoc Island in southern Vietnam is strengthening administrative structure and preparing a workforce capable of meeting the demands of hosting APEC 2027, with a focus on developing expertise in foreign affairs, foreign languages and international event management.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tPhu Quoc Island in southern Vietnam is strengthening administrative structure and preparing a workforce capable of meeting the demands of hosting APEC 2027, with a focus on developing expertise in foreign affairs, foreign languages and international event management.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>With a population of more than 179,000, an area of nearly 600 sq.km and over eight million tourist arrivals annually, Phu Quoc faces growing pressure on state management. Around 320 investment projects are currently under way in the special zone.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"The APEC Center, a multi-purpose performance venue, in Phu Quoc, July 17, 2026. Photo by VnExpress/Dinh Van\" data-natural-h=\"1600\" data-natural-width=\"2400\" src=\"https://i1-english.vnecdn.net/2026/12/23/i-jpg-1797992133-8405-1797993144.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=dG-KFiBWvOdAeF_A3n2YbA\" data-original-2x=\"https://i1-english.vnecdn.net/2026/12/23/i-jpg-1797992133-8405-1797993144.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=dG-KFiBWvOdAeF_A3n2YbA\" data-original-video=\"\" data-vertical=\"https://i1-english.vnecdn.net/2026/12/23/i-jpg-1797992133-8405-1797993144.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=dG-KFiBWvOdAeF_A3n2YbA\" data-horizontal=\"https://i1-english.vnecdn.net/2026/12/23/i-jpg-1797992133-8405-1797993144.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=dG-KFiBWvOdAeF_A3n2YbA\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>A worker is seen at the construction site of the APEC Convention Center on Phu Quoc Island, July 17, 2026. Photo by VnExpress/Dinh Van</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Phu Quoc currently has five specialized departments and three vice chairpersons of the People’s Committee. Some departments handle six or seven fields, while the entire political system has only 212 staff members. On average, each official in the administrative sector serves around 1,200 residents.</p><p>Tran Minh Khoa, Chairman of the Phu Quoc People's Committee, said management responsibilities remain fragmented, requiring investors and residents to work with several agencies on the mainland and on the island. The special zone also faces shortages of personnel with foreign-language skills and expertise in investment promotion and international urban management.</p><p>To address these challenges, Phu Quoc has proposed a new organizational model based on the principle of \"one governing body, one focal point\". Under the plan, the special zone’s People’s Committee would take over all responsibilities of the Phu Quoc Economic Zone Management Board, reducing management overlap.</p><p>A notable proposal is to establish a Foreign Affairs Division to handle diplomatic affairs, protocol, international delegations and coordination of major international events, including APEC 2027.</p><p>Other specialized departments would also be reorganized, while additional personnel would be assigned to areas with heavy workloads, particularly land management, construction and investment.</p><p>The special zone plans to develop a smart operations center connecting data on land, planning, residents, businesses and investment projects. Officials in key fields would also work regularly in eight former commune and ward areas to bring public services closer to residents.</p><p><strong>Training and attracting qualified personnel</strong></p><p>Phu Quoc is focusing on training and recruitment to ensure its workforce meets international event standards.</p><p>Officials directly involved in APEC 2027 preparations will receive specialized training in foreign languages, diplomatic protocol, international relations, event organization, security and healthcare.</p><p>To attract and retain qualified personnel, the special zone has proposed additional income based on work performance and housing support for officials moving from the mainland. It also plans to recruit experts and professional managers in areas such as planning, architecture, land valuation, law and technology.</p><p>Personnel assessments will be linked to work results and the satisfaction of residents and businesses.</p><p>Khoa said Phu Quoc viewed APEC 2027 not only as an important political task but also as an opportunity to test the capacity of its administration. The special zone aims to complete its organizational restructuring, establish the Foreign Affairs Division and assign leaders to oversee APEC-related projects before the Economic Leaders’ Week.</p><p>The preparations are expected to help build a more professional, transparent and efficient administration, while creating lasting improvements in public services and the island’s capacity to attract investment and international tourism.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-23T04:24:07.000Z",
-    "image": "https://i1-english.vnecdn.net/2026/12/23/i-jpg-1797992124-5435-1797993144.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=fsGAnPONfn0lVZycBFwQGw",
-    "originalUrl": "https://e.vnexpress.net/news/news/phu-quoc-strengthens-administrative-structure-prepares-personnel-for-apec-2027-5159145.html",
-    "readingTime": 3,
-    "featured": false,
-    "location": {
-      "label": "Phu Quoc",
-      "countryCode": "VN",
-      "lat": 10.22,
-      "lon": 103.96,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Phu Quoc strengthens administrative structure, prepares personnel for APEC 2027",
-        "sourceUrl": "https://e.vnexpress.net/news/news/phu-quoc-strengthens-administrative-structure-prepares-personnel-for-apec-2027-5159145.html"
       }
     }
   },
@@ -4288,35 +4317,6 @@
       "evidence": {
         "text": "This week, Wait Wait is live in Chicago with host Peter Sagal, guest judge and scorekeeper Bill Kurtis, special guest Freida Pinto and panelists Shantira Jackson  , Tom Papa, and Sureni Weerasekera",
         "sourceUrl": "https://www.npr.org/2026/12/19/g-s1-160346/wait-wait-for-december-19-2026-with-not-my-job-guest-freida-pinto"
-      }
-    }
-  },
-  {
-    "id": "sydney-to-host-william-s-environmental-earthshot-prize-in-2027-060af2",
-    "slug": "sydney-to-host-william-s-environmental-earthshot-prize-in-2027-060af2",
-    "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-    "excerpt": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-    "bodyHtml": "<p>The Prince of Wales says the region &quot;is on the frontline of so many of the challenges our planet faces&quot;.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-19T13:01:23.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Sydney",
-      "countryCode": "AU",
-      "lat": -33.87,
-      "lon": 151.21,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Sydney to host William's environmental Earthshot Prize in 2027",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
       }
     }
   },
