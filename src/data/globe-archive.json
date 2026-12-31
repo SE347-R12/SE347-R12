@@ -1,5 +1,324 @@
 [
   {
+    "id": "trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nation-b1ff25",
+    "slug": "trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nation-b1ff25",
+    "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+    "excerpt": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+    "bodyHtml": "<p>The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-31T22:27:48.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "trump-says-us-working-to-get-stranded-americans-out-of-cuba-3ccf67",
+    "slug": "trump-says-us-working-to-get-stranded-americans-out-of-cuba-3ccf67",
+    "title": "Trump says US working to get stranded Americans out of Cuba",
+    "excerpt": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+    "bodyHtml": "<p>The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2026-12-31T21:46:27.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Trump says US working to get stranded Americans out of Cuba",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan-09a05b",
+    "slug": "un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan-09a05b",
+    "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+    "excerpt": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+    "bodyHtml": "<p>UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-31T21:17:56.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Sudan",
+      "countryCode": "SD",
+      "lat": 12.86,
+      "lon": 30.22,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "how-tehran-s-secret-plans-and-a-critical-mistake-reshaped-the-iran-war-fbdac6",
+    "slug": "how-tehran-s-secret-plans-and-a-critical-mistake-reshaped-the-iran-war-fbdac6",
+    "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+    "excerpt": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
+    "bodyHtml": "<p>An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Farnaz Fassihi",
+    "publishedAt": "2026-12-31T20:51:03.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Tehran",
+      "countryCode": "IR",
+      "lat": 35.69,
+      "lon": 51.39,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+        "sourceUrl": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
+      }
+    }
+  },
+  {
+    "id": "pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces-10912b",
+    "slug": "pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces-10912b",
+    "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+    "excerpt": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+    "bodyHtml": "<p>Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-31T20:46:16.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Pakistan",
+      "countryCode": "PK",
+      "lat": 30.38,
+      "lon": 69.35,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "what-made-california-storms-bad-enough-to-postpone-the-rose-parade-0cb1bc",
+    "slug": "what-made-california-storms-bad-enough-to-postpone-the-rose-parade-0cb1bc",
+    "title": "What made California storms bad enough to postpone the Rose Parade",
+    "excerpt": "Traffic moves along the 405 Freeway during a downpour of rain in Los Angeles, on December 30, 2026. | Photo: Getty Images\t\n\nCalifornia is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) fore",
+    "bodyHtml": "<figure>\n\n<img alt=\"Cars driving on a highway in rain.\" data-caption=\"Traffic moves along the 405 Freeway during a downpour of rain in Los Angeles, on December 30, 2026. | &lt;em&gt;Photo: Getty Images&lt;/em&gt;\" data-portal-copyright=\"&lt;em&gt;Photo: Getty Images&lt;/em&gt;\" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\tTraffic moves along the 405 Freeway during a downpour of rain in Los Angeles, on December 30, 2026. | <em>Photo: Getty Images</em>\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) <a href=\"https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd\">forecasting</a> \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since 1890.</p>\n<p class=\"wp-block-paragraph\">\"We have determined that hosting the parade that day is not a safe or viable option,\" Rose Parade organizers <a href=\"https://tournamentofroses.com/weather-updates/\">determined</a> on Wednesday.</p>\n<p class=\"wp-block-paragraph\">The storm system has been <a href=\"https://www.bloomberg.com/news/articles/2026-12-31/el-nino-storms-batter-california-upending-new-year-s-plans\">supercharged</a> by a <a href=\"https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027\">record-breaking El Ni&ntilde;o event</a>, which - along with climate change - ha …</p>\n<p><a href=\"https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year\">Read the full story at The Verge.</a></p>",
+    "hasFullContent": false,
+    "category": "technology",
+    "source": "The Verge",
+    "sourceLang": "en",
+    "author": "Justine Calma",
+    "publishedAt": "2026-12-31T19:24:54.000Z",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "originalUrl": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Los Angeles",
+      "countryCode": "US",
+      "lat": 34.05,
+      "lon": -118.24,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Traffic moves along the 405 Freeway during a downpour of rain in Los Angeles, on December 30, 2026. | Photo: Getty Images\t\n\nCalifornia is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) fore",
+        "sourceUrl": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
+      }
+    }
+  },
+  {
+    "id": "could-the-war-in-sudan-spread-beyond-its-borders-49be52",
+    "slug": "could-the-war-in-sudan-spread-beyond-its-borders-49be52",
+    "title": "Could the war in Sudan spread beyond its borders?",
+    "excerpt": "Tensions between Khartoum and Addis Ababa are surging.",
+    "bodyHtml": "<p>Tensions between Khartoum and Addis Ababa are surging.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-31T19:24:50.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Sudan",
+      "countryCode": "SD",
+      "lat": 12.86,
+      "lon": 30.22,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Could the war in Sudan spread beyond its borders?",
+        "sourceUrl": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine-34c030",
+    "slug": "in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine-34c030",
+    "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
+    "excerpt": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
+    "bodyHtml": "<p>The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2026-12-31T19:18:22.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Ukraine",
+      "countryCode": "UA",
+      "lat": 48.38,
+      "lon": 31.17,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "In rare move, Trump administration continues TPS legal status for Ukraine",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "chancellor-friedrich-merz-of-germany-delivers-new-year-s-speech-a74846",
+    "slug": "chancellor-friedrich-merz-of-germany-delivers-new-year-s-speech-a74846",
+    "title": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
+    "excerpt": "A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.",
+    "bodyHtml": "<p>A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Christopher F. Schuetze",
+    "publishedAt": "2026-12-31T15:57:43.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-germany-merz-vplg/31int-germany-merz-vplg-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Germany",
+      "countryCode": "DE",
+      "lat": 51.17,
+      "lon": 10.45,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
+        "sourceUrl": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html"
+      }
+    }
+  },
+  {
+    "id": "inside-ukraine-s-largest-counteroffensive-of-the-year-a22a39",
+    "slug": "inside-ukraine-s-largest-counteroffensive-of-the-year-a22a39",
+    "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
+    "excerpt": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
+    "bodyHtml": "<p>Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Constant Méheut, Olha Konovalova and Johanna-Maria Fritz",
+    "publishedAt": "2026-12-31T15:44:07.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Ukraine",
+      "countryCode": "UA",
+      "lat": 48.38,
+      "lon": 31.17,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Inside Ukraine’s Largest Counteroffensive of the Year",
+        "sourceUrl": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html"
+      }
+    }
+  },
+  {
+    "id": "iran-ready-for-war-foreign-minister-says-as-trump-considers-renewed-stri-e6628f",
+    "slug": "iran-ready-for-war-foreign-minister-says-as-trump-considers-renewed-stri-e6628f",
+    "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+    "excerpt": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+    "bodyHtml": "<p>The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Yeganeh Torbati and Sanam Mahoozi",
+    "publishedAt": "2026-12-31T15:08:32.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Iran",
+      "countryCode": "IR",
+      "lat": 32.43,
+      "lon": 53.69,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+        "sourceUrl": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
+      }
+    }
+  },
+  {
     "id": "i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana-28858f",
     "slug": "i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana-28858f",
     "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
@@ -54,6 +373,35 @@
       "evidence": {
         "text": "Tour Bus Crash in Turkey Kills at Least 23",
         "sourceUrl": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html"
+      }
+    }
+  },
+  {
+    "id": "fireworks-light-up-vietnam-as-millions-welcome-2027-824bfb",
+    "slug": "fireworks-light-up-vietnam-as-millions-welcome-2027-824bfb",
+    "title": "Fireworks light up Vietnam as millions welcome 2027",
+    "excerpt": "Fireworks illuminated the skies across Vietnam as millions of people counted down to midnight, exchanged wishes for peace and looked forward to the year ahead with hope.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n    \n    \n        <div data-component-function=\"initLayout\" data-component-runtime=\"js\" data-component-page-config=\"{&quot;type&quot;:&quot;tuongthuat&quot;,&quot;context&quot;:&quot;main_content_detail&quot;,&quot;baseUrl&quot;:&quot;https:\\/\\/scdn.vnecdn.net\\/english\\/j\\/v374\\/v2\\/helper\\/live&quot;,&quot;scrollCommentLive&quot;:true}\" data-component-page-type=\"tuongthuat\" data-component-modulejs=\"detail\" id=\"wrapper_container\">\n                <div>\n                        <P>\n                            <h2>\n                                Fireworks light up Vietnam as millions welcome 2027                            </h2>\n                        </P>\n                    </div>\n                \n                <h2>\n                    Fireworks illuminated the skies across Vietnam as millions of people counted down to midnight, exchanged wishes for peace and looked forward to the year ahead with hope.                </h2>\n\n                                \n                <!-- <div class=\"mt20\">&nbsp;</div> -->\n                \n                \n                \n                                                                    \n                <div data-liveblog-active=\"false\" data-sort-newest=\"true\" id=\"box_details_news\" data-update-uri=\"/detail/block?id=5162367\" data-article-id=\"5162367\">\n                            \n                            \n                            \n\n                            <ul id=\"list_live\" data-relative-time=\"2026-12-31\" data-server-time=\"2027-01-01\">\n                                                                        \n                                        <li id=\"block-1798738200\" data-datetime=\"2027-01-01\" data-block-id=\"155005\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798738200\">\n                                                        <strong>0h30</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            \n                                        </li>\n\n                                                                                \n                                        <li id=\"block-1798738200\" data-datetime=\"2027-01-01\" data-block-id=\"154997\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798738200\">\n                                                        <strong>0h30</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            <div> \n                                                <p><strong>Couples capture first memories of 2027 under My Dinh fireworks in Hanoi</strong></p><p>As the old year gave way to the new, Tran Dinh Van and his girlfriend took their first pictures of 2027 under the fireworks at the My Dinh F1 race track in Hanoi.</p>\n\n<p>\"Welcoming the New Year with the one you love is truly wonderful,\" Van said.</p>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0030-1-jpg-1798739688-8826-1798739694.webp\" data-full-width=\"0\" data-natural-h=\"1532\" data-natural-width=\"1020\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-1-jpg-1798739688-8826-1798739694.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=8C8CMzMekuu6_c2zK7MvyQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-1-jpg-1798739688-8826-1798739694.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=8C8CMzMekuu6_c2zK7MvyQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-1-jpg-1798739688-8826-1798739694.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=8C8CMzMekuu6_c2zK7MvyQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-1-jpg-1798739688-8826-1798739694.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=8C8CMzMekuu6_c2zK7MvyQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Dinh Van and his girlfriend under the My Dinh fireworks. Photo by The Bang</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0030-2-1798739688-9495-1798739695.jpg\" data-full-width=\"0\" data-natural-h=\"1533\" data-natural-width=\"1020\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-2-1798739688-9495-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=c6AuL7gzvJ7Rn-KM8s_3Nw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-2-1798739688-9495-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=c6AuL7gzvJ7Rn-KM8s_3Nw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-2-1798739688-9495-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=c6AuL7gzvJ7Rn-KM8s_3Nw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-2-1798739688-9495-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=c6AuL7gzvJ7Rn-KM8s_3Nw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Hoang Phuc and his girlfriend also capture a memory at My Dinh as the old year gives way to the new. Photo by The Bang</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0030-3-1798739688-1294-1798739695.jpg\" data-full-width=\"0\" data-natural-h=\"1360\" data-natural-width=\"1020\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-3-1798739688-1294-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=XNONGA1AxIZQBbQNTcAT6g\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-3-1798739688-1294-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=XNONGA1AxIZQBbQNTcAT6g\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-3-1798739688-1294-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=XNONGA1AxIZQBbQNTcAT6g\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-3-1798739688-1294-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=XNONGA1AxIZQBbQNTcAT6g\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The 15-minute high-altitude fireworks display gives many people time to both watch and take souvenir photos. Photo by The Bang</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0030-4-1798739688-2061-1798739695.jpg\" data-full-width=\"1\" data-natural-h=\"799\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-4-1798739688-2061-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=X1RyW3mi62WHOj0ZSww1FQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-4-1798739688-2061-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=X1RyW3mi62WHOj0ZSww1FQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-4-1798739688-2061-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=X1RyW3mi62WHOj0ZSww1FQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-4-1798739688-2061-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=X1RyW3mi62WHOj0ZSww1FQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>People stand together, hoping for good things in the new year. Photo by The Bang</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n                                                \n                                            </div>\n                                        </li>\n\n                                                                                \n                                        <li id=\"block-1798737000\" data-datetime=\"2027-01-01\" data-block-id=\"155001\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798737000\">\n                                                        <strong>0h10</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            <div> \n                                                <p><strong>Fireworks light up the sky over Ho Chi Minh City</strong></p><p>At midnight, colorful fireworks burst across the sky over Ho Chi Minh City to welcome 2027.</p>\n\n<p>Downtown, fireworks from the entrance to the Saigon River Tunnel and the Saigon Marina IFC tower lit up both banks of the Saigon River. Thousands of people cheered and held up their phones to capture the first moments of the new year.</p>\n\n<p>This year, the city set off fireworks at eight locations, four of them with both high- and low-altitude displays lasting 15 minutes.</p>\n\n<P><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0010-6-1798740357-6141-1798740365.jpg\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-6-1798740357-6141-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Tp4e4Zz05EATV0fmm_yMAg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-6-1798740357-6141-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Tp4e4Zz05EATV0fmm_yMAg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-6-1798740357-6141-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Tp4e4Zz05EATV0fmm_yMAg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-6-1798740357-6141-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Tp4e4Zz05EATV0fmm_yMAg\"></P>\n\n<P><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0010-7-1798740357-5239-1798740365.jpg\" data-full-width=\"1\" data-natural-h=\"787\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-7-1798740357-5239-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=3Pz9EOsFCZz4lSFmr4oR0Q\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-7-1798740357-5239-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=3Pz9EOsFCZz4lSFmr4oR0Q\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-7-1798740357-5239-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=3Pz9EOsFCZz4lSFmr4oR0Q\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-7-1798740357-5239-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=3Pz9EOsFCZz4lSFmr4oR0Q\"></P>\n\n<P><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0010-8-1798740357-6169-1798740365.jpg\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-8-1798740357-6169-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pLLgjBg-pRDCcTRWtbBdLw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-8-1798740357-6169-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pLLgjBg-pRDCcTRWtbBdLw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-8-1798740357-6169-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pLLgjBg-pRDCcTRWtbBdLw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-8-1798740357-6169-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pLLgjBg-pRDCcTRWtbBdLw\"></P>\n\n<P><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0010-1-1798740357-1203-1798740365.jpg\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-1-1798740357-1203-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=s9v2g9eWGeGuUdTszXbxHw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-1-1798740357-1203-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=s9v2g9eWGeGuUdTszXbxHw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-1-1798740357-1203-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=s9v2g9eWGeGuUdTszXbxHw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-1-1798740357-1203-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=s9v2g9eWGeGuUdTszXbxHw\"></P>\n\n<P><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0010-2-1798740358-8848-1798740365.jpg\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-2-1798740358-8848-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=VveL6DjY49HJolCS0dTsJA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-2-1798740358-8848-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=VveL6DjY49HJolCS0dTsJA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-2-1798740358-8848-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=VveL6DjY49HJolCS0dTsJA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-2-1798740358-8848-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=VveL6DjY49HJolCS0dTsJA\"></P>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0010-3-1798740358-4860-1798740365.jpg\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-3-1798740358-4860-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=lpOkWJf6O6YJUl8HTyVMDw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-3-1798740358-4860-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=lpOkWJf6O6YJUl8HTyVMDw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-3-1798740358-4860-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=lpOkWJf6O6YJUl8HTyVMDw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-3-1798740358-4860-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=lpOkWJf6O6YJUl8HTyVMDw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Fireworks light up the sky over Ho Chi Minh City. Photo by Quynh Tran</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n                                                \n                                            </div>\n                                        </li>\n\n                                                                                \n                                        <li id=\"block-1798737000\" data-datetime=\"2027-01-01\" data-block-id=\"155000\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798737000\">\n                                                        <strong>0h10</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            <div> \n                                                <p><strong>Fireworks light up Da Nang's Han River</strong></p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"0\" data-natural-h=\"1498\" data-natural-width=\"1019\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-4-1798739956-4245-1798739963.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZO8-eHhDg4sR3V7qTz4f5g\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-4-1798739956-4245-1798739963.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZO8-eHhDg4sR3V7qTz4f5g\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-4-1798739956-4245-1798739963.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZO8-eHhDg4sR3V7qTz4f5g\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-4-1798739956-4245-1798739963.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZO8-eHhDg4sR3V7qTz4f5g\" alt=\"live-0010-4-1798739956-4245-1798739963.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>High-altitude fireworks along the Han River in Da Nang. Photo by Ngoc Truong</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"735\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-5-1798739956-3321-1798739963.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=R6GNwID6HiGCqKsSeKTnQQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-5-1798739956-3321-1798739963.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=R6GNwID6HiGCqKsSeKTnQQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-5-1798739956-3321-1798739963.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=R6GNwID6HiGCqKsSeKTnQQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-5-1798739956-3321-1798739963.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=R6GNwID6HiGCqKsSeKTnQQ\" alt=\"live-0010-5-1798739956-3321-1798739963.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>People capture the moment the new year begins. Photo by Ngoc Truong</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n                                                \n                                            </div>\n                                        </li>\n\n                                                                                \n                                        <li id=\"block-1798736820\" data-datetime=\"2027-01-01\" data-block-id=\"154999\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798736820\">\n                                                        <strong>0h07</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            <div> \n                                                <p><strong>Fireworks burst over Vung Tau beach at midnight</strong></p><p>At midnight, colorful fireworks burst one after another over Back Beach in Vung Tau Ward, Ho Chi Minh City, to cheers from thousands of residents and tourists.</p>\n\n<p>From Tam Thang Square to the beachfront, many people turned their eyes to the sky and held up their phones to capture the first moments of the new year.</p>\n\n<p>The high- and low-altitude display lasted 15 minutes, bringing the \"Khoi Song Binh Minh 2027\" concert to a close.</p>\n\n<P><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"0\" data-natural-h=\"1526\" data-natural-width=\"1020\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-1-1798739931-5329-1798739940.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=NWn-H-6IDai_pK0Q_7aBTA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-1-1798739931-5329-1798739940.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=NWn-H-6IDai_pK0Q_7aBTA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-1-1798739931-5329-1798739940.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=NWn-H-6IDai_pK0Q_7aBTA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-1-1798739931-5329-1798739940.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=NWn-H-6IDai_pK0Q_7aBTA\" alt=\"live-0007-1-1798739931-5329-1798739940.jpg\"></P>\n\n<P><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"802\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-2-1798739932-8655-1798739941.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vp_XV6amJKlPWzgyUzR7xA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-2-1798739932-8655-1798739941.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vp_XV6amJKlPWzgyUzR7xA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-2-1798739932-8655-1798739941.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vp_XV6amJKlPWzgyUzR7xA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-2-1798739932-8655-1798739941.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vp_XV6amJKlPWzgyUzR7xA\" alt=\"live-0007-2-1798739932-8655-1798739941.jpg\"></P>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"0\" data-natural-h=\"1526\" data-natural-width=\"1020\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-3-1798739932-1599-1798739941.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=97FPIypLrBmFtDyEAsp2iQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-3-1798739932-1599-1798739941.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=97FPIypLrBmFtDyEAsp2iQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-3-1798739932-1599-1798739941.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=97FPIypLrBmFtDyEAsp2iQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-3-1798739932-1599-1798739941.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=97FPIypLrBmFtDyEAsp2iQ\" alt=\"live-0007-3-1798739932-1599-1798739941.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Fireworks go off beside Tam Thang Tower in Vung Tau Ward. Photo by Dang Khoa</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n                                                \n                                            </div>\n                                        </li>\n\n                                                                                \n                                        <li id=\"block-1798736760\" data-datetime=\"2027-01-01\" data-block-id=\"154998\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798736760\">\n                                                        <strong>0h06</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            <div> \n                                                <p><strong>Fireworks light up Hanoi as capital welcomes 2027</strong></p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0006-1-1798739911-2323-1798739917.jpg\" data-full-width=\"0\" data-natural-h=\"1359\" data-natural-width=\"1020\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0006-1-1798739911-2323-1798739917.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=yn9RGXUPVrG1hejBTmXeXg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0006-1-1798739911-2323-1798739917.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=yn9RGXUPVrG1hejBTmXeXg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0006-1-1798739911-2323-1798739917.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=yn9RGXUPVrG1hejBTmXeXg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0006-1-1798739911-2323-1798739917.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=yn9RGXUPVrG1hejBTmXeXg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The high-altitude fireworks display at Hoan Kiem Lake lasted about 15 minutes. Photo by Giang Huy</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n\n\n<figure>\n                                <!--start video embed-->\n                                \n                                <!--end video embed-->\n                                <figcaption><p>Along with Hoan Kiem Lake, fireworks went off at the same time at the My Dinh F1 race track, West Lake and Van Quan Lake. Video by Giang Huy</p></figcaption></figure>\n                                                \n                                            </div>\n                                        </li>\n\n                                                                                \n                                        <li id=\"block-1798736700\" data-datetime=\"2027-01-01\" data-block-id=\"154985\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798736700\">\n                                                        <strong>0h05</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            <div> \n                                                <p><strong>Fireworks burst across the sky over Hai Phong</strong></p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"775\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0005-1-1798737282-2019-1798737286.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=2WPm6j1Jfe2FUXWXq2Nlgw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0005-1-1798737282-2019-1798737286.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=2WPm6j1Jfe2FUXWXq2Nlgw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0005-1-1798737282-2019-1798737286.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=2WPm6j1Jfe2FUXWXq2Nlgw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0005-1-1798737282-2019-1798737286.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=2WPm6j1Jfe2FUXWXq2Nlgw\" alt=\"live-0005-1-1798737282-2019-1798737286.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Fireworks welcome the New Year in the port city. Photo by Le Tan</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"900\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0005-2-1798737282-8986-1798737286.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=aTUy3DFBhD2MX8SDxbI6PQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0005-2-1798737282-8986-1798737286.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=aTUy3DFBhD2MX8SDxbI6PQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0005-2-1798737282-8986-1798737286.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=aTUy3DFBhD2MX8SDxbI6PQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0005-2-1798737282-8986-1798737286.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=aTUy3DFBhD2MX8SDxbI6PQ\" alt=\"live-0005-2-1798737282-8986-1798737286.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The fireworks display lasted about 10 minutes. Photo by Le Tan</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n                                                \n                                            </div>\n                                        </li>\n\n                                                                                \n                                        <li id=\"block-1798736700\" data-datetime=\"2027-01-01\" data-block-id=\"154981\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798736700\">\n                                                        <strong>0h05</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            <div> \n                                                <p><strong>Son Tung M-TP fires up My Dinh crowd in final minutes of 2026</strong></p><p>Son Tung M-TP took the stage at the My Dinh F1 race track in Hanoi shortly before midnight, with thousands of spectators cheering and chanting his name.</p>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-2330-1-1798736775-9746-1798736780.jpg\" data-full-width=\"1\" data-natural-h=\"798\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-1-1798736775-9746-1798736780.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=FEe6iHYf36obnUKsnsnQHg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-1-1798736775-9746-1798736780.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=FEe6iHYf36obnUKsnsnQHg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-1-1798736775-9746-1798736780.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=FEe6iHYf36obnUKsnsnQHg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-1-1798736775-9746-1798736780.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=FEe6iHYf36obnUKsnsnQHg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Son Tung M-TP, in a fur coat, was one of the artists to appear near the end of the show at the My Dinh F1 race track. Photo by The Bang</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-2330-2-1798736775-8662-1798736781.jpg\" data-full-width=\"1\" data-natural-h=\"798\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-2-1798736775-8662-1798736781.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=bBCdeNN5WF5SslwGmeqfiQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-2-1798736775-8662-1798736781.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=bBCdeNN5WF5SslwGmeqfiQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-2-1798736775-8662-1798736781.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=bBCdeNN5WF5SslwGmeqfiQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-2-1798736775-8662-1798736781.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=bBCdeNN5WF5SslwGmeqfiQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>He later changed into a white shirt. Photo by The Bang</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-2330-3-1798736775-1171-1798736781.jpg\" data-full-width=\"1\" data-natural-h=\"799\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-3-1798736775-1171-1798736781.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZCP_dJpZq58T9zhSMHTLbA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-3-1798736775-1171-1798736781.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZCP_dJpZq58T9zhSMHTLbA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-3-1798736775-1171-1798736781.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZCP_dJpZq58T9zhSMHTLbA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-3-1798736775-1171-1798736781.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZCP_dJpZq58T9zhSMHTLbA\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The 32-year-old singer delivered a string of lively performances. Photo by The Bang</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n\n\n<figure>\n                                <!--start video embed-->\n                                \n                                <!--end video embed-->\n                                <figcaption><p>Son Tung M-TP performs the song \"Hay Trao Cho Anh\" (Give It to Me). Video by Huy Manh<span> </span></p></figcaption></figure>\n                                                \n                                            </div>\n                                        </li>\n\n                                                                                \n                                        <li id=\"block-1798736700\" data-datetime=\"2027-01-01\" data-block-id=\"154980\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798736700\">\n                                                        <strong>0h05</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            <div> \n                                                <p><strong>Couples welcome the New Year together by Hoan Kiem Lake in Hanoi</strong></p><p>Shortly before midnight, student Le Thanh Vinh and his girlfriend joined the crowds waiting for the fireworks at Hoan Kiem Lake in Hanoi, after celebrating their one-year anniversary in the West Lake area.</p>\n\n<p>Vinh said he was very happy to welcome the New Year with his girlfriend for the first time. Over the past year, despite occasional disagreements, the two always tried to nurture their relationship.</p>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-1-1798736750-8394-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=XBIrGzFO2og2VfHAsNSMQA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-1-1798736750-8394-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=XBIrGzFO2og2VfHAsNSMQA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-1-1798736750-8394-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=XBIrGzFO2og2VfHAsNSMQA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-1-1798736750-8394-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=XBIrGzFO2og2VfHAsNSMQA\" alt=\"live-2320-1-1798736750-8394-1798736756.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Thanh Vinh welcomes the New Year with his girlfriend for the first time. Photo by Tung Dinh</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-2-1798736750-7303-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pa3IjMDDjpI9CQDRtXEtww\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-2-1798736750-7303-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pa3IjMDDjpI9CQDRtXEtww\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-2-1798736750-7303-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pa3IjMDDjpI9CQDRtXEtww\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-2-1798736750-7303-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pa3IjMDDjpI9CQDRtXEtww\" alt=\"live-2320-2-1798736750-7303-1798736756.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>A young couple show their affection ahead of midnight. Photo by Tung Dinh</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-3-1798736751-7687-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=soscCPcJkiVAwZ5Zbe_vWg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-3-1798736751-7687-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=soscCPcJkiVAwZ5Zbe_vWg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-3-1798736751-7687-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=soscCPcJkiVAwZ5Zbe_vWg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-3-1798736751-7687-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=soscCPcJkiVAwZ5Zbe_vWg\" alt=\"live-2320-3-1798736751-7687-1798736756.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Foreign tourists dance on the walking street around Hoan Kiem Lake. Photo by Tung Dinh</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n                                                \n                                            </div>\n                                        </li>\n\n                                                                                \n                                        <li id=\"block-1798733400\" data-datetime=\"2026-12-31\" data-block-id=\"154973\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798733400\">\n                                                        <strong>23h10</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            <div> \n                                                <p><strong>Sea of people waits for the New Year in Ho Chi Minh City</strong></p><p>Large crowds are waiting to welcome the New Year on Nguyen Hue Walking Street, around the pedestrian bridge and along both banks of the Saigon River, in the former District 1 and on the Thu Thiem side.</p>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"675\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-1-jpg-1798734634-7942-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=fOD6sb3duMBdCW2o1UXqjA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-1-jpg-1798734634-7942-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=fOD6sb3duMBdCW2o1UXqjA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-1-jpg-1798734634-7942-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=fOD6sb3duMBdCW2o1UXqjA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-1-jpg-1798734634-7942-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=fOD6sb3duMBdCW2o1UXqjA\" alt=\"live-2310-1-jpg-1798734634-7942-1798734643.webp\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The area in front of Ben Thanh Market is packed with vehicles as people go out after the last working day of the year. Many gather in front of the market to take photos. Photo by Dinh Van</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-2-jpg-1798734634-5340-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=gKSkiqylLXOPXq9SrCit7A\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-2-jpg-1798734634-5340-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=gKSkiqylLXOPXq9SrCit7A\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-2-jpg-1798734634-5340-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=gKSkiqylLXOPXq9SrCit7A\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-2-jpg-1798734634-5340-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=gKSkiqylLXOPXq9SrCit7A\" alt=\"live-2310-2-jpg-1798734634-5340-1798734643.webp\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Yen Nhi, 19, and a friend came from Vinh Loc Commune to the walking street to watch the fireworks for the second time. \"It is so crowded and jammed that I just sit and wait wherever I find a spot,\" Nhi said. Photo by Quynh Tran</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-3-jpg-1798734634-2548-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=AhOpGleYh5T0PRDZVuQYDQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-3-jpg-1798734634-2548-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=AhOpGleYh5T0PRDZVuQYDQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-3-jpg-1798734634-2548-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=AhOpGleYh5T0PRDZVuQYDQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-3-jpg-1798734634-2548-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=AhOpGleYh5T0PRDZVuQYDQ\" alt=\"live-2310-3-jpg-1798734634-2548-1798734643.webp\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>People wait for the fireworks at the end of Nguyen Hue Street. Photo by Quynh Tran</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-4-jpg-1798734635-6655-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=dTioED3N60PbUL_NHbANPg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-4-jpg-1798734635-6655-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=dTioED3N60PbUL_NHbANPg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-4-jpg-1798734635-6655-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=dTioED3N60PbUL_NHbANPg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-4-jpg-1798734635-6655-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=dTioED3N60PbUL_NHbANPg\" alt=\"live-2310-4-jpg-1798734635-6655-1798734643.webp\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Excited young people on Nguyen Hue Walking Street. Photo by Thanh Tung</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"831\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-5-1798734635-4320-1798734643.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=KmW0Q8-WDDUafIhpWrHprg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-5-1798734635-4320-1798734643.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=KmW0Q8-WDDUafIhpWrHprg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-5-1798734635-4320-1798734643.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=KmW0Q8-WDDUafIhpWrHprg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-5-1798734635-4320-1798734643.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=KmW0Q8-WDDUafIhpWrHprg\" alt=\"live-2310-5-1798734635-4320-1798734643.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Crowds pack Thu Thiem Bridge to wait for the fireworks. Photo by Tuan Viet</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-6-1798734635-2802-1798734643.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=h4DRXju4RfizP3pPumrQyg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-6-1798734635-2802-1798734643.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=h4DRXju4RfizP3pPumrQyg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-6-1798734635-2802-1798734643.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=h4DRXju4RfizP3pPumrQyg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-6-1798734635-2802-1798734643.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=h4DRXju4RfizP3pPumrQyg\" alt=\"live-2310-6-1798734635-2802-1798734643.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>A packed Nguyen Hue Walking Street seen from above. Photo by Dinh Van</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n                                                \n                                            </div>\n                                        </li>\n\n                                                                    </ul>\n                            \n                            </div>\n                <!--xemthem-->\n                \t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t<!--  -->\n\t\t\t\t                <!--End xemthem-->\n                \n\n                <!-- comment -->\n                \n                <!-- end comment -->\n\n                                <!-- BOX SHARE BOTTOM -->\n                <!-- END BOX SHARE BOTTOM -->\n                <!-- BOX TIN KHAC VA LINK CHEO -->\n                <!-- END BOX TIN KHAC VA LINK CHEO -->\n                <!-- Box send mail -->\n                <!-- End box -->\n            </div>\n    \n        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n    <div>\n            \n            <p><span>\n                    <i></i>\n                </span>\n                <span>\n                    <i></i>\n                </span>\n                \n                <span>|</span>\n                <span><i></i></span>\n            </p>\n        </div>\n    \n    \n</nav></div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "VnExpress International",
+    "sourceLang": "en",
+    "author": "VnExpress International",
+    "publishedAt": "2026-12-31T12:22:35.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2027/01/01/1-1798741560-6198-1798741569.jpg?w=680&h=408&q=100&dpr=1&fit=crop&s=gxN3hLQWNEzuTx2baz9Kow",
+    "originalUrl": "https://e.vnexpress.net/evolution/news/fireworks-light-up-vietnam-as-millions-welcome-2027-5162367.html",
+    "readingTime": 5,
+    "featured": false,
+    "location": {
+      "label": "Vietnam",
+      "countryCode": "VN",
+      "lat": 14.06,
+      "lon": 108.28,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Fireworks light up Vietnam as millions welcome 2027",
+        "sourceUrl": "https://e.vnexpress.net/evolution/news/fireworks-light-up-vietnam-as-millions-welcome-2027-5162367.html"
       }
     }
   },
@@ -174,93 +522,6 @@
     }
   },
   {
-    "id": "how-tehran-s-secret-plans-and-a-critical-mistake-reshaped-the-iran-war-fbdac6",
-    "slug": "how-tehran-s-secret-plans-and-a-critical-mistake-reshaped-the-iran-war-fbdac6",
-    "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-    "excerpt": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
-    "bodyHtml": "<p>An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Farnaz Fassihi",
-    "publishedAt": "2026-12-31T11:01:54.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Tehran",
-      "countryCode": "IR",
-      "lat": 35.69,
-      "lon": 51.39,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-        "sourceUrl": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
-      }
-    }
-  },
-  {
-    "id": "al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-sudan-1e6b3f",
-    "slug": "al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-sudan-1e6b3f",
-    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-    "excerpt": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-    "bodyHtml": "<p>Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-31T10:52:37.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Sudan",
-      "countryCode": "SD",
-      "lat": 12.86,
-      "lon": 30.22,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
-    "id": "al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues-a01619",
-    "slug": "al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues-a01619",
-    "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
-    "excerpt": "Al Jazeera has lost 25 colleagues, killed in the line of duty since we started broadcasting in 1996.",
-    "bodyHtml": "<p>Al Jazeera has lost 25 colleagues, killed in the line of duty since we started broadcasting in 1996.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-31T10:37:01.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Sudan",
-      "countryCode": "SD",
-      "lat": 12.86,
-      "lon": 30.22,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "uk-woman-trafficked-to-epstein-ranch-new-mexico-investigation-alleges-05b936",
     "slug": "uk-woman-trafficked-to-epstein-ranch-new-mexico-investigation-alleges-05b936",
     "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
@@ -290,136 +551,20 @@
     }
   },
   {
-    "id": "the-year-when-ukraine-went-back-on-the-offensive-a22a39",
-    "slug": "the-year-when-ukraine-went-back-on-the-offensive-a22a39",
-    "title": "The Year When Ukraine Went Back on the Offensive",
-    "excerpt": "Operation Whale, Ukraine’s largest counteroffensive in years, shows that momentum on the battlefield is no longer going Russia’s way.",
-    "bodyHtml": "<p>Operation Whale, Ukraine’s largest counteroffensive in years, shows that momentum on the battlefield is no longer going Russia’s way.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Constant Méheut, Olha Konovalova and Johanna-Maria Fritz",
-    "publishedAt": "2026-12-31T10:01:26.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Ukraine",
-      "countryCode": "UA",
-      "lat": 48.38,
-      "lon": 31.17,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "The Year When Ukraine Went Back on the Offensive",
-        "sourceUrl": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html"
-      }
-    }
-  },
-  {
-    "id": "the-best-us-mobile-phone-carrier-at-t-t-mobile-and-more-a3822b",
-    "slug": "the-best-us-mobile-phone-carrier-at-t-t-mobile-and-more-a3822b",
-    "title": "The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More",
-    "excerpt": "When choosing a mobile carrier, do you care more about speed and reliability, or about pricing and features? We’ll help you decide which carrier to consider.",
-    "bodyHtml": "<p>When choosing a mobile carrier, do you care more about speed and reliability, or about pricing and features? We’ll help you decide which carrier to consider.</p>",
-    "hasFullContent": false,
-    "category": "technology",
-    "source": "WIRED",
-    "sourceLang": "en",
-    "author": "Les Shu",
-    "publishedAt": "2026-12-31T10:01:00.000Z",
-    "image": "https://media.wired.com/photos/6b2b0958deb647a04e7d6006/master/pass/GettyImages-1473875390.jpg",
-    "originalUrl": "https://www.wired.com/gallery/best-mobile-phone-carrier/",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More",
-        "sourceUrl": "https://www.wired.com/gallery/best-mobile-phone-carrier/"
-      }
-    }
-  },
-  {
-    "id": "high-school-students-bring-clean-water-to-vietnam-s-northern-highlands-c7c99b",
-    "slug": "high-school-students-bring-clean-water-to-vietnam-s-northern-highlands-c7c99b",
-    "title": "High school students bring clean water to Vietnam's northern highlands",
-    "excerpt": "A student-led volunteer project has raised more than VND80 million (US$3,069) in cash and in-kind donations to renovate bathrooms and install water purifiers at two schools in Lao Cai Province's Y Ty Commune.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/news/life/high-school-students-bring-clean-water-to-vietnam-s-northern-highlands-5157055.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tA student-led volunteer project has raised more than VND80 million (US$3,069) in cash and in-kind donations to renovate bathrooms and install water purifiers at two schools in Lao Cai Province's Y Ty Commune.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>After more than 10 months of preparation, members of \"Trong - Mang nuoc sach len ban\" (Trong - Bringing Clean Water to Mountain Villages) have completed a series of initiatives to support children at Sin Chai Primary School and Y Ty Kindergarten.</p><p>Led by high school students, the project aims to improve access to clean water, upgrade sanitation facilities, and promote personal hygiene and water conservation.</p><p>\"The project members faced many difficulties during fundraising. Nevertheless, we kept pushing forward to achieve our goal,\" said Ngoc Linh, a student at Hanoi-Amsterdam High School for the Gifted.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Trong volunteers renovate school bathrooms and decorate the walls with cartoon illustrations in Y Ty Commune, Lao Cai Province. Photo courtesy of Hanoi-Amsterdam High School for the Gifted\" data-natural-h=\"1600\" data-natural-width=\"2400\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/dsc-jpg-1798710333-7063-1798710352.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=DJ-O3afIgnP8PVAKmap_jg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/dsc-jpg-1798710333-7063-1798710352.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=DJ-O3afIgnP8PVAKmap_jg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/dsc-jpg-1798710333-7063-1798710352.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=DJ-O3afIgnP8PVAKmap_jg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/dsc-jpg-1798710333-7063-1798710352.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=DJ-O3afIgnP8PVAKmap_jg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Trong volunteers renovate school bathrooms and decorate the walls with cartoon illustrations in Y Ty Commune, Lao Cai Province. Photo courtesy of Hanoi-Amsterdam High School for the Gifted</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><DIV><p>The project spent VND30 million renovating bathrooms at the two schools, replacing deteriorating sinks and toilets and repainting the walls.</p><p>\n\nVolunteers also hand-painted cartoon illustrations to create a more welcoming environment for children.</p><p>\n\n\"The decorations not only brighten up the space but also create a friendly environment, encouraging children to use and keep the bathrooms clean,\" said project member Gia Hien.</p><p>\n\nIn remote mountainous communities, where water supplies depend heavily on natural conditions, access to clean water remains a challenge for schools.</p><p>\n\nThe project installed water purifiers to provide children with drinking water throughout the school day, complementing improvements to bathroom facilities and personal hygiene.</p></DIV><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"High school volunteers organize educational and recreational activities for children at Sin Chai Primary School in Lao Cai Province. Photo courtesy of Hanoi-Amsterdam High School for the Gifted\" data-natural-h=\"1600\" data-natural-width=\"2400\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/106a0720-jpg-1798710334-8091-1798710352.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vUmkKelHu5Ahsf_E2rvAug\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/106a0720-jpg-1798710334-8091-1798710352.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vUmkKelHu5Ahsf_E2rvAug\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/106a0720-jpg-1798710334-8091-1798710352.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vUmkKelHu5Ahsf_E2rvAug\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/106a0720-jpg-1798710334-8091-1798710352.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vUmkKelHu5Ahsf_E2rvAug\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>High school volunteers organize educational and recreational activities for children at Sin Chai Primary School in Lao Cai Province. Photo courtesy of Hanoi-Amsterdam High School for the Gifted</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><DIV><p>At Sin Chai Primary School, volunteers held classes for more than 50 children on science, technology, engineering and mathematics (STEM), English, financial literacy and health education.</p><p>\n\nThey also organized traditional games, giving children and volunteers a chance to interact outside the classroom.</p><p>\n\nAt Y Ty Kindergarten, volunteers joined children's daily activities and helped teachers prepare meals for nearly 70 students.</p><p>\n\nThey also held an oral hygiene session introducing basic dental care practices and donated 100 toothbrush-and-toothpaste sets to help children put the lessons into practice.</p><p>\n\nBeyond improving school facilities, Trong aims to raise awareness of the importance of protecting water resources.</p><p>\n\n\"Rather than focusing entirely on immediate support, we wish to create lasting changes in the community's awareness and actions,\" said Nguyen Trung Hieu, the project's head.</p><p>\n\nThe team is developing educational and communication initiatives to encourage families to conserve water in their daily lives and pass these habits on to younger generations.</p><p>\n\nAs part of the effort, members produced a music video titled \"Trong May\" (Among the Clouds), promoting the protection of clean water sources.</p><p>\n\nFilmed at Sin Chai Primary School and Y Ty Kindergarten, the video features scenes of volunteers playing and interacting with local children.</p><p>\n\nThrough music and footage of their activities in Y Ty, the students hope to encourage wider community participation in protecting water resources and supporting children in mountainous areas.</p></DIV>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
-    "hasFullContent": true,
-    "category": "culture",
-    "source": "VnExpress Life",
-    "sourceLang": "en",
-    "author": "VnExpress Life",
-    "publishedAt": "2026-12-31T10:00:00.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/31/106a0720-jpg-1798710322-2380-1798710352.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=ivXIjohjJNLmB7pN7T44Bg",
-    "originalUrl": "https://e.vnexpress.net/news/life/high-school-students-bring-clean-water-to-vietnam-s-northern-highlands-5157055.html",
-    "readingTime": 3,
-    "featured": false,
-    "location": {
-      "label": "Vietnam",
-      "countryCode": "VN",
-      "lat": 14.06,
-      "lon": 108.28,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "High school students bring clean water to Vietnam's northern highlands",
-        "sourceUrl": "https://e.vnexpress.net/news/life/high-school-students-bring-clean-water-to-vietnam-s-northern-highlands-5157055.html"
-      }
-    }
-  },
-  {
-    "id": "brightly-lit-trees-and-santas-abound-in-turkey-for-new-year-s-celebratio-98c4d2",
-    "slug": "brightly-lit-trees-and-santas-abound-in-turkey-for-new-year-s-celebratio-98c4d2",
-    "title": "Brightly lit trees and Santas abound in Turkey for New Year's celebrations",
-    "excerpt": "In Turkey, New Year's traditions include Christmas decorations and lottery tickets.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"headlineaudio\">\n      <article id=\"resnx-s1-10064196\" aria-label=\"audio-module\"><div>\n      <h4>Brightly lit trees and Santas abound in Turkey for New Year's celebrations</h4>\n   \n\n   \n    <div>\n        <ul>\n                <li><a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://ondemand.npr.org/anon.npr-mp3/npr/me/2026/12/20261231_me_brightly_lit_trees_and_santas_abound_in_turkey_for_new_year_s_celebrations.mp3?t=progseg&e=nx-s1-6059101&p=3&seg=17&d=230&size=3687280&sc=siteplayer&aw_0_1st.playerid=siteplayer\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_download&quot;,&quot;storyId&quot;:&quot;nx-s1-6086720&quot;,&quot;mediaId&quot;:&quot;nx-s1-10064196&quot;,&quot;title&quot;:&quot;Brightly lit trees and Santas abound in Turkey for New Year&#39;s celebrations&quot;,&quot;type&quot;:&quot;ondemand&quot;}\"><svg><use href=\"#icon-download\" /></svg><b>Download</b></a>\n                </li>\n\n                <li>\n                    \n\n                    <p>\n                        <label>\n                            <svg><use href=\"#icon-embed\" /></svg>\n                            <b>Embed</b>\n                            \n                        </label>\n\n                        <b>\n                            <code><b>&lt;</b>iframe src=\"https://www.npr.org/player/embed/nx-s1-6086720/nx-s1-10064196\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\"&gt;</code>\n                        </b>\n\n                    </p>\n                </li>\n\n        </ul>\n    </div>\n</div>\n</article>\n</div><div id=\"storytext\">\n      <p>In Turkey, New Year's traditions include Christmas decorations and lottery tickets.</p>   \n</div></DIV>",
-    "hasFullContent": true,
-    "category": "culture",
-    "source": "NPR Culture",
-    "sourceLang": "en",
-    "author": "Hadeel Al-Shalchi",
-    "publishedAt": "2026-12-31T09:47:20.000Z",
-    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-    "originalUrl": "https://www.npr.org/2026/12/31/nx-s1-6086720/brightly-lit-trees-and-santas-abound-in-turkey-for-new-years-celebrations",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Turkey",
-      "countryCode": "TR",
-      "lat": 38.96,
-      "lon": 35.24,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Brightly lit trees and Santas abound in Turkey for New Year's celebrations",
-        "sourceUrl": "https://www.npr.org/2026/12/31/nx-s1-6086720/brightly-lit-trees-and-santas-abound-in-turkey-for-new-years-celebrations"
-      }
-    }
-  },
-  {
     "id": "south-korea-plans-work-visa-route-for-foreign-stem-graduates-as-70-of-fo-1b8be8",
     "slug": "south-korea-plans-work-visa-route-for-foreign-stem-graduates-as-70-of-fo-1b8be8",
     "title": "South Korea plans work visa route for foreign STEM graduates as 70% of foreign graduates leave",
     "excerpt": "South Korea plans a new visa route to move foreign science and engineering graduates into skilled jobs in manufacturing and other short-staffed sectors, as only about a third of all foreign graduates who stay in the country obtain work status.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tSouth Korea plans a new visa route to move foreign science and engineering graduates into skilled jobs in manufacturing and other short-staffed sectors, as only about a third of all foreign graduates who stay in the country obtain work status.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Graduates of South Korean universities with science, technology, engineering and mathematics (STEM) degrees would be able to switch from the D-2 student visa to the E-7 skilled-worker visa if they meet language and other requirements, the Justice Ministry said on Wednesday, according to the <em>Korea JoongAng Daily</em>.</p><p>The route was first outlined in a reform plan the ministry released on Oct. 7. At Wednesday's briefing in Seoul, the ministry gave the first half of 2027 as its target and listed examples of the requirements: at least a bachelor's degree, an average grade of B or higher and completion of at least level 4 of the Korea Immigration and Integration Program, a state-run course in Korean language and society, news agency <em>Newspim</em> reported.</p><p>Of foreigners who completed degree programs at South Korean universities between 2019 and 2025, only 34.3% switched to a work-related residence status, <em>Seoul Economic Daily</em> reported. The figure excludes those who left the country for good right after graduating.</p><p>The ministry first published that rate on Sept. 4 in an analysis of 152,107 graduates, which counted people who gained long-term or permanent residency as employed along with work visa holders. About 70% of the graduates had ended up leaving South Korea.</p><p>The rate was higher in the fields the new route targets, at 59.1% for engineering and 44.1% for natural sciences, against 26.7% for social sciences and 24.8% for humanities, the analysis found.</p><p>Existing work visas are designed mainly around office and professional jobs, which limits their use in securing the technical workers that industrial sites need, the ministry said, according to <em>Seoul Economic Daily</em>.</p><p>Yong Chang-sik, a deputy director in the ministry's residence management division, told reporters that companies were not choosing foreign graduates even though the ministry wanted more of them hired, and that the criteria had also been restrictive, <em>Newspim</em> reported. Yong said the aim was to give more students with good grades, Korean ability and the potential to integrate a chance to become skilled workers.</p><p>The ministry described the policy as a shift away from bringing in low-skilled workers from abroad, and said it would minimize the potential impact on local job seekers, the <em>Korea JoongAng Daily</em> reported. It also plans tighter screening of foreign students' study purposes when they enter the country.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"International students at Bucheon University in South Korea. Photo courtesy of Bucheon University\" data-natural-h=\"900\" data-natural-width=\"1500\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/korea-student-visa-bucheon-thu-4577-5977-1798702725.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=QXAPEyzoTF7oNckdfwsUDQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/korea-student-visa-bucheon-thu-4577-5977-1798702725.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=QXAPEyzoTF7oNckdfwsUDQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/korea-student-visa-bucheon-thu-4577-5977-1798702725.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=QXAPEyzoTF7oNckdfwsUDQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/korea-student-visa-bucheon-thu-4577-5977-1798702725.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=QXAPEyzoTF7oNckdfwsUDQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>International students at Bucheon University in South Korea. Photo courtesy of Bucheon University</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>The number of foreign students in South Korea rose 62.9% from 216,803 in 2023 to 353,099 in 2026, ministry figures show. Yong expects it to reach 400,000 within two to three years.</p><p>Vietnamese are the largest group, with 96,834 students, or 31.5% of foreigners in South Korean higher education as of April, ahead of 78,890 Chinese, according to the education ministry. They also made up the largest number of employed graduates from 2019 to 2025, at 6,495, the Justice Ministry analysis found.</p><p>The new route is meant for degree holders, however, and Chinese students are the largest group in degree programs, at 31.7%. Vietnamese account for 46.1% of foreigners in non-degree courses such as language training, education ministry data show.</p><p>The Justice Ministry is also pursuing an October proposal to tie post-graduation job-seeking stays to Korean ability. From the first half of 2027, graduates with level 4 or higher on the Test of Proficiency in Korean would keep the current maximum of three years on the D-10 visa, while others would get up to two years, <em>Seoul Economic Daily</em> reported.</p><p>The metropolitan-type visa, under which provincial and major city governments set requirements to suit local industries and recommend candidates to the ministry, will become a formal program in 2027 after a pilot that began in April 2025, <em>Newspim</em> reported. The cap for each government will fall from 1,000 people to 200, or 250 for the merged Jeonnam-Gwangju region, under changes announced in August.</p><p>Kim Eun-young, a ministry official responsible for regional stays, said the lower cap was meant to encourage local governments to bring in people who will settle in their regions for a long time, even if that means fewer of them.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
+    "bodyHtml": "<p>South Korea plans a new visa route to move foreign science and engineering graduates into skilled jobs in manufacturing and other short-staffed sectors, as only about a third of all foreign graduates who stay in the country obtain work status.</p>",
+    "hasFullContent": false,
     "category": "world",
     "source": "VnExpress International",
     "sourceLang": "en",
     "author": "VnExpress International",
     "publishedAt": "2026-12-31T09:28:23.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/31/koreastudentvisabucheonthumb15-7152-5733-1798702725.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=gZhYm664TB0uZj9nUVkxVA",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/31/koreastudentvisabucheonthumb15-7152-5733-1798702725.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=9ZnlbNfnmxy_7M2LwwaiXQ",
     "originalUrl": "https://e.vnexpress.net/news/news/education/south-korea-plans-work-visa-route-for-foreign-stem-graduates-as-70-of-foreign-graduates-leave-5162320.html",
-    "readingTime": 4,
+    "readingTime": 1,
     "featured": false,
     "location": {
       "label": "South Korea",
@@ -439,16 +584,16 @@
     "slug": "phu-quoc-needs-11-000-more-workers-for-apec-2027-projects-26e832",
     "title": "Phu Quoc needs 11,000 more workers for APEC 2027 projects",
     "excerpt": "Vietnam's largest island Phu Quoc is in need of around 11,000 additional workers for construction projects supporting APEC 2027, mainly finishing and mechanical and electrical trades.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tVietnam's largest island Phu Quoc is in need of around 11,000 additional workers for construction projects supporting APEC 2027, mainly finishing and mechanical and electrical trades.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Phu Quoc Construction Division of property giant Sun Group said Thursday its partners and contractors are recruiting to raise the workforce for the projects to around 36,000.</p><p>The additional workers include about 6,000 for tiling and interior construction, 4,000 mechanical and electrical workers to install power, water supply and drainage, and air-conditioning systems, and 1,000 workers in mechanical engineering and other specialties.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"A worker at the construction site of Phu Quoc International Airports Terminal 2. Photo by Duong Dong\" data-natural-h=\"574\" data-natural-width=\"1020\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/7-Tie-n-do-nha-ga-T2-179870324-3064-4070-1798709236.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=M2Zt-Xn1d8zg-btkBcJxnQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/7-Tie-n-do-nha-ga-T2-179870324-3064-4070-1798709236.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=M2Zt-Xn1d8zg-btkBcJxnQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/7-Tie-n-do-nha-ga-T2-179870324-3064-4070-1798709236.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=M2Zt-Xn1d8zg-btkBcJxnQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/7-Tie-n-do-nha-ga-T2-179870324-3064-4070-1798709236.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=M2Zt-Xn1d8zg-btkBcJxnQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>A worker at the construction site of Phu Quoc International Airport's Terminal 2. Photo by Duong Dong</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Labor demand has increased as projects move from structural construction to interior finishing and the installation of technical systems.</p><p>Terminal 2 at Phu Quoc International Airport is nearly 85% complete and is expected to be finished by the end of March 2027. The Convention and Exhibition Center is scheduled for completion by the end of June.</p><p>The multipurpose performance venue, roads and hotel complex also need additional workers.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Construction site of the Phu Quoc light rail line. Photo by Duong Dong\" data-natural-h=\"680\" data-natural-width=\"1020\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/1798704958508-2448328161842953-1886-1156-1798709236.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=nk2VylZvfRlUlwq9Z5WNIw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/1798704958508-2448328161842953-1886-1156-1798709236.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=nk2VylZvfRlUlwq9Z5WNIw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/1798704958508-2448328161842953-1886-1156-1798709236.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=nk2VylZvfRlUlwq9Z5WNIw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/1798704958508-2448328161842953-1886-1156-1798709236.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=nk2VylZvfRlUlwq9Z5WNIw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Construction site of the Phu Quoc light rail line. Photo by Duong Dong</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>The recruitment drive is intended to keep construction on schedule for the APEC Economic Leaders’ Week, set to take place on Phu Quoc from Nov. 5 to 11, 2027.</p><p>The event is expected to draw 12,000-15,000 participants, including around 30 delegations of senior leaders from the 21 APEC member economies and invited guests. Vietnam will host the summit for the third time, after 2006 in Hanoi and 2017 in Da Nang.</p><p>After APEC, labor demand on the island is expected to shift gradually from construction to the operation of the airport, hotels, convention facilities and entertainment complexes. Sun Group plans to recruit more than 14,000 people in Phu Quoc in 2027 alone.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Phu Quocs international convention center under construction. Photo by Duong Dong\" data-natural-h=\"574\" data-natural-width=\"1020\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/11-trung-ta-m-ho-i-nghi-APEC-1-2325-5281-1798709237.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=p9azz3gg7a4bcugb8RLwJg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/11-trung-ta-m-ho-i-nghi-APEC-1-2325-5281-1798709237.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=p9azz3gg7a4bcugb8RLwJg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/11-trung-ta-m-ho-i-nghi-APEC-1-2325-5281-1798709237.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=p9azz3gg7a4bcugb8RLwJg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/11-trung-ta-m-ho-i-nghi-APEC-1-2325-5281-1798709237.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=p9azz3gg7a4bcugb8RLwJg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Phu Quoc's international convention center under construction. Photo by Duong Dong</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Mai Thuy Hang, deputy general director of Sun Group’s Entertainment and Hospitality Division, said the group’s workforce on the island is expected to grow to around 30,000 by 2030.</p><p>Employees will be provided with or receive support for housing, while their families will be eligible for free health checkups. Employees who complete seven years of service may be considered for housing allocation, she said.</p><p>Phu Quoc currently has 318 investment projects, 59 of which are operational. Under the island’s master plan approved by the prime minister in 2024, its population is projected to reach 255,000 by 2030 and 430,000 by 2040.</p><p>The popular tourist island aims to attract around 15 million visitors by 2030. It welcomed more than 9.94 million visitors in the first 11 months of 2026.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
+    "bodyHtml": "<p>Vietnam's largest island Phu Quoc is in need of around 11,000 additional workers for construction projects supporting APEC 2027, mainly finishing and mechanical and electrical trades.</p>",
+    "hasFullContent": false,
     "category": "world",
     "source": "VnExpress International",
     "sourceLang": "en",
     "author": "VnExpress International",
     "publishedAt": "2026-12-31T09:28:04.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/31/11-trung-ta-m-ho-i-nghi-apec-1-3132-2701-1798714045.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=vq0PFR8lKjcPK7MIWfMD3Q",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/31/11-trung-ta-m-ho-i-nghi-apec-1-3132-2701-1798714045.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=jLU5paHBkgfjQ-r4qOiLSw",
     "originalUrl": "https://e.vnexpress.net/news/news/phu-quoc-needs-11-000-more-workers-for-apec-2027-projects-5161470.html",
-    "readingTime": 2,
+    "readingTime": 1,
     "featured": false,
     "location": {
       "label": "Phu Quoc",
@@ -464,31 +609,31 @@
     }
   },
   {
-    "id": "cubans-tell-bbc-in-havana-they-want-lives-to-improve-but-question-whethe-214d16",
-    "slug": "cubans-tell-bbc-in-havana-they-want-lives-to-improve-but-question-whethe-214d16",
-    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-    "excerpt": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-    "bodyHtml": "<p>Following the US airstrikes on Cuba, people on the island worry about what may lie in store.</p>",
+    "id": "bizarre-crocodiles-ruled-australia-for-50-million-years-what-happened-to-695000",
+    "slug": "bizarre-crocodiles-ruled-australia-for-50-million-years-what-happened-to-695000",
+    "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+    "excerpt": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the la",
+    "bodyHtml": "<p>Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the la</p>",
     "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
+    "category": "science",
+    "source": "ScienceDaily",
     "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2026-12-31T08:35:33.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+    "author": "ScienceDaily",
+    "publishedAt": "2026-12-31T09:07:41.000Z",
+    "image": null,
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
     "readingTime": 1,
     "featured": false,
     "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
+      "label": "Australia",
+      "countryCode": "AU",
+      "lat": -25.27,
+      "lon": 133.78,
       "precision": "country",
       "method": "text-match",
       "evidence": {
-        "text": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+        "text": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm"
       }
     }
   },
@@ -725,35 +870,6 @@
     }
   },
   {
-    "id": "vietnam-police-detain-four-caught-with-13-caged-tigers-6a260c",
-    "slug": "vietnam-police-detain-four-caught-with-13-caged-tigers-6a260c",
-    "title": "Vietnam police detain four caught with 13 caged tigers",
-    "excerpt": "Authorities in central Vietnam arrested four people for alleged wildlife crimes on Wednesday after recovering 13 live adult tigers during raids on private facilities, police said.",
-    "bodyHtml": "<p>Authorities in central Vietnam arrested four people for alleged wildlife crimes on Wednesday after recovering 13 live adult tigers during raids on private facilities, police said.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-31T06:36:34.000Z",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/thu-tang-vat-ho-1798698796-5626-1798698950.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=tDUf6n7YptcnM6cDohHgNg",
-    "originalUrl": "https://e.vnexpress.net/news/news/vietnam-police-detain-four-caught-with-13-caged-tigers-5162286.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Vietnam",
-      "countryCode": "VN",
-      "lat": 14.06,
-      "lon": 108.28,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Vietnam police detain four caught with 13 caged tigers",
-        "sourceUrl": "https://e.vnexpress.net/news/news/vietnam-police-detain-four-caught-with-13-caged-tigers-5162286.html"
-      }
-    }
-  },
-  {
     "id": "taiwanese-actress-yuto-lin-found-dead-at-33-in-her-taipei-home-9dcbd4",
     "slug": "taiwanese-actress-yuto-lin-found-dead-at-33-in-her-taipei-home-9dcbd4",
     "title": "Taiwanese actress Yuto Lin found dead at 33 in her Taipei home",
@@ -816,14 +932,14 @@
     "slug": "thailand-extends-work-permits-for-more-than-2-37-million-migrant-workers-c69609",
     "title": "Thailand extends work permits for more than 2.37 million migrant workers",
     "excerpt": "Thailand's Cabinet has approved a measure allowing more than 2.37 million migrant workers from Laos, Myanmar and Vietnam to continue living and working in the country until Feb. 13, 2029, in a move aimed at preventing labor shortages and minimizing disruptions to production and b",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/news/news/thailand-extends-work-permits-for-more-than-2-37-million-migrant-workers-5162203.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t<div>\n\t\t\t\t\t<p><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/jem5g6ck35ml3frvkqd65d7sai-179-7751-3724-1798689952.jpg?w=680&h=408&q=100&dpr=2&fit=crop&s=cUxcLsRj2V5H4Dx0ftqqHg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/jem5g6ck35ml3frvkqd65d7sai-179-7751-3724-1798689952.jpg?w=680&h=408&q=100&dpr=2&fit=crop&s=cUxcLsRj2V5H4Dx0ftqqHg\" alt=\"Thailand extends work permits for more than 2.37 million migrant workers\"></p><p>\n\t\t\t\t\t\tTourists gather at Patong beach in Phuket, Thailand, Nov. 22, 2024. Photo by Reuters\t\t\t\t\t</p>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tThailand's Cabinet has approved a measure allowing more than 2.37 million migrant workers from Laos, Myanmar and Vietnam to continue living and working in the country until Feb. 13, 2029, in a move aimed at preventing labor shortages and minimizing disruptions to production and business activities.\t\t\t</span></p><DIV><p>Thai Labor Minister Julapun Amornvivat said after the Cabinet meeting on Dec. 29 that the measure applies to two groups of migrant workers who have already been granted temporary permission to stay and work under Cabinet resolutions issued on July 8, 2025 and Dec. 2, 2025.</p><p>\n\nThe work permits of the first group are due to expire on Feb. 13, 2027 while those of the second group will expire on March 31, 2027.</p><p>\n\nJulapun said allowing these workers to continue staying and working legally will help employers maintain uninterrupted operations and reduce the risk of labor shortages, while also strengthening Thailand’s competitiveness and supporting economic stability.</p><p>\n\nThai authorities have stressed that the extension is not automatic. Workers who meet all the eligibility requirements for permit renewal will be allowed to work until Feb. 13, 2029.</p><p>\n\nThose whose passports or equivalent travel documents have expired must complete the renewal process and obtain visas before June 30, 2027.</p><p>\n\nThe Thai Ministry of Labor has advised employers and workers to prepare the necessary documents well in advance and keep track of updates on the Department of Employment’s website (http://www.doe.go.th) or contact employment offices in Bangkok and provinces nationwide.</p></DIV>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
-    "hasFullContent": true,
+    "bodyHtml": "<p>Thailand's Cabinet has approved a measure allowing more than 2.37 million migrant workers from Laos, Myanmar and Vietnam to continue living and working in the country until Feb. 13, 2029, in a move aimed at preventing labor shortages and minimizing disruptions to production and b</p>",
+    "hasFullContent": false,
     "category": "world",
     "source": "VnExpress International",
     "sourceLang": "en",
     "author": "VnExpress International",
     "publishedAt": "2026-12-31T04:23:35.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/31/jem5g6ck35ml3frvkqd65d7sai-179-7751-3724-1798689952.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=J8DVS83Ob9HwLmru0QXstQ",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/31/jem5g6ck35ml3frvkqd65d7sai-179-7751-3724-1798689952.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=_uTg7bc02gQkjPKT5LjGSg",
     "originalUrl": "https://e.vnexpress.net/news/news/thailand-extends-work-permits-for-more-than-2-37-million-migrant-workers-5162203.html",
     "readingTime": 1,
     "featured": false,
@@ -990,14 +1106,14 @@
     "slug": "thailand-s-shrimp-industry-loses-23b-revenue-over-13-years-0d2996",
     "title": "Thailand's shrimp industry loses $23B revenue over 13 years",
     "excerpt": "Thailand's shrimp industry has lost more than 780 billion baht (US$23 billion) in potential revenue over the past 13 years, as estimated by the Thai Shrimp Association.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/news/business/economy/thailand-s-shrimp-industry-loses-23b-revenue-over-13-years-5161938.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tThailand's shrimp industry has lost more than 780 billion baht (US$23 billion) in potential revenue over the past 13 years, as estimated by the Thai Shrimp Association.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Ekapoj Yodpinit, the association's president, said the industry has struggled to recover since an outbreak of early mortality syndrome in 2013. Annual revenue has fallen by approximately 60%, from 100 billion baht to around 40 billion baht, marking an estimated loss of 60 billion baht per year.</p><p>Thailand's shrimp production is estimated to have declined by 2% in 2026 to 260,000-270,000 tonnes, substantially below the 400,000-450,000 tonnes that the association says are needed to meet domestic and <a target=\"_blank\" href=\"https://e.vnexpress.net/news/tech/tech-news/thailand-posts-65-month-high-export-growth-in-november-on-ai-electronics-demand-5160387.html\" rel=\"noopener noreferrer\">export demand</a>.</p><p>Ekapoj identified persistent disease outbreaks as the biggest obstacle to recovery, outweighing concerns over feed and electricity prices.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Shrimps at a market in Thailand. Photo from Facebook/Thai Shrimp Association\" data-natural-h=\"893\" data-natural-width=\"1503\" src=\"https://vcdn1-english.vnecdn.net/2026/12/30/484564517-n-1798624140-5223-1798624203.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Nd-Z9lIJ1ArQUDQh1Akmag\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/30/484564517-n-1798624140-5223-1798624203.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Nd-Z9lIJ1ArQUDQh1Akmag\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/30/484564517-n-1798624140-5223-1798624203.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Nd-Z9lIJ1ArQUDQh1Akmag\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/30/484564517-n-1798624140-5223-1798624203.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Nd-Z9lIJ1ArQUDQh1Akmag\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Shrimps at a market in Thailand. Photo from Facebook/Thai Shrimp Association</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>While Thailand's output has declined, its competitors have strongly expanded production. The association estimates that Ecuador's output rose 25% to 1.7 million tonnes, while India recorded similar growth to reach 900,000 tonnes. <a target=\"_blank\" href=\"https://e.vnexpress.net/news/business/economy/shrimp-exports-top-4-2b-in-10-months-5147691.html\" rel=\"noopener noreferrer\">Vietnam's production</a> increased by 20% to 700,000 tonnes, while Indonesia recorded a 39% increase to 390,000 tonnes.</p><p>China accounts for 26% of Thailand's shrimp market, followed by Japan at 20% and the U.S. at 18%. ASEAN markets and domestic consumption together represent about 25%.</p><p>The association has proposed an 11-project recovery program requiring 5.4-5.5 billion baht in government fundings, with disease prevention and management identified as the most urgent priorities, alongside urgent measures.</p><p>It proposed prioritizing shrimp industry recovery, strengthening disease prevention, removing barriers to fresh shrimp exports to Malaysia, establishing an early warning system for natural disasters and accelerating free trade negotiations with the EU.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
-    "hasFullContent": true,
+    "bodyHtml": "<p>Thailand's shrimp industry has lost more than 780 billion baht (US$23 billion) in potential revenue over the past 13 years, as estimated by the Thai Shrimp Association.</p>",
+    "hasFullContent": false,
     "category": "world",
     "source": "VnExpress Business",
     "sourceLang": "en",
     "author": "VnExpress Business",
     "publishedAt": "2026-12-31T02:22:31.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/30/484564517-n-1798624153-2365-1798624203.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=vVJx4dX4GawP0GH7sU5-Mg",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/30/484564517-n-1798624153-2365-1798624203.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=mOGnWaXLvMitDbab0SXzaA",
     "originalUrl": "https://e.vnexpress.net/news/business/economy/thailand-s-shrimp-industry-loses-23b-revenue-over-13-years-5161938.html",
     "readingTime": 1,
     "featured": false,
@@ -1019,14 +1135,14 @@
     "slug": "ishowspeed-explores-world-s-second-tallest-building-in-malaysia-f31516",
     "title": "IShowSpeed explores world's second tallest building in Malaysia",
     "excerpt": "American YouTuber and livestreamer IShowSpeed returned to Malaysia on Tuesday as part of his Asian tour, exploring the country's culture and iconic landmarks such as Merdeka 118, the world's second tallest building.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/news/travel/places/ishowspeed-explores-world-s-second-tallest-building-in-malaysia-5162071.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tAmerican YouTuber and livestreamer IShowSpeed returned to Malaysia on Tuesday as part of his Asian tour, exploring the country's culture and iconic landmarks such as Merdeka 118, the world's second tallest building.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>During his visit to Kuala Lumpur, the 21-year-old content creator, whose real name is Darren Jason Watkins Jr., also explored popular attractions such as Batu Caves and experienced traditional Malaysian activities, including silat and sepak takraw, <em>New Straits Times</em> reported.</p><p>His livestream concluded with a visit to the top of Merdeka 118, which, at 678.9 meters, is the second tallest building in the world after Dubai's Burj Khalifa at 828 meters.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"A view of Merdeka 118 in Kuala Lumpur, Malaysia. Photo courtesy of Merdeka 118\" data-natural-h=\"1139\" data-natural-width=\"1000\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/view-faq-d-b741d355-1796968571-8635-6023-1798675684.png?w=680&h=0&q=100&dpr=2&fit=crop&s=FpnWmOridr-KhYD59WkxtA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/view-faq-d-b741d355-1796968571-8635-6023-1798675684.png?w=680&h=0&q=100&dpr=2&fit=crop&s=FpnWmOridr-KhYD59WkxtA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/view-faq-d-b741d355-1796968571-8635-6023-1798675684.png?w=680&h=0&q=100&dpr=2&fit=crop&s=FpnWmOridr-KhYD59WkxtA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/view-faq-d-b741d355-1796968571-8635-6023-1798675684.png?w=680&h=0&q=100&dpr=2&fit=crop&s=FpnWmOridr-KhYD59WkxtA\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>A view of Merdeka 118 in Kuala Lumpur, Malaysia. Photo courtesy of Merdeka 118</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>The livestream reportedly surpassed 10 million views.</p><p>With 64.5 million YouTube subscribers, IShowSpeed has become one of the platform's most recognizable creators. He initially rose to fame through gaming streams before gaining wider international attention in 2021, when his energetic reactions, entertaining antics and viral backflip videos spread across social media platforms such as TikTok.</p><p>His latest Asian tour began with a livestream in Shanghai on Dec. 7, followed by stops in Shenzhen, Guangzhou and Guizhou.</p><p>He would also visit Japan, South Korea, Singapore, Thailand, Indonesia, the Philippines, and Vietnam on this trip.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
-    "hasFullContent": true,
+    "bodyHtml": "<p>American YouTuber and livestreamer IShowSpeed returned to Malaysia on Tuesday as part of his Asian tour, exploring the country's culture and iconic landmarks such as Merdeka 118, the world's second tallest building.</p>",
+    "hasFullContent": false,
     "category": "culture",
     "source": "VnExpress Travel",
     "sourceLang": "en",
     "author": "VnExpress Travel",
     "publishedAt": "2026-12-31T01:11:38.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/31/view-faq-d-b741d355-1798679225-6301-1798679237.png?w=680&h=0&q=100&dpr=1&fit=crop&s=dPxJsrrUWTeI_z7dSmeUvA",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/31/view-faq-d-b741d355-1798679225-6301-1798679237.png?w=900&h=0&q=100&dpr=1&fit=crop&s=40lT9BAyKEwc4aBIzRwK_w",
     "originalUrl": "https://e.vnexpress.net/news/travel/places/ishowspeed-explores-world-s-second-tallest-building-in-malaysia-5162071.html",
     "readingTime": 1,
     "featured": false,
@@ -1334,35 +1450,6 @@
     }
   },
   {
-    "id": "new-ukraine-peace-talks-possible-in-january-kremlin-says-c6bcad",
-    "slug": "new-ukraine-peace-talks-possible-in-january-kremlin-says-c6bcad",
-    "title": "New Ukraine peace talks possible in January, Kremlin says",
-    "excerpt": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
-    "bodyHtml": "<p>President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-30T20:26:15.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Ukraine",
-      "countryCode": "UA",
-      "lat": 48.38,
-      "lon": 31.17,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "New Ukraine peace talks possible in January, Kremlin says",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "for-the-first-time-visitors-can-explore-the-centuries-old-underground-tu-108d66",
     "slug": "for-the-first-time-visitors-can-explore-the-centuries-old-underground-tu-108d66",
     "title": "For the First Time, Visitors Can Explore the Centuries-Old Underground Tunnels Beneath Rome’s Capitoline Hill",
@@ -1454,7 +1541,7 @@
     "slug": "home-of-human-spaceflight-from-space-space-photo-of-the-day-for-dec-30-2-098dd8",
     "title": "Home of human spaceflight... from space | Space photo of the day for Dec. 30, 2026",
     "excerpt": "Houston, Texas, home of the U.S. human spaceflight program and Mission Control, is seen in a photo taken during a Dec. 27, 2026 spacewalk outside of the International Space Station.",
-    "bodyHtml": "<article>\n                                <figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1920px;\"><p class=\"vanilla-image-block\" style=\"padding-top:66.67%;\"><img id=\"UrWAMwnugYUNqFgZS6E88c\" name=\"houston\" alt=\"an astronaut's photo looking down at Earth during a spacewalk showing a city bordered by a gulf of water off the edge of a space station module.\" src=\"https://cdn.mos.cms.futurecdn.net/UrWAMwnugYUNqFgZS6E88c-1920-80.jpg\" mos=\"\" align=\"middle\" fullscreen=\"1\" width=\"1920\" height=\"1280\" attribution=\"\" endorsement=\"\" class=\"inline expandable\" /><a href='https://cdn.mos.cms.futurecdn.net/UrWAMwnugYUNqFgZS6E88c-1920-80.jpg' target='_blank' class='expand-button icon-expand-image icon' ></a></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"caption-text\">Houston, Texas is in view in this photo taken during a Dec. 27, 2026 spacewalk outside of the International Space Station.  </span><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: NASA/Anil Menon)</span></figcaption></figure><p>\"Space City\" as seen during a spacewalk.</p><h2 id=\"what-is-it\">What is it?</h2><p>NASA astronaut Anil Menon shared this photo of Houston, Texas that he took during the <a href=\"https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today\">second of three spacewalks</a> to restore the cooling system for the International Space Station on Dec. 27, 2026.</p><p>\"Passing over Houston. Josh spotted his house, Heather, and new born,\" wrote Menon <a href=\"https://x.com/astro_anil/status/2137484322617557493\" target=\"_blank\" rel=\"nofollow\">on social media</a> referring to his crewmate and spacewalk partner Joshua Kutryk with the Canadian Space Agency (CSA).</p><p>Kutryk's wife Heather gave birth to their third child, a daughter, in November.  He was the fourth person in history to be off the planet when their baby was born.</p><h2 id=\"why-is-it-incredible\">Why is it incredible? </h2><p>When we think about spaceflight, we often associate it with long distances traveled. At the time this photo was taken, though, Menon and Kutryk were only about 250 miles (402 km) from their homes in Houston, almost the same distance as Houston is to Dallas. </p><p>Beyond that, the photo captures the home base for every career U.S. astronaut since the Gemini program 65 years ago and the place every NASA astronaut since then has named first when radioing Mission Control (e.g. \"Houston, we've had a problem\" and \"Houston, Tranquility Base here, the Eagle has landed).</p><p>Houston has the nickname \"Space City\" and here it is in view from space, during a spacewalk outside a space station.</p>\n                                                            </article>",
+    "bodyHtml": "<article>\n                                <figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1920px;\"><p class=\"vanilla-image-block\" style=\"padding-top:66.67%;\"><img id=\"UrWAMwnugYUNqFgZS6E88c\" name=\"houston\" alt=\"an astronaut's photo looking down at Earth during a spacewalk showing a city bordered by a gulf of water off the edge of a space station module.\" src=\"https://cdn.mos.cms.futurecdn.net/UrWAMwnugYUNqFgZS6E88c-1920-80.jpg\" mos=\"\" align=\"middle\" fullscreen=\"1\" width=\"1920\" height=\"1280\" attribution=\"\" endorsement=\"\" class=\"inline expandable\" /><a href='https://cdn.mos.cms.futurecdn.net/UrWAMwnugYUNqFgZS6E88c-1920-80.jpg' target='_blank' class='expand-button icon-expand-image icon' ></a></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"caption-text\">Houston, Texas is in view in this photo taken during a Dec. 27, 2026 spacewalk outside of the International Space Station.  </span><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: NASA/Anil Menon)</span></figcaption></figure><p>\"Space City\" as seen during a spacewalk.</p><h2 id=\"what-is-it-2\">What is it?</h2><p>NASA astronaut Anil Menon shared this photo of Houston, Texas that he took during the <a href=\"https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today\">second of three spacewalks</a> to restore the cooling system for the International Space Station on Dec. 27, 2026.</p><p>\"Passing over Houston. Josh spotted his house, Heather, and new born,\" wrote Menon <a href=\"https://x.com/astro_anil/status/2137484322617557493\" target=\"_blank\" rel=\"nofollow\">on social media</a> referring to his crewmate and spacewalk partner Joshua Kutryk with the Canadian Space Agency (CSA).</p><p>Kutryk's wife Heather gave birth to their third child, a daughter, in November.  He was the fourth person in history to be off the planet when their baby was born.</p><h2 id=\"why-is-it-incredible-2\">Why is it incredible? </h2><p>When we think about spaceflight, we often associate it with long distances traveled. At the time this photo was taken, though, Menon and Kutryk were only about 250 miles (402 km) from their homes in Houston, almost the same distance as Houston is to Dallas. </p><p>Beyond that, the photo captures the home base for every career U.S. astronaut since the Gemini program 65 years ago and the place every NASA astronaut since then has named first when radioing Mission Control (e.g. \"Houston, we've had a problem\" and \"Houston, Tranquility Base here, the Eagle has landed).</p><p>Houston has the nickname \"Space City\" and here it is in view from space, during a spacewalk outside a space station.</p>\n                                                            </article>",
     "hasFullContent": true,
     "category": "science",
     "source": "Space.com",
@@ -2436,35 +2523,6 @@
     }
   },
   {
-    "id": "southern-australia-warned-of-catastrophic-bushfire-risk-52e577",
-    "slug": "southern-australia-warned-of-catastrophic-bushfire-risk-52e577",
-    "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
-    "excerpt": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
-    "bodyHtml": "<p>Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-29T00:56:13.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Australia",
-      "countryCode": "AU",
-      "lat": -25.27,
-      "lon": 133.78,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Southern Australia warned of ‘catastrophic’ bushfire risk",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "how-berlin-is-trying-to-get-ahead-of-new-year-s-eve-fireworks-accidents-6bb903",
     "slug": "how-berlin-is-trying-to-get-ahead-of-new-year-s-eve-fireworks-accidents-6bb903",
     "title": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
@@ -3277,35 +3335,6 @@
     }
   },
   {
-    "id": "you-think-things-can-t-get-worse-iran-s-civilians-endure-tumultuous-year-249fd0",
-    "slug": "you-think-things-can-t-get-worse-iran-s-civilians-endure-tumultuous-year-249fd0",
-    "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-    "excerpt": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
-    "bodyHtml": "<p>Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-27T11:11:06.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Iran",
-      "countryCode": "IR",
-      "lat": 32.43,
-      "lon": 53.69,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-kn-0f5d93",
     "slug": "gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-kn-0f5d93",
     "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
@@ -3737,35 +3766,6 @@
       "evidence": {
         "text": "Love Is Blind South Africa fuels debate over paying bride prices",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
-    "id": "analyst-criticises-closure-of-al-jazeera-in-pakistan-853adc",
-    "slug": "analyst-criticises-closure-of-al-jazeera-in-pakistan-853adc",
-    "title": "Analyst criticises closure of Al Jazeera in Pakistan",
-    "excerpt": "Analyst criticises closure of Al Jazeera in Pakistan",
-    "bodyHtml": "<p>Analyst criticises closure of Al Jazeera in Pakistan</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-25T21:58:09.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Pakistan",
-      "countryCode": "PK",
-      "lat": 30.38,
-      "lon": 69.35,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Analyst criticises closure of Al Jazeera in Pakistan",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss"
       }
     }
   },
