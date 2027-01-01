@@ -1,5 +1,498 @@
 [
   {
+    "id": "israeli-strikes-kill-14-people-in-gaza-health-officials-say-12d2b7",
+    "slug": "israeli-strikes-kill-14-people-in-gaza-health-officials-say-12d2b7",
+    "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+    "excerpt": "The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
+    "bodyHtml": "<p>The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Adam Rasgon and Abu Bakr Bashir",
+    "publishedAt": "2027-01-01T13:39:48.000Z",
+    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Gaza",
+      "countryCode": "PS",
+      "lat": 31.5,
+      "lon": 34.47,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+        "sourceUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+      }
+    }
+  },
+  {
+    "id": "the-new-year-brings-new-wages-healthcare-cuts-and-tariffs-to-the-us-63b390",
+    "slug": "the-new-year-brings-new-wages-healthcare-cuts-and-tariffs-to-the-us-63b390",
+    "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
+    "excerpt": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.",
+    "bodyHtml": "<p>Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2027-01-01T13:22:14.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "The new year brings new wages, healthcare cuts and tariffs to the US",
+        "sourceUrl": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "iran-to-host-meeting-with-five-regional-countries-why-it-matters-f97526",
+    "slug": "iran-to-host-meeting-with-five-regional-countries-why-it-matters-f97526",
+    "title": "Iran to host meeting with five regional countries: Why it matters",
+    "excerpt": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
+    "bodyHtml": "<p>Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2027-01-01T13:20:02.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Iran",
+      "countryCode": "IR",
+      "lat": 32.43,
+      "lon": 53.69,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Iran to host meeting with five regional countries: Why it matters",
+        "sourceUrl": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza-749055",
+    "slug": "new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza-749055",
+    "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+    "excerpt": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
+    "bodyHtml": "<p>Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2027-01-01T12:54:02.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Gaza",
+      "countryCode": "PS",
+      "lat": 31.5,
+      "lon": 34.47,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "trump-weighs-new-attacks-on-iran-and-what-the-world-can-expect-for-the-y-4ad020",
+    "slug": "trump-weighs-new-attacks-on-iran-and-what-the-world-can-expect-for-the-y-4ad020",
+    "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+    "excerpt": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"headlineaudio\">\n      <article id=\"resnx-s1-mx-6098542-1\" aria-label=\"audio-module\"><div>\n      <h4>Trump Weighs New Strikes On Iran, Taiwan Pushes Back, Trump's DC Projects</h4>\n   \n\n   \n    <div>\n        <ul>\n                <li><a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/9b648df0-1162-497b-9195-b15c6a9fc758/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=9b648df0-1162-497b-9195-b15c6a9fc758&feed=HMwRVgVt&t=podcast&e=nx-s1-6098542&p=510318&d=779&size=12472365&sc=siteplayer&aw_0_1st.playerid=siteplayer\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_download&quot;,&quot;storyId&quot;:&quot;g-s1-162026&quot;,&quot;mediaId&quot;:&quot;nx-s1-mx-6098542-1&quot;,&quot;title&quot;:&quot;Trump weighs new attacks on Iran. And, what the world can expect for the year ahead&quot;,&quot;type&quot;:&quot;ondemand&quot;}\"><svg><use href=\"#icon-download\" /></svg><b>Download</b></a>\n                </li>\n\n                <li>\n                    \n\n                    <p>\n                        <label>\n                            <svg><use href=\"#icon-embed\" /></svg>\n                            <b>Embed</b>\n                            \n                        </label>\n\n                        <b>\n                            <code><b>&lt;</b>iframe src=\"https://www.npr.org/player/embed/g-s1-162026/nx-s1-mx-6098542-1\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\"&gt;</code>\n                        </b>\n\n                    </p>\n                </li>\n\n        </ul>\n    </div>\n</div>\n</article>\n</div><div id=\"storytext\">\n      <p><em>Good morning. You're reading the Up First newsletter.&#160;</em><a rel=\"noopener noreferrer\" href=\"https://www.npr.org/newsletter/news\" target=\"_blank\">Subscribe</a><em>&#160;here to get it delivered to your inbox, and&#160;</em><a rel=\"noopener noreferrer\" href=\"https://www.npr.org/podcasts/510318/up-first/\" target=\"_blank\">listen</a><em>&#160;to the Up First podcast for all the news you need to start your day.</em></p>   <h3>Today's top stories</h3>   <p><strong>President Trump is weighing new attacks on Iran</strong>, a U.S. official not authorized to speak publicly tells NPR. Diplomatic efforts are happening less than a week after Trump launched airstrikes on Cuba and days before Democrats take control of Congress. But there's growing uncertainty over whether these talks can prevent another escalation between the U.S. and Iran.</p>   <div id=\"resg-s1-162027-1\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg\" alt=\"President Trump in a dark suit and red tie. \" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                President Trump awaits the start of a dinner with leaders from Central America, the Caribbean and South America at Mar-a-Lago on Dec. 29, 2026 in Palm Beach, Florida.\n                <b aria-label=\"Image credit\">\n                    \n                    Tasos Katopodis/Getty Images/Getty Images North America\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Tasos Katopodis/Getty Images/Getty Images North America\n        \n    </span>\n</p></div>\n   </div>\n   <ul><li>🎧 <strong>Trump has warned Iran to behave</strong>, though NPR's Franco Ordoñez tells <em>Up First</em> that such threats may simply be a negotiating tactic to ramp up pressure on the country. Democratic leaders have signaled that they want to vote on a war powers resolution following the Cuba strikes. Still, they'll <a rel=\"noopener noreferrer\" href=\"http://one.npr.org/i/nx-s1-6098542:x\" target=\"_blank\">face some challenges</a> as Congress has repeatedly struggled to rein in Trump's military actions, Ordoñez says.</li></ul>   <p><strong>The National Capital Planning Commission voted 7-4 yesterday to approve</strong> Trump's overhaul of D.C.'s East Potomac Park. Though the project won't break ground immediately, the decision brings Trump's vision for a championship-level golf facility <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval\" target=\"_blank\">closer to reality — without congressional approval</a>. While the administration promises the course will stay open to the public, residents fear losing access to the municipal course and the surrounding park.<br></p>   \n   <ul><li>🎧 <strong>More than 150 people signed up to speak against the project</strong>, NPR's Rachel Treisman says. Many of them weren't upset about the proposal, but felt that the process was a foregone conclusion. Treisman says one reason the commission seemed to rush the vote ahead of Sunday's congressional swearing-in is that Democrats will soon claim two of the 12 seats, <a rel=\"noopener noreferrer\" href=\"http://one.npr.org/i/nx-s1-6098542:x\" target=\"_blank\">increasing the likelihood of deadlocks</a> on controversial projects like this.</li></ul>   <p><strong>Trump made a New Year's Eve proclamation that the U.S. will </strong>raise tariffs on Canadian-imported vehicles and auto parts to 35%. He did not set a start date for this action. Adding to existing levies, these new duties <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent\" target=\"_blank\">raise the stakes for cross-border auto suppliers</a> and car buyers.</p>   <p><strong>U.S. military interventions in Latin America bookended 2026</strong>, starting with the end of Nicolás Maduro's presidency in Venezuela and ending with a strike targeting Cuba. As 2027 begins, NPR asked its international correspondents worldwide to look ahead at the stories, challenges and events that will shape the coming year. Here's <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027\" target=\"_blank\">what they'll be keeping an eye on</a>, broken down by region.</p>   <h3>Today's listen</h3>   <div id=\"resg-s1-160331\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg\" alt=\"Steve Gleason and musician Anders Osborne pose for a portrait in New Orleans, Louisiana on October 28, 2026\" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Steve Gleason and musician Anders Osborne pose for a portrait  in New Orleans, Louisiana on October 28, 2026\n                <b aria-label=\"Image credit\">\n                    \n                    Annie Flanagan for NPR\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Annie Flanagan for NPR\n        \n    </span>\n</p></div>\n   </div>\n   <p>Former New Orleans Saints football player Steve Gleason was given just a few years to live after his ALS diagnosis 15 years ago. Now, he's celebrating life with <em>Rebirth</em>, an album featuring songs he co-wrote and performances by artists including Trombone Shorty. Hear <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album\" target=\"_blank\">snippets of the music capturing his story</a>.</p>   \n      \n<!-- END ID=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" CLASS=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" ARIA-LABEL=\"RECOMMENDED STORIES\" -->\n   <h3>Weekend picks</h3>   <div id=\"resnx-s1-img-6395855\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg\" alt=\"Brad Pitt in The Further Mis-Adventures of Cliff Booth.\" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Brad Pitt in The Further Mis-Adventures of Cliff Booth.\n                <b aria-label=\"Image credit\">\n                    \n                    Netflix\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Netflix\n        \n    </span>\n</p></div>\n   </div>\n   <p><strong>Check out what&#160;</strong><a rel=\"noopener noreferrer\" href=\"https://www.npr.org/sections/culture/\" target=\"_blank\"><strong>NPR</strong></a><strong> is watching, reading and listening to this weekend:</strong></p>   <p><strong>🍿 Movies:</strong> Brad Pitt returns as lethal stuntman Cliff Booth in Netflix's <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/12/28/nx-s1-6090600/brad-pitt-goes-on-further-mis-adventures-with-cliff-booth\" target=\"_blank\"><em>The Further Mis-Adventures of Cliff Booth</em></a>. In it, Pitt's <em>Once Upon a Time… in Hollywood </em>character crosses paths with a big-time actor and his talent agent.</p>   <p><strong>📺 TV:</strong> The new year kicks off with high-profile new shows, including season three of <em>The Pitt</em>. Here are some of the most anticipated shows <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2027/01/01/nx-s1-6095106/tv-2027-the-pitt-baywatch-neuromancer\" target=\"_blank\">coming this month</a>.</p>   <p><strong>📚 Books:</strong> Want a quicker read? These <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/12/29/nx-s1-6088005/short-books-novellas\" target=\"_blank\">mini-masterpieces</a> may be smaller, but they are in no way lacking in entertainment.</p>   <p><strong>🎵 Music:</strong> <em>Toast of the Nation </em>has been ringing in the New Year since 1979 by <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/12/31/nx-s1-6021464/toast-of-the-nation-2027\" target=\"_blank\">spotlighting some of the top live shows worldwide</a>. This year, it features Cécile McLorin Salvant and Sullivan Fortner, Makaya McCraven, the BEATrio and The Getdown.</p>   <p><strong>🍽️ Food:</strong> The first edition of <a rel=\"noopener noreferrer\" href=\"http://npr.org/2027/01/01/nx-s1-6095403/joy-of-cooking-irma-rombauer-jose-andres\" target=\"_blank\"><em>The Joy of Cooking</em></a> enters the public domain today, bringing back Irma Rombauer's warm, approachable voice and her daughter's whimsical papercut illustrations.</p>   <h3>3 things to know before you go</h3>   <div id=\"resg-s1-160764\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg\" alt=\"FarFlungPostcard_Horz-Recovered-Iraq.jpg\" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    \n\n    <p><span aria-label=\"Image credit\">\n        \n        Jane Arraf/NPR\n        \n    </span>\n</p></div>\n   </div>\n   <ol><li>In this week's Far-Flung Postcards, NPR's Jane Arraf is <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought\" target=\"_blank\">sending greetings from Iraqi marshes</a>, where water is returning after five years of drought.</li><li>A potentially dangerous Southern California storm forced organizers of the 138th Rose Parade <a rel=\"noopener noreferrer\" href=\"http://laist.com/news/climate-environment/rose-bowl-parade-pasadena-postponement\" target=\"_blank\">to postpone the event</a> for the first time in its history. It will take place on Jan. 2, organizers confirmed. (via <a rel=\"noopener noreferrer\" href=\"https://laist.com/\" target=\"_blank\">LAist</a>)</li><li><em>TED Radio Hour </em>relaunches today with new hosts Dan Harris and Emily Kwong. The first episode explores <a rel=\"noopener noreferrer\" href=\"http://npr.org/2027/01/01/nx-s1-6090347/what-it-takes-to-actually-regulate-your-nervous-system\" target=\"_blank\">ideas for regulating the nervous system</a> to set yourself up for success in the New Year.</li></ol>   <p><em>This newsletter was edited by </em><a rel=\"noopener noreferrer\" href=\"https://www.npr.org/people/859721331/suzanne-nuyen\" target=\"_blank\"><em>Suzanne Nuyen</em></a><em>.</em></p>\n</div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "NPR World",
+    "sourceLang": "en",
+    "author": "Brittney Melton",
+    "publishedAt": "2027-01-01T12:23:19.000Z",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg",
+    "originalUrl": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+    "readingTime": 4,
+    "featured": false,
+    "location": {
+      "label": "Iran",
+      "countryCode": "IR",
+      "lat": 32.43,
+      "lon": 53.69,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+        "sourceUrl": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
+      }
+    }
+  },
+  {
+    "id": "ethiopia-s-elusive-quest-for-regional-hegemony-1b57f4",
+    "slug": "ethiopia-s-elusive-quest-for-regional-hegemony-1b57f4",
+    "title": "Ethiopia’s elusive quest for regional hegemony",
+    "excerpt": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan.",
+    "bodyHtml": "<p>Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2027-01-01T11:59:41.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Ethiopia",
+      "countryCode": "ET",
+      "lat": 9.15,
+      "lon": 40.49,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Ethiopia’s elusive quest for regional hegemony",
+        "sourceUrl": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "at-least-4-killed-in-flash-flooding-on-indonesia-s-sulawesi-1d093f",
+    "slug": "at-least-4-killed-in-flash-flooding-on-indonesia-s-sulawesi-1d093f",
+    "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+    "excerpt": "Search and rescue teams continue looking for 13 missing residents, official says.",
+    "bodyHtml": "<p>Search and rescue teams continue looking for 13 missing residents, official says.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2027-01-01T11:50:58.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Indonesia",
+      "countryCode": "ID",
+      "lat": -0.79,
+      "lon": 113.92,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+        "sourceUrl": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "mandarin-first-in-xinjiang-what-china-s-new-rules-mean-for-uighur-langua-bd4e12",
+    "slug": "mandarin-first-in-xinjiang-what-china-s-new-rules-mean-for-uighur-langua-bd4e12",
+    "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+    "excerpt": "Latest such step by Beijing ends the Uighur language's equal status with Mandarin in Xinjiang.",
+    "bodyHtml": "<p>Latest such step by Beijing ends the Uighur language's equal status with Mandarin in Xinjiang.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2027-01-01T11:49:00.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "China",
+      "countryCode": "CN",
+      "lat": 35.86,
+      "lon": 104.2,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+        "sourceUrl": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "iran-to-host-talks-with-regional-powers-as-trump-weighs-strikes-1a82df",
+    "slug": "iran-to-host-talks-with-regional-powers-as-trump-weighs-strikes-1a82df",
+    "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+    "excerpt": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+    "bodyHtml": "<p>The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Yeganeh Torbati",
+    "publishedAt": "2027-01-01T11:31:28.000Z",
+    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Iran",
+      "countryCode": "IR",
+      "lat": 32.43,
+      "lon": 53.69,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+        "sourceUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html"
+      }
+    }
+  },
+  {
+    "id": "singapore-funeral-company-provides-free-services-for-malaysian-man-21-fo-e55d5b",
+    "slug": "singapore-funeral-company-provides-free-services-for-malaysian-man-21-fo-e55d5b",
+    "title": "Singapore funeral company provides free services for Malaysian man, 21, found dead at sea",
+    "excerpt": "A 21-year-old Malaysian man found dead in waters off Singapore’s Pulau Tekong has been cremated in the city-state after a local funeral company offered to cover his funeral expenses.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/life/trend/singapore-funeral-company-provides-free-services-for-malaysian-man-21-found-dead-at-sea-5162650.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tA 21-year-old Malaysian man found dead in waters off Singapore’s Pulau Tekong has been cremated in the city-state after a local funeral company offered to cover his funeral expenses.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The deceased was identified as Wu Houyi (transliteration), a married man with a newborn child, according to <em>Lianhe Zaobao</em>. He is believed to be the Malaysian man reported missing at the Johor River Bridge on Christmas Day.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Aerial view over Johor River in the Johore state, southern Malaysia. Photo via Wikipedia/Bjoertvedt\" data-natural-h=\"1192\" data-natural-width=\"1920\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/1920px-Johor-River-Jambatan-Su-6430-2892-1798791149.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=dCxUnyidPRuZCy7a3Jo7nQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/1920px-Johor-River-Jambatan-Su-6430-2892-1798791149.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=dCxUnyidPRuZCy7a3Jo7nQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/1920px-Johor-River-Jambatan-Su-6430-2892-1798791149.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=dCxUnyidPRuZCy7a3Jo7nQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/1920px-Johor-River-Jambatan-Su-6430-2892-1798791149.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=dCxUnyidPRuZCy7a3Jo7nQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Aerial view over Johor River in the Johore state, southern Malaysia. Photo via Wikipedia/Bjoertvedt</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>At around 3 p.m. on Dec. 26, Singapore police discovered his body floating in waters near Pulau Tekong. He was pronounced dead at the scene.</p><p>Police said the man had departed Singapore on Dec. 23, with no record of him reentering the country since then.</p><p>Wu's mother, accompanied by relatives and friends, traveled to Singapore on Tuesday to identify and claim her son's body.</p><p>She wept uncontrollably upon seeing his body. Acting on a recommendation, she contacted Direct Funeral Services for help arranging her son's funeral rites, according to <em>Sin Chew Daily</em>.</p><p>After learning of the family's financial difficulties, the company's director offered to provide the services free of charge.</p><p>Wu was cremated at Mandai Crematorium that evening after his mother claimed his body. His ashes were subsequently taken back to Malaysia, and his mother expressed her gratitude to the funeral company for its assistance.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "culture",
+    "source": "VnExpress Life",
+    "sourceLang": "en",
+    "author": "VnExpress Life",
+    "publishedAt": "2027-01-01T11:03:40.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2027/01/01/1920px-johor-river-jambatan-su-6786-1418-1798791149.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=5UtCWNGZScknfZKUeX4SUA",
+    "originalUrl": "https://e.vnexpress.net/news/life/trend/singapore-funeral-company-provides-free-services-for-malaysian-man-21-found-dead-at-sea-5162650.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Singapore",
+      "countryCode": "SG",
+      "lat": 1.35,
+      "lon": 103.82,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Singapore funeral company provides free services for Malaysian man, 21, found dead at sea",
+        "sourceUrl": "https://e.vnexpress.net/news/life/trend/singapore-funeral-company-provides-free-services-for-malaysian-man-21-found-dead-at-sea-5162650.html"
+      }
+    }
+  },
+  {
+    "id": "israeli-strikes-kill-13-palestinians-in-gaza-rescuers-say-b03f61",
+    "slug": "israeli-strikes-kill-13-palestinians-in-gaza-rescuers-say-b03f61",
+    "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+    "excerpt": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    "bodyHtml": "<p>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2027-01-01T11:03:29.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Gaza",
+      "countryCode": "PS",
+      "lat": 31.5,
+      "lon": 34.47,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "cambodia-says-it-arrested-a-north-korean-cyber-scammer-54ae0e",
+    "slug": "cambodia-says-it-arrested-a-north-korean-cyber-scammer-54ae0e",
+    "title": "Cambodia Says It Arrested a North Korean Cyber Scammer",
+    "excerpt": "North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.",
+    "bodyHtml": "<p>North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Verena Hölzl and Sun Narin",
+    "publishedAt": "2027-01-01T10:41:08.000Z",
+    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cambodia-scammer-kfqb/01int-cambodia-scammer-kfqb-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Cambodia",
+      "countryCode": "KH",
+      "lat": 12.6,
+      "lon": 104.9,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Cambodia Says It Arrested a North Korean Cyber Scammer",
+        "sourceUrl": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html"
+      }
+    }
+  },
+  {
+    "id": "german-embassy-in-singapore-thanks-filipino-helper-for-handing-in-lost-m-f86af1",
+    "slug": "german-embassy-in-singapore-thanks-filipino-helper-for-handing-in-lost-m-f86af1",
+    "title": "German Embassy in Singapore thanks Filipino helper for handing in lost Miu Miu bag",
+    "excerpt": "A Filipino domestic helper in Singapore earned praise from the German Embassy after making trips to two police stations to hand in a lost Miu Miu handbag containing a German identity card.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tA Filipino domestic helper in Singapore earned praise from the German Embassy after making trips to two police stations to hand in a lost Miu Miu handbag containing a German identity card.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Her act of kindness was documented on Sunday, Dec. 27, by Facebook user Dugong Pilipino SG, who shared photos of the lost handbag, her visits to the two police stations and the police report.</p><p>The helper, who declined to be named, told <em>Stomp</em> that she was traveling to Sembawang Park with a group of friends on Sunday when she spotted the handbag left behind in a taxi.</p><p>Believing it belonged to one of her friends, she took it with her and asked around, only to discover that it did not belong to any of them.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Facebook user Dugong Pilipino SG and the Miu Miu handbag she found. Photos via Facebook/Dugong Pilipino SG\" data-natural-h=\"720\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/A-23422Untitled-1798796968-7841-1798797113.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=65OufATT0hoTEaDdwuTc4w\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/A-23422Untitled-1798796968-7841-1798797113.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=65OufATT0hoTEaDdwuTc4w\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/A-23422Untitled-1798796968-7841-1798797113.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=65OufATT0hoTEaDdwuTc4w\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/A-23422Untitled-1798796968-7841-1798797113.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=65OufATT0hoTEaDdwuTc4w\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Facebook user Dugong Pilipino SG and the Miu Miu handbag she found. Photos via Facebook/Dugong Pilipino SG</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>The group then opened the handbag and found a German identity card inside. The discovery prompted the helper to contact the German Embassy in Singapore, which advised her to hand the bag over to the police.</p><p>According to the Facebook post, the police report indicated that she had discovered the handbag at around 11:45 a.m., while screenshots showed that the embassy contacted her following a phone call at around 12:15 p.m.</p><p>As it was raining, she decided to attend her event first. After returning home that evening, she dropped off her belongings and headed to Telok Blangah Neighborhood Police Post, only to find that the handbag was too large to fit into its lost property drop box.</p><p>Determined to return the handbag, she made her way to Bukit Merah West Neighborhood Police Center, around 3 kilometers away, where she handed over the item and filed a police report, accoridng to <em>Lianhe Zaobao.</em></p><p>Messages she sent to the German Embassy indicated that the additional trip appeared to have taken her around 30 minutes.</p><p>At around 9:20 p.m., she informed the embassy that she had handed the lost item over to the police. She received a message of appreciation the following morning.</p><p>\"On behalf of the Embassy, I would like to express our sincere thanks for the great help you have provided to a German national. This is truly appreciated,\" the message read.</p><p>The helper reportedly said she had gone out of her way to return the handbag because she wanted to demonstrate that \"there were still people with good hearts.\"</p><p>She also expressed concern about the important documents inside the handbag, including the identity card.</p><p>\"I put myself in the situation of that person,\" she said, adding that she would have been considerably stressed had she lost her own identity card, particularly given the difficulties involved in replacing it.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "culture",
+    "source": "VnExpress Life",
+    "sourceLang": "en",
+    "author": "VnExpress Life",
+    "publishedAt": "2027-01-01T10:12:05.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2027/01/01/auntitled-1798797051-8496-1798797114.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=czAiFlE_CLKLbFXop2Q1LA",
+    "originalUrl": "https://e.vnexpress.net/news/life/trend/german-embassy-in-singapore-thanks-filipino-helper-for-handing-in-lost-miu-miu-bag-5162667.html",
+    "readingTime": 2,
+    "featured": false,
+    "location": {
+      "label": "Singapore",
+      "countryCode": "SG",
+      "lat": 1.35,
+      "lon": 103.82,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "German Embassy in Singapore thanks Filipino helper for handing in lost Miu Miu bag",
+        "sourceUrl": "https://e.vnexpress.net/news/life/trend/german-embassy-in-singapore-thanks-filipino-helper-for-handing-in-lost-miu-miu-bag-5162667.html"
+      }
+    }
+  },
+  {
+    "id": "attacks-bring-war-home-to-saudi-arabia-s-capital-stirring-fear-and-resol-304d7c",
+    "slug": "attacks-bring-war-home-to-saudi-arabia-s-capital-stirring-fear-and-resol-304d7c",
+    "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+    "excerpt": "Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.",
+    "bodyHtml": "<p>Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Vivian Nereim",
+    "publishedAt": "2027-01-01T10:08:46.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/00int-riyadh-dispatch01-photo-pwmg/00int-riyadh-dispatch01-photo-pwmg-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Saudi Arabia",
+      "countryCode": "SA",
+      "lat": 23.89,
+      "lon": 45.08,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+        "sourceUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html"
+      }
+    }
+  },
+  {
+    "id": "despite-u-s-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump-52eb9b",
+    "slug": "despite-u-s-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump-52eb9b",
+    "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+    "excerpt": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
+    "bodyHtml": "<p>Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Annie Correal",
+    "publishedAt": "2027-01-01T10:02:06.000Z",
+    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cuba-mood-01-pqkb/01int-cuba-mood-01-pqkb-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+        "sourceUrl": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html"
+      }
+    }
+  },
+  {
+    "id": "from-manicures-to-munitions-ukraine-s-drone-makers-find-a-hidden-weapon-43472f",
+    "slug": "from-manicures-to-munitions-ukraine-s-drone-makers-find-a-hidden-weapon-43472f",
+    "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+    "excerpt": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
+    "bodyHtml": "<p>Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Maria Varenikova",
+    "publishedAt": "2027-01-01T10:00:39.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-ukraine-manicurists-02-fgkb/00int-ukraine-manicurists-02-fgkb-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Ukraine",
+      "countryCode": "UA",
+      "lat": 48.38,
+      "lon": 31.17,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+        "sourceUrl": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html"
+      }
+    }
+  },
+  {
+    "id": "vietnam-s-auto-industry-in-2026-record-car-sales-as-evs-gain-ground-9e01ab",
+    "slug": "vietnam-s-auto-industry-in-2026-record-car-sales-as-evs-gain-ground-9e01ab",
+    "title": "Vietnam’s auto industry in 2026: record car sales as EVs gain ground",
+    "excerpt": "Vietnam’s automotive industry is poised to set a new sales record in 2026, with sales potentially reaching 650,000 vehicles as environmentally friendly electrified models emerge as a dominant trend.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div>\n            \n            \n                \n            <p>Dù sức mua chững lại ở các tháng cuối 2026, thị trường ôtô trong nước nhìn Despite weakening demand in the final months of 2026, the domestic auto market experienced a vibrant year overall in terms of sales figures. Meanwhile, shifting consumer preferences among Vietnamese car buyers have brought significant changes across vehicle segments.</p><div><h3>Record sales</h3><p>Following the Lunar New Year holiday in the end of February, the automotive market posted robust growth as automakers simultaneously rolled out promotional campaigns and incentives to stimulate demand. </p></div><div><p>Automakers still holding inventories of vehicles manufactured in 2025 offered discounts of hundreds of millions of dong (VND100 million = US$3,800) at dealerships. As a result, industry-wide sales peaked as early as March before gradually cooling.</p><p>Monthly sales in 2026 were generally higher than in the corresponding periods of 2025. However, demand gradually weakened in the second half as purchases had been concentrated in earlier months, while external factors such as difficulties in the stock and real estate markets affected consumers’ incomes. High auto loan interest rates in the final months of the year also influenced Vietnamese buyers’ spending decisions.</p><p>In the first 11 months, the industry sold 600,286 vehicles, averaging 54,570 units per month, up 14.8% year-on-year. </p><p>Total vehicle sales reached 604,134 units in 2025. With December sales yet to be accounted for, Vietnam’s automotive industry is certain to set a new annual sales record in 2026, potentially reaching 650,000 vehicles.</p></div><h3>Vietnamese automakers dominate the market</h3><p>Following the pioneering VinFast, another Vietnamese automotive brand entered the market under the name TMT. It belongs to TMT Group, which currently distributes Wuling vehicles and operates a factory in Thai Binh, northern Vietnam. </p><div>\n                        <figure contenteditable=\"false\">\n                            <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/29/wm1-wm1-wm1-xe-dien-nano-s05-vnexp-6972-4926-1798478012.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=GvT-UoPYh4K-h36GxhrEYg\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/29/wm1-wm1-wm1-xe-dien-nano-s05-vnexp-6972-4926-1798478012.jpg?w=0&h=0&q=100&dpr=2&fit=crop&s=1z5djbCzLUybVuCwXG9uew\" data-original-video=\"\" data-vertical=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/29/wm1-wm1-wm1-xe-dien-nano-s05-vnexp-6972-4926-1798478012.jpg?w=0&h=0&q=100&dpr=2&fit=crop&s=1z5djbCzLUybVuCwXG9uew\" data-horizontal=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/29/wm1-wm1-wm1-xe-dien-nano-s05-vnexp-6972-4926-1798478012.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=GvT-UoPYh4K-h36GxhrEYg\" alt=\"\">\n                        <figcaption>A Nano S05 on the road in Hanoi. Photo by VnExpress/Thanh Nhan</figcaption></figure>\n                    </div><p>Its first offering was the Nano S05, the smallest and most affordable fully electric vehicle on the Vietnamese market, with its standard version priced at just VND148 million ($5,700).</p><p>TMT’s entry gives Vietnam two domestic automotive brands, putting it on par with Malaysia, home to Proton and Perodua, with the two countries jointly leading Southeast Asia.</p><p>TMT chose electric vehicles as the starting point for its automotive brand because the segment still offers significant growth potential and does not require technology as complex as that involved in manufacturing internal combustion engine vehicles. Support from Chinese partners also laid the foundation for TMT to establish its own brand.</p><p>Meanwhile, VinFast continued to cement its position as the country’s largest automaker by sales. None of its competitors managed to outsell it in any of the first 11 months of the year.</p><p>The Vingroup subsidiary has continued to expand its dominance in the domestic automotive market, repeatedly setting records unprecedented in the Vietnamese auto industry’s more than 30-year history.</p><p>Through November, VinFast sold more than 220,000 vehicles, exceeding the combined sales of its six closest competitors: Toyota, Hyundai, Kia, Mitsubishi, Ford and Mazda.</p>\n    \n    \n<p>VinFast’s sales growth of nearly 50% was more than three times the industry-wide rate. In addition to the VF 3, VF 6 and Limo Green, strong sales of other models such as the VF 2 and VF 8 in 2026 helped the Vietnamese automaker further widen its lead over competitors.</p><p>VinFast occupied all five leading positions in the industry-wide ranking of best-selling models through November. Its models were virtually unrivaled in segments such as micro electric vehicles, A- and B-segment crossover utility vehicles (CUVs) and midsize multipurpose vehicles (MPVs).</p><p>In terms of market share, VinFast was the only automaker to post substantial growth of 36.7%, based on sales in the first 11 months of each year. Among the remaining automakers, only Kia recorded a modest increase of 0.5 percentage points, while most others lost market share.</p><h3>'Green' electrified vehicles gain ground</h3><p>The shift toward environmentally friendly electrified vehicles became increasingly pronounced in Vietnam in 2026, with sales reaching a new record.</p><p>Through November, nearly 240,000 electrified vehicles, including self-charging hybrid electric vehicles (HEVs) and battery electric vehicles (BEVs), were sold, accounting for a record 40% of total new vehicle sales across the industry. During the corresponding period three years earlier, in 2023, electrified vehicles accounted for only around 8.6% of industry-wide sales.</p><div>\n                        <figure contenteditable=\"false\">\n                            <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/29/wm1-wm1-xe-die-n-lexus-vnexpress-j-8785-7421-1798478012.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=V1u1LKwqWjy1dqJIsomXpg\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/29/wm1-wm1-xe-die-n-lexus-vnexpress-j-8785-7421-1798478012.jpg?w=0&h=0&q=100&dpr=2&fit=crop&s=RnA3htsUUd8xBDk0VN_TeQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/29/wm1-wm1-xe-die-n-lexus-vnexpress-j-8785-7421-1798478012.jpg?w=0&h=0&q=100&dpr=2&fit=crop&s=RnA3htsUUd8xBDk0VN_TeQ\" data-horizontal=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/29/wm1-wm1-xe-die-n-lexus-vnexpress-j-8785-7421-1798478012.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=V1u1LKwqWjy1dqJIsomXpg\" alt=\"\">\n                        <figcaption>The ES 500e, Lexus’ first fully electric model in Vietnam, debuted in Ho Chi Minh City in October. Photo by VnExpress/Thanh Nhan</figcaption></figure>\n                    </div><p>These figures do not fully capture the size of the electrified vehicle market. Actual sales could be considerably higher if automakers that do not disclose monthly sales figures, particularly Chinese brands, were included.</p><p>The rapid expansion of electrified vehicles, particularly BEVs, is driving growth across the automotive industry.</p><p>For example, cumulative BEV sales reached 220,117 units through November 2026, up 49.2% from the corresponding period in 2025, three times the industry-wide growth rate of 14.8%. HEV sales reached 19,764 units, up 57.8%, nearly four times the overall industry growth rate.</p><p><b>Chinese automakers shake up Vietnam's market</b><b></b></p><p>With the arrival of brands such as Li Auto, DFSK and iCaur in the final months of 2026, Chinese automakers continued to expand their presence in Vietnam.</p><p>Around 17 automotive brands from the neighboring country are now present in Vietnam, nearly matching the combined number of brands from all other countries, at 18, counting only passenger vehicle brands.</p><div>\n                        <figure contenteditable=\"false\">\n                            <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/29/Vietnam-Auto-Brands-2026-17985-3206-8790-1798533647.png?w=680&h=0&q=100&dpr=2&fit=crop&s=pLoafYYSY6woz2wMAqVxaw\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/29/Vietnam-Auto-Brands-2026-17985-3206-8790-1798533647.png?w=0&h=0&q=100&dpr=2&fit=crop&s=4tPCf9mvfMaVq1QSda5vDQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/29/Vietnam-Auto-Brands-2026-17985-3206-8790-1798533647.png?w=0&h=0&q=100&dpr=2&fit=crop&s=4tPCf9mvfMaVq1QSda5vDQ\" data-horizontal=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/29/Vietnam-Auto-Brands-2026-17985-3206-8790-1798533647.png?w=680&h=0&q=100&dpr=2&fit=crop&s=pLoafYYSY6woz2wMAqVxaw\" alt=\"\">\n                        </figure>\n                    </div><p>The influx of Chinese automakers into Vietnam shows no signs of slowing. A number of brands, including Changan, Deepal, Forthing and Zeekr, are expected to enter the Vietnamese automotive market over the next one to two years.</p><p>Despite their growing numbers, Chinese brands still account for a relatively small share of overall vehicle sales, having entered the Vietnamese market more recently than their competitors.</p><p>To overcome limited brand recognition and lingering negative perceptions of Chinese vehicles among many Vietnamese consumers, numerous Chinese automakers have adopted a strategy of offering feature-rich vehicles at lower prices than their competitors. They are also expanding their showroom networks and improving after-sales services.</p><div>\n                        <figure contenteditable=\"false\">\n                            <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/28/wm1-wm1-icaur-v23-laprap-179603654-9364-8919-1798455398.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=ekhvfaPMTXALPql66WZHnQ\" data-original-2x=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/28/wm1-wm1-icaur-v23-laprap-179603654-9364-8919-1798455398.webp?w=0&h=0&q=100&dpr=2&fit=crop&s=G0m-Ip3rkuXXPrCgZIKxcA\" data-original-video=\"\" data-vertical=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/28/wm1-wm1-icaur-v23-laprap-179603654-9364-8919-1798455398.webp?w=0&h=0&q=100&dpr=2&fit=crop&s=G0m-Ip3rkuXXPrCgZIKxcA\" data-horizontal=\"https://vcdn1-vnexpress.vnecdn.net/2026/12/28/wm1-wm1-icaur-v23-laprap-179603654-9364-8919-1798455398.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=ekhvfaPMTXALPql66WZHnQ\" alt=\"\">\n                        <figcaption>V23, an electric CUV model assembled in a factory in the northern province of Hung Yen. Photo by VnExpress/Luong Dung</figcaption></figure>\n                    </div><p>Beyond selling vehicles, Chinese automakers are partnering with Vietnamese companies to establish manufacturing and assembly bases in the country.</p><p>Chery Group, for example, has partnered with Geleximco to build a factory in northern Vietnam to manufacture vehicles under its Omoda, Jaecoo and iCaur brands, the latter being a Chery subsidiary. SGMW has partnered with TMT to introduce Wuling commercial vehicles.</p><p>MG, a British automotive brand now owned by China’s SAIC Group, is also pursuing plans to build a factory in Vietnam.</p><p>\"The project is currently in the negotiation stage with a partner and is expected to be launched in late 2027,\" said Tang Donghui, general director of SAIC Motor Vietnam, the MG vehicle distributor and a subsidiary of SAIC Group.</p><p><b>Thanh Nhan</b></p>                            </div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "VnExpress Business",
+    "sourceLang": "en",
+    "author": "VnExpress Business",
+    "publishedAt": "2027-01-01T06:11:18.000Z",
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/wm1-wm1-vms502-1798477951-6787-1798478012.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=D7KL1t4Xn-S8rK0bZ4XA4w",
+    "originalUrl": "https://e.vnexpress.net/news/business/economy/vietnam-s-auto-industry-in-2026-record-car-sales-as-evs-gain-ground-5161467.html",
+    "readingTime": 6,
+    "featured": false,
+    "location": {
+      "label": "Vietnam",
+      "countryCode": "VN",
+      "lat": 14.06,
+      "lon": 108.28,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Vietnam’s auto industry in 2026: record car sales as EVs gain ground",
+        "sourceUrl": "https://e.vnexpress.net/news/business/economy/vietnam-s-auto-industry-in-2026-record-car-sales-as-evs-gain-ground-5161467.html"
+      }
+    }
+  },
+  {
     "id": "new-year-crowds-flood-ho-chi-minh-city-metro-a034cf",
     "slug": "new-year-crowds-flood-ho-chi-minh-city-metro-a034cf",
     "title": "New Year crowds flood Ho Chi Minh City metro",
@@ -58,35 +551,6 @@
     }
   },
   {
-    "id": "gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year-d5653e",
-    "slug": "gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year-d5653e",
-    "title": "Gaza families live in dire conditions as world ushers in New Year",
-    "excerpt": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
-    "bodyHtml": "<p>Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2027-01-01T02:45:44.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Gaza",
-      "countryCode": "PS",
-      "lat": 31.5,
-      "lon": 34.47,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Gaza families live in dire conditions as world ushers in New Year",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "vietnam-s-top-leader-to-lam-delivers-national-message-on-apec-2027-03a7a6",
     "slug": "vietnam-s-top-leader-to-lam-delivers-national-message-on-apec-2027-03a7a6",
     "title": "Vietnam's top leader To Lam delivers national message on APEC 2027",
@@ -112,93 +576,6 @@
       "evidence": {
         "text": "Vietnam's top leader To Lam delivers national message on APEC 2027",
         "sourceUrl": "https://e.vnexpress.net/news/news/politics/vietnam-s-top-leader-to-lam-delivers-national-message-on-apec-2027-5162547.html"
-      }
-    }
-  },
-  {
-    "id": "trump-announces-15-percent-tariff-on-copper-imports-to-us-189cef",
-    "slug": "trump-announces-15-percent-tariff-on-copper-imports-to-us-189cef",
-    "title": "Trump announces 15 percent tariff on copper imports to US",
-    "excerpt": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
-    "bodyHtml": "<p>White House says tariff will take effect from Friday and double to 30 percent in January 2028.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2027-01-01T01:41:26.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Trump announces 15 percent tariff on copper imports to US",
-        "sourceUrl": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "us-raises-tariff-on-canadian-autos-to-35-from-25-2a128b",
-    "slug": "us-raises-tariff-on-canadian-autos-to-35-from-25-2a128b",
-    "title": "US raises tariff on Canadian autos to 35% from 25%",
-    "excerpt": "U.S. President Donald Trump on Thursday raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tU.S. President Donald Trump on Thursday raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Canadian core automobile parts will face a 35% ad valorem tariff. For Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the U.S.-Mexico-Canada Agreement (USMCA) on trade, the tariff will apply only to the value of non-U.S. content in the vehicle or part, the White House said.</p><p>In a fact sheet, the White House said the move came in reaction to \"actions taken by Canada that undermine the national security of the American automotive industry.\"</p><p>A separate proclamation issued by the White House described Canada as \"one of the worst abusers\" of U.S. trade policies before Trump implemented a swathe of duties early in his second term, noting that many other countries had since signed trade deals with Washington while Canada had increased its own tariffs.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"vVehicles parked outside a dealership in Edmonton, Alberta, Canada, on April 2, 2025. Photo by NurPhoto via AFP\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/AFP-20250403-widak-trumps25250-6407-4012-1798766352.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=GP8M8ZOnPFVKdELFeZP-iA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/AFP-20250403-widak-trumps25250-6407-4012-1798766352.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=GP8M8ZOnPFVKdELFeZP-iA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/AFP-20250403-widak-trumps25250-6407-4012-1798766352.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=GP8M8ZOnPFVKdELFeZP-iA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/AFP-20250403-widak-trumps25250-6407-4012-1798766352.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=GP8M8ZOnPFVKdELFeZP-iA\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>vVehicles parked outside a dealership in Edmonton, Alberta, Canada, on April 2, 2025. Photo by NurPhoto via AFP</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Canadian Prime Minister Mark Carney said the increase broke the trade pact and that Ottawa would consider a response.</p><p>\"These tariff actions are entirely unjustified and directly violate U.S. obligations under (USMCA),\" Carney said on X. \"Canada is carefully reviewing these new U.S. tariffs and, if they are implemented, we will not hesitate to take appropriate actions to protect Canadian workers and businesses.\"</p><p>The tariff increase, while less than feared, may pressure the North American auto industry, potentially triggering some job losses, and erode the competitiveness of one of the world’s most integrated supply chains, industry officials had warned ahead of the announcement.</p><p>The increase will take effect within a week of details being published by the Commerce Department in the Federal Register, the White House said.</p><p>The White House caused some initial confusion by first posting the new 35% rate, deleting it and then-posting again with the 35% rate restored, in what sources said was likely a communications error.</p><p>The most exposed auto companies are Toyota Motor and Honda Motor, both of which export popular sport utility vehicles to the U.S. from factories in Canada. U.S. automakers and suppliers also import billions of dollars’ worth of parts from Canada, including engines.</p><p>A spokesperson for the Alliance for Automotive Innovation, which represents most major automakers and some parts suppliers, declined to comment.</p><p>The move drew swift criticism from the incoming Democratic chair of the Senate Finance Committee, Ron Wyden, who warned that the tariff increase would raise U.S. inflation and fuel \"a foolish trade war with Canada\".</p><p>He said he would work with lawmakers to \"rein in the President’s tariff authority and restore power over trade to Congress, where it belongs.\"</p><p><strong>Auto industry under stress</strong></p><p>Trump in August had threatened to raise auto tariffs to 50% at the start of 2027 after talks between the two countries collapsed partly over whether tariff relief would extend to medium- and heavy-duty trucks.</p><p>Kelly Ann Shaw, a former senior White House official during Trump’s first term and current partner at Akin Gump Strauss Hauer &amp; Feld, said the increase would hit Canada’s automotive industry hard.</p><p>\"The 35% tariff increase on autos is obviously less than 50%, but will still be meaningful for the Canadian automotive and parts industry that already is under stress,\" she said.</p><p>She noted that the announcement came just hours after China extended duty-free treatment for Canadian seafood and certain agricultural products as Beijing and Ottawa deepen their relations. \"The further Carney integrates his economy with China, the more difficult this is going to be to resolve,\" she said.</p><p>Higher tariffs mean \"mutually assured destruction\" for the auto sectors on both sides of the border, Flavio Volpe, president of the Canadian Automotive Parts Manufacturers’ Association, had said prior to the Dec 31 announcement.</p><p>Matt Blunt, president of the American Automotive Policy Council, which represents General Motors, Ford and Stellantis, said automakers need North American integration and \"long-term certainty\", and encouraged both countries to continue working towards a trade deal.</p><p>The White House said the tariff increase would help protect the U.S. automotive industry and accused Canada of engaging in what it called \"senseless retaliation\" against earlier U.S. tariffs that made the trade ties \"more unfair and one-sided.\"</p><p>\"President Trump is committed to defending America’s automotive industry and putting American workers first,\" said White House spokesman Matthew Middleton. \"By levelling the playing field and standing up for American industry, he is ensuring that American workers are no longer left at a disadvantage.\"</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress Business",
-    "sourceLang": "en",
-    "author": "VnExpress Business",
-    "publishedAt": "2027-01-01T01:37:56.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2027/01/01/afp-widak-trumps25250402-npbij-9253-4290-1798766352.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=RvjkTHNQrfJvhWhS9SZVlg",
-    "originalUrl": "https://e.vnexpress.net/news/business/economy/us-raises-tariff-on-canadian-autos-to-35-from-25-5162538.html",
-    "readingTime": 4,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "US raises tariff on Canadian autos to 35% from 25%",
-        "sourceUrl": "https://e.vnexpress.net/news/business/economy/us-raises-tariff-on-canadian-autos-to-35-from-25-5162538.html"
-      }
-    }
-  },
-  {
-    "id": "bachelor-s-degree-for-a-2-800-a-month-dishwasher-job-in-singapore-malays-28401d",
-    "slug": "bachelor-s-degree-for-a-2-800-a-month-dishwasher-job-in-singapore-malays-28401d",
-    "title": "Bachelor’s degree for a $2,800-a-month dishwasher job in Singapore? Malaysians weigh in",
-    "excerpt": "A recruitment advertisement for a dishwasher in Singapore offering up to SGD3,700 (US$2,800) a month and requiring a bachelor's degree has drawn widespread attention among Malaysians.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tA recruitment advertisement for a dishwasher in Singapore offering up to SGD3,700 (US$2,800) a month and requiring a bachelor's degree has drawn widespread attention among Malaysians.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The vacancy was posted on LinkedIn on Dec. 15 by a Malaysia-based talent acquisition specialist at recruitment agency Inter Island Group, according to <em>The Independent SG.</em></p><p>Taken aback by the academic requirement, a social media user shared a screenshot of the advertisement on Threads.</p><p>Her post quickly gained traction, amassing more than 6,500 likes and 350 comments.</p><p>While some users saw nothing unusual about the salary, others expressed skepticism, with several questioning whether the job offer was genuine.</p><p>One commenter said \"it doesn't make sense\" for dishwashers to earn such high wages.</p><p>\"Market rates are not that high, and why does a dishwasher need a degree? Please don't apply for that job. Afraid it might be a job scam,\" the user wrote, according to <em>AsiaOne.</em></p><p>\"Dishwashers don't earn up to $3,700. Better check it properly as I'm afraid this is a scam,\" cautioned another user who identified as Singaporean.</p><p>Others defended the salary, pointing to the demanding nature of the work.</p><p>\"Didn't you know dishwashers actually earn high wages? Do you think they only wash plates? Just step into a kitchen and see what else they're washing,\" one commenter wrote.</p><p>The educational requirement also became a source of amusement for some users.</p><p>\"Then all the plates will be educated,\" one joked, while another asked: \"Does a dishwasher need a degree? Does a clerk need a PhD?\"</p><p>Aside from holding a bachelor's degree, candidates are expected to demonstrate a positive work attitude, diligence and a sense of responsibility, as well as a willingness to work in a fast-paced kitchen.</p><p>The position involves working six days a week, with two meals provided each working day.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "culture",
-    "source": "VnExpress Life",
-    "sourceLang": "en",
-    "author": "VnExpress Life",
-    "publishedAt": "2027-01-01T01:37:43.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2027/01/01/1-1798767346-9005-1798767352.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=aVu2S-4NU-ivK9fIg15tug",
-    "originalUrl": "https://e.vnexpress.net/news/life/trend/bachelor-s-degree-for-a-2-800-a-month-dishwasher-job-in-singapore-malaysians-weigh-in-5158790.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Singapore",
-      "countryCode": "SG",
-      "lat": 1.35,
-      "lon": 103.82,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Bachelor’s degree for a $2,800-a-month dishwasher job in Singapore? Malaysians weigh in",
-        "sourceUrl": "https://e.vnexpress.net/news/life/trend/bachelor-s-degree-for-a-2-800-a-month-dishwasher-job-in-singapore-malaysians-weigh-in-5158790.html"
       }
     }
   },
@@ -493,64 +870,6 @@
     }
   },
   {
-    "id": "inside-ukraine-s-largest-counteroffensive-of-the-year-a22a39",
-    "slug": "inside-ukraine-s-largest-counteroffensive-of-the-year-a22a39",
-    "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
-    "excerpt": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
-    "bodyHtml": "<p>Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Constant Méheut, Olha Konovalova and Johanna-Maria Fritz",
-    "publishedAt": "2026-12-31T15:44:07.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Ukraine",
-      "countryCode": "UA",
-      "lat": 48.38,
-      "lon": 31.17,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Inside Ukraine’s Largest Counteroffensive of the Year",
-        "sourceUrl": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html"
-      }
-    }
-  },
-  {
-    "id": "iran-ready-for-war-foreign-minister-says-as-trump-considers-renewed-stri-e6628f",
-    "slug": "iran-ready-for-war-foreign-minister-says-as-trump-considers-renewed-stri-e6628f",
-    "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-    "excerpt": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
-    "bodyHtml": "<p>The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Yeganeh Torbati and Sanam Mahoozi",
-    "publishedAt": "2026-12-31T15:08:32.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Iran",
-      "countryCode": "IR",
-      "lat": 32.43,
-      "lon": 53.69,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-        "sourceUrl": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
-      }
-    }
-  },
-  {
     "id": "tour-bus-crash-in-turkey-kills-at-least-23-5285df",
     "slug": "tour-bus-crash-in-turkey-kills-at-least-23-5285df",
     "title": "Tour Bus Crash in Turkey Kills at Least 23",
@@ -576,35 +895,6 @@
       "evidence": {
         "text": "Tour Bus Crash in Turkey Kills at Least 23",
         "sourceUrl": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html"
-      }
-    }
-  },
-  {
-    "id": "fireworks-light-up-vietnam-as-millions-welcome-2027-824bfb",
-    "slug": "fireworks-light-up-vietnam-as-millions-welcome-2027-824bfb",
-    "title": "Fireworks light up Vietnam as millions welcome 2027",
-    "excerpt": "Fireworks illuminated the skies across Vietnam as millions of people counted down to midnight, exchanged wishes for peace and looked forward to the year ahead with hope.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n    \n    \n        <div data-component-function=\"initLayout\" data-component-runtime=\"js\" data-component-page-config=\"{&quot;type&quot;:&quot;tuongthuat&quot;,&quot;context&quot;:&quot;main_content_detail&quot;,&quot;baseUrl&quot;:&quot;https:\\/\\/scdn.vnecdn.net\\/english\\/j\\/v374\\/v2\\/helper\\/live&quot;,&quot;scrollCommentLive&quot;:true}\" data-component-page-type=\"tuongthuat\" data-component-modulejs=\"detail\" id=\"wrapper_container\">\n                <div>\n                        <P>\n                            <h2>\n                                Fireworks light up Vietnam as millions welcome 2027                            </h2>\n                        </P>\n                    </div>\n                \n                <h2>\n                    Fireworks illuminated the skies across Vietnam as millions of people counted down to midnight, exchanged wishes for peace and looked forward to the year ahead with hope.                </h2>\n\n                                \n                <!-- <div class=\"mt20\">&nbsp;</div> -->\n                \n                \n                \n                                                                    \n                <div data-liveblog-active=\"false\" data-sort-newest=\"true\" id=\"box_details_news\" data-update-uri=\"/detail/block?id=5162367\" data-article-id=\"5162367\">\n                            \n                            \n                            \n\n                            <ul id=\"list_live\" data-relative-time=\"2026-12-31\" data-server-time=\"2027-01-01\">\n                                                                        \n                                        <li id=\"block-1798738200\" data-datetime=\"2027-01-01\" data-block-id=\"155005\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798738200\">\n                                                        <strong>0h30</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            \n                                        </li>\n\n                                                                                \n                                        <li id=\"block-1798738200\" data-datetime=\"2027-01-01\" data-block-id=\"154997\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798738200\">\n                                                        <strong>0h30</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            <div> \n                                                <p><strong>Couples capture first memories of 2027 under My Dinh fireworks in Hanoi</strong></p><p>As the old year gave way to the new, Tran Dinh Van and his girlfriend took their first pictures of 2027 under the fireworks at the My Dinh F1 race track in Hanoi.</p>\n\n<p>\"Welcoming the New Year with the one you love is truly wonderful,\" Van said.</p>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0030-1-jpg-1798739688-8826-1798739694.webp\" data-full-width=\"0\" data-natural-h=\"1532\" data-natural-width=\"1020\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-1-jpg-1798739688-8826-1798739694.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=8C8CMzMekuu6_c2zK7MvyQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-1-jpg-1798739688-8826-1798739694.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=8C8CMzMekuu6_c2zK7MvyQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-1-jpg-1798739688-8826-1798739694.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=8C8CMzMekuu6_c2zK7MvyQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-1-jpg-1798739688-8826-1798739694.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=8C8CMzMekuu6_c2zK7MvyQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Dinh Van and his girlfriend under the My Dinh fireworks. Photo by The Bang</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0030-2-1798739688-9495-1798739695.jpg\" data-full-width=\"0\" data-natural-h=\"1533\" data-natural-width=\"1020\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-2-1798739688-9495-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=c6AuL7gzvJ7Rn-KM8s_3Nw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-2-1798739688-9495-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=c6AuL7gzvJ7Rn-KM8s_3Nw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-2-1798739688-9495-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=c6AuL7gzvJ7Rn-KM8s_3Nw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-2-1798739688-9495-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=c6AuL7gzvJ7Rn-KM8s_3Nw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Hoang Phuc and his girlfriend also capture a memory at My Dinh as the old year gives way to the new. Photo by The Bang</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0030-3-1798739688-1294-1798739695.jpg\" data-full-width=\"0\" data-natural-h=\"1360\" data-natural-width=\"1020\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-3-1798739688-1294-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=XNONGA1AxIZQBbQNTcAT6g\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-3-1798739688-1294-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=XNONGA1AxIZQBbQNTcAT6g\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-3-1798739688-1294-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=XNONGA1AxIZQBbQNTcAT6g\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-3-1798739688-1294-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=XNONGA1AxIZQBbQNTcAT6g\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The 15-minute high-altitude fireworks display gives many people time to both watch and take souvenir photos. Photo by The Bang</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0030-4-1798739688-2061-1798739695.jpg\" data-full-width=\"1\" data-natural-h=\"799\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-4-1798739688-2061-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=X1RyW3mi62WHOj0ZSww1FQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-4-1798739688-2061-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=X1RyW3mi62WHOj0ZSww1FQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-4-1798739688-2061-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=X1RyW3mi62WHOj0ZSww1FQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0030-4-1798739688-2061-1798739695.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=X1RyW3mi62WHOj0ZSww1FQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>People stand together, hoping for good things in the new year. Photo by The Bang</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n                                                \n                                            </div>\n                                        </li>\n\n                                                                                \n                                        <li id=\"block-1798737000\" data-datetime=\"2027-01-01\" data-block-id=\"155001\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798737000\">\n                                                        <strong>0h10</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            <div> \n                                                <p><strong>Fireworks light up the sky over Ho Chi Minh City</strong></p><p>At midnight, colorful fireworks burst across the sky over Ho Chi Minh City to welcome 2027.</p>\n\n<p>Downtown, fireworks from the entrance to the Saigon River Tunnel and the Saigon Marina IFC tower lit up both banks of the Saigon River. Thousands of people cheered and held up their phones to capture the first moments of the new year.</p>\n\n<p>This year, the city set off fireworks at eight locations, four of them with both high- and low-altitude displays lasting 15 minutes.</p>\n\n<P><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0010-6-1798740357-6141-1798740365.jpg\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-6-1798740357-6141-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Tp4e4Zz05EATV0fmm_yMAg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-6-1798740357-6141-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Tp4e4Zz05EATV0fmm_yMAg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-6-1798740357-6141-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Tp4e4Zz05EATV0fmm_yMAg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-6-1798740357-6141-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=Tp4e4Zz05EATV0fmm_yMAg\"></P>\n\n<P><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0010-7-1798740357-5239-1798740365.jpg\" data-full-width=\"1\" data-natural-h=\"787\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-7-1798740357-5239-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=3Pz9EOsFCZz4lSFmr4oR0Q\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-7-1798740357-5239-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=3Pz9EOsFCZz4lSFmr4oR0Q\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-7-1798740357-5239-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=3Pz9EOsFCZz4lSFmr4oR0Q\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-7-1798740357-5239-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=3Pz9EOsFCZz4lSFmr4oR0Q\"></P>\n\n<P><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0010-8-1798740357-6169-1798740365.jpg\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-8-1798740357-6169-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pLLgjBg-pRDCcTRWtbBdLw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-8-1798740357-6169-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pLLgjBg-pRDCcTRWtbBdLw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-8-1798740357-6169-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pLLgjBg-pRDCcTRWtbBdLw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-8-1798740357-6169-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pLLgjBg-pRDCcTRWtbBdLw\"></P>\n\n<P><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0010-1-1798740357-1203-1798740365.jpg\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-1-1798740357-1203-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=s9v2g9eWGeGuUdTszXbxHw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-1-1798740357-1203-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=s9v2g9eWGeGuUdTszXbxHw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-1-1798740357-1203-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=s9v2g9eWGeGuUdTszXbxHw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-1-1798740357-1203-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=s9v2g9eWGeGuUdTszXbxHw\"></P>\n\n<P><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0010-2-1798740358-8848-1798740365.jpg\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-2-1798740358-8848-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=VveL6DjY49HJolCS0dTsJA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-2-1798740358-8848-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=VveL6DjY49HJolCS0dTsJA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-2-1798740358-8848-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=VveL6DjY49HJolCS0dTsJA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-2-1798740358-8848-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=VveL6DjY49HJolCS0dTsJA\"></P>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0010-3-1798740358-4860-1798740365.jpg\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-3-1798740358-4860-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=lpOkWJf6O6YJUl8HTyVMDw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-3-1798740358-4860-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=lpOkWJf6O6YJUl8HTyVMDw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-3-1798740358-4860-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=lpOkWJf6O6YJUl8HTyVMDw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-3-1798740358-4860-1798740365.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=lpOkWJf6O6YJUl8HTyVMDw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Fireworks light up the sky over Ho Chi Minh City. Photo by Quynh Tran</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n                                                \n                                            </div>\n                                        </li>\n\n                                                                                \n                                        <li id=\"block-1798737000\" data-datetime=\"2027-01-01\" data-block-id=\"155000\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798737000\">\n                                                        <strong>0h10</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            <div> \n                                                <p><strong>Fireworks light up Da Nang's Han River</strong></p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"0\" data-natural-h=\"1498\" data-natural-width=\"1019\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-4-1798739956-4245-1798739963.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZO8-eHhDg4sR3V7qTz4f5g\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-4-1798739956-4245-1798739963.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZO8-eHhDg4sR3V7qTz4f5g\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-4-1798739956-4245-1798739963.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZO8-eHhDg4sR3V7qTz4f5g\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-4-1798739956-4245-1798739963.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZO8-eHhDg4sR3V7qTz4f5g\" alt=\"live-0010-4-1798739956-4245-1798739963.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>High-altitude fireworks along the Han River in Da Nang. Photo by Ngoc Truong</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"735\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-5-1798739956-3321-1798739963.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=R6GNwID6HiGCqKsSeKTnQQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-5-1798739956-3321-1798739963.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=R6GNwID6HiGCqKsSeKTnQQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-5-1798739956-3321-1798739963.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=R6GNwID6HiGCqKsSeKTnQQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0010-5-1798739956-3321-1798739963.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=R6GNwID6HiGCqKsSeKTnQQ\" alt=\"live-0010-5-1798739956-3321-1798739963.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>People capture the moment the new year begins. Photo by Ngoc Truong</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n                                                \n                                            </div>\n                                        </li>\n\n                                                                                \n                                        <li id=\"block-1798736820\" data-datetime=\"2027-01-01\" data-block-id=\"154999\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798736820\">\n                                                        <strong>0h07</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            <div> \n                                                <p><strong>Fireworks burst over Vung Tau beach at midnight</strong></p><p>At midnight, colorful fireworks burst one after another over Back Beach in Vung Tau Ward, Ho Chi Minh City, to cheers from thousands of residents and tourists.</p>\n\n<p>From Tam Thang Square to the beachfront, many people turned their eyes to the sky and held up their phones to capture the first moments of the new year.</p>\n\n<p>The high- and low-altitude display lasted 15 minutes, bringing the \"Khoi Song Binh Minh 2027\" concert to a close.</p>\n\n<P><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"0\" data-natural-h=\"1526\" data-natural-width=\"1020\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-1-1798739931-5329-1798739940.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=NWn-H-6IDai_pK0Q_7aBTA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-1-1798739931-5329-1798739940.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=NWn-H-6IDai_pK0Q_7aBTA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-1-1798739931-5329-1798739940.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=NWn-H-6IDai_pK0Q_7aBTA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-1-1798739931-5329-1798739940.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=NWn-H-6IDai_pK0Q_7aBTA\" alt=\"live-0007-1-1798739931-5329-1798739940.jpg\"></P>\n\n<P><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"802\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-2-1798739932-8655-1798739941.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vp_XV6amJKlPWzgyUzR7xA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-2-1798739932-8655-1798739941.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vp_XV6amJKlPWzgyUzR7xA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-2-1798739932-8655-1798739941.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vp_XV6amJKlPWzgyUzR7xA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-2-1798739932-8655-1798739941.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=vp_XV6amJKlPWzgyUzR7xA\" alt=\"live-0007-2-1798739932-8655-1798739941.jpg\"></P>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"0\" data-natural-h=\"1526\" data-natural-width=\"1020\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-3-1798739932-1599-1798739941.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=97FPIypLrBmFtDyEAsp2iQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-3-1798739932-1599-1798739941.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=97FPIypLrBmFtDyEAsp2iQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-3-1798739932-1599-1798739941.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=97FPIypLrBmFtDyEAsp2iQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0007-3-1798739932-1599-1798739941.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=97FPIypLrBmFtDyEAsp2iQ\" alt=\"live-0007-3-1798739932-1599-1798739941.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Fireworks go off beside Tam Thang Tower in Vung Tau Ward. Photo by Dang Khoa</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n                                                \n                                            </div>\n                                        </li>\n\n                                                                                \n                                        <li id=\"block-1798736760\" data-datetime=\"2027-01-01\" data-block-id=\"154998\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798736760\">\n                                                        <strong>0h06</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            <div> \n                                                <p><strong>Fireworks light up Hanoi as capital welcomes 2027</strong></p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-0006-1-1798739911-2323-1798739917.jpg\" data-full-width=\"0\" data-natural-h=\"1359\" data-natural-width=\"1020\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0006-1-1798739911-2323-1798739917.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=yn9RGXUPVrG1hejBTmXeXg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0006-1-1798739911-2323-1798739917.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=yn9RGXUPVrG1hejBTmXeXg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0006-1-1798739911-2323-1798739917.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=yn9RGXUPVrG1hejBTmXeXg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0006-1-1798739911-2323-1798739917.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=yn9RGXUPVrG1hejBTmXeXg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The high-altitude fireworks display at Hoan Kiem Lake lasted about 15 minutes. Photo by Giang Huy</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n\n\n<figure>\n                                <!--start video embed-->\n                                \n                                <!--end video embed-->\n                                <figcaption><p>Along with Hoan Kiem Lake, fireworks went off at the same time at the My Dinh F1 race track, West Lake and Van Quan Lake. Video by Giang Huy</p></figcaption></figure>\n                                                \n                                            </div>\n                                        </li>\n\n                                                                                \n                                        <li id=\"block-1798736700\" data-datetime=\"2027-01-01\" data-block-id=\"154985\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798736700\">\n                                                        <strong>0h05</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            <div> \n                                                <p><strong>Fireworks burst across the sky over Hai Phong</strong></p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"775\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0005-1-1798737282-2019-1798737286.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=2WPm6j1Jfe2FUXWXq2Nlgw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0005-1-1798737282-2019-1798737286.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=2WPm6j1Jfe2FUXWXq2Nlgw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0005-1-1798737282-2019-1798737286.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=2WPm6j1Jfe2FUXWXq2Nlgw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0005-1-1798737282-2019-1798737286.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=2WPm6j1Jfe2FUXWXq2Nlgw\" alt=\"live-0005-1-1798737282-2019-1798737286.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Fireworks welcome the New Year in the port city. Photo by Le Tan</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"900\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0005-2-1798737282-8986-1798737286.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=aTUy3DFBhD2MX8SDxbI6PQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0005-2-1798737282-8986-1798737286.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=aTUy3DFBhD2MX8SDxbI6PQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0005-2-1798737282-8986-1798737286.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=aTUy3DFBhD2MX8SDxbI6PQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-0005-2-1798737282-8986-1798737286.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=aTUy3DFBhD2MX8SDxbI6PQ\" alt=\"live-0005-2-1798737282-8986-1798737286.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The fireworks display lasted about 10 minutes. Photo by Le Tan</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n                                                \n                                            </div>\n                                        </li>\n\n                                                                                \n                                        <li id=\"block-1798736700\" data-datetime=\"2027-01-01\" data-block-id=\"154981\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798736700\">\n                                                        <strong>0h05</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            <div> \n                                                <p><strong>Son Tung M-TP fires up My Dinh crowd in final minutes of 2026</strong></p><p>Son Tung M-TP took the stage at the My Dinh F1 race track in Hanoi shortly before midnight, with thousands of spectators cheering and chanting his name.</p>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-2330-1-1798736775-9746-1798736780.jpg\" data-full-width=\"1\" data-natural-h=\"798\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-1-1798736775-9746-1798736780.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=FEe6iHYf36obnUKsnsnQHg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-1-1798736775-9746-1798736780.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=FEe6iHYf36obnUKsnsnQHg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-1-1798736775-9746-1798736780.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=FEe6iHYf36obnUKsnsnQHg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-1-1798736775-9746-1798736780.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=FEe6iHYf36obnUKsnsnQHg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Son Tung M-TP, in a fur coat, was one of the artists to appear near the end of the show at the My Dinh F1 race track. Photo by The Bang</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-2330-2-1798736775-8662-1798736781.jpg\" data-full-width=\"1\" data-natural-h=\"798\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-2-1798736775-8662-1798736781.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=bBCdeNN5WF5SslwGmeqfiQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-2-1798736775-8662-1798736781.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=bBCdeNN5WF5SslwGmeqfiQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-2-1798736775-8662-1798736781.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=bBCdeNN5WF5SslwGmeqfiQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-2-1798736775-8662-1798736781.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=bBCdeNN5WF5SslwGmeqfiQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>He later changed into a white shirt. Photo by The Bang</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"live-2330-3-1798736775-1171-1798736781.jpg\" data-full-width=\"1\" data-natural-h=\"799\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-3-1798736775-1171-1798736781.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZCP_dJpZq58T9zhSMHTLbA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-3-1798736775-1171-1798736781.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZCP_dJpZq58T9zhSMHTLbA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-3-1798736775-1171-1798736781.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZCP_dJpZq58T9zhSMHTLbA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2330-3-1798736775-1171-1798736781.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZCP_dJpZq58T9zhSMHTLbA\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The 32-year-old singer delivered a string of lively performances. Photo by The Bang</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n\n\n<figure>\n                                <!--start video embed-->\n                                \n                                <!--end video embed-->\n                                <figcaption><p>Son Tung M-TP performs the song \"Hay Trao Cho Anh\" (Give It to Me). Video by Huy Manh<span> </span></p></figcaption></figure>\n                                                \n                                            </div>\n                                        </li>\n\n                                                                                \n                                        <li id=\"block-1798736700\" data-datetime=\"2027-01-01\" data-block-id=\"154980\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798736700\">\n                                                        <strong>0h05</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            <div> \n                                                <p><strong>Couples welcome the New Year together by Hoan Kiem Lake in Hanoi</strong></p><p>Shortly before midnight, student Le Thanh Vinh and his girlfriend joined the crowds waiting for the fireworks at Hoan Kiem Lake in Hanoi, after celebrating their one-year anniversary in the West Lake area.</p>\n\n<p>Vinh said he was very happy to welcome the New Year with his girlfriend for the first time. Over the past year, despite occasional disagreements, the two always tried to nurture their relationship.</p>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-1-1798736750-8394-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=XBIrGzFO2og2VfHAsNSMQA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-1-1798736750-8394-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=XBIrGzFO2og2VfHAsNSMQA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-1-1798736750-8394-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=XBIrGzFO2og2VfHAsNSMQA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-1-1798736750-8394-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=XBIrGzFO2og2VfHAsNSMQA\" alt=\"live-2320-1-1798736750-8394-1798736756.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Thanh Vinh welcomes the New Year with his girlfriend for the first time. Photo by Tung Dinh</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-2-1798736750-7303-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pa3IjMDDjpI9CQDRtXEtww\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-2-1798736750-7303-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pa3IjMDDjpI9CQDRtXEtww\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-2-1798736750-7303-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pa3IjMDDjpI9CQDRtXEtww\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-2-1798736750-7303-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=pa3IjMDDjpI9CQDRtXEtww\" alt=\"live-2320-2-1798736750-7303-1798736756.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>A young couple show their affection ahead of midnight. Photo by Tung Dinh</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-3-1798736751-7687-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=soscCPcJkiVAwZ5Zbe_vWg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-3-1798736751-7687-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=soscCPcJkiVAwZ5Zbe_vWg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-3-1798736751-7687-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=soscCPcJkiVAwZ5Zbe_vWg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/live-2320-3-1798736751-7687-1798736756.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=soscCPcJkiVAwZ5Zbe_vWg\" alt=\"live-2320-3-1798736751-7687-1798736756.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Foreign tourists dance on the walking street around Hoan Kiem Lake. Photo by Tung Dinh</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n                                                \n                                            </div>\n                                        </li>\n\n                                                                                \n                                        <li id=\"block-1798733400\" data-datetime=\"2026-12-31\" data-block-id=\"154973\"><!-- Thêm class row -->\n                                            <span></span>\n                                            <p><span datetime=\"1798733400\">\n                                                        <strong>23h10</strong>\n                                                    </span>\n                                                                                                  \n                                                                                                    <span></span>\n                                                \n                                            </p>\n\n                                            <div> \n                                                <p><strong>Sea of people waits for the New Year in Ho Chi Minh City</strong></p><p>Large crowds are waiting to welcome the New Year on Nguyen Hue Walking Street, around the pedestrian bridge and along both banks of the Saigon River, in the former District 1 and on the Thu Thiem side.</p>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"675\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-1-jpg-1798734634-7942-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=fOD6sb3duMBdCW2o1UXqjA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-1-jpg-1798734634-7942-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=fOD6sb3duMBdCW2o1UXqjA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-1-jpg-1798734634-7942-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=fOD6sb3duMBdCW2o1UXqjA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-1-jpg-1798734634-7942-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=fOD6sb3duMBdCW2o1UXqjA\" alt=\"live-2310-1-jpg-1798734634-7942-1798734643.webp\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The area in front of Ben Thanh Market is packed with vehicles as people go out after the last working day of the year. Many gather in front of the market to take photos. Photo by Dinh Van</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-2-jpg-1798734634-5340-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=gKSkiqylLXOPXq9SrCit7A\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-2-jpg-1798734634-5340-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=gKSkiqylLXOPXq9SrCit7A\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-2-jpg-1798734634-5340-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=gKSkiqylLXOPXq9SrCit7A\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-2-jpg-1798734634-5340-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=gKSkiqylLXOPXq9SrCit7A\" alt=\"live-2310-2-jpg-1798734634-5340-1798734643.webp\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Yen Nhi, 19, and a friend came from Vinh Loc Commune to the walking street to watch the fireworks for the second time. \"It is so crowded and jammed that I just sit and wait wherever I find a spot,\" Nhi said. Photo by Quynh Tran</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-3-jpg-1798734634-2548-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=AhOpGleYh5T0PRDZVuQYDQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-3-jpg-1798734634-2548-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=AhOpGleYh5T0PRDZVuQYDQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-3-jpg-1798734634-2548-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=AhOpGleYh5T0PRDZVuQYDQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-3-jpg-1798734634-2548-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=AhOpGleYh5T0PRDZVuQYDQ\" alt=\"live-2310-3-jpg-1798734634-2548-1798734643.webp\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>People wait for the fireworks at the end of Nguyen Hue Street. Photo by Quynh Tran</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-4-jpg-1798734635-6655-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=dTioED3N60PbUL_NHbANPg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-4-jpg-1798734635-6655-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=dTioED3N60PbUL_NHbANPg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-4-jpg-1798734635-6655-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=dTioED3N60PbUL_NHbANPg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-4-jpg-1798734635-6655-1798734643.webp?w=680&h=0&q=100&dpr=2&fit=crop&s=dTioED3N60PbUL_NHbANPg\" alt=\"live-2310-4-jpg-1798734635-6655-1798734643.webp\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Excited young people on Nguyen Hue Walking Street. Photo by Thanh Tung</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"831\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-5-1798734635-4320-1798734643.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=KmW0Q8-WDDUafIhpWrHprg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-5-1798734635-4320-1798734643.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=KmW0Q8-WDDUafIhpWrHprg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-5-1798734635-4320-1798734643.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=KmW0Q8-WDDUafIhpWrHprg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-5-1798734635-4320-1798734643.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=KmW0Q8-WDDUafIhpWrHprg\" alt=\"live-2310-5-1798734635-4320-1798734643.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Crowds pack Thu Thiem Bridge to wait for the fireworks. Photo by Tuan Viet</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" data-full-width=\"1\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-6-1798734635-2802-1798734643.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=h4DRXju4RfizP3pPumrQyg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-6-1798734635-2802-1798734643.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=h4DRXju4RfizP3pPumrQyg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-6-1798734635-2802-1798734643.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=h4DRXju4RfizP3pPumrQyg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/live-2310-6-1798734635-2802-1798734643.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=h4DRXju4RfizP3pPumrQyg\" alt=\"live-2310-6-1798734635-2802-1798734643.jpg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>A packed Nguyen Hue Walking Street seen from above. Photo by Dinh Van</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n                                                \n                                            </div>\n                                        </li>\n\n                                                                    </ul>\n                            \n                            </div>\n                <!--xemthem-->\n                \t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t<!--  -->\n\t\t\t\t                <!--End xemthem-->\n                \n\n                <!-- comment -->\n                \n                <!-- end comment -->\n\n                                <!-- BOX SHARE BOTTOM -->\n                <!-- END BOX SHARE BOTTOM -->\n                <!-- BOX TIN KHAC VA LINK CHEO -->\n                <!-- END BOX TIN KHAC VA LINK CHEO -->\n                <!-- Box send mail -->\n                <!-- End box -->\n            </div>\n    \n        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n    <div>\n            \n            <p><span>\n                    <i></i>\n                </span>\n                <span>\n                    <i></i>\n                </span>\n                \n                <span>|</span>\n                <span><i></i></span>\n            </p>\n        </div>\n    \n    \n</nav></div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-31T12:22:35.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2027/01/01/1-1798741560-6198-1798741569.jpg?w=680&h=408&q=100&dpr=1&fit=crop&s=gxN3hLQWNEzuTx2baz9Kow",
-    "originalUrl": "https://e.vnexpress.net/evolution/news/fireworks-light-up-vietnam-as-millions-welcome-2027-5162367.html",
-    "readingTime": 5,
-    "featured": false,
-    "location": {
-      "label": "Vietnam",
-      "countryCode": "VN",
-      "lat": 14.06,
-      "lon": 108.28,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Fireworks light up Vietnam as millions welcome 2027",
-        "sourceUrl": "https://e.vnexpress.net/evolution/news/fireworks-light-up-vietnam-as-millions-welcome-2027-5162367.html"
       }
     }
   },
@@ -899,35 +1189,6 @@
     }
   },
   {
-    "id": "australian-woman-gets-3-weeks-in-jail-after-slapping-immigration-officer-b684f3",
-    "slug": "australian-woman-gets-3-weeks-in-jail-after-slapping-immigration-officer-b684f3",
-    "title": "Australian woman gets 3 weeks in jail after slapping immigration officer at Changi Airport",
-    "excerpt": "A 56-year-old Australian woman who swore at immigration officers at Singapore's Changi Airport and slapped one of them on the thigh has been sentenced to three weeks in jail.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tA 56-year-old Australian woman who swore at immigration officers at Singapore's Changi Airport and slapped one of them on the thigh has been sentenced to three weeks in jail.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Audra May Pettett pleaded guilty on Tuesday to one count of using criminal force to deter a public servant from carrying out their duty and two offenses under Singapore's Protection from Harassment Act, <em>Mothership</em> reported.</p><p>She had faced seven charges in all, according to <em>Shin Min Daily News</em>. She was booked on a 0:45 a.m. flight to Brisbane on Aug. 21 but asked to be taken off it 40 minutes before departure. It added that she held a medical certificate from Aug. 19 confirming she was fit to fly.</p><p>Pettett said she was feeling unwell, according to court documents. She had drunk two to three glasses of champagne at her hotel at about 8:30 p.m., before arriving at the airport.</p><p>At about 1 a.m., she went to the arrival immigration counters in Terminal 3 and asked to leave the transit area and enter Singapore. Officers from the Immigration and Checkpoints Authority decided that a doctor at a clinic in the transit area should examine her first, and arranged for a wheelchair.</p><p>About half an hour later, Pettett grew frustrated with the wait and walked away, saying she was \"tired, hungry, thirsty, and needed to smoke a cigarette.\" When officers asked her to stay because she did not have her passport with her, she challenged them to arrest her.</p><p>She swore repeatedly as officers and an airline employee followed her to explain that she had to be taken to the clinic.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Passengers and uniformed officers in the departure transit hall at Changi Airport in Singapore on March 14, 2024. Photo by AFP\" data-natural-h=\"900\" data-natural-width=\"1500\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/changi-officers-thumb-1500x900-2229-4054-1798702758.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=LTmmY9sgoTpOzUKEftRpAw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/changi-officers-thumb-1500x900-2229-4054-1798702758.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=LTmmY9sgoTpOzUKEftRpAw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/changi-officers-thumb-1500x900-2229-4054-1798702758.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=LTmmY9sgoTpOzUKEftRpAw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/changi-officers-thumb-1500x900-2229-4054-1798702758.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=LTmmY9sgoTpOzUKEftRpAw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Passengers and uniformed officers in the departure transit hall at Changi Airport in Singapore on March 14, 2024. Photo by AFP</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>At about 1:40 a.m., two officers blocked her path on a flight of stairs. She insulted one of them, threatened to punch him in the head and pushed her body against his for about two minutes as she tried to get past. She also pushed against the second officer and swung her hand at his left thigh.</p><p>Pettett later slapped the first officer's right thigh while smiling at him, and swore again when told that it was an offense. She was arrested at about 1:50 a.m., repeatedly asking for a lawyer and her husband and threatening to report the incident to the press.</p><p>In mitigation, the defense pointed to her cultural background and \"casual attitude\" toward vulgar language, <em>Shin Min Daily News</em> reported. Her lawyer asked for leniency, saying she was deeply remorseful, had health problems requiring medication and hoped to return home as soon as possible.</p><p>Prosecutors said her background should not reduce the sentence because the language was aimed at law enforcement officers performing their duties, not used in everyday conversation. They stressed the need to protect frontline officers from physical attacks and verbal abuse.</p><p>Using criminal force to deter a public servant carries up to four years in jail, a fine or both, according to the Singapore Police Force. Insulting a public servant carries up to 12 months in jail, a fine of up to S$5,000 ($3,841) or both.</p><p>In October, a 52-year-old Australian man was sentenced to more than six months in jail and fined S$5,000 for spitting at police officers and urinating toward them in an episode that began at Changi in July, <em>Malay Mail</em> reported.</p><p>Changi was named the world's best airport by aviation ratings firm Skytrax in March, the 14th time it has won the title.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-31T08:01:03.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/31/changiofficersthumb1500x900-17-7690-8036-1798702758.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=nIwvd-ggwulykBW3TaAa2Q",
-    "originalUrl": "https://e.vnexpress.net/news/news/traffic/australian-woman-gets-3-weeks-in-jail-after-slapping-immigration-officer-at-changi-airport-5162316.html",
-    "readingTime": 3,
-    "featured": false,
-    "location": {
-      "label": "Singapore",
-      "countryCode": "SG",
-      "lat": 1.35,
-      "lon": 103.82,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "A 56-year-old Australian woman who swore at immigration officers at Singapore's Changi Airport and slapped one of them on the thigh has been sentenced to three weeks in jail.",
-        "sourceUrl": "https://e.vnexpress.net/news/news/traffic/australian-woman-gets-3-weeks-in-jail-after-slapping-immigration-officer-at-changi-airport-5162316.html"
-      }
-    }
-  },
-  {
     "id": "mediterra-saigon-puts-vietnamese-seafood-at-the-heart-of-mediterranean-c-65771a",
     "slug": "mediterra-saigon-puts-vietnamese-seafood-at-the-heart-of-mediterranean-c-65771a",
     "title": "Mediterra Saigon puts Vietnamese seafood at the heart of Mediterranean cuisine",
@@ -1098,35 +1359,6 @@
       "evidence": {
         "text": "Thailand extends work permits for more than 2.37 million migrant workers",
         "sourceUrl": "https://e.vnexpress.net/news/news/thailand-extends-work-permits-for-more-than-2-37-million-migrant-workers-5162203.html"
-      }
-    }
-  },
-  {
-    "id": "hcmc-busts-fake-beef-operation-selling-54-tons-of-pork-saturated-with-ch-6c3a49",
-    "slug": "hcmc-busts-fake-beef-operation-selling-54-tons-of-pork-saturated-with-ch-6c3a49",
-    "title": "HCMC busts fake beef operation selling 54 tons of pork saturated with chemicals",
-    "excerpt": "Police in Ho Chi Minh City have busted an operation that processed and sold roughly 54 tons of fake beef made from pork using chemicals, generating nearly VND2 billion (US$80,000) in illegal profit.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tPolice in Ho Chi Minh City have busted an operation that processed and sold roughly 54 tons of fake beef made from pork using chemicals, generating nearly VND2 billion (US$80,000) in illegal profit.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The facility was allegedly run by Nguyen Van Quyen, 35, at 32/16A Vung Thien Street in Di An Ward, the city's police department announced on Wednesday, according to a Ministry of Public Security's statement.</p><p>Officers seized 229.5 kg of finished meat, 300 grams of white powder, and various tools and equipment used to produce the counterfeit food during the raid on Dec. 16.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Nguyen Van Quyen sits by the fake beef at a facility in Di An Ward as busted the police. Photo by police\" data-natural-h=\"1080\" data-natural-width=\"1920\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/nguyen-van-quyen-jpeg-17986863-8051-3242-1798687162.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZF73XlavBOD_vfyPpJcgsg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/nguyen-van-quyen-jpeg-17986863-8051-3242-1798687162.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZF73XlavBOD_vfyPpJcgsg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/nguyen-van-quyen-jpeg-17986863-8051-3242-1798687162.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZF73XlavBOD_vfyPpJcgsg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/nguyen-van-quyen-jpeg-17986863-8051-3242-1798687162.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=ZF73XlavBOD_vfyPpJcgsg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Nguyen Van Quyen sits by the fake beef at a facility in Di An Ward as busted the police. Photo by police</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Investigators found that since January 2025, Quyen had been buying pork in Dong Nai City for VND95,000–120,000 per kilogram.</p><p>He transported the meat to his Di An Ward facility, using sodium metabisulfite and other ingredients to strip its odor and alter its color to resemble beef before selling it for VND130,000–150,000 per kilogram.</p><p>He also picked out cuts of pork that looked more like beef to sell directly to customers at higher prices.</p><p>The facility operated without a business license or a food safety certificate. To run it, Quyen hired his brother-in-law, Dang Van Dat, 23, for a monthly salary of VND10 million. Dat handled the processing and delivered the fake beef to meat stalls and eateries across the city.</p><p>During questioning, both men admitted to producing and selling the counterfeit meat. They acknowledged that using the chemical violated regulations and posed health risks to consumers, but continued for profit.</p><p>According to Quyen, the facility supplied more than 100 kg of fake beef to the market each day on average. Between January 2025 and the raid, it sold approximately 54 tons of fake beef, pocketing nearly VND2 billion in illicit profits.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Nguyen Van Quyen (2nd, R) and Dang Van Dat (3rd, R) listen as a police officer reads an annoucement to arrest them. Photo by police\" data-natural-h=\"756\" data-natural-width=\"1344\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/dang-van-dat-jpeg-1798686609-8079-1798687162.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=BqeatIlWyPNiNZysHHgRWw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/dang-van-dat-jpeg-1798686609-8079-1798687162.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=BqeatIlWyPNiNZysHHgRWw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/dang-van-dat-jpeg-1798686609-8079-1798687162.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=BqeatIlWyPNiNZysHHgRWw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/dang-van-dat-jpeg-1798686609-8079-1798687162.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=BqeatIlWyPNiNZysHHgRWw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Nguyen Van Quyen (2nd, R) and Dang Van Dat (3rd, R) listen as a police officer reads an annoucement to arrest them. Photo by police</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Laboratory tests confirmed that all seized meat samples contained pig DNA and no bovine DNA.</p><p>Sodium metabisulfite is a food additive used as a preservative and antioxidant, though its unapproved use in meat processing violated regulations and risked consumer health.</p><p>On Dec. 25, Ho Chi Minh City police opened a criminal case, charging Quyen and Dat with producing and trading counterfeit food products under Article 193 of the Penal Code, and ordered their detention pending further investigation.</p><p>Authorities are continuing the investigation to track down raw material and chemical suppliers, distribution networks, and any other individuals or organizations involved.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-31T04:05:31.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/31/nguyen-van-quyen-jpeg-17986865-1941-1216-1798687162.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=JA3n0iDfexUjHvvKRR3oZg",
-    "originalUrl": "https://e.vnexpress.net/news/news/crime/hcmc-busts-fake-beef-operation-selling-54-tons-of-pork-saturated-with-chemicals-5162170.html",
-    "readingTime": 2,
-    "featured": false,
-    "location": {
-      "label": "Ho Chi Minh City",
-      "countryCode": "VN",
-      "lat": 10.82,
-      "lon": 106.63,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "HCMC busts fake beef operation selling 54 tons of pork saturated with chemicals",
-        "sourceUrl": "https://e.vnexpress.net/news/news/crime/hcmc-busts-fake-beef-operation-selling-54-tons-of-pork-saturated-with-chemicals-5162170.html"
       }
     }
   },
@@ -2262,35 +2494,6 @@
     }
   },
   {
-    "id": "it-s-amazing-meet-china-s-rare-all-white-panda-which-wildlife-researcher-8c8c92",
-    "slug": "it-s-amazing-meet-china-s-rare-all-white-panda-which-wildlife-researcher-8c8c92",
-    "title": "'It's Amazing': Meet China's Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult",
-    "excerpt": "The unusual animal, which lives in China's Sichuan province, is the only white panda known to have survived to adulthood. Scientists aren't sure what caused the striking discoloration, although they suspect it's albinism",
-    "bodyHtml": "<p>The unusual animal, which lives in China's Sichuan province, is the only white panda known to have survived to adulthood. Scientists aren't sure what caused the striking discoloration, although they suspect it's albinism</p>",
-    "hasFullContent": false,
-    "category": "culture",
-    "source": "Smithsonian Magazine",
-    "sourceLang": "en",
-    "author": "Smithsonian Magazine",
-    "publishedAt": "2026-12-29T20:00:54.000Z",
-    "image": "https://th-thumbnailer.cdn-si-edu.com/M7_LsUnnq2P99DfRi3KkRt_bmb4=/420x240/filters:focal(639x283:640x284)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/2f/18/2f18f0d4-1e3a-4e89-89b6-939120b68b41/march_2026_the_white_giant_panda_moving_alone_through_the_moun-00d600928488bbef4c4028517d8de263.jpg",
-    "originalUrl": "https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "China",
-      "countryCode": "CN",
-      "lat": 35.86,
-      "lon": 104.2,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "'It's Amazing': Meet China's Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult",
-        "sourceUrl": "https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/"
-      }
-    }
-  },
-  {
     "id": "putin-apologized-for-missile-over-finland-here-s-what-we-know-2fab96",
     "slug": "putin-apologized-for-missile-over-finland-here-s-what-we-know-2fab96",
     "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
@@ -2523,35 +2726,6 @@
     }
   },
   {
-    "id": "gaza-tents-flood-as-officials-warn-storm-poses-extreme-danger-aab53d",
-    "slug": "gaza-tents-flood-as-officials-warn-storm-poses-extreme-danger-aab53d",
-    "title": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
-    "excerpt": "Gaza's Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.",
-    "bodyHtml": "<p>Gaza's Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-29T10:59:24.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Gaza",
-      "countryCode": "PS",
-      "lat": 31.5,
-      "lon": 34.47,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "as-emily-in-paris-bids-adieu-is-it-a-fond-farewell-or-good-riddance-fbe49b",
     "slug": "as-emily-in-paris-bids-adieu-is-it-a-fond-farewell-or-good-riddance-fbe49b",
     "title": "As ‘Emily in Paris’ Bids Adieu, Is It a Fond Farewell or Good Riddance?",
@@ -2664,35 +2838,6 @@
       "evidence": {
         "text": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
         "sourceUrl": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents"
-      }
-    }
-  },
-  {
-    "id": "british-couple-imprisoned-in-iran-plead-for-international-help-417030",
-    "slug": "british-couple-imprisoned-in-iran-plead-for-international-help-417030",
-    "title": "British couple imprisoned in Iran plead for international help",
-    "excerpt": "Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them.",
-    "bodyHtml": "<p>Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-28T23:34:13.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Iran",
-      "countryCode": "IR",
-      "lat": 32.43,
-      "lon": 53.69,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "British couple imprisoned in Iran plead for international help",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss"
       }
     }
   },
@@ -4872,35 +5017,6 @@
     }
   },
   {
-    "id": "saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility-b6ac62",
-    "slug": "saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility-b6ac62",
-    "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-    "excerpt": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
-    "bodyHtml": "<p>Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-20T09:24:33.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Saudi Arabia",
-      "countryCode": "SA",
-      "lat": 23.89,
-      "lon": 45.08,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "anglo-american-copper-mine-in-chile-ordered-to-suspend-operations-after--e38d62",
     "slug": "anglo-american-copper-mine-in-chile-ordered-to-suspend-operations-after--e38d62",
     "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
@@ -5100,122 +5216,6 @@
       "evidence": {
         "text": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
         "sourceUrl": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "germany-gives-vast-new-powers-to-intelligence-agencies-985b46",
-    "slug": "germany-gives-vast-new-powers-to-intelligence-agencies-985b46",
-    "title": "Germany Gives Vast New Powers to Intelligence Agencies",
-    "excerpt": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
-    "bodyHtml": "<p>A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Jim Tankersley and Christopher F. Schuetze",
-    "publishedAt": "2026-12-18T13:58:02.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-germany-intel-vtbz/18int-germany-intel-vtbz-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Germany",
-      "countryCode": "DE",
-      "lat": 51.17,
-      "lon": 10.45,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Germany Gives Vast New Powers to Intelligence Agencies",
-        "sourceUrl": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html"
-      }
-    }
-  },
-  {
-    "id": "photos-qatar-marks-national-day-with-patriotic-pride-and-public-events-dbe234",
-    "slug": "photos-qatar-marks-national-day-with-patriotic-pride-and-public-events-dbe234",
-    "title": "Photos: Qatar marks National Day with patriotic pride and public events",
-    "excerpt": "Thousands flock to Doha's Corniche for a vibrant parade and a day of festivities to mark Qatar’s unification.",
-    "bodyHtml": "<p>Thousands flock to Doha's Corniche for a vibrant parade and a day of festivities to mark Qatar’s unification.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-18T11:19:03.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Qatar",
-      "countryCode": "QA",
-      "lat": 25.4,
-      "lon": 51.2,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Photos: Qatar marks National Day with patriotic pride and public events",
-        "sourceUrl": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "hacking-in-poland-and-u-k-by-secretive-russian-agency-signal-shift-fc73ea",
-    "slug": "hacking-in-poland-and-u-k-by-secretive-russian-agency-signal-shift-fc73ea",
-    "title": "Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift",
-    "excerpt": "The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.",
-    "bodyHtml": "<p>The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Michael Schwirtz and Adam Goldman",
-    "publishedAt": "2026-12-18T09:59:30.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-FSB-kjwf/18int-FSB-kjwf-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Poland",
-      "countryCode": "PL",
-      "lat": 51.92,
-      "lon": 19.15,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift",
-        "sourceUrl": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html"
-      }
-    }
-  },
-  {
-    "id": "britain-s-prime-minister-proposes-abolishing-the-unelected-house-of-lord-2b873a",
-    "slug": "britain-s-prime-minister-proposes-abolishing-the-unelected-house-of-lord-2b873a",
-    "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
-    "excerpt": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"storytext\">\n      <div id=\"resg-s1-160195\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg\" alt=\"Members of the House of Lords take their seats in the chamber for the State Opening of Parliament by Queen Elizabeth II, in the House of Lords at the Palace of Westminster in London, Dec. 19, 2019.\" fetchpriority=\"high\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Members of the House of Lords take their seats in the chamber for the State Opening of Parliament by Queen Elizabeth II, in the House of Lords at the Palace of Westminster in London, Dec. 19, 2019.\n                <b aria-label=\"Image credit\">\n                    \n                    Aaron Chown/PA Pool/ AP\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Aaron Chown/PA Pool/ AP\n        \n    </span>\n</p></div>\n   </div>\n   <p>LONDON — Britain's House of Lords has been around for centuries. Now Britain's prime minister wants to get rid of it. Andy Burnham told Parliament on Thursday that he plans to replace the unelected upper chamber of parliament with a new body, whose members are picked based on votes at the next election.</p>   <p>Burnham laid this out as part of what he called a 10-year plan for the United Kingdom, titled \"Hope for Britain.\"</p>   <p>Britain currently has two levels of Parliament, the lower House of Commons and the upper House of Lords. The latter has been a matter of contention for years, seen by some as a classist relic of the past.</p>   \n   \n   \n<!-- END ID=\"RESNX-S1-6083932-100\" CLASS=\"BUCKETWRAP INTERNALLINK INSETTWOCOLUMN INSET2COL \" -->\n   <p>To replace the House of Lords, Burnham is proposing something called the \"Senate of the Nations and Regions.\" His idea would be that the new upper chamber would represent different parts of the U.K., including England, Scotland, Wales and Northern Ireland, plus regions inside England.</p>   <p>But voters wouldn't elect its members directly and, instead, seats would be allocated based on how people vote for the House of Commons, which is roughly like the U.S. House of Representatives.</p>   <p>The new body's membership would be based on votes at the next general election — at some point in the next three years — if both the current chambers of Parliament approve all this by then.</p>   <div id=\"resg-s1-160196\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5562x3708+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F64%2F9f5443bc489b8f3958297eaf7872%2Fap26351366132175.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5562x3708+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F64%2F9f5443bc489b8f3958297eaf7872%2Fap26351366132175.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5562x3708+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F64%2F9f5443bc489b8f3958297eaf7872%2Fap26351366132175.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5562x3708+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F64%2F9f5443bc489b8f3958297eaf7872%2Fap26351366132175.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5562x3708+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F64%2F9f5443bc489b8f3958297eaf7872%2Fap26351366132175.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5562x3708+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F64%2F9f5443bc489b8f3958297eaf7872%2Fap26351366132175.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5562x3708+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F64%2F9f5443bc489b8f3958297eaf7872%2Fap26351366132175.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5562x3708+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F64%2F9f5443bc489b8f3958297eaf7872%2Fap26351366132175.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5562x3708+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F64%2F9f5443bc489b8f3958297eaf7872%2Fap26351366132175.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5562x3708+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F64%2F9f5443bc489b8f3958297eaf7872%2Fap26351366132175.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5562x3708+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F64%2F9f5443bc489b8f3958297eaf7872%2Fap26351366132175.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5562x3708+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F64%2F9f5443bc489b8f3958297eaf7872%2Fap26351366132175.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5562x3708+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F64%2F9f5443bc489b8f3958297eaf7872%2Fap26351366132175.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5562x3708+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F64%2F9f5443bc489b8f3958297eaf7872%2Fap26351366132175.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5562x3708+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F64%2F9f5443bc489b8f3958297eaf7872%2Fap26351366132175.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5562x3708+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F64%2F9f5443bc489b8f3958297eaf7872%2Fap26351366132175.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5562x3708+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F64%2F9f5443bc489b8f3958297eaf7872%2Fap26351366132175.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5562x3708+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F64%2F9f5443bc489b8f3958297eaf7872%2Fap26351366132175.jpg\" alt=\"British Prime Minister Andy Burnham delivers a speech on his 10-year plan for Britain in London, Thursday.\" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                British Prime Minister Andy Burnham delivers a speech on his 10-year plan for Britain in London, Thursday.\n                <b aria-label=\"Image credit\">\n                    \n                    Thomas Krych/AP\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Thomas Krych/AP\n        \n    </span>\n</p></div>\n   </div>\n   <h3><strong>Centuries of history</strong></h3>   <p>The House of Lords goes back around 700 years.</p>   <p>For most of that time, many members simply inherited their seats as dukes, earls, barons — aristocratic titles passed down through families, known as \"hereditary peerages.\"</p>   <p>In 1911, the Lords lost the power to block most laws and since then it's only been able to delay and amend them. </p>   <p>Then in the 1950s, Britain started appointing what are called \"life peers.\" These were people chosen for life, but who can't pass the seat on to their descendants. </p>   <p>In 1999, Prime Minister Tony Blair's government threw out most of the inherited members, but let a few dozen stay as a temporary deal. More than 27 years later, those few dozen hereditary peers are still in the House of Lords.</p>   \n      \n<!-- END ID=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" CLASS=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" ARIA-LABEL=\"RECOMMENDED STORIES\" -->\n   <p>In fact it was only earlier this year, under Burnham's predecessor, Keir Starmer, that seats inherited by birthright were abolished.</p>   <p>As for an elected chamber, the nearest Britain came to that was in 2012, when a coalition government proposed the idea. Ninety-one Conservative Party lawmakers rebelled, and the idea was dropped.</p>   <h3><strong>Opposition response</strong></h3>   <p>The House of Lords has condemned Burnham's latest move against it.</p>   <p>The speaker of the Lords, former Conservative cabinet minister Michael Forsyth, put out a sharp statement, warning of \"U.S.-style gridlock between two elected chambers.\" He said that would be catastrophic.</p>   <p>Forsyth's argument is that the current House of Lords usually backs down when it clashes with the elected House of Commons. But if a newly elected class of members — or senators — were given a democratic mandate too, they might also end up fighting for the final legislative word.</p>   <p>Forsyth also says the Lords is full of appointed experts like doctors, judges, scientists and military chiefs.</p>   <p>But under Burnham's proposal, only career politicians may run for election to the upper chamber. That loss of outside expertise is something even the royal family seems to be worried about.</p>   <p>The main opposition party, the Conservatives, is hostile to this idea. Their leader, Kemi Badenoch, called the whole 10-year plan \"a fantasy.\"</p>   <p>Another party, the Liberal Democrats, wants even more parliamentary reform, with their leader Ed Davey pushing for a change to the voting system for the House of Commons too, so it's more proportional.</p>   <p>Without that, he said, reforming the Lords is essentially like \"changing the tires when the car's on fire.\"</p>\n</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "NPR World",
-    "sourceLang": "en",
-    "author": "Willem Marx",
-    "publishedAt": "2026-12-18T09:06:24.000Z",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x1969+0+182/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg",
-    "originalUrl": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-    "readingTime": 3,
-    "featured": false,
-    "location": {
-      "label": "United Kingdom",
-      "countryCode": "GB",
-      "lat": 55.38,
-      "lon": -3.44,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Britain's prime minister proposes abolishing the unelected House of Lords",
-        "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
       }
     }
   }
