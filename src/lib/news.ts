@@ -1,7 +1,8 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import articleMetadataJson from '../data/article-metadata.json';
 import { getVerifiedStoryLocation, type StoryLocation } from './storyLocation';
-import { isPublisherPreview } from './articleAvailability.mjs';
+import { pickCoverImage } from './articleImages.mjs';
+import { isReadableInFull } from './articleAvailability.mjs';
 
 export type CategorySlug = 'technology' | 'world' | 'science' | 'vietnam' | 'culture';
 
@@ -122,7 +123,8 @@ export async function getAllUnifiedArticles(): Promise<UnifiedArticle[]> {
     if (archived && archived.data.publishedAt > entry.data.publishedAt) continue;
     bySlug.set(entry.data.slug, { ...entry, data: { ...entry.data, location: entry.data.location ?? archived?.data.location } });
   }
-  const crawledEntries = [...bySlug.values()];
+  // Newsroom rule: a story that only links out to its publisher is never listed or routed.
+  const crawledEntries = [...bySlug.values()].filter(entry => isReadableInFull(entry.data));
 
   const editorialMapped: UnifiedArticle[] = editorialEntries.map((entry) => ({
     id: `editorial-${entry.id}`,
@@ -155,11 +157,11 @@ export async function getAllUnifiedArticles(): Promise<UnifiedArticle[]> {
     sourceLang: entry.data.sourceLang,
     author: entry.data.author,
     publishedAt: entry.data.publishedAt,
-    image: entry.data.image,
+    image: pickCoverImage(entry.data),
     originalUrl: entry.data.originalUrl,
     readingTime: entry.data.readingTime,
     featured: entry.data.featured,
-    hasFullContent: entry.data.hasFullContent && !isPublisherPreview(entry.data.bodyHtml),
+    hasFullContent: entry.data.hasFullContent,
     bodyHtml: entry.data.bodyHtml,
     location: entry.data.location,
   }));

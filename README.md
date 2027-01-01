@@ -2,9 +2,9 @@
 
 **Tạp chí Số & Tòa soạn Tin tức Thế hệ mới** xây dựng trên **Astro 7**, kết hợp **3D Scrollytelling Cover** (Three.js + GSAP ScrollTrigger + Lenis), **Islands đa Framework** (React 19 + Svelte 5), **Server Islands (`server:defer`)**, **Tìm kiếm tĩnh Pagefind** và **GitHub Actions News Crawler** triển khai trên **Netlify**.
 
-- **Live URL**: https://astrapress-se347.netlify.app
-- **Cẩm nang 10 chương từ con số 0 (trên web)**: https://astrapress-se347.netlify.app/docs
-- **Bản đồ Seminar & Demo**: https://astrapress-se347.netlify.app/architecture
+- **Live URL**: https://astrapressse347.netlify.app
+- **Cẩm nang 10 chương từ con số 0 (trên web)**: https://astrapressse347.netlify.app/docs
+- **Bản đồ Seminar & Demo**: https://astrapressse347.netlify.app/architecture
 - **Thư mục tài liệu Markdown**: [docs/README.md](./docs/README.md) · [docs/IMPLEMENTATION_PLAN.md](./docs/IMPLEMENTATION_PLAN.md)
 
 ## Kiến trúc nổi bật
@@ -13,7 +13,7 @@
 - **Tòa soạn Tĩnh (`/news`, `/category/[slug]`, `/article/[slug]`, `/docs`)**: Dùng Astro 7 Content Layer API (`src/content.config.ts`) hợp nhất bài Longform `.mdx`, 10 chương cẩm nang từ con số 0 (`docs/handbook/*.md`) và dữ liệu cào tự động (`src/data/articles.json`) kiểm định bằng Zod.
 - **Multi-Framework Islands**:
   - `NewsExplorer.tsx` (**React 19**, `client:idle`): Lọc đa chiều (chuyên mục, nguồn, ngôn ngữ, tìm kiếm), phân trang và lưu bài đọc sau (`localStorage`).
-  - `ReadingToolbar.svelte` (**Svelte 5**, `client:visible`): Thanh tiến độ đọc, cỡ chữ, đổi nền Sáng / Giấy / Tối, chép link và **Nghe báo (Web Speech API)**.
+  - `ReadingToolbar.svelte` (**Svelte 5**, `client:visible`): Thanh tiến độ đọc, cỡ chữ, đổi nền Sáng / Giấy / Tối, chép link và **Nghe báo có tạm dừng và tua (Web Speech API)**.
   - `LiveBreakingWidget.astro` (**Server Island**, `server:defer`): Render động trên Netlify Functions hoặc server Node.js.
 - **Công cụ Thuyết trình trên Header**: Nút **X-Ray Islands** (tô viền ranh giới từng đảo) và **Perf HUD** (đo số file JS & dung lượng KB thực tế của trang hiện tại).
 - **Tự động hóa GitHub Actions**:

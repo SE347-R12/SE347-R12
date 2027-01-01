@@ -17,7 +17,7 @@ Hãy tưởng tượng bạn bước vào một quán ăn:
 
 1. **Trình duyệt (Browser — Chrome, Safari, Edge)**: Là **thực khách** ngồi tại bàn (điện thoại hoặc laptop của bạn). Thực khách chỉ biết đọc thực đơn và ăn món đã dọn sẵn.
 2. **Máy chủ (Server — như Netlify)**: Là **căn bếp**. Mọi nguyên liệu, công thức và việc nấu nướng diễn ra ở đây.
-3. **Đường dẫn URL (`https://astrapress-se347.netlify.app/news`)**: Là **địa chỉ quán + tên món bạn gọi**.
+3. **Đường dẫn URL (`https://astrapressse347.netlify.app/news`)**: Là **địa chỉ quán + tên món bạn gọi**.
 4. **Dữ liệu JSON / API**: Là **nguyên liệu thô** (bài báo thô chưa trang trí) lấy từ nhà cung cấp bên ngoài (VnExpress, BBC, DEV.to).
 
 ```text

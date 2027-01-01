@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { formatSpeechTime, skipChunks, SPEECH_RATES, speechTimeline, splitSpeech, voiceLabel, voicesFor } from '../../lib/speechChunks';
+
   interface Props {
     slug: string;
     title: string;
@@ -9,10 +11,22 @@
   let { slug, title, source, lang = 'en' }: Props = $props();
 
   const BOOKMARK_KEY = 'astrapress_bookmarks';
+  const SPEECH_KEY = 'astrapress_speech';
 
   let isSaved = $state(false);
   let canSpeak = $state(false);
   let isSpeaking = $state(false);
+  let chunks = $state<string[]>([]);
+  let chunkIndex = $state(0);
+  let voices = $state.raw<SpeechSynthesisVoice[]>([]);
+  let voiceURI = $state('');
+  let rate = $state(1);
+  const timeline = $derived(speechTimeline(chunks, rate));
+  const position = $derived(
+    `${formatSpeechTime(timeline[chunkIndex] ?? 0)} / ${formatSpeechTime(timeline[timeline.length - 1])}`
+  );
+  // cancel() still fires events for the old utterance, so each playback gets its own id.
+  let playback = 0;
   let copied = $state(false);
   let ready = $state(false);
 
@@ -44,37 +58,82 @@
     }
   }
 
-  function stopSpeech() {
+  function pauseSpeech() {
+    playback++;
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
       window.speechSynthesis.cancel();
     }
     isSpeaking = false;
   }
 
-  function toggleSpeech() {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-    if (isSpeaking) {
-      stopSpeech();
-      return;
-    }
+  function closePlayer() {
+    pauseSpeech();
+    chunks = [];
+    chunkIndex = 0;
+  }
 
-    const proseEl = document.getElementById('article-prose-body');
-    const deck = document.getElementById('article-deck')?.textContent || '';
-    const rawText = `${title}. ${deck} ${proseEl?.textContent || ''}`.replace(/\s+/g, ' ').trim();
-    if (!rawText) return;
-
+  function speakFrom(index: number) {
+    const id = ++playback;
     window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(rawText.slice(0, 4000));
+    chunkIndex = index;
+    isSpeaking = true;
+    const utterance = new SpeechSynthesisUtterance(chunks[index]);
     utterance.lang = lang === 'vi' ? 'vi-VN' : 'en-US';
-    utterance.rate = 1.02;
+    const voice = voices.find((item) => item.voiceURI === voiceURI);
+    if (voice) {
+      utterance.voice = voice;
+      utterance.lang = voice.lang;
+    }
+    utterance.rate = rate;
     utterance.onend = () => {
-      isSpeaking = false;
+      if (id !== playback) return;
+      if (index + 1 < chunks.length) speakFrom(index + 1);
+      else closePlayer();
     };
     utterance.onerror = () => {
-      isSpeaking = false;
+      if (id === playback) isSpeaking = false;
     };
-    isSpeaking = true;
     window.speechSynthesis.speak(utterance);
+  }
+
+  function toggleSpeech() {
+    if (isSpeaking) {
+      pauseSpeech();
+      return;
+    }
+    if (!chunks.length) {
+      const deck = document.getElementById('article-deck')?.innerText || '';
+      // innerText keeps block boundaries, so headings and paragraphs do not run together.
+      const prose = document.getElementById('article-prose-body')?.innerText || '';
+      chunks = splitSpeech(`${title}\n${deck}\n${prose}`, lang);
+    }
+    if (chunks.length) speakFrom(chunkIndex);
+  }
+
+  /** Move to a sentence; a paused player stays paused until Resume. */
+  function seekTo(index: number) {
+    if (isSpeaking) speakFrom(index);
+    else chunkIndex = index;
+  }
+
+  function loadSpeechSettings() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(SPEECH_KEY) || '{}');
+      if (typeof saved.voiceURI === 'string') voiceURI = saved.voiceURI;
+      if (SPEECH_RATES.includes(saved.rate)) rate = saved.rate;
+    } catch {
+      // Keep the defaults
+    }
+  }
+
+  /** Remember the choice and restart the current sentence with it. */
+  function applySpeechSettings() {
+    try {
+      localStorage.setItem(SPEECH_KEY, JSON.stringify({ voiceURI, rate }));
+    } catch {
+      // Ignore storage errors
+    }
+    if (isSpeaking) speakFrom(chunkIndex);
   }
 
   async function copyShareLink() {
@@ -91,8 +150,20 @@
 
   $effect(() => {
     syncBookmarkState();
-    canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window;
+    // A local copy, so this effect does not depend on the state it sets.
+    const supported = 'speechSynthesis' in window;
+    canSpeak = supported;
     ready = true;
+
+    // Browsers load the voice list in the background and announce it later.
+    const updateVoices = () => {
+      voices = voicesFor(window.speechSynthesis.getVoices(), lang);
+    };
+    if (supported) {
+      loadSpeechSettings();
+      updateVoices();
+      window.speechSynthesis.addEventListener?.('voiceschanged', updateVoices);
+    }
 
     const updateProgress = () => {
       const target = document.getElementById('article-prose-body');
@@ -105,7 +176,7 @@
     };
 
     const handleBeforeSwap = () => {
-      stopSpeech();
+      closePlayer();
     };
 
     updateProgress();
@@ -121,7 +192,8 @@
       window.removeEventListener('resize', updateProgress);
       observer.disconnect();
       document.removeEventListener('astro:before-swap', handleBeforeSwap);
-      stopSpeech();
+      if (supported) window.speechSynthesis.removeEventListener?.('voiceschanged', updateVoices);
+      closePlayer();
     };
   });
 </script>
@@ -143,14 +215,15 @@
     >
       {#if isSpeaking}
         <svg class="h-3 w-3" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
-          <rect x="3" y="3" width="10" height="10" />
+          <rect x="3" y="2" width="4" height="12" />
+          <rect x="9" y="2" width="4" height="12" />
         </svg>
-        <span>Stop</span>
+        <span>Pause</span>
       {:else}
         <svg class="h-3 w-3" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
           <polygon points="4,2 14,8 4,14" />
         </svg>
-        <span>Listen</span>
+        <span>{chunks.length ? 'Resume' : 'Listen'}</span>
       {/if}
     </button>
   {/if}
@@ -210,4 +283,55 @@
     </svg>
     <span>{isSaved ? 'Saved' : 'Save'}</span>
   </button>
+
+  {#if chunks.length}
+    <div role="group" aria-label="Audio player" class="flex w-full flex-wrap items-center gap-2">
+      <button type="button" aria-label="Back 15 seconds" onclick={() => seekTo(skipChunks(timeline, chunkIndex, -15))}
+        class="inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center border border-ink/20 bg-sheet px-2 font-semibold text-ink">−15s</button>
+      <input
+        type="range"
+        min="0"
+        max={chunks.length - 1}
+        value={chunkIndex}
+        oninput={(event) => seekTo(event.currentTarget.valueAsNumber)}
+        aria-label="Seek in audio"
+        aria-valuetext={position}
+        class="h-11 min-w-20 flex-1 cursor-pointer accent-print-accent"
+      />
+      <button type="button" aria-label="Forward 15 seconds" onclick={() => seekTo(skipChunks(timeline, chunkIndex, 15))}
+        class="inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center border border-ink/20 bg-sheet px-2 font-semibold text-ink">+15s</button>
+      <span class="tabular-nums text-ink" title="Estimated time">{position}</span>
+      <button type="button" aria-label="Close audio player" onclick={closePlayer}
+        class="inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center border border-ink/20 bg-sheet px-2 font-semibold text-ink">✕</button>
+      <div class="flex w-full flex-wrap items-center gap-x-4 gap-y-2 text-ink">
+        {#if voices.length}
+          <label class="flex min-w-0 items-center gap-2">
+            <span>Voice</span>
+            <select
+              value={voices.some((voice) => voice.voiceURI === voiceURI) ? voiceURI : ''}
+              onchange={(event) => { voiceURI = event.currentTarget.value; applySpeechSettings(); }}
+              class="h-11 cursor-pointer border border-ink/20 bg-sheet px-2 font-semibold text-ink min-w-0 max-w-64"
+            >
+              <option value="">Device default</option>
+              {#each voices as voice (voice.voiceURI)}
+                <option value={voice.voiceURI}>{voiceLabel(voice)}</option>
+              {/each}
+            </select>
+          </label>
+        {/if}
+        <label class="flex items-center gap-2">
+          <span>Speed</span>
+          <select
+            value={rate}
+            onchange={(event) => { rate = Number(event.currentTarget.value); applySpeechSettings(); }}
+            class="h-11 cursor-pointer border border-ink/20 bg-sheet px-2 font-semibold text-ink"
+          >
+            {#each SPEECH_RATES as option (option)}
+              <option value={option}>{option}×</option>
+            {/each}
+          </select>
+        </label>
+      </div>
+    </div>
+  {/if}
 </div>

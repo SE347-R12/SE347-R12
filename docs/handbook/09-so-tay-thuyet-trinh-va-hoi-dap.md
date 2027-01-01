@@ -34,7 +34,7 @@ Dùng khi giảng viên muốn xem nhanh toàn bộ trải nghiệm người dù
 - **Demo**: Mở `/demo` bật **Demo Overlay** (hoặc truy cập `?demo=1`), rồi bật **`X-Ray Islands`** trên thanh nổi góc dưới trái:
   - Ở `/`: Chỉ vào đảo Tím (**Three.js CinematicGlobe · render on demand · verified story locations**).
   - Bấm sang `/news`: Chỉ vào đảo Xanh dương (**React 19 `client:idle`** — đặt ngay đầu trang để mobile 390px lọc tin không cần cuộn xa) và đảo Xanh lá (**Server Island `server:defer`**). Thử bấm lọc chuyên mục, chuyển trang URL và lưu bài.
-  - Mở 1 bài viết `/article/astro-7-islands-architecture`: Chỉ vào đảo Cam (**Svelte 5 `client:visible`**), bấm **`Listen`** để nghe bài. Nút **Aa** trên header đổi theme và cỡ chữ trên các trang báo, gồm cả mục lục, bảng và đoạn mã trong bài.
+  - Mở 1 bài viết `/article/astro-7-islands-architecture`: Chỉ vào đảo Cam (**Svelte 5 `client:visible`**), bấm **`Listen`** để nghe bài, rồi kéo thanh tua hoặc bấm **−15s / +15s** để nghe lại hay bỏ qua một đoạn. Người nghe chọn được giọng đọc (danh sách do máy và trình duyệt cung cấp) và tốc độ từ 0.75× đến 2×; lựa chọn được nhớ cho lần sau. Cuối bài có khối **Share** (Facebook, X, Threads, LinkedIn) chỉ dùng link thường, không nạp script của mạng xã hội; nút **More apps** mở bảng chia sẻ của thiết bị. Nút **Aa** trên header đổi theme và cỡ chữ trên các trang báo, gồm cả mục lục, bảng và đoạn mã trong bài.
   - Lưu ý nhấn mạnh: *"Ở chế độ bạn đọc bình thường (`/news`), mọi thuật ngữ Dev/Astro đều được ẩn sạch sang `/demo` để người dùng cuối thấy đúng một tờ báo hoàn chỉnh."*
 
 ### Phần 3 (10:30 – 16:30) · Cú pháp `.astro`, SSG vs SSR, Crawler & Deploy Netlify

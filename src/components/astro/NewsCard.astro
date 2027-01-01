@@ -9,7 +9,6 @@ interface Props {
 
 const { article, compact = false } = Astro.props;
 const cat = getCategoryMeta(article.category);
-const coverImage = article.image || '/editorial-covers/fallback-news.svg';
 ---
 
 <article
@@ -29,13 +28,13 @@ const coverImage = article.image || '/editorial-covers/fallback-news.svg';
     <span class="shrink-0">{formatDateVi(article.publishedAt)}</span>
   </div>
 
-  <a
+  {article.image && <a
     href={`/article/${article.slug}`}
     data-fallback-label={article.title}
     class="news-image-frame block aspect-16/10 overflow-hidden border-b border-ink/15 bg-paper-panel"
   >
     <img
-      src={coverImage}
+      src={article.image}
       alt={article.title}
       width="640"
       height="400"
@@ -45,7 +44,7 @@ const coverImage = article.image || '/editorial-covers/fallback-news.svg';
       data-news-image
       class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
     />
-  </a>
+  </a>}
 
   <div class="flex flex-1 flex-col justify-between p-5">
     <div>
@@ -63,8 +62,8 @@ const coverImage = article.image || '/editorial-covers/fallback-news.svg';
       </h3>
 
       {
-        !compact && (
-          <p class="mt-2.5 line-clamp-3 text-sm leading-relaxed text-print-muted">{article.excerpt}</p>
+        (!compact || !article.image) && (
+          <p class:list={['mt-2.5 leading-relaxed text-print-muted', article.image ? 'line-clamp-3 text-sm' : 'line-clamp-8 text-base']}>{article.excerpt}</p>
         )
       }
     </div>

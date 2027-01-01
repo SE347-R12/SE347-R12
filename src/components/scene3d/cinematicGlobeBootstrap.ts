@@ -32,6 +32,9 @@ function showDispatch(root: HTMLElement, slug: string | null, animate = false) {
     const selected = button.dataset.story ? button.dataset.story === article.dataset.dispatch
       : (button.dataset.selectLocation ?? button.dataset.mapLocation) === index;
     button.setAttribute('aria-pressed', String(selected));
+    // A busy place has dozens of dispatches in one scrolling row; keep the current one visible.
+    const row = selected && button.closest<HTMLElement>('.story-switch');
+    if (row) row.scrollLeft = button.offsetLeft - row.offsetLeft - (row.clientWidth - button.offsetWidth) / 2;
   }
   if (animate) {
     if (panelChanged) replayAttribute(panel, 'data-panel-entering');

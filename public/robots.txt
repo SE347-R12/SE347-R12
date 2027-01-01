@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://astrapress-se347.netlify.app/sitemap-index.xml
+Sitemap: https://astrapressse347.netlify.app/sitemap-index.xml

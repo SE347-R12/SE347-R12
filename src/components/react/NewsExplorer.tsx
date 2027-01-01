@@ -464,13 +464,13 @@ export default function NewsExplorer({ articles }: Props) {
                     <span>{article.publishedLabel}</span>
                   </div>
 
-                  <a
+                  {article.image && <a
                     href={`/article/${article.slug}`}
                     data-fallback-label={article.title}
                     className="news-image-frame block aspect-16/10 overflow-hidden border-b border-ink/15 bg-paper-panel"
                   >
                     <img
-                      src={article.image || '/editorial-covers/fallback-news.svg'}
+                      src={article.image}
                       alt={article.title}
                       width={640}
                       height={400}
@@ -480,7 +480,7 @@ export default function NewsExplorer({ articles }: Props) {
                       data-news-image=""
                       className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                     />
-                  </a>
+                  </a>}
 
                   <div className="flex flex-1 flex-col justify-between p-4">
                     <div>
@@ -490,7 +490,7 @@ export default function NewsExplorer({ articles }: Props) {
                       <h3 className="font-editorial text-lg font-semibold leading-snug text-ink transition-colors group-hover:text-print-accent">
                         <a href={`/article/${article.slug}`}>{article.title}</a>
                       </h3>
-                      <p className="mt-2 line-clamp-2 text-xs leading-relaxed text-print-muted">
+                      <p className={`mt-2 leading-relaxed text-print-muted ${article.image ? 'line-clamp-2 text-xs' : 'line-clamp-8 text-base'}`}>
                         {article.excerpt}
                       </p>
                     </div>

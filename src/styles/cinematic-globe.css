@@ -310,7 +310,7 @@
 .cinematic-globe .location-selector button { min-height: 44px; font-size: 13px; }
 .cinematic-globe .location-count { align-self: center; flex: none; color: var(--paper); font-size: 11px; white-space: nowrap; }
 .cinematic-globe :is(.location-selector,.story-switch) button[aria-pressed="true"] { color: var(--signal); text-decoration: underline; text-underline-offset: 6px; }
-.cinematic-globe .story-switch { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 4px; }
+.cinematic-globe .story-switch { display: flex; gap: 14px; margin-top: 4px; max-width: min(100%, 400px); overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: #eff4fa55 transparent; }
 .cinematic-globe .globe-credits, .cinematic-globe details { padding: 8px 5%; margin: 0; }
 .cinematic-globe .country-reports { border-bottom: 1px solid #eff4fa24; font-size: 12px; }
 .cinematic-globe .country-reports summary { display: flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; list-style: none; }

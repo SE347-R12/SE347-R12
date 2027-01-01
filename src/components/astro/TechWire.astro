@@ -1,23 +1,20 @@
 ---
-import articles from '../../data/articles.json';
-import metadata from '../../data/article-metadata.json';
+export interface WireStory {
+  title: string;
+  url: string;
+  meta: string;
+}
 
 interface Props {
-  liveStories?: { title: string; url: string; meta: string }[];
+  /** Readable newsroom stories, shown until (or instead of) the live feed. */
+  archive: WireStory[];
+  liveStories?: WireStory[];
   fetchedAt?: string;
 }
 
-const { liveStories, fetchedAt } = Astro.props;
+const { archive, liveStories, fetchedAt } = Astro.props;
 const isLive = Boolean(liveStories?.length);
-const overrides: Record<string, { category?: string; location?: unknown }> = metadata;
-const stories = liveStories?.length ? liveStories : articles
-  .filter(article => (overrides[article.slug]?.category ?? article.category) === 'technology')
-  .slice(0, 3)
-  .map(article => ({
-    title: article.title,
-    url: `/article/${article.slug}`,
-    meta: article.source,
-  }));
+const stories = liveStories?.length ? liveStories : archive;
 ---
 {stories.length > 0 && (
   <section

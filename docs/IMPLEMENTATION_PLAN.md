@@ -1,7 +1,7 @@
 # Kế hoạch Triển khai & Kịch bản Bảo vệ — AstraPress (`SE347-R12`)
 
 - **Repository**: `https://github.com/SE347-R12/SE347-R12`
-- **Live Production (Netlify)**: `https://astrapress-se347.netlify.app`
+- **Live Production (Netlify)**: `https://astrapressse347.netlify.app`
 - **Netlify Project Dashboard**: `https://app.netlify.com/projects/astrapress-se347`
 - **Core Stack**: Astro 7 (`output: 'static'` + adapter Netlify mặc định hoặc Node.js cho container), Tailwind CSS v4, Three.js + GSAP + Lenis, React 19, Svelte 5, Pagefind, GitHub Actions
 

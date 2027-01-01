@@ -9,7 +9,7 @@ export async function GET(context: APIContext) {
     title: 'AstraPress · Interactive Global Digital Edition',
     description:
       'Technology, world affairs, science, Vietnam coverage, and interactive engineering features from AstraPress.',
-    site: context.site || 'https://astrapress-se347.netlify.app',
+    site: context.site || 'https://astrapressse347.netlify.app',
     items: articles.slice(0, 30).map((article) => ({
       title: article.title,
       pubDate: article.publishedAt,

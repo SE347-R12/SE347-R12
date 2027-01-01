@@ -1,3 +1,4 @@
+import { keepVideoEmbeds, parseVideoEmbed } from '../src/lib/videoEmbeds.mjs';
 import crypto from 'node:crypto';
 import { Readability } from '@mozilla/readability';
 import { parseHTML } from 'linkedom';
@@ -89,10 +90,9 @@ export function stripHtml(html = '') {
 }
 
 export function sanitizeHtml(html = '') {
-  return html
+  return keepVideoEmbeds(html)
     .replace(/<script\b[^<]*(?:(?!<\/script>)<[^<]*)*<\/script>/gi, '')
     .replace(/<style\b[^<]*(?:(?!<\/style>)<[^<]*)*<\/style>/gi, '')
-    .replace(/<iframe\b[^<]*(?:(?!<\/iframe>)<[^<]*)*<\/iframe>/gi, '')
     .replace(/<(object|embed|form|input|button)\b[^>]*>.*?<\/\1>/gis, '')
     .replace(/<(object|embed|input)\b[^>]*\/?>/gi, '')
     .replace(/\son\w+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, '')
@@ -240,6 +240,54 @@ export function pickLargestSrcsetUrl(srcsetAttr = '') {
   return bestUrl;
 }
 
+/**
+ * BBC puts each picture in a wrapper beside the text blocks, and Readability drops those wrappers.
+ * Rebuild the pictures as plain figures right after the paragraph they follow.
+ */
+function inlineBbcFigures(document, pageUrl) {
+  if (!/(^|\.)bbc\.(co\.uk|com)$/.test(new URL(pageUrl).hostname)) return;
+  const article = document.querySelector('article');
+  if (!article) return;
+  const label = (element) =>
+    (element?.textContent ?? '').replace(/\s+/g, ' ').replace(/^\s*Image (source|caption),\s*/i, '').trim();
+  const leading = [];
+  let anchor = null;
+  for (const node of [...article.querySelectorAll('p, h2, ul, ol, figure')]) {
+    if (node.localName !== 'figure') {
+      if (node.closest('figure')) continue;
+      if (!anchor && node.localName !== 'p') continue;
+      anchor = node;
+      if (node.localName === 'p') while (leading.length) node.before(leading.shift());
+      continue;
+    }
+    const img = node.querySelector('img');
+    if (!img || /banner image/i.test(img.getAttribute('alt') || '')) {
+      node.remove();
+      continue;
+    }
+    const credit = label(node.querySelector('span[role="text"]'));
+    const caption = label(node.querySelector('figcaption'));
+    const figure = document.createElement('figure');
+    const picture = document.createElement('img');
+    for (const name of ['src', 'alt', 'width', 'height']) {
+      if (img.getAttribute(name)) picture.setAttribute(name, img.getAttribute(name));
+    }
+    figure.append(picture);
+    if (caption || credit) {
+      const line = document.createElement('figcaption');
+      line.textContent = caption && credit ? `${caption} (${credit})` : caption || credit;
+      figure.append(line);
+    }
+    node.remove();
+    if (anchor) {
+      anchor.after(figure);
+      anchor = figure;
+    } else {
+      leading.push(figure);
+    }
+  }
+}
+
 export function extractReadableArticle(rawHtml, pageUrl) {
   if (!rawHtml || typeof rawHtml !== 'string') return null;
   try {
@@ -253,11 +301,12 @@ export function extractReadableArticle(rawHtml, pageUrl) {
     const resolvedOg = safeHttpUrl(metaOg, pageUrl);
     const ogImage = resolvedOg ? upgradeImageUrl(resolvedOg) : null;
 
+    inlineBbcFigures(document, pageUrl);
+
     const noisySelectors = [
       'script',
       'style',
       'noscript',
-      'iframe',
       '.box-tinlienquan',
       '.box_brief_info',
       '.related-news',
@@ -272,6 +321,12 @@ export function extractReadableArticle(rawHtml, pageUrl) {
         }
       });
     }
+
+    document.querySelectorAll('iframe').forEach((frame) => {
+      const src = [frame.getAttribute('src'), frame.getAttribute('data-src')].find((url) => url && parseVideoEmbed(url));
+      if (src) frame.setAttribute('src', src);
+      else frame.remove();
+    });
 
     let leadImage = null;
     document.querySelectorAll('img').forEach((img) => {
@@ -378,12 +433,17 @@ export async function mapWithConcurrency(items, concurrency, worker) {
   return results;
 }
 
+/** Stories stay in the newsroom this long after leaving their feed (same window as the globe). */
+export const RETENTION_DAYS = 14;
+/** Safety limit only: two weeks of readable stories is normally below this. */
+export const MAX_ARTICLES = 1200;
+
 const CATEGORY_LIST = ['technology', 'world', 'science', 'vietnam', 'culture'];
 
 export function mergeAndBalanceArticles(
   freshValidated,
   previousList = [],
-  cap = 180,
+  cap = MAX_ARTICLES,
   maxVi = 108
 ) {
   const seenUrls = new Set();
@@ -401,9 +461,11 @@ export function mergeAndBalanceArticles(
   }
 
   const freshSources = new Set(merged.map((item) => item.source));
+  const oldest = Date.now() - RETENTION_DAYS * 86_400_000;
   if (Array.isArray(previousList)) {
     for (const prev of previousList) {
-      if (freshSources.has(prev?.source)) continue;
+      // A source that failed this time keeps its stories; a healthy one lets them age out.
+      if (freshSources.has(prev?.source) && !(Date.parse(prev.publishedAt) >= oldest)) continue;
       const parsed = ArticleSchema.safeParse(prev);
       if (!parsed.success) continue;
       if (seenUrls.has(parsed.data.originalUrl) || seenSlugs.has(parsed.data.slug)) continue;

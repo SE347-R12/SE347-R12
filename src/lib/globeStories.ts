@@ -8,6 +8,7 @@ export interface GlobeStory {
   source: string;
   publishedAt: string;
   readingTime: number;
+  /** Empty when the story has no picture readers can load. */
   cover: string;
   evidence: StoryLocation['evidence'];
 }
@@ -36,7 +37,7 @@ export function buildGlobeLocations(articles: UnifiedArticle[], covers: Record<s
     group.stories.push({
       slug: article.slug, title: article.title, excerpt: article.excerpt, source: article.source,
       publishedAt: article.publishedAt.toISOString(), readingTime: article.readingTime,
-      cover: covers[article.slug] || article.image || '/editorial-covers/fallback-news.svg',
+      cover: covers[article.slug] || article.image || '',
       evidence: location.evidence,
     });
   }

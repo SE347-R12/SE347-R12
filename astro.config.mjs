@@ -8,7 +8,7 @@ import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  site: 'https://astrapress-se347.netlify.app',
+  site: 'https://astrapressse347.netlify.app',
   output: 'static',
   adapter: process.env.DEPLOY_TARGET === 'node' ? node({ mode: 'standalone' }) : netlify(),
   integrations: [react(), svelte(), mdx(), sitemap({ filter: (page) => !new URL(page).pathname.startsWith('/globe-lab') })],

@@ -7,7 +7,7 @@ readTime: 6
 audience: "Người mới hoàn toàn (0 nền tảng code)"
 ---
 
-Khi mới mở `https://astrapress-se347.netlify.app/`, bạn sẽ thấy **trang nhất World Edition với quả địa cầu Trái Đất điện ảnh (`CinematicGlobe`)** trên nền sân khấu tối `#080f16` nối trực tiếp xuống phần báo nền giấy `#F3F0E8` (*Elsewhere in the edition* gồm 1 bài dẫn lớn, 2 bài phụ và dải *In brief*). Ngay khung hình đầu tiên, cột trái đã hiển thị sẵn bản tin thực tại **Tokyo** (tiêu đề, ảnh đại diện và nút `Read dispatch ↗` dựng trực tiếp từ HTML tĩnh), còn bên phải là Trái Đất xoay mượt với đường dẫn mảnh nối từ điểm pin sang ảnh bài báo. Người đọc có thể xoay quả cầu hoặc chọn địa điểm khác (Stockholm, Hà Nội, TP.HCM, Phú Quốc, Kyoto, Fortaleza…) để quả cầu tự xoay mượt tới điểm đó, đồng bộ URL `?dispatch=` và mở trang đọc với chuyển cảnh mờ ngắn.
+Khi mới mở `https://astrapressse347.netlify.app/`, bạn sẽ thấy **trang nhất World Edition với quả địa cầu Trái Đất điện ảnh (`CinematicGlobe`)** trên nền sân khấu tối `#080f16` nối trực tiếp xuống phần báo nền giấy `#F3F0E8` (*Elsewhere in the edition* gồm 1 bài dẫn lớn, 2 bài phụ và dải *In brief*). Ngay khung hình đầu tiên, cột trái đã hiển thị sẵn bản tin thực tại **Tokyo** (tiêu đề, ảnh đại diện và nút `Read dispatch ↗` dựng trực tiếp từ HTML tĩnh), còn bên phải là Trái Đất xoay mượt với đường dẫn mảnh nối từ điểm pin sang ảnh bài báo. Người đọc có thể xoay quả cầu hoặc chọn địa điểm khác (Stockholm, Hà Nội, TP.HCM, Phú Quốc, Kyoto, Fortaleza…) để quả cầu tự xoay mượt tới điểm đó, đồng bộ URL `?dispatch=` và mở trang đọc với chuyển cảnh mờ ngắn.
 
 ---
 

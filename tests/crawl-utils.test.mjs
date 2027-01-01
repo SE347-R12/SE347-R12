@@ -36,6 +36,37 @@ describe('crawl-utils', () => {
     expect(clean).toContain('<p>Tin tức</p>');
   });
 
+  it('keeps YouTube and Vimeo players but no other frame', () => {
+    const short = sanitizeHtml('<p>Clip</p><iframe onload="x()" src="https://www.youtube.com/embed/DGcKxmzCi4o?autoplay=1" width="315" height="560"></iframe>');
+    expect(short).toContain('src="https://www.youtube-nocookie.com/embed/DGcKxmzCi4o"');
+    expect(short).toContain('height="560"');
+    expect(short).not.toMatch(/onload|autoplay/);
+    expect(sanitizeHtml(short)).toBe(short);
+    expect(sanitizeHtml('<iframe src="https://player.vimeo.com/video/76979871"></iframe>')).toContain('player.vimeo.com/video/76979871');
+    for (const src of ['https://youtube.com.evil.test/embed/DGcKxmzCi4o', 'https://www.youtube.com/redirect?q=x', 'javascript:alert(1)', 'https://ads.test/']) {
+      expect(sanitizeHtml(`<iframe src="${src}"></iframe>`)).toBe('');
+    }
+  });
+
+  it('keeps BBC pictures in place with a plain caption', () => {
+    const text = n => `<div data-x><p>Paragraph ${n}. ${'The ranch lies south of Santa Fe, and officials want answers. '.repeat(5)}</p></div>`;
+    const figure = (id, caption) => `<div class="wrap"><figure><div><span><picture><source srcset="x.webp"><img alt="${id}" src="https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/${id}.jpg" width="1024" height="576"></picture></span><span role="text"><span>Image source, </span>Reuters</span></div>${caption}</figure></div>`;
+    const page = `<html><body><article><h1>Story</h1>${figure('cover', '')}${text(1)}${figure('map', '<figcaption><span>Image caption, </span><div><p>The ranch in 2019</p></div></figcaption>')}${text(2)}${figure('Your Voice banner image', '')}${text(3)}</article></body></html>`;
+    const { bodyHtml } = extractReadableArticle(page, 'https://www.bbc.co.uk/news/articles/x');
+    expect(bodyHtml.match(/<img/g)).toHaveLength(2);
+    expect(bodyHtml).toContain('<figcaption>The ranch in 2019 (Reuters)</figcaption>');
+    const order = ['cover.jpg', 'Paragraph 1', 'map.jpg', 'Paragraph 2', 'Paragraph 3'].map(item => bodyHtml.indexOf(item));
+    expect(order.every((at, i) => at >= 0 && (i === 0 || at > order[i - 1]))).toBe(true);
+  });
+
+  it('keeps a lazy-loaded video when extracting a full page', () => {
+    const paragraph = `<p>${'The station is busy before the holidays, and every bus is full. '.repeat(6)}</p>`;
+    const page = `<html><body><article><h1>Story</h1>${paragraph}${paragraph}<div><iframe data-src="https://www.youtube.com/embed/DGcKxmzCi4o"></iframe></div><iframe src="https://ads.test/"></iframe>${paragraph}</article></body></html>`;
+    const { bodyHtml } = extractReadableArticle(page, 'https://news.test/story');
+    expect(bodyHtml.match(/<iframe/g)).toHaveLength(1);
+    expect(bodyHtml).toContain('youtube-nocookie.com/embed/DGcKxmzCi4o');
+  });
+
   it('extracts full readable article HTML, promotes lazy data-src images, and strips noisy blocks', () => {
     const sampleHtml = `
       <!doctype html>
@@ -148,7 +179,7 @@ describe('crawl-utils', () => {
     expect(result.filter((a) => a.featured).length).toBeLessThanOrEqual(4);
   });
 
-  it('replaces successful source feeds independently of the separate globe archive', () => {
+  it('keeps stories that left a healthy feed for the retention window, then lets them expire', () => {
     const story = (slug, ageInDays, location) => ({
       id: slug, slug, title: `Dispatch ${slug}`, excerpt: 'Reporting excerpt',
       bodyHtml: '<p>Reporting excerpt</p>', hasFullContent: true, category: 'world',
@@ -161,9 +192,9 @@ describe('crawl-utils', () => {
       evidence: { text: 'Reporting from Tokyo', sourceUrl: 'https://example.com/tokyo' },
     };
     const actual = mergeAndBalanceArticles([story('fresh', 0)], [
-      story('located', 2, location), story('expired', 8, location), story('no-place', 1),
+      story('located', 2, location), story('expired', 15, location), story('no-place', 13), story('fresh', 3),
     ], 5);
-    expect(actual.map(item => item.slug)).toEqual(['fresh']);
+    expect(actual.map(item => item.slug)).toEqual(['fresh', 'located', 'no-place']);
   });
 
   it('upgrades low-res BBC, Tuoi Tre, and DEV.to image URLs while preserving signed CDN URLs', () => {

@@ -1,8 +1,12 @@
 import { parseHTML } from 'linkedom';
 import type { UnifiedArticle } from './news';
-import { findPublisherPreviewLink } from './articleAvailability.mjs';
+import { removeBlockedImages } from './articleImages.mjs';
+import { tidyMarkup } from './storyCleanup.mjs';
+import { simplifyEmbeds } from './storyEmbeds.mjs';
+import { prepareVideos } from './videoEmbeds.mjs';
+import { findPublisherPreviewLink, removePublisherWidgets } from './articleAvailability.mjs';
 
-type Story = Pick<UnifiedArticle, 'slug' | 'excerpt' | 'image' | 'bodyHtml'>;
+type Story = Pick<UnifiedArticle, 'slug' | 'excerpt' | 'image' | 'bodyHtml' | 'originalUrl' | 'title'>;
 const normalize = (text: string) => text.replace(/\s+/g, ' ').trim();
 
 // The publisher serves this same archive photograph under two different filenames.
@@ -15,7 +19,8 @@ function photoIdentity(src: string) {
     const path = canonical.split('?')[0];
     return path === stockholmPhoto ? stockholmCover : path;
   }
-  return src;
+  // BBC serves the cover and the same photo in the story from different size folders.
+  return src.match(/^https:\/\/ichef\.bbci\.co\.uk\/.+?\/(cpsprodpb\/.+)$/)?.[1] ?? src;
 }
 
 /** Transform the sanitized wire copy at build time, leaving the archive unchanged. */
@@ -24,7 +29,10 @@ export function prepareArticleBody(story: Story) {
   if (!html) return { html, captionHtml: '' };
   const { document } = parseHTML(`<html><body>${html}</body></html>`);
   const body = document.body;
-  let changed = false;
+  let changed = removePublisherWidgets(body);
+  if (simplifyEmbeds(body, story.originalUrl)) changed = true;
+  if (removeBlockedImages(body)) changed = true;
+  if (prepareVideos(body)) changed = true;
   let captionHtml = '';
   const publisherLink = findPublisherPreviewLink(body);
   if (publisherLink) {
@@ -37,7 +45,7 @@ export function prepareArticleBody(story: Story) {
     changed = true;
   }
   const intro = body.querySelector('p');
-  if (intro && !intro.closest('table, figure, blockquote') && !intro.querySelector('img, video, audio')
+  if (intro && !intro.closest('table, figure, blockquote') && !intro.querySelector('img, video, audio, iframe')
     && normalize(intro.textContent) === normalize(story.excerpt) && story.excerpt.trim()) {
     intro.remove();
     changed = true;
@@ -60,5 +68,6 @@ export function prepareArticleBody(story: Story) {
       }
     }
   }
+  if (tidyMarkup(body, story.title)) changed = true;
   return { html: changed ? body.innerHTML : html, captionHtml };
 }

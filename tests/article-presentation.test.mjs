@@ -1,8 +1,55 @@
 import { describe, expect, it } from 'vitest';
 import { prepareArticleBody } from '../src/lib/articlePresentation';
-import { isPublisherPreview } from '../src/lib/articleAvailability.mjs';
+import { isPublisherPreview, isReadableInFull } from '../src/lib/articleAvailability.mjs';
+
+import { pickCoverImage } from '../src/lib/articleImages.mjs';
+
+const longCopy = `<p>${'Reporting readers can finish here. '.repeat(20)}</p>`;
+
+describe('newsroom availability rule', () => {
+  it('accepts a complete story and rejects anything the crawler could not read in full', () => {
+    expect(isReadableInFull({ hasFullContent: true, bodyHtml: longCopy })).toBe(true);
+    expect(isReadableInFull({ hasFullContent: false, bodyHtml: longCopy })).toBe(false);
+    expect(isReadableInFull({ hasFullContent: true, bodyHtml: '<p>Just a summary.</p>' })).toBe(false);
+  });
+
+  it('rejects a long Ars Technica teaser even when it is flagged as full content', () => {
+    const teaser = `${longCopy}<p><a href="/story">Read full article</a></p>\n<p><a href="/story#comments">Comments</a></p>`;
+    expect(isPublisherPreview(teaser)).toBe(true);
+    expect(isReadableInFull({ hasFullContent: true, bodyHtml: teaser })).toBe(false);
+  });
+
+  it('does not count player markup or boilerplate as reporting', () => {
+    const player = `<div id="headlineaudio">${longCopy}</div><p>A one-line audio blurb.</p>`;
+    expect(isReadableInFull({ hasFullContent: true, bodyHtml: player })).toBe(false);
+  });
+});
+
+describe('pictures readers in Vietnam can load', () => {
+  const blocked = 'https://npr.brightspotcdn.com/dims3/a.webp';
+
+  it('keeps a working cover, otherwise borrows one from the story', () => {
+    const bodyHtml = `<img src="${blocked}"><img width="32" src="https://a.test/icon.png"><img src="https://a.test/photo.jpg?w=1&#038;h=2">`;
+    expect(pickCoverImage({ image: 'https://a.test/cover.jpg', bodyHtml })).toBe('https://a.test/cover.jpg');
+    expect(pickCoverImage({ image: null, bodyHtml })).toBe('https://a.test/photo.jpg?w=1&h=2');
+    expect(pickCoverImage({ image: 'https://www.youtube.com/embed/x', bodyHtml: '<p>Text</p>' })).toBeNull();
+  });
+
+  it('drops a blocked picture with its credit but never the reporting around it', () => {
+    const photo = `<div><picture><img src="${blocked}"></picture><p><span aria-label="Image credit">A. B./NPR</span></p></div>`;
+    expect(prepareArticleBody({ excerpt: 'S', image: null, bodyHtml: `${photo}${longCopy}` }).html).toBe(longCopy);
+    const mixed = `<div>${photo}${longCopy}${longCopy}<img src="${blocked}"></div>`;
+    expect(prepareArticleBody({ excerpt: 'S', image: null, bodyHtml: mixed }).html).toBe(`<div>${longCopy}${longCopy}</div>`);
+  });
+});
 
 describe('reader presentation', () => {
+  it('removes the publisher share panel and its unsized icons', () => {
+    const html = `${longCopy}<div class="wp-block-nasa-blocks-credits-and-details"><h2>Share</h2><ul class="social-icons"><li><a href="/x"><svg viewBox="0 0 1200 1227"></svg></a></li></ul></div><p>Contact <a href="/more">us</a><svg></svg></p>`;
+    expect(prepareArticleBody({ excerpt: 'A summary', bodyHtml: html, image: null }).html)
+      .toBe(`${longCopy}<p>Contact <a href="/more">us</a></p>`);
+  });
+
   it('detects a publisher teaser and removes its extra call to action from the body', () => {
     const html = '<p>The preview ends here …</p><p><a href="/source">Read the full story at The Verge.</a></p>';
     expect(isPublisherPreview(html)).toBe(true);

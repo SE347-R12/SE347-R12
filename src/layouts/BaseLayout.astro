@@ -25,16 +25,17 @@ interface Props {
 const {
   title,
   description = 'AstraPress — Digital newsroom and interactive 3D global edition covering technology, world affairs, science, Vietnam, and culture.',
-  image = '/editorial-covers/islands-arch.svg',
+  image = '/og-default.png',
   transparentHeader = false,
   fullBleed = false,
   activeCategory,
 } = Astro.props;
 
 const pathname = Astro.url.pathname;
-const siteOrigin = Astro.site?.toString().replace(/\/$/, '') || 'https://astrapress-se347.netlify.app';
+const siteOrigin = Astro.site?.toString().replace(/\/$/, '') || 'https://astrapressse347.netlify.app';
 const canonicalUrl = new URL(pathname, siteOrigin).toString();
-const ogImageUrl = image.startsWith('http') ? image : new URL(image, siteOrigin).toString();
+// LinkedIn and Facebook do not render SVG previews.
+const ogImageUrl = new URL(image.endsWith('.svg') ? '/og-default.png' : image, siteOrigin).toString();
 
 const updatedTimestamp = crawlMeta?.lastCrawledAt
   ? new Intl.DateTimeFormat('en-US', {

@@ -56,9 +56,9 @@ const date = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', 
           <h2><a href={`/article/${story.slug}`}>{story.title}</a></h2>
           <a class="read-dispatch" href={`/article/${story.slug}`}>Read dispatch <span aria-hidden="true">↗</span></a>
           <figure>
-            <a class="dispatch-image news-image-frame" data-fallback-label={story.title} href={`/article/${story.slug}`} aria-label={`Read ${story.title}`}>
+            {story.cover && <a class="dispatch-image news-image-frame" data-fallback-label={story.title} href={`/article/${story.slug}`} aria-label={`Read ${story.title}`}>
               <img src={story.cover} alt="" width="640" height="320" referrerpolicy="no-referrer" data-news-image loading={index === initial && !storyIndex ? 'eager' : 'lazy'} />
-            </a>
+            </a>}
             <figcaption>{story.source} · <time datetime={story.publishedAt}>{date.format(new Date(story.publishedAt))}</time> · {story.readingTime} min read</figcaption>
           </figure>
         </article>)}

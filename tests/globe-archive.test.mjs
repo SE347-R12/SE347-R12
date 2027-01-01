@@ -36,3 +36,18 @@ it('retains located articles outside the feed for fourteen days and keeps new ve
   expect(result[0].title).toBe(fresh.title);
   expect(result.every(item => item.bodyHtml && item.location?.evidence.sourceUrl)).toBe(true);
 });
+
+it('locates a story from its lead only when the city is unambiguous', () => {
+  const lead = (title, text) => locateStory({
+    title, excerpt: 'Summary.', originalUrl: 'https://example.com',
+    bodyHtml: `<p>${text}</p><p>${'Further reporting without any place name follows here. '.repeat(2)}</p>`,
+  });
+  const text = 'The minister resigned. Crowds gathered in Hanoi on Friday as officials promised a full review.';
+  expect(lead('Crowds gather after resignation', text)).toMatchObject({
+    label: 'Hanoi', precision: 'city', evidence: { text: 'Crowds gathered in Hanoi on Friday as officials promised a full review.' },
+  });
+  expect(lead('Vietnam minister resigns', text)).toMatchObject({ label: 'Hanoi', precision: 'city' });
+  expect(lead('Brazil braces for heavy rain', text)).toMatchObject({ countryCode: 'BR', precision: 'country' });
+  expect(lead('Crowds gather', 'Hanoi officials promised a full review of the case after the minister resigned on Friday.')).toBeNull();
+  expect(lead('Crowds gather', 'Crowds gathered in Hanoi and in Tokyo on Friday as officials promised a full review.')).toBeNull();
+});

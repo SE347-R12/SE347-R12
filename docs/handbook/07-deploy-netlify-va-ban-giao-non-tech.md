@@ -36,7 +36,7 @@ Nếu máy tính cá nhân của bạn là **bàn viết nháp**, thì **Deploy 
 
 ## 3. Làm sao nối Netlify tự build lại mỗi khi GitHub có code/tin mới? (Chỉ 1 lần, 15 giây)
 
-Hiện tại website đã sống tại `https://astrapress-se347.netlify.app`. Để mỗi lần Robot `Crawl News Data` đẩy tin mới lên GitHub thì Netlify tự động build lại bản mới:
+Hiện tại website đã sống tại `https://astrapressse347.netlify.app`. Để mỗi lần Robot `Crawl News Data` đẩy tin mới lên GitHub thì Netlify tự động build lại bản mới:
 
 1. Mở trang cấu hình của project: `https://app.netlify.com/projects/astrapress-se347/configuration/deploys`
 2. Nhấn **Link repository → GitHub → chọn `SE347-R12/SE347-R12`** (nhánh `main`, Build command `pnpm run build`, Publish directory `dist`).

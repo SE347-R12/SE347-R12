@@ -2,6 +2,8 @@
 import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import NewsCard from '../../components/astro/NewsCard.astro';
+import ImageViewer from '../../components/astro/ImageViewer.astro';
+import ShareLinks from '../../components/astro/ShareLinks.astro';
 import ReadingToolbar from '../../components/svelte/ReadingToolbar.svelte';
 import covers from '../../data/covers-3d-manifest.json';
 import { prepareArticleBody } from '../../lib/articlePresentation';
@@ -36,7 +38,7 @@ const author = article.author.trim();
 const credit = author && author.toLowerCase() !== article.source.trim().toLowerCase()
   ? `${author} · ${article.source}`
   : article.source;
-const coverImage = (covers as Record<string, string>)[article.slug] || article.image || '/editorial-covers/fallback-news.svg';
+const coverImage = (covers as Record<string, string>)[article.slug] || article.image;
 const { html, captionHtml } = prepareArticleBody(article);
 
 const renderedEditorial = article.editorialEntry ? await render(article.editorialEntry) : null;
@@ -46,7 +48,7 @@ const tocHeadings = renderedEditorial
   : [];
 ---
 
-<BaseLayout title={article.title} description={article.excerpt} image={coverImage} activeCategory={category.slug} fullBleed={true}>
+<BaseLayout title={article.title} description={article.excerpt} image={coverImage ?? undefined} activeCategory={category.slug} fullBleed={true}>
   <div slot="reading-progress" class="reading-progress" data-reading-progress aria-hidden="true"><span></span></div>
   <div id="article-reading-surface" class="reading-surface py-6 sm:py-9">
     <div class="mx-auto max-w-4xl px-4 sm:px-6">
@@ -92,7 +94,7 @@ const tocHeadings = renderedEditorial
           </div>
         </header>
 
-        <figure class="mt-4 mb-4 sm:mt-5">
+        {coverImage && <figure class="mt-4 mb-4 sm:mt-5">
           <div data-fallback-label={article.title}
             class="news-image-frame aspect-16/9 max-h-[26rem] w-full overflow-hidden border border-[var(--reading-border)] bg-[var(--reading-panel)]">
           <img
@@ -102,11 +104,12 @@ const tocHeadings = renderedEditorial
             height="675"
             referrerpolicy="no-referrer"
             data-news-image
+            data-cover-image
             class="h-full w-full object-cover"
           />
           </div>
           {captionHtml && <figcaption class="reading-muted mt-2 text-sm leading-relaxed" set:html={captionHtml} />}
-        </figure>
+        </figure>}
 
         {
           tocHeadings.length > 0 && (
@@ -130,9 +133,11 @@ const tocHeadings = renderedEditorial
           )
         }
 
-        <div id="article-prose-body" class="article-prose mx-auto">
+        <div id="article-prose-body" class:list={['article-prose mx-auto', !coverImage && 'mt-8']}>
           {EditorialContent ? <EditorialContent /> : <div set:html={html} />}
         </div>
+
+        <ShareLinks title={article.title} />
 
         {
           article.originalUrl && (
@@ -187,4 +192,5 @@ const tocHeadings = renderedEditorial
     )
   }
 
+  <ImageViewer />
 </BaseLayout>

@@ -1,11 +1,11 @@
 ---
-import TechWire from '../astro/TechWire.astro';
+import TechWire, { type WireStory } from '../astro/TechWire.astro';
 
-interface LiveStory {
-  title: string;
-  url: string;
-  meta: string;
+interface Props {
+  archive: WireStory[];
 }
+
+const { archive } = Astro.props;
 
 const serverRenderedAt =
   new Intl.DateTimeFormat('en-US', {
@@ -16,7 +16,7 @@ const serverRenderedAt =
     hour12: false,
   }).format(new Date()) + ' UTC';
 
-let stories: LiveStory[] = [];
+let stories: WireStory[] = [];
 
 try {
   const idsRes = await fetch('https://hacker-news.firebaseio.com/v0/topstories.json', {
@@ -52,4 +52,4 @@ try {
 }
 ---
 
-<TechWire liveStories={stories} fetchedAt={serverRenderedAt} />
+<TechWire archive={archive} liveStories={stories} fetchedAt={serverRenderedAt} />

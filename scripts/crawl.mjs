@@ -3,6 +3,7 @@ import path from 'node:path';
 import Parser from 'rss-parser';
 import {
   ArticleSchema,
+  MAX_ARTICLES,
   escapeHtml,
   estimateReadingTime,
   extractImageFromRssItem,
@@ -20,7 +21,8 @@ import { cache3DCovers } from './cache-3d-covers.mjs';
 import { loadArticleMetadata } from './editorial-metadata.mjs';
 import { enrichGlobeStory, updateGlobeArchive } from './globe-archive.mjs';
 import { httpGetJson, httpGetText } from './http-client.mjs';
-import { isPublisherPreview } from '../src/lib/articleAvailability.mjs';
+import { isViewableImage } from '../src/lib/articleImages.mjs';
+import { isPublisherPreview, isReadableInFull } from '../src/lib/articleAvailability.mjs';
 
 const ROOT_DIR = process.cwd();
 const DATA_DIR = path.join(ROOT_DIR, 'src', 'data');
@@ -114,7 +116,7 @@ async function crawlRssFeed({
         if (extracted && !isPublisherPreview(extracted.bodyHtml)) {
           bodyHtml = extracted.bodyHtml;
           hasFullContent = true;
-          if (extracted.ogImage) {
+          if (extracted.ogImage && (!image || isViewableImage(extracted.ogImage))) {
             image = extracted.ogImage;
           } else if (!image && extracted.leadImage) {
             image = extracted.leadImage;
@@ -418,7 +420,6 @@ async function run() {
           category: 'technology',
           sourceLang: 'en',
           limit: 10,
-          extractFullPage: false,
         }),
     },
 
@@ -432,7 +433,6 @@ async function run() {
           category: 'world',
           sourceLang: 'en',
           limit: 12,
-          extractFullPage: false,
         }),
     },
     {
@@ -444,7 +444,6 @@ async function run() {
           category: 'world',
           sourceLang: 'en',
           limit: 10,
-          extractFullPage: false,
         }),
     },
     {
@@ -467,7 +466,6 @@ async function run() {
           category: 'world',
           sourceLang: 'en',
           limit: 12,
-          extractFullPage: false,
         }),
     },
     {
@@ -516,7 +514,6 @@ async function run() {
           category: 'science',
           sourceLang: 'en',
           limit: 10,
-          extractFullPage: false,
         }),
     },
     {
@@ -552,7 +549,6 @@ async function run() {
           category: 'science',
           sourceLang: 'en',
           limit: 8,
-          extractFullPage: false,
         }),
     },
 
@@ -577,7 +573,6 @@ async function run() {
           category: 'culture',
           sourceLang: 'en',
           limit: 12,
-          extractFullPage: false,
         }),
     },
     {
@@ -639,7 +634,11 @@ async function run() {
   const normalizedCollected = rawCollected.map((item) =>
     enrichGlobeStory(item, metadataMap)
   );
-  const freshValidated = normalizedCollected.filter((c) => ArticleSchema.safeParse(c).success);
+  // Keep teasers out of the store so they cannot take slots from stories readers can finish.
+  const freshValidated = normalizedCollected.filter(
+    (c) => ArticleSchema.safeParse(c).success && isReadableInFull(c)
+  );
+  console.log(`[crawler] Kept ${freshValidated.length}/${normalizedCollected.length} stories readable in full.`);
 
   if (freshValidated.length === 0) {
     console.warn('[crawler] No new articles fetched; keeping existing articles.json intact.');
@@ -658,10 +657,10 @@ async function run() {
   }
 
   const englishPrev = previousList
-    .filter((a) => a.sourceLang === 'en')
+    .filter((a) => a.sourceLang === 'en' && isReadableInFull(a))
     .map((item) => enrichGlobeStory(item, metadataMap));
   await updateGlobeArchive(freshValidated, englishPrev);
-  const capped = mergeAndBalanceArticles(freshValidated, englishPrev, 180, 0);
+  const capped = mergeAndBalanceArticles(freshValidated, englishPrev, MAX_ARTICLES, 0);
 
   const bySource = {};
   const byCategory = {};

@@ -220,6 +220,7 @@
   font-size: var(--article-font-size);
   line-height: 1.8;
   max-width: 68ch;
+  overflow-wrap: anywhere;
 }
 
 .article-prose > p:first-of-type::first-letter {
@@ -316,6 +317,101 @@
   max-width: 100%;
   height: auto;
   display: block;
+}
+
+.article-prose .embed-icon {
+  display: inline-block;
+  width: auto;
+  max-height: 1.5em;
+  margin: 0 0.2em;
+  border: 0;
+  vertical-align: middle;
+}
+
+/* Publisher embeds rebuilt by src/lib/storyEmbeds.mjs */
+.article-prose .embed-card {
+  margin: 1.5rem 0;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--reading-border, rgba(18, 18, 18, 0.18));
+  background: var(--reading-panel, #eae6dc);
+}
+
+.article-prose .embed-card > :first-child {
+  margin-top: 0;
+}
+
+.article-prose .embed-card > :last-child {
+  margin-bottom: 0;
+}
+
+.article-prose .embed-card > img {
+  max-height: 18rem;
+  margin: 0 0 1rem;
+}
+
+.article-prose .embed-card-label {
+  margin-bottom: 0.3rem;
+  font-family: var(--font-code);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: var(--reading-muted);
+}
+
+.article-prose .embed-card-title {
+  margin-bottom: 0.4rem;
+  font-family: var(--font-display);
+  font-size: 1.2em;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.article-prose .embed-card-text {
+  font-size: 0.92em;
+  line-height: 1.6;
+}
+
+.article-prose .embed-button {
+  display: inline-block;
+  padding: 0.6rem 1.1rem;
+  background: var(--color-print-accent, #b83b24);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.article-prose .embed-gallery {
+  display: flex;
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+  overflow-x: auto;
+}
+
+.article-prose .embed-gallery img {
+  flex: none;
+  width: auto;
+  max-width: 85%;
+  height: 20rem;
+  margin: 0;
+  object-fit: cover;
+}
+
+.article-prose iframe,
+.article-prose video {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 1.5rem auto;
+  background: #121212;
+}
+
+.article-prose iframe {
+  aspect-ratio: 16 / 9;
+}
+
+/* Vertical clips (YouTube Shorts) keep their shape instead of filling the column. */
+.article-prose iframe[height="560"] {
+  aspect-ratio: 9 / 16;
+  max-width: 315px;
 }
 
 .article-prose figure {

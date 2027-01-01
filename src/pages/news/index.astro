@@ -15,6 +15,10 @@ import {
 const allArticles = await getAllUnifiedArticles();
 const editorialArticles = allArticles.filter((a) => a.kind === 'editorial');
 const fullTextCrawled = allArticles.filter((a) => a.kind === 'crawled' && a.hasFullContent);
+const wireArchive = fullTextCrawled
+  .filter((a) => a.category === 'technology')
+  .slice(0, 3)
+  .map((a) => ({ title: a.title, url: `/article/${a.slug}`, meta: a.source }));
 const cachedCovers: Record<string, string> = covers;
 const leadArticle = fullTextCrawled.find((a) => cachedCovers[a.slug])
   ?? fullTextCrawled.find((a) => a.image) ?? editorialArticles[0] ?? allArticles[0];
@@ -117,8 +121,8 @@ const explorerPayload: ExplorerArticle[] = allArticles.map((a) => ({
       <NewsExplorer client:idle articles={explorerPayload} />
     </div>
 
-    <LiveBreakingWidget server:defer>
-      <TechWire slot="fallback" />
+    <LiveBreakingWidget server:defer archive={wireArchive}>
+      <TechWire slot="fallback" archive={wireArchive} />
     </LiveBreakingWidget>
 
     <!-- Editorial Features (aligned in consistent surface container) -->
