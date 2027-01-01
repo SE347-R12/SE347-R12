@@ -1,16 +1,248 @@
 [
   {
-    "id": "israeli-strikes-kill-14-people-in-gaza-health-officials-say-12d2b7",
-    "slug": "israeli-strikes-kill-14-people-in-gaza-health-officials-say-12d2b7",
-    "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
-    "excerpt": "The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
-    "bodyHtml": "<p>The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.</p>",
+    "id": "israeli-attacks-kill-20-palestinians-in-gaza-medics-and-witnesses-say-b03f61",
+    "slug": "israeli-attacks-kill-20-palestinians-in-gaza-medics-and-witnesses-say-b03f61",
+    "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+    "excerpt": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    "bodyHtml": "<p>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2027-01-01T22:20:53.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Gaza",
+      "countryCode": "PS",
+      "lat": 31.5,
+      "lon": 34.47,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "several-injured-after-truck-explodes-in-new-york-812e4b",
+    "slug": "several-injured-after-truck-explodes-in-new-york-812e4b",
+    "title": "Several injured after truck explodes in New York",
+    "excerpt": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
+    "bodyHtml": "<p>At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2027-01-01T21:49:52.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "New York",
+      "countryCode": "US",
+      "lat": 40.71,
+      "lon": -74.01,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Several injured after truck explodes in New York",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "rose-bowl-halted-for-first-time-ever-as-tornado-and-heavy-rain-slam-los--f33bc3",
+    "slug": "rose-bowl-halted-for-first-time-ever-as-tornado-and-heavy-rain-slam-los--f33bc3",
+    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+    "excerpt": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+    "bodyHtml": "<p>Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2027-01-01T21:48:47.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Los Angeles",
+      "countryCode": "US",
+      "lat": 34.05,
+      "lon": -118.24,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "carney-weighs-pushing-back-as-trump-escalates-trade-war-with-canada-26ac32",
+    "slug": "carney-weighs-pushing-back-as-trump-escalates-trade-war-with-canada-26ac32",
+    "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+    "excerpt": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+    "bodyHtml": "<p>The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Ian Austen",
+    "publishedAt": "2027-01-01T21:28:26.000Z",
+    "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01int-canada-carney-tariffs-lvtk/01int-canada-carney-tariffs-lvtk-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Canada",
+      "countryCode": "CA",
+      "lat": 56.13,
+      "lon": -106.35,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+        "sourceUrl": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
+      }
+    }
+  },
+  {
+    "id": "staff-temporarily-pulled-out-of-uk-embassy-in-iran-says-foreign-office-c61786",
+    "slug": "staff-temporarily-pulled-out-of-uk-embassy-in-iran-says-foreign-office-c61786",
+    "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+    "excerpt": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+    "bodyHtml": "<p>US President Donald Trump has said there was &quot;nothing imminent&quot; planned against Iran following reports he was considering renewed strikes against the country.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2027-01-01T20:52:08.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Iran",
+      "countryCode": "IR",
+      "lat": 32.43,
+      "lon": 53.69,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "truck-explosion-in-new-york-city-injures-eight-people-56bedb",
+    "slug": "truck-explosion-in-new-york-city-injures-eight-people-56bedb",
+    "title": "Truck explosion in New York City injures eight people",
+    "excerpt": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+    "bodyHtml": "<p>The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2027-01-01T20:38:39.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "New York",
+      "countryCode": "US",
+      "lat": 40.71,
+      "lon": -74.01,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Truck explosion in New York City injures eight people",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "un-peacekeepers-begin-withdrawal-from-lebanon-after-mandate-ends-bff73e",
+    "slug": "un-peacekeepers-begin-withdrawal-from-lebanon-after-mandate-ends-bff73e",
+    "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+    "excerpt": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
+    "bodyHtml": "<p>Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2027-01-01T20:18:34.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Lebanon",
+      "countryCode": "LB",
+      "lat": 33.85,
+      "lon": 35.86,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+        "sourceUrl": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "iran-to-host-talks-with-regional-powers-as-trump-weighs-strikes-1a82df",
+    "slug": "iran-to-host-talks-with-regional-powers-as-trump-weighs-strikes-1a82df",
+    "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+    "excerpt": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+    "bodyHtml": "<p>The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Yeganeh Torbati",
+    "publishedAt": "2027-01-01T20:11:27.000Z",
+    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Iran",
+      "countryCode": "IR",
+      "lat": 32.43,
+      "lon": 53.69,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+        "sourceUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html"
+      }
+    }
+  },
+  {
+    "id": "israeli-strikes-kill-18-people-in-gaza-health-officials-say-12d2b7",
+    "slug": "israeli-strikes-kill-18-people-in-gaza-health-officials-say-12d2b7",
+    "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+    "excerpt": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.",
+    "bodyHtml": "<p>The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.</p>",
     "hasFullContent": false,
     "category": "world",
     "source": "NYT World",
     "sourceLang": "en",
     "author": "Adam Rasgon and Abu Bakr Bashir",
-    "publishedAt": "2027-01-01T13:39:48.000Z",
+    "publishedAt": "2027-01-01T20:00:17.000Z",
     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
     "originalUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
     "readingTime": 1,
@@ -23,25 +255,83 @@
       "precision": "city",
       "method": "text-match",
       "evidence": {
-        "text": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+        "text": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
         "sourceUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
       }
     }
   },
   {
-    "id": "the-new-year-brings-new-wages-healthcare-cuts-and-tariffs-to-the-us-63b390",
-    "slug": "the-new-year-brings-new-wages-healthcare-cuts-and-tariffs-to-the-us-63b390",
-    "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
-    "excerpt": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.",
-    "bodyHtml": "<p>Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.</p>",
+    "id": "jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists-43211e",
+    "slug": "jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists-43211e",
+    "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+    "excerpt": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+    "bodyHtml": "<p>Jerusalem Daily: Israeli army vehicle tries to run over journalists</p>",
     "hasFullContent": false,
     "category": "world",
     "source": "Al Jazeera",
     "sourceLang": "en",
     "author": "Al Jazeera",
-    "publishedAt": "2027-01-01T13:22:14.000Z",
+    "publishedAt": "2027-01-01T19:23:44.000Z",
     "image": null,
-    "originalUrl": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Jerusalem",
+      "countryCode": "IL",
+      "lat": 31.77,
+      "lon": 35.21,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "lebanon-says-24-security-officers-hurt-in-hezbollah-protests-9bc3f0",
+    "slug": "lebanon-says-24-security-officers-hurt-in-hezbollah-protests-9bc3f0",
+    "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+    "excerpt": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+    "bodyHtml": "<p>The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Abdi Latif Dahir",
+    "publishedAt": "2027-01-01T18:40:55.000Z",
+    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-Lebanon-protests-kbmc/01int-Lebanon-protests-kbmc-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Lebanon",
+      "countryCode": "LB",
+      "lat": 33.85,
+      "lon": 35.86,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+        "sourceUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html"
+      }
+    }
+  },
+  {
+    "id": "cuba-says-drones-targeted-in-us-strikes-were-for-defensive-use-85e385",
+    "slug": "cuba-says-drones-targeted-in-us-strikes-were-for-defensive-use-85e385",
+    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "excerpt": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+    "bodyHtml": "<p>The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2027-01-01T18:18:02.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
     "readingTime": 1,
     "featured": false,
     "location": {
@@ -52,8 +342,66 @@
       "precision": "country",
       "method": "text-match",
       "evidence": {
-        "text": "The new year brings new wages, healthcare cuts and tariffs to the US",
-        "sourceUrl": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss"
+        "text": "Cuba says drones targeted in US strikes were for 'defensive' use",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "inside-havana-shipyard-targeted-by-us-strikes-707866",
+    "slug": "inside-havana-shipyard-targeted-by-us-strikes-707866",
+    "title": "Inside Havana shipyard targeted by US strikes",
+    "excerpt": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+    "bodyHtml": "<p>BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2027-01-01T17:12:38.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+    "originalUrl": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Inside Havana shipyard targeted by US strikes",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "from-manicures-to-munitions-ukraine-s-drone-makers-find-a-hidden-weapon-43472f",
+    "slug": "from-manicures-to-munitions-ukraine-s-drone-makers-find-a-hidden-weapon-43472f",
+    "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+    "excerpt": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
+    "bodyHtml": "<p>Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Maria Varenikova",
+    "publishedAt": "2027-01-01T14:22:17.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-ukraine-manicurists-02-fgkb/00int-ukraine-manicurists-02-fgkb-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Ukraine",
+      "countryCode": "UA",
+      "lat": 48.38,
+      "lon": 31.17,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+        "sourceUrl": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html"
       }
     }
   },
@@ -112,35 +460,6 @@
       "evidence": {
         "text": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
         "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "trump-weighs-new-attacks-on-iran-and-what-the-world-can-expect-for-the-y-4ad020",
-    "slug": "trump-weighs-new-attacks-on-iran-and-what-the-world-can-expect-for-the-y-4ad020",
-    "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-    "excerpt": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"headlineaudio\">\n      <article id=\"resnx-s1-mx-6098542-1\" aria-label=\"audio-module\"><div>\n      <h4>Trump Weighs New Strikes On Iran, Taiwan Pushes Back, Trump's DC Projects</h4>\n   \n\n   \n    <div>\n        <ul>\n                <li><a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/9b648df0-1162-497b-9195-b15c6a9fc758/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=9b648df0-1162-497b-9195-b15c6a9fc758&feed=HMwRVgVt&t=podcast&e=nx-s1-6098542&p=510318&d=779&size=12472365&sc=siteplayer&aw_0_1st.playerid=siteplayer\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_download&quot;,&quot;storyId&quot;:&quot;g-s1-162026&quot;,&quot;mediaId&quot;:&quot;nx-s1-mx-6098542-1&quot;,&quot;title&quot;:&quot;Trump weighs new attacks on Iran. And, what the world can expect for the year ahead&quot;,&quot;type&quot;:&quot;ondemand&quot;}\"><svg><use href=\"#icon-download\" /></svg><b>Download</b></a>\n                </li>\n\n                <li>\n                    \n\n                    <p>\n                        <label>\n                            <svg><use href=\"#icon-embed\" /></svg>\n                            <b>Embed</b>\n                            \n                        </label>\n\n                        <b>\n                            <code><b>&lt;</b>iframe src=\"https://www.npr.org/player/embed/g-s1-162026/nx-s1-mx-6098542-1\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\"&gt;</code>\n                        </b>\n\n                    </p>\n                </li>\n\n        </ul>\n    </div>\n</div>\n</article>\n</div><div id=\"storytext\">\n      <p><em>Good morning. You're reading the Up First newsletter.&#160;</em><a rel=\"noopener noreferrer\" href=\"https://www.npr.org/newsletter/news\" target=\"_blank\">Subscribe</a><em>&#160;here to get it delivered to your inbox, and&#160;</em><a rel=\"noopener noreferrer\" href=\"https://www.npr.org/podcasts/510318/up-first/\" target=\"_blank\">listen</a><em>&#160;to the Up First podcast for all the news you need to start your day.</em></p>   <h3>Today's top stories</h3>   <p><strong>President Trump is weighing new attacks on Iran</strong>, a U.S. official not authorized to speak publicly tells NPR. Diplomatic efforts are happening less than a week after Trump launched airstrikes on Cuba and days before Democrats take control of Congress. But there's growing uncertainty over whether these talks can prevent another escalation between the U.S. and Iran.</p>   <div id=\"resg-s1-162027-1\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg\" alt=\"President Trump in a dark suit and red tie. \" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                President Trump awaits the start of a dinner with leaders from Central America, the Caribbean and South America at Mar-a-Lago on Dec. 29, 2026 in Palm Beach, Florida.\n                <b aria-label=\"Image credit\">\n                    \n                    Tasos Katopodis/Getty Images/Getty Images North America\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Tasos Katopodis/Getty Images/Getty Images North America\n        \n    </span>\n</p></div>\n   </div>\n   <ul><li>🎧 <strong>Trump has warned Iran to behave</strong>, though NPR's Franco Ordoñez tells <em>Up First</em> that such threats may simply be a negotiating tactic to ramp up pressure on the country. Democratic leaders have signaled that they want to vote on a war powers resolution following the Cuba strikes. Still, they'll <a rel=\"noopener noreferrer\" href=\"http://one.npr.org/i/nx-s1-6098542:x\" target=\"_blank\">face some challenges</a> as Congress has repeatedly struggled to rein in Trump's military actions, Ordoñez says.</li></ul>   <p><strong>The National Capital Planning Commission voted 7-4 yesterday to approve</strong> Trump's overhaul of D.C.'s East Potomac Park. Though the project won't break ground immediately, the decision brings Trump's vision for a championship-level golf facility <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval\" target=\"_blank\">closer to reality — without congressional approval</a>. While the administration promises the course will stay open to the public, residents fear losing access to the municipal course and the surrounding park.<br></p>   \n   <ul><li>🎧 <strong>More than 150 people signed up to speak against the project</strong>, NPR's Rachel Treisman says. Many of them weren't upset about the proposal, but felt that the process was a foregone conclusion. Treisman says one reason the commission seemed to rush the vote ahead of Sunday's congressional swearing-in is that Democrats will soon claim two of the 12 seats, <a rel=\"noopener noreferrer\" href=\"http://one.npr.org/i/nx-s1-6098542:x\" target=\"_blank\">increasing the likelihood of deadlocks</a> on controversial projects like this.</li></ul>   <p><strong>Trump made a New Year's Eve proclamation that the U.S. will </strong>raise tariffs on Canadian-imported vehicles and auto parts to 35%. He did not set a start date for this action. Adding to existing levies, these new duties <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent\" target=\"_blank\">raise the stakes for cross-border auto suppliers</a> and car buyers.</p>   <p><strong>U.S. military interventions in Latin America bookended 2026</strong>, starting with the end of Nicolás Maduro's presidency in Venezuela and ending with a strike targeting Cuba. As 2027 begins, NPR asked its international correspondents worldwide to look ahead at the stories, challenges and events that will shape the coming year. Here's <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027\" target=\"_blank\">what they'll be keeping an eye on</a>, broken down by region.</p>   <h3>Today's listen</h3>   <div id=\"resg-s1-160331\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg\" alt=\"Steve Gleason and musician Anders Osborne pose for a portrait in New Orleans, Louisiana on October 28, 2026\" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Steve Gleason and musician Anders Osborne pose for a portrait  in New Orleans, Louisiana on October 28, 2026\n                <b aria-label=\"Image credit\">\n                    \n                    Annie Flanagan for NPR\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Annie Flanagan for NPR\n        \n    </span>\n</p></div>\n   </div>\n   <p>Former New Orleans Saints football player Steve Gleason was given just a few years to live after his ALS diagnosis 15 years ago. Now, he's celebrating life with <em>Rebirth</em>, an album featuring songs he co-wrote and performances by artists including Trombone Shorty. Hear <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album\" target=\"_blank\">snippets of the music capturing his story</a>.</p>   \n      \n<!-- END ID=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" CLASS=\"MID-STORY-RECOMMENDATIONS-MOUNT-PIANO\" ARIA-LABEL=\"RECOMMENDED STORIES\" -->\n   <h3>Weekend picks</h3>   <div id=\"resnx-s1-img-6395855\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x1890+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F18%2F6e8f9b79475eaee5e3ea256f4bf0%2F77d48213-9737-478f-97b9-868d6173e30d.jpg\" alt=\"Brad Pitt in The Further Mis-Adventures of Cliff Booth.\" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    <div>\n        <p>\n                Brad Pitt in The Further Mis-Adventures of Cliff Booth.\n                <b aria-label=\"Image credit\">\n                    \n                    Netflix\n                    \n                </b>\n                <b><b>hide caption</b></b>\n            </p>\n\n\n            </div>\n\n    <p><span aria-label=\"Image credit\">\n        \n        Netflix\n        \n    </span>\n</p></div>\n   </div>\n   <p><strong>Check out what&#160;</strong><a rel=\"noopener noreferrer\" href=\"https://www.npr.org/sections/culture/\" target=\"_blank\"><strong>NPR</strong></a><strong> is watching, reading and listening to this weekend:</strong></p>   <p><strong>🍿 Movies:</strong> Brad Pitt returns as lethal stuntman Cliff Booth in Netflix's <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/12/28/nx-s1-6090600/brad-pitt-goes-on-further-mis-adventures-with-cliff-booth\" target=\"_blank\"><em>The Further Mis-Adventures of Cliff Booth</em></a>. In it, Pitt's <em>Once Upon a Time… in Hollywood </em>character crosses paths with a big-time actor and his talent agent.</p>   <p><strong>📺 TV:</strong> The new year kicks off with high-profile new shows, including season three of <em>The Pitt</em>. Here are some of the most anticipated shows <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2027/01/01/nx-s1-6095106/tv-2027-the-pitt-baywatch-neuromancer\" target=\"_blank\">coming this month</a>.</p>   <p><strong>📚 Books:</strong> Want a quicker read? These <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/12/29/nx-s1-6088005/short-books-novellas\" target=\"_blank\">mini-masterpieces</a> may be smaller, but they are in no way lacking in entertainment.</p>   <p><strong>🎵 Music:</strong> <em>Toast of the Nation </em>has been ringing in the New Year since 1979 by <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/12/31/nx-s1-6021464/toast-of-the-nation-2027\" target=\"_blank\">spotlighting some of the top live shows worldwide</a>. This year, it features Cécile McLorin Salvant and Sullivan Fortner, Makaya McCraven, the BEATrio and The Getdown.</p>   <p><strong>🍽️ Food:</strong> The first edition of <a rel=\"noopener noreferrer\" href=\"http://npr.org/2027/01/01/nx-s1-6095403/joy-of-cooking-irma-rombauer-jose-andres\" target=\"_blank\"><em>The Joy of Cooking</em></a> enters the public domain today, bringing back Irma Rombauer's warm, approachable voice and her daughter's whimsical papercut illustrations.</p>   <h3>3 things to know before you go</h3>   <div id=\"resg-s1-160764\">\n            <div data-crop-type=\"\">\n        <picture>\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <source srcset=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 400w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 800w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/900/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 900w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 1200w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1600/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 1600w,\nhttps://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1800/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg 1800w\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg\" sizes=\"(min-width: 1025px) 650px, calc(100vw - 30px)\" type=\"image/webp\">\n            <img referrerpolicy=\"no-referrer\" decoding=\"async\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg\" data-template=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/{width}/quality/{quality}/format/{format}/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg\" alt=\"FarFlungPostcard_Horz-Recovered-Iraq.jpg\" loading=\"lazy\">\n        </picture>\n</div>\n<div>\n    \n\n    <p><span aria-label=\"Image credit\">\n        \n        Jane Arraf/NPR\n        \n    </span>\n</p></div>\n   </div>\n   <ol><li>In this week's Far-Flung Postcards, NPR's Jane Arraf is <a rel=\"noopener noreferrer\" href=\"https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought\" target=\"_blank\">sending greetings from Iraqi marshes</a>, where water is returning after five years of drought.</li><li>A potentially dangerous Southern California storm forced organizers of the 138th Rose Parade <a rel=\"noopener noreferrer\" href=\"http://laist.com/news/climate-environment/rose-bowl-parade-pasadena-postponement\" target=\"_blank\">to postpone the event</a> for the first time in its history. It will take place on Jan. 2, organizers confirmed. (via <a rel=\"noopener noreferrer\" href=\"https://laist.com/\" target=\"_blank\">LAist</a>)</li><li><em>TED Radio Hour </em>relaunches today with new hosts Dan Harris and Emily Kwong. The first episode explores <a rel=\"noopener noreferrer\" href=\"http://npr.org/2027/01/01/nx-s1-6090347/what-it-takes-to-actually-regulate-your-nervous-system\" target=\"_blank\">ideas for regulating the nervous system</a> to set yourself up for success in the New Year.</li></ol>   <p><em>This newsletter was edited by </em><a rel=\"noopener noreferrer\" href=\"https://www.npr.org/people/859721331/suzanne-nuyen\" target=\"_blank\"><em>Suzanne Nuyen</em></a><em>.</em></p>\n</div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "NPR World",
-    "sourceLang": "en",
-    "author": "Brittney Melton",
-    "publishedAt": "2027-01-01T12:23:19.000Z",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5518x3104+0+288/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fa6%2F4481330f4c32b7663d8f93da9261%2Fgettyimages-2312195639.jpg",
-    "originalUrl": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-    "readingTime": 4,
-    "featured": false,
-    "location": {
-      "label": "Iran",
-      "countryCode": "IR",
-      "lat": 32.43,
-      "lon": 53.69,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-        "sourceUrl": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
       }
     }
   },
@@ -232,35 +551,6 @@
     }
   },
   {
-    "id": "iran-to-host-talks-with-regional-powers-as-trump-weighs-strikes-1a82df",
-    "slug": "iran-to-host-talks-with-regional-powers-as-trump-weighs-strikes-1a82df",
-    "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-    "excerpt": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
-    "bodyHtml": "<p>The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Yeganeh Torbati",
-    "publishedAt": "2027-01-01T11:31:28.000Z",
-    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Iran",
-      "countryCode": "IR",
-      "lat": 32.43,
-      "lon": 53.69,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-        "sourceUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html"
-      }
-    }
-  },
-  {
     "id": "singapore-funeral-company-provides-free-services-for-malaysian-man-21-fo-e55d5b",
     "slug": "singapore-funeral-company-provides-free-services-for-malaysian-man-21-fo-e55d5b",
     "title": "Singapore funeral company provides free services for Malaysian man, 21, found dead at sea",
@@ -286,35 +576,6 @@
       "evidence": {
         "text": "Singapore funeral company provides free services for Malaysian man, 21, found dead at sea",
         "sourceUrl": "https://e.vnexpress.net/news/life/trend/singapore-funeral-company-provides-free-services-for-malaysian-man-21-found-dead-at-sea-5162650.html"
-      }
-    }
-  },
-  {
-    "id": "israeli-strikes-kill-13-palestinians-in-gaza-rescuers-say-b03f61",
-    "slug": "israeli-strikes-kill-13-palestinians-in-gaza-rescuers-say-b03f61",
-    "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-    "excerpt": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-    "bodyHtml": "<p>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2027-01-01T11:03:29.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Gaza",
-      "countryCode": "PS",
-      "lat": 31.5,
-      "lon": 34.47,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
       }
     }
   },
@@ -406,64 +667,6 @@
     }
   },
   {
-    "id": "despite-u-s-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump-52eb9b",
-    "slug": "despite-u-s-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump-52eb9b",
-    "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
-    "excerpt": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
-    "bodyHtml": "<p>Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Annie Correal",
-    "publishedAt": "2027-01-01T10:02:06.000Z",
-    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cuba-mood-01-pqkb/01int-cuba-mood-01-pqkb-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
-        "sourceUrl": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html"
-      }
-    }
-  },
-  {
-    "id": "from-manicures-to-munitions-ukraine-s-drone-makers-find-a-hidden-weapon-43472f",
-    "slug": "from-manicures-to-munitions-ukraine-s-drone-makers-find-a-hidden-weapon-43472f",
-    "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
-    "excerpt": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
-    "bodyHtml": "<p>Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Maria Varenikova",
-    "publishedAt": "2027-01-01T10:00:39.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-ukraine-manicurists-02-fgkb/00int-ukraine-manicurists-02-fgkb-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Ukraine",
-      "countryCode": "UA",
-      "lat": 48.38,
-      "lon": 31.17,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
-        "sourceUrl": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html"
-      }
-    }
-  },
-  {
     "id": "vietnam-s-auto-industry-in-2026-record-car-sales-as-evs-gain-ground-9e01ab",
     "slug": "vietnam-s-auto-industry-in-2026-record-car-sales-as-evs-gain-ground-9e01ab",
     "title": "Vietnam’s auto industry in 2026: record car sales as EVs gain ground",
@@ -518,35 +721,6 @@
       "evidence": {
         "text": "New Year crowds flood Ho Chi Minh City metro",
         "sourceUrl": "https://e.vnexpress.net/photo/traffic/new-year-crowds-flood-ho-chi-minh-city-metro-5162551.html"
-      }
-    }
-  },
-  {
-    "id": "kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes-8dfcec",
-    "slug": "kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes-8dfcec",
-    "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-    "excerpt": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
-    "bodyHtml": "<p>North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2027-01-01T02:47:11.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "United States",
-      "countryCode": "US",
-      "lat": 39.83,
-      "lon": -98.58,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-        "sourceUrl": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss"
       }
     }
   },
@@ -1309,16 +1483,16 @@
     "slug": "taiwanese-actress-yuto-lin-found-dead-at-33-in-her-taipei-home-9dcbd4",
     "title": "Taiwanese actress Yuto Lin found dead at 33 in her Taipei home",
     "excerpt": "Taiwanese actress Yuto Lin was found dead by her housemate at her home in Taipei on Dec. 27 at the age of 33.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tTaiwanese actress Yuto Lin was found dead by her housemate at her home in Taipei on Dec. 27 at the age of 33.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Speculation about Lin’s death emerged on Dec. 28 after her Wikipedia page was updated to read \"Deceased: 2026/12/27.\" A black-and-white tribute apparently posted by a friend also surfaced on social media, The Straits Times reported.</p><p>Local police subsequently confirmed her death to Taiwanese media.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Yuto Lin in Vienna, Austria, on Sept. 15, 2026. Photo from Instagram/@yutolin\" data-natural-h=\"1080\" data-natural-width=\"1080\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/SaveInta-com-811748761-1863985-6335-1856-1798692333.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=-gFt9CuMToeVuEOXYtusdg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/SaveInta-com-811748761-1863985-6335-1856-1798692333.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=-gFt9CuMToeVuEOXYtusdg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/SaveInta-com-811748761-1863985-6335-1856-1798692333.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=-gFt9CuMToeVuEOXYtusdg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/SaveInta-com-811748761-1863985-6335-1856-1798692333.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=-gFt9CuMToeVuEOXYtusdg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Taiwanese actress Yuto Lin in Vienna, Austria, on Sept. 15, 2026. Photo from Instagram/@yutolin</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Authorities said Lin was pronounced dead at the scene. A forensic examination found no evidence of homicide, and her body was released to her family after they accepted the findings, according to <em>AsiaOne.</em></p><p>Her exact cause of death has not been disclosed.</p><p>Lin began her decade-long entertainment career as an online content creator before making her acting debut in 2017 in \"Intern Doctor.\" She subsequently appeared in several television dramas, including \"Great Times\" (2018), \"Gold Leaf\" (2021) and \"Define Your Own Success.\"</p><p>She gained wider recognition in 2022 after joining the fourth season of the reality sports show \"All Star Sports Day.\"</p><p>However, an injury forced her to leave the competition, prompting speculation that she had been bullied and ostracized by fellow contestants, some of whom later publicly addressed the rumors, <em>AsiaOne </em>reported.</p><p>In August 2026, Lin celebrated her 10th anniversary in the entertainment industry with a music showcase in Taipei.</p><p>Reflecting on her career and expressing gratitude to her fans, she wrote on the event’s ticketing page: \"Though we may have crossed paths at different times, music and the moments we've shared have made us an important part of each other's lives.</p><p>\"Over the years, you have been by my side, watching me grow and accompanying me through every stage of my journey.</p><p>\"Every performance, every encounter, every word of encouragement, even the quiet, steadfast support you've shown, is incredibly precious to me.\"</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
+    "bodyHtml": "<p>Taiwanese actress Yuto Lin was found dead by her housemate at her home in Taipei on Dec. 27 at the age of 33.</p>",
+    "hasFullContent": false,
     "category": "culture",
     "source": "VnExpress Life",
     "sourceLang": "en",
     "author": "VnExpress Life",
     "publishedAt": "2026-12-31T05:07:13.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/31/saveinta-com-n-1798692300-8122-1798692333.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=_CpkKhZh-kFxecG9hB-Rvg",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/31/saveinta-com-n-1798692300-8122-1798692333.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ECwAIh7dMDhmMGNj6GIEDQ",
     "originalUrl": "https://e.vnexpress.net/news/life/celebrities/taiwanese-actress-yuto-lin-found-dead-at-33-in-her-taipei-home-5162245.html",
-    "readingTime": 2,
+    "readingTime": 1,
     "featured": false,
     "location": {
       "label": "Taipei",
@@ -1591,35 +1765,6 @@
       "evidence": {
         "text": "Islamabad tries to go 'cashless' as Pakistan faces digital payment issues",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/ck8ddgprq20mo?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
-    "id": "israeli-drone-strikes-syrian-passenger-bus-in-north-lebanon-dffe61",
-    "slug": "israeli-drone-strikes-syrian-passenger-bus-in-north-lebanon-dffe61",
-    "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-    "excerpt": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
-    "bodyHtml": "<p>An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-31T00:45:45.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Lebanon",
-      "countryCode": "LB",
-      "lat": 33.85,
-      "lon": 35.86,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss"
       }
     }
   },
@@ -2258,35 +2403,6 @@
       "evidence": {
         "text": "Chinese actor Wang Dawei has turned to food delivery in Shanghai, working 10 hours a day to make ends meet as acting opportunities dwindle.",
         "sourceUrl": "https://e.vnexpress.net/news/life/celebrities/chinese-actor-wang-dawei-works-10-hour-shifts-as-food-delivery-driver-5161711.html"
-      }
-    }
-  },
-  {
-    "id": "indonesia-to-tighten-measures-against-misuse-of-investor-visas-1fade0",
-    "slug": "indonesia-to-tighten-measures-against-misuse-of-investor-visas-1fade0",
-    "title": "Indonesia to tighten measures against misuse of investor visas",
-    "excerpt": "Indonesia's immigration authorities are reviewing visa regulations, including those governing investor visas, to crack down on foreigners who use them for unintended purposes.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div id=\"page\">\n            \n                    <!-- Bắt đầu khối header mặc định của VnExpress (nằm trong else) -->\n            \n        \t  \t\n        \n                    <div id=\"wrapper_container\" data-io-article-url=\"https://e.vnexpress.net/news/news/indonesia-to-tighten-measures-against-misuse-of-investor-visas-4911684.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tIndonesia's immigration authorities are reviewing visa regulations, including those governing investor visas, to crack down on foreigners who use them for unintended purposes.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>According to the Directorate General of Immigration under the Ministry of Immigration and Corrections, nearly 24,000 inspections and monitoring activities targeting foreigners were conducted this year, resulting in 6,607 deportations, up 34% year-on-year.</p><p>Common violations included misuse of residence permits, visa overstays and activities outside the scope of permits. In Bali, authorities detected cases of foreigners holding investor visas but using their residence permits for purposes other than those authorized.</p><p>In response, the Directorate General of Immigration is considering revisions to visa regulations and issuance procedures, including those for investor visas. The move aims to prevent abuse of entry policies while better safeguarding Indonesia's security and national interests.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Immigration officers check passengers’ passports at a ferry terminal on Indonesia’s Bintan Island. Photo by AP\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/30/a33f033b-1c89-400c-a63a-7bcec2-8769-9141-1798610879.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=o1dtJse09O8iNFsjiNk6hA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/30/a33f033b-1c89-400c-a63a-7bcec2-8769-9141-1798610879.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=o1dtJse09O8iNFsjiNk6hA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/30/a33f033b-1c89-400c-a63a-7bcec2-8769-9141-1798610879.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=o1dtJse09O8iNFsjiNk6hA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/30/a33f033b-1c89-400c-a63a-7bcec2-8769-9141-1798610879.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=o1dtJse09O8iNFsjiNk6hA\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Immigration officers check passengers’ passports at a ferry terminal on Indonesia’s Bintan Island. Photo by AP</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Director General of Immigration Hendarsam Marantoko said the review will be conducted in 2027, following shortcomings identified during on-site inspections. According to him, inspections found that around 50% of investor visa holders lacked corresponding investment records, exposing loopholes in the previous management system, which relied largely on administrative procedures and failed to monitor the actual activities of visa holders.</p><p>Marantoko said his agency is working with the Directorate of Visas to revise relevant regulations and develop harmonized procedures among competent authorities to improve oversight. He stressed that immediate shortcomings should be addressed without compromising the long-term interests of the State and the community.</p><p>Indonesia's investor visas are intended for foreigners wishing to invest, contribute capital or establish businesses in the country. They are valid for five to ten years, depending on investment capital and applicable conditions.</p><p>Under current regulations, applicants for the E28A investor visa must hold shares worth at least 10 billion rupiah (US$540,825) in an Indonesian company. The policy is designed to attract foreign investors to do business and reside in the country.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div>\n        \n\t  \t\t\t        \n\n<!--<div class=\"row banner banner_bottom\" id=\"en_banner_bottom\">-->\n<!--\t<div id='sis_bottombanner'></div>-->\n<!--</div>-->\n\n\n\n    \n    <nav id=\"nav_scroll_page\">\n\t\n    \n    \n</nav>\n    </div></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "VnExpress International",
-    "sourceLang": "en",
-    "author": "VnExpress International",
-    "publishedAt": "2026-12-30T06:03:53.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/30/a33f033b1c89400ca63a7bcec2a6ca-8712-2832-1798610879.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=UOqQ04yoqlD74Ln8xoxGww",
-    "originalUrl": "https://e.vnexpress.net/news/news/indonesia-to-tighten-measures-against-misuse-of-investor-visas-4911684.html",
-    "readingTime": 2,
-    "featured": false,
-    "location": {
-      "label": "Indonesia",
-      "countryCode": "ID",
-      "lat": -0.79,
-      "lon": 113.92,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Indonesia to tighten measures against misuse of investor visas",
-        "sourceUrl": "https://e.vnexpress.net/news/news/indonesia-to-tighten-measures-against-misuse-of-investor-visas-4911684.html"
       }
     }
   },
@@ -4205,35 +4321,6 @@
     }
   },
   {
-    "id": "after-gazillions-of-bubbles-a-long-running-show-bids-farewell-fa361b",
-    "slug": "after-gazillions-of-bubbles-a-long-running-show-bids-farewell-fa361b",
-    "title": "After Gazillions of Bubbles, a Long-Running Show Bids Farewell",
-    "excerpt": "Over 20 years and 50,000 gallons of bubble solution, this show has made young audiences ooh and aah. Now it is ending its run in New York.",
-    "bodyHtml": "<p>Over 20 years and 50,000 gallons of bubble solution, this show has made young audiences ooh and aah. Now it is ending its run in New York.</p>",
-    "hasFullContent": false,
-    "category": "culture",
-    "source": "NYT Arts",
-    "sourceLang": "en",
-    "author": "Rachel Sherman and Yuvraj Khanna",
-    "publishedAt": "2026-12-24T17:30:45.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/23cul-gazillion-bubbles-tqlf/23cul-gazillion-bubbles-tqlf-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/23/theater/gazillion-bubble-show-new-york-fan-yang.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "New York",
-      "countryCode": "US",
-      "lat": 40.71,
-      "lon": -74.01,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Over 20 years and 50,000 gallons of bubble solution, this show has made young audiences ooh and aah. Now it is ending its run in New York.",
-        "sourceUrl": "https://www.nytimes.com/2026/12/23/theater/gazillion-bubble-show-new-york-fan-yang.html"
-      }
-    }
-  },
-  {
     "id": "sale-of-meta-smart-glasses-banned-in-netherlands-d91509",
     "slug": "sale-of-meta-smart-glasses-banned-in-netherlands-d91509",
     "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -5129,93 +5216,6 @@
       "evidence": {
         "text": "Drones hit three ships off Romania, leaving one captain missing",
         "sourceUrl": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "india-is-turning-new-delhi-s-sprawling-colonial-era-government-complex-i-926fbc",
-    "slug": "india-is-turning-new-delhi-s-sprawling-colonial-era-government-complex-i-926fbc",
-    "title": "India Is Turning New Delhi's Sprawling Colonial-Era Government Complex Into the World's Largest Museum, Telling 5,000 Years of History",
-    "excerpt": "Set to open its first gallery in late 2027, the Yuge Yugeen Bharat National Museum will surpass the Louvre and the British Museum in display space, drawing its collection of roughly 1.8 million artifacts from across the country",
-    "bodyHtml": "<p>Set to open its first gallery in late 2027, the Yuge Yugeen Bharat National Museum will surpass the Louvre and the British Museum in display space, drawing its collection of roughly 1.8 million artifacts from across the country</p>",
-    "hasFullContent": false,
-    "category": "culture",
-    "source": "Smithsonian Magazine",
-    "sourceLang": "en",
-    "author": "Smithsonian Magazine",
-    "publishedAt": "2026-12-18T21:53:20.000Z",
-    "image": "https://th-thumbnailer.cdn-si-edu.com/gYFKbLokLUQk-ZaMw2__WRKC7TY=/420x240/filters:focal(640x427:641x428)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/84/e5/84e5ceff-922a-4728-8a79-8a621625ef9a/m1.jpg",
-    "originalUrl": "https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "New Delhi",
-      "countryCode": "IN",
-      "lat": 28.61,
-      "lon": 77.21,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "India Is Turning New Delhi's Sprawling Colonial-Era Government Complex Into the World's Largest Museum, Telling 5,000 Years of History",
-        "sourceUrl": "https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/"
-      }
-    }
-  },
-  {
-    "id": "protesters-rally-outside-israeli-embassy-in-kathmandu-eb137f",
-    "slug": "protesters-rally-outside-israeli-embassy-in-kathmandu-eb137f",
-    "title": "Protesters rally outside Israeli Embassy in Kathmandu",
-    "excerpt": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
-    "bodyHtml": "<p>Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-18T18:46:43.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Kathmandu",
-      "countryCode": "NP",
-      "lat": 27.72,
-      "lon": 85.32,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Protesters rally outside Israeli Embassy in Kathmandu",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "boat-sinks-off-italy-s-lampedusa-killing-at-least-15-migrants-7395eb",
-    "slug": "boat-sinks-off-italy-s-lampedusa-killing-at-least-15-migrants-7395eb",
-    "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
-    "excerpt": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
-    "bodyHtml": "<p>Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-18T14:55:45.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Italy",
-      "countryCode": "IT",
-      "lat": 41.87,
-      "lon": 12.57,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss"
       }
     }
   }
