@@ -1,5 +1,440 @@
 [
   {
+    "id": "cuba-shows-strike-damage-as-u-s-intelligence-offers-cautious-assessment-7a713a",
+    "slug": "cuba-shows-strike-damage-as-u-s-intelligence-offers-cautious-assessment-7a713a",
+    "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+    "excerpt": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+    "bodyHtml": "<p>As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NPR World",
+    "sourceLang": "en",
+    "author": "Eliana Aponte Tobar",
+    "publishedAt": "2027-01-02T03:38:24.000Z",
+    "image": null,
+    "originalUrl": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "United States",
+      "countryCode": "US",
+      "lat": 39.83,
+      "lon": -98.58,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+        "sourceUrl": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana"
+      }
+    }
+  },
+  {
+    "id": "explosions-rock-baghdad-s-green-zone-after-strikes-on-pmf-headquarters-ddc9c1",
+    "slug": "explosions-rock-baghdad-s-green-zone-after-strikes-on-pmf-headquarters-ddc9c1",
+    "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+    "excerpt": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+    "bodyHtml": "<p>Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2027-01-02T02:47:19.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Baghdad",
+      "countryCode": "IQ",
+      "lat": 33.32,
+      "lon": 44.37,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "myanmar-rings-in-new-year-with-rain-the-biggest-k-pop-act-to-perform-sin-584dd5",
+    "slug": "myanmar-rings-in-new-year-with-rain-the-biggest-k-pop-act-to-perform-sin-584dd5",
+    "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+    "excerpt": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+    "bodyHtml": "<p>The performance has stirred controversy because Myanmar's government has been largely shunned for years.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC Asia",
+    "sourceLang": "en",
+    "author": "BBC Asia",
+    "publishedAt": "2027-01-02T02:33:52.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0362/live/e5cdcf30-05d5-11f2-8284-810c579fb08b.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Myanmar",
+      "countryCode": "MM",
+      "lat": 21.9,
+      "lon": 95.9,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "france-reels-as-unprecedented-storm-eric-leaves-550-000-without-power-b624b4",
+    "slug": "france-reels-as-unprecedented-storm-eric-leaves-550-000-without-power-b624b4",
+    "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+    "excerpt": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+    "bodyHtml": "<p>Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2027-01-02T02:06:00.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "France",
+      "countryCode": "FR",
+      "lat": 46.23,
+      "lon": 2.21,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+        "sourceUrl": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "singapore-soup-chain-lao-huo-tang-s-founder-wins-77-000-claim-against-fo-08cd94",
+    "slug": "singapore-soup-chain-lao-huo-tang-s-founder-wins-77-000-claim-against-fo-08cd94",
+    "title": "Singapore soup chain Lao Huo Tang's founder wins $77,000 claim against former friends over failed business",
+    "excerpt": "Sham Hong Hei, founder of Cantonese soup chain Lao Huo Tang in Singapore, has won a S$100,000 (US$76,870) claim against former friends who took over another brand he founded that ultimately failed.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tSham Hong Hei, founder of Cantonese soup chain Lao Huo Tang in Singapore, has won a S$100,000 (US$76,870) claim against former friends who took over another brand he founded that ultimately failed.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The friends, Li Wangyu and her husband Tan Kim Huat, in 2023 took over eight outlets under the Bu by Shen Xi herbal soup brand, which Sham had established after selling Lao Huo Tang to a group of investors.</p><p>Sham and his daughter, Sham Hiu Ting, had proposed the deal, priced at S$640,000, as the former was getting older.</p><p>However, the company formed to run the outlets encountered financial difficulties and was wound up in 2024.</p><p>Sham and Hiu Ting subsequently sued the couple to recover S$100,000 in unpaid amounts under the agreement, with the daughter also seeking S$40,000 in repayment of an alleged personal loan to Li.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"A Bu by Shen Xi outlet. Photo from Facebook/Bu by shen xi\" data-natural-h=\"1302\" data-natural-width=\"2048\" src=\"https://vcdn1-english.vnecdn.net/2026/12/29/470132541-n-1798521187-7238-1798521431.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=p9wwyoFLHjgEfibG1shu6g\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/29/470132541-n-1798521187-7238-1798521431.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=p9wwyoFLHjgEfibG1shu6g\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/29/470132541-n-1798521187-7238-1798521431.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=p9wwyoFLHjgEfibG1shu6g\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/29/470132541-n-1798521187-7238-1798521431.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=p9wwyoFLHjgEfibG1shu6g\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>A Bu by Shen Xi outlet. Photo from Facebook/Bu by shen xi</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>The couple, who operate several food businesses including Cafe Lodge, Tang Wang, Soup Lodge and Xiao Man Niu, filed counterclaims seeking around S$397,800 in losses over the Shams' alleged breach of an agreement to finance and operate a central kitchen, as well as S$284,000 in losses over alleged misrepresentations that they said induced them to buy the business.</p><p>In a judgment published online on Monday, Justice Sushil Nair ruled in favor of the Shams on their claim for the outstanding S$100,000. However, he dismissed the daughter's personal loan claim, finding that the money had instead been a contribution towards the company's working capital. He also rejected the couple's counterclaims.</p><p><strong>The counterclaims </strong></p><p>On the alleged breach of the central kitchen agreement, the court found that a handwritten note by Sham, which the couple submitted as evidence, was too vague and uncertain to establish that he and his daughter had agreed to provide funding for such a project.</p><p>Sham also explained that he had strongly opposed setting up a central kitchen for the soup business as he believed his success stemmed from being able to \"cook [the soup] on the spot and sell it on the spot.\"</p><p>Regarding the other counterclaim, the couple alleged misrepresentations by Sham about a higher competing offer for the business and the outlets' profitability.</p><p>They claimed Sham had shown them a draft agreement for the sale of Bu by Shen Xi to Shen Xi-Hewtop Food for S$800,000. However, they argued that this was false because Shen Xi-Hewtop did not exist when the alleged representation was made.</p><p>The couple further alleged that the Bu by Shen Xi outlets were unprofitable and that there had been issues with the payment of certain taxes and mandatory contributions.</p><p>The Shams said Shen Xi-Hewtop was intended to be a joint venture set up to facilitate the purchase, but was never incorporated because they ultimately chose to sell the brand to the couple instead.</p><p>The judge found that the identity of the buyer was not a crucial term in the draft agreement, which he noted also stipulated that the amount would be paid by individuals other than Shen Xi-Hewtop.</p><p>\"The fact that this contemplated sale for $800,000 did not come to fruition does not prove that there was no such offer,\" Nair said in the judgment.</p><p>The judge also noted that the couple had not produced evidence showing that the November 2022 profitability figures presented to them were inaccurate, nor had they identified any underlying defect known to the Shams during the negotiations that would have made the outlets inherently unprofitable.</p><p>The outlets could still have been profitable despite the issues involving taxes and mandatory payments, the judge noted.</p><p>\"It is apparent that Mr Sham and his daughters have a very different vision for the BSX business from that of the Defendants,\" he concluded.</p><p>\"It is lamentable that this difference has caused their erstwhile close relationship, where Mdm Li considered Mr Sham to be her teacher and godfather, to deteriorate to its present state.\"</p><p><strong>From hawker stall to restaurant chain</strong></p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Chef Sham Hong Hei, founder of Lao Huo Tang soup brand. Photo from Facebook/Chef Sham H.K. Vinegar Trotter\" data-natural-h=\"1080\" data-natural-width=\"1089\" src=\"https://vcdn1-english.vnecdn.net/2026/12/29/470016293-n-1798520843-4314-1798521431.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=6GTpbsupqBHikuUrCjy-nw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/29/470016293-n-1798520843-4314-1798521431.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=6GTpbsupqBHikuUrCjy-nw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/29/470016293-n-1798520843-4314-1798521431.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=6GTpbsupqBHikuUrCjy-nw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/29/470016293-n-1798520843-4314-1798521431.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=6GTpbsupqBHikuUrCjy-nw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Chef Sham Hong Hei, founder of Lao Huo Tang soup brand. Photo from Facebook/Chef Sham H.K. Vinegar Trotter</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>A chef from Hong Kong, Sham moved to Singapore in the 2000s in search of business opportunities. Wanting to bring food from his home to the city-state, he first tried selling beef tripe noodles, wanton noodles, economy rice and tofu, but the venture struggled to gain traction, according to <em>Vulcan Post</em>.</p><p>Undeterred, he made another attempt in 2008 with a soup stall at Chinatown Complex Food Centre. The business, Lao Huo Tang, gradually built a following and expanded with more food court stalls, as well as restaurant outlets, across Singapore.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "VnExpress Business",
+    "sourceLang": "en",
+    "author": "VnExpress Business",
+    "publishedAt": "2027-01-02T01:53:40.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/29/470016293-n-1798520853-7152-1798521432.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=sqSFLtrzHUJqTHy6uwitBw",
+    "originalUrl": "https://e.vnexpress.net/news/business/companies/singapore-soup-chain-lao-huo-tang-s-founder-wins-77-000-claim-against-former-friends-over-failed-business-5161323.html",
+    "readingTime": 4,
+    "featured": false,
+    "location": {
+      "label": "Singapore",
+      "countryCode": "SG",
+      "lat": 1.35,
+      "lon": 103.82,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Singapore soup chain Lao Huo Tang's founder wins $77,000 claim against former friends over failed business",
+        "sourceUrl": "https://e.vnexpress.net/news/business/companies/singapore-soup-chain-lao-huo-tang-s-founder-wins-77-000-claim-against-former-friends-over-failed-business-5161323.html"
+      }
+    }
+  },
+  {
+    "id": "malaysia-targets-47-million-international-visitors-in-2027-747559",
+    "slug": "malaysia-targets-47-million-international-visitors-in-2027-747559",
+    "title": "Malaysia targets 47 million international visitors in 2027",
+    "excerpt": "Malaysia expects to welcome 47 million international arrivals this year, a 9.3% increase from the estimated 43 million recorded last year, as the Southeast Asian country steps up efforts to strengthen its tourism industry.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/travel/places/malaysia-targets-47-million-international-visitors-in-2027-5162750.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tMalaysia expects to welcome 47 million international arrivals this year, a 9.3% increase from the estimated 43 million recorded last year, as the Southeast Asian country steps up efforts to strengthen its tourism industry.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Tourism, Arts and Culture Ministry secretary-general Datuk Shaharuddin Abu Sohot said Malaysia had welcomed 39.5 million international visitors as of November last year, with the official full-year figures expected to be released within two weeks, <em>The Star </em>newspaper reported.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Tourists and Hindu devotees are seen on the 272 steps of Sri Subramaniar Swamy Temple at Batu Caves, Malaysia, April 19, 2024. Photo by Reuters\" data-natural-h=\"816\" data-natural-width=\"1360\" src=\"https://vcdn1-english.vnecdn.net/2027/01/02/00-1793238311-3800-1793238614-8088-7036-1798852500.png?w=680&h=0&q=100&dpr=2&fit=crop&s=SmO3XdxLN3eukHQrp2RY3Q\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/02/00-1793238311-3800-1793238614-8088-7036-1798852500.png?w=680&h=0&q=100&dpr=2&fit=crop&s=SmO3XdxLN3eukHQrp2RY3Q\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/02/00-1793238311-3800-1793238614-8088-7036-1798852500.png?w=680&h=0&q=100&dpr=2&fit=crop&s=SmO3XdxLN3eukHQrp2RY3Q\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/02/00-1793238311-3800-1793238614-8088-7036-1798852500.png?w=680&h=0&q=100&dpr=2&fit=crop&s=SmO3XdxLN3eukHQrp2RY3Q\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Tourists and Hindu devotees are seen on the 272 steps of Sri Subramaniar Swamy Temple at Batu Caves, Malaysia, April 19, 2024. Photo by Reuters</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Speaking at a program to welcome international visitors in conjunction with the New Year celebrations on Friday (Jan 1), Shaharuddin said the country remained optimistic about achieving its tourism growth targets.</p><p>The welcoming program was held simultaneously at 12 airports nationwide as part of initiatives to attract more international tourists under the Visit Malaysia 2026-2027 campaign.</p><p>The campaign aims to strengthen Malaysia's position as a leading travel destination by promoting its diverse attractions, cultural heritage and hospitality to visitors from around the world.</p><p>Once a tourism powerhouse in Southeast Asia, Thailand expects to close 2026 with 31.5 million international arrivals, down nearly 4% year-on-year and falling 5.2 million visitors short of its original 36.7 million target, <em>Nation Thailand</em> reported.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "culture",
+    "source": "VnExpress Travel",
+    "sourceLang": "en",
+    "author": "VnExpress Travel",
+    "publishedAt": "2027-01-02T01:45:21.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2027/01/02/00179323831138001793238614-179-7896-6334-1798852500.png?w=680&h=0&q=100&dpr=1&fit=crop&s=uXUL_IwTTALHQGR821FVpg",
+    "originalUrl": "https://e.vnexpress.net/news/travel/places/malaysia-targets-47-million-international-visitors-in-2027-5162750.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Malaysia",
+      "countryCode": "MY",
+      "lat": 4.21,
+      "lon": 101.98,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Malaysia targets 47 million international visitors in 2027",
+        "sourceUrl": "https://e.vnexpress.net/news/travel/places/malaysia-targets-47-million-international-visitors-in-2027-5162750.html"
+      }
+    }
+  },
+  {
+    "id": "singapore-developer-bukit-sembawang-eyes-776m-site-linked-to-ocbc-foundi-3d3cf8",
+    "slug": "singapore-developer-bukit-sembawang-eyes-776m-site-linked-to-ocbc-foundi-3d3cf8",
+    "title": "Singapore developer Bukit Sembawang eyes $776M site linked to OCBC founding family",
+    "excerpt": "Singapore property developer Bukit Sembawang plans to acquire part of Kallang Distripark from an entity linked to the billionaire Lee family, one of OCBC's founding families, at an estimated total land cost of S$1 billion (US$776 million).",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/business/property/singapore-developer-bukit-sembawang-eyes-776m-site-linked-to-ocbc-founding-family-5162108.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tSingapore property developer Bukit Sembawang plans to acquire part of Kallang Distripark from an entity linked to the billionaire Lee family, one of OCBC's founding families, at an estimated total land cost of S$1 billion (US$776 million).\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The purchase price of S$196.04 million accounts for about 19% of the total land cost, according to <em>The Business Times.</em> The remainder comprises land betterment charges and a lease upgrade premium payable to the government to secure a new 99-year lease.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"An aerial view of Kallang Distripark in Singapore. Photo courtesy of Bukit Sembawang Estates.\" data-natural-h=\"1365\" data-natural-width=\"2048\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/9JoNnTu-rnLT66KosUG9ujkofOG-L0-9595-1486-1798682584.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=B8UrRRXIRF0yy5nVCE45sQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/9JoNnTu-rnLT66KosUG9ujkofOG-L0-9595-1486-1798682584.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=B8UrRRXIRF0yy5nVCE45sQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/9JoNnTu-rnLT66KosUG9ujkofOG-L0-9595-1486-1798682584.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=B8UrRRXIRF0yy5nVCE45sQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/9JoNnTu-rnLT66KosUG9ujkofOG-L0-9595-1486-1798682584.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=B8UrRRXIRF0yy5nVCE45sQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>An aerial view of Kallang Distripark in Singapore. Photo courtesy of Bukit Sembawang Estates.</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Located on Geylang Bahru Road, the 549,000-square-foot site lies between the Kallang River and Pelton Canal, approximately five kilometers from Singapore's city center.</p><p>The land is currently occupied by unused warehouses dating back to an era when physical commodity trading was a major business activity in Singapore and Lee Rubber was a prominent industry player, <em>The Edge Singapore</em> reported in October.</p><p>Bukit Sembawang plans to build a waterfront residential development with ground-floor commercial space on approximately 268,000 square feet of the site, with the remaining land allocated for infrastructure works.</p><p>The developer has scheduled an extraordinary general meeting for Jan. 8, to seek shareholder approval for the acquisition, which is required in part because the seller is a related party.</p><p>The seller belongs to the Lee group of companies, whose entities are also substantial shareholders of Bukit Sembawang.</p><p>Lee Rubber was founded by the late Singapore business magnate <a target=\"_blank\" href=\"https://e.vnexpress.net/news/business/property/land-linked-to-family-of-singapore-s-late-rubber-king-lee-kong-chian-sold-for-453m-5110127.html\" rel=\"noopener noreferrer\">Lee Kong Chian</a>, who helped establish OCBC in 1932 and subsequently served as its chairman, according to <em>Forbes</em>.</p><p>Known as the \"Rubber and Pineapple King,\" Lee built a business empire spanning rubber, pineapple, banking and real estate.</p><p>The Lee family ranks fourth on <em>Forbes’</em> 2026 list of Singapore’s 50 richest, with a combined fortune of US$13.8 billion.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "VnExpress Business",
+    "sourceLang": "en",
+    "author": "VnExpress Business",
+    "publishedAt": "2027-01-02T01:38:46.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/31/9jonntu-rnlt66kosug9ujkofog-l0-9699-2794-1798682584.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=jeJBQflnWLQFobgE-7mavA",
+    "originalUrl": "https://e.vnexpress.net/news/business/property/singapore-developer-bukit-sembawang-eyes-776m-site-linked-to-ocbc-founding-family-5162108.html",
+    "readingTime": 2,
+    "featured": false,
+    "location": {
+      "label": "Singapore",
+      "countryCode": "SG",
+      "lat": 1.35,
+      "lon": 103.82,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Singapore developer Bukit Sembawang eyes $776M site linked to OCBC founding family",
+        "sourceUrl": "https://e.vnexpress.net/news/business/property/singapore-developer-bukit-sembawang-eyes-776m-site-linked-to-ocbc-founding-family-5162108.html"
+      }
+    }
+  },
+  {
+    "id": "california-hit-by-flash-floods-on-new-year-s-day-d51494",
+    "slug": "california-hit-by-flash-floods-on-new-year-s-day-d51494",
+    "title": "California hit by flash floods on New Year’s Day",
+    "excerpt": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+    "bodyHtml": "<p>A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2027-01-02T01:07:09.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Los Angeles",
+      "countryCode": "US",
+      "lat": 34.05,
+      "lon": -118.24,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "booking-com-stops-accepting-domestic-hotel-reservations-in-mainland-chin-ff5656",
+    "slug": "booking-com-stops-accepting-domestic-hotel-reservations-in-mainland-chin-ff5656",
+    "title": "Booking.com stops accepting domestic hotel reservations in mainland China",
+    "excerpt": "Global online travel platform Booking.com has stopped accepting domestic accommodation bookings from users in mainland China starting Jan 1, 2027.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/travel/booking-com-stops-accepting-domestic-hotel-reservations-in-mainland-china-5162520.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tGlobal online travel platform Booking.com has stopped accepting domestic accommodation bookings from users in mainland China starting Jan 1, 2027.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Under the new arrangement, users in mainland China can no longer make new reservations for accommodation within the mainland through Booking.cn or the Booking.com app, <em>China Daily </em>reported.</p><p>The Amsterdam-based company said the decision was part of a strategic adjustment to its business operations.</p><p>\"While continuing to focus on bringing more inbound tourists to our partners on the Chinese mainland, we will adjust the focus of our domestic travel booking services,\" the company said.</p><p>The change will affect the platform's accommodation partners across mainland China, though their listings will remain available to international travelers.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"People walk in Nanjing road in Shanghai, China. Photo by Reuters\" data-natural-h=\"1280\" data-natural-width=\"1920\" src=\"https://vcdn1-english.vnecdn.net/2027/01/02/GBZ4H77WR5LOXFMTR4GGVRXY2I-179-3888-8091-1798843911.png?w=680&h=0&q=100&dpr=2&fit=crop&s=eVmN1dx2ajUQmd8q3vLF2g\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/02/GBZ4H77WR5LOXFMTR4GGVRXY2I-179-3888-8091-1798843911.png?w=680&h=0&q=100&dpr=2&fit=crop&s=eVmN1dx2ajUQmd8q3vLF2g\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/02/GBZ4H77WR5LOXFMTR4GGVRXY2I-179-3888-8091-1798843911.png?w=680&h=0&q=100&dpr=2&fit=crop&s=eVmN1dx2ajUQmd8q3vLF2g\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/02/GBZ4H77WR5LOXFMTR4GGVRXY2I-179-3888-8091-1798843911.png?w=680&h=0&q=100&dpr=2&fit=crop&s=eVmN1dx2ajUQmd8q3vLF2g\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>People walk in Nanjing road in Shanghai, China. Photo by Reuters</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Reservations confirmed by Dec. 31, 2026, will remain valid, including those with check-in dates after the new year. Users in mainland China will still be able to book accommodation outside the mainland through the platform, <em>South China Morning Post</em> reported.</p><p>The move reflects the company's growing emphasis on cross-border travel as it faces mounting competition from Chinese online travel agencies in the domestic accommodation market.</p><p>Zhao Huanyan, a senior economist specialising in the hotel industry, told news portal <em>Guancha.cn</em> that Booking.com was placing greater emphasis on inbound and outbound tourism.</p><p>He described the decision as a strategic shift reflecting the company's choice to prioritize selected business segments amid intense competition from domestic online travel platforms.</p><p>The adjustment allows Booking.com to maintain its presence in China through international travel services while stepping back from direct competition in the domestic accommodation booking market.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "culture",
+    "source": "VnExpress Travel",
+    "sourceLang": "en",
+    "author": "VnExpress Travel",
+    "publishedAt": "2027-01-02T00:45:00.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2027/01/02/gbz4h77wr5loxfmtr4ggvrxy2i-179-6031-7492-1798843912.png?w=680&h=0&q=100&dpr=1&fit=crop&s=PGgic7iTAZAo5s57Z91nHg",
+    "originalUrl": "https://e.vnexpress.net/news/travel/booking-com-stops-accepting-domestic-hotel-reservations-in-mainland-china-5162520.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "China",
+      "countryCode": "CN",
+      "lat": 35.86,
+      "lon": 104.2,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Booking.com stops accepting domestic hotel reservations in mainland China",
+        "sourceUrl": "https://e.vnexpress.net/news/travel/booking-com-stops-accepting-domestic-hotel-reservations-in-mainland-china-5162520.html"
+      }
+    }
+  },
+  {
+    "id": "explosions-reported-in-tel-aviv-and-jerusalem-258c9f",
+    "slug": "explosions-reported-in-tel-aviv-and-jerusalem-258c9f",
+    "title": "Explosions reported in Tel Aviv and Jerusalem",
+    "excerpt": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+    "bodyHtml": "<p>Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2027-01-02T00:24:43.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Jerusalem",
+      "countryCode": "IL",
+      "lat": 31.77,
+      "lon": 35.21,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Explosions reported in Tel Aviv and Jerusalem",
+        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "taiwan-eyes-easier-visa-rules-for-visitors-from-three-asian-countries-bff036",
+    "slug": "taiwan-eyes-easier-visa-rules-for-visitors-from-three-asian-countries-bff036",
+    "title": "Taiwan eyes easier visa rules for visitors from three Asian countries",
+    "excerpt": "Taiwan is considering relaxing visa requirements for travelers from India, Vietnam and Indonesia to boost international arrivals after falling short of its 2026 tourism target.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/travel/visa/taiwan-eyes-easier-visa-rules-for-visitors-from-three-asian-countries-5162521.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tTaiwan is considering relaxing visa requirements for travelers from India, Vietnam and Indonesia to boost international arrivals after falling short of its 2026 tourism target.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Cheng Chih-hung, head of the Tourism Administration's international affairs division, said Taiwan was unlikely to reach its goal of attracting nine million visitors in 2026, despite an expected year-on-year increase of around 2%, Taiwan News reported.</p><p>He said global tourism had recorded strong growth in the first quarter, but the outbreak of war in the Middle East was expected to slow international travel growth to between 1% and 2%.</p><p>The tourism administration is urging Taiwanese authorities to consider further easing visa requirements for visitors from Vietnam, Indonesia and India to attract more international tourists and boost Taiwan's inbound tourism industry, <em>Taipei Times</em> reported.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"A view of Taipei, Taiwan, July 17, 2024. Photo by Reuters\" data-natural-h=\"1280\" data-natural-width=\"1920\" src=\"https://vcdn1-english.vnecdn.net/2027/01/02/RZ6MA3N2IZMYHPL2CDBX4N5YLE-179-3679-1825-1798842017.png?w=680&h=0&q=100&dpr=2&fit=crop&s=-WcTouDgiYLsGIvwSKYIYw\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/02/RZ6MA3N2IZMYHPL2CDBX4N5YLE-179-3679-1825-1798842017.png?w=680&h=0&q=100&dpr=2&fit=crop&s=-WcTouDgiYLsGIvwSKYIYw\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/02/RZ6MA3N2IZMYHPL2CDBX4N5YLE-179-3679-1825-1798842017.png?w=680&h=0&q=100&dpr=2&fit=crop&s=-WcTouDgiYLsGIvwSKYIYw\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/02/RZ6MA3N2IZMYHPL2CDBX4N5YLE-179-3679-1825-1798842017.png?w=680&h=0&q=100&dpr=2&fit=crop&s=-WcTouDgiYLsGIvwSKYIYw\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>A view of Taipei, Taiwan, July 17, 2024. Photo by Reuters</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>The proposed measures are part of efforts to diversify Taiwan's source markets, expand international air links and sustain growth in visitor arrivals.</p><p>India is an emerging market that Taiwan hopes to tap, particularly following the launch of direct flights between Taoyuan and New Delhi on Dec. 1. However, Cheng said visa restrictions remained a key barrier to attracting more Indian visitors.</p><p>He noted that complicated visa procedures could deter travelers from choosing Taiwan, while easier entry requirements could stimulate demand and encourage airlines to expand flight services, creating a positive cycle for tourism growth.</p><p>Cheng cited Thailand, the Philippines, Singapore and Malaysia as examples of countries whose visa-free arrangements had made travel to Taiwan more convenient.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "culture",
+    "source": "VnExpress Travel",
+    "sourceLang": "en",
+    "author": "VnExpress Travel",
+    "publishedAt": "2027-01-02T00:16:11.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2027/01/02/rz6ma3n2izmyhpl2cdbx4n5yle-179-8435-5799-1798842017.png?w=680&h=0&q=100&dpr=1&fit=crop&s=mpa4WKFXTydwp9L72Pzatw",
+    "originalUrl": "https://e.vnexpress.net/news/travel/visa/taiwan-eyes-easier-visa-rules-for-visitors-from-three-asian-countries-5162521.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Taiwan",
+      "countryCode": "TW",
+      "lat": 23.7,
+      "lon": 120.96,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Taiwan eyes easier visa rules for visitors from three Asian countries",
+        "sourceUrl": "https://e.vnexpress.net/news/travel/visa/taiwan-eyes-easier-visa-rules-for-visitors-from-three-asian-countries-5162521.html"
+      }
+    }
+  },
+  {
+    "id": "burnham-urged-alternative-to-iran-strikes-in-trump-call-no-10-says-c61786",
+    "slug": "burnham-urged-alternative-to-iran-strikes-in-trump-call-no-10-says-c61786",
+    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+    "excerpt": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+    "bodyHtml": "<p>BBC News has been told British bases were not used in the US strikes on Friday evening.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "BBC News",
+    "sourceLang": "en",
+    "author": "BBC News",
+    "publishedAt": "2027-01-01T23:42:46.000Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Iran",
+      "countryCode": "IR",
+      "lat": 32.43,
+      "lon": 53.69,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  },
+  {
+    "id": "israeli-strikes-kill-18-people-in-gaza-health-officials-say-12d2b7",
+    "slug": "israeli-strikes-kill-18-people-in-gaza-health-officials-say-12d2b7",
+    "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+    "excerpt": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.",
+    "bodyHtml": "<p>The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "NYT World",
+    "sourceLang": "en",
+    "author": "Adam Rasgon and Abu Bakr Bashir",
+    "publishedAt": "2027-01-01T23:38:05.000Z",
+    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
+    "originalUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Gaza",
+      "countryCode": "PS",
+      "lat": 31.5,
+      "lon": 34.47,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+        "sourceUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+      }
+    }
+  },
+  {
+    "id": "missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends-f2224a",
+    "slug": "missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends-f2224a",
+    "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+    "excerpt": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+    "bodyHtml": "<p>Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.</p>",
+    "hasFullContent": false,
+    "category": "world",
+    "source": "Al Jazeera",
+    "sourceLang": "en",
+    "author": "Al Jazeera",
+    "publishedAt": "2027-01-01T23:37:25.000Z",
+    "image": null,
+    "originalUrl": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+    "readingTime": 1,
+    "featured": false,
+    "location": {
+      "label": "Ukraine",
+      "countryCode": "UA",
+      "lat": 48.38,
+      "lon": 31.17,
+      "precision": "country",
+      "method": "text-match",
+      "evidence": {
+        "text": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+        "sourceUrl": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+      }
+    }
+  },
+  {
+    "id": "singapore-condo-resident-ordered-to-pay-over-25-000-after-suing-manageme-d6688e",
+    "slug": "singapore-condo-resident-ordered-to-pay-over-25-000-after-suing-manageme-d6688e",
+    "title": "Singapore condo resident ordered to pay over $25,000 after suing management over discarded package",
+    "excerpt": "A resident of a condominium in Singapore has been ordered to pay the management corporation S$33,000 (US$25,400) in legal cost after suing it for discarding a package he had left in the parking garage for years.",
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tA resident of a condominium in Singapore has been ordered to pay the management corporation S$33,000 (US$25,400) in legal cost after suing it for discarding a package he had left in the parking garage for years.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Mao Huogen, who is from China, lost a legal cases against the management of Coco Palms condominium in Pasir Ris, a residential town northeastern Singapore, according to a recent district court ruling as reported by <em>The Straits Times.</em></p><p>Mao, who has owned a unit at Coco Palms since 2018, is the sole director and shareholder of MHG Joinery, a company engaged in construction work.</p><p>He said he had been storing personal belongings in the condominium's basement parking garage since 2020. Mao claimed that an assistant manager had told him at the time that management would turn a blind eye to belongings stored on the second basement level and that he would receive three notifications if his items were to be removed.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"The package belonging to Mao Huogen stored at the basement level. Photo by Coco Palms management board\" data-natural-h=\"800\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2026/12/29/mao-huogen-package-1798517576-8462-1798517814.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=AiDQRU4uLrZDi2EhFurXhA\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/29/mao-huogen-package-1798517576-8462-1798517814.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=AiDQRU4uLrZDi2EhFurXhA\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/29/mao-huogen-package-1798517576-8462-1798517814.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=AiDQRU4uLrZDi2EhFurXhA\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/29/mao-huogen-package-1798517576-8462-1798517814.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=AiDQRU4uLrZDi2EhFurXhA\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>The package belonging to Mao Huogen stored at the basement level. Photo by Coco Palms management board</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Around Oct. 12, 2022, Mao left a large, unmarked brown package roughly the length of an adult bicycle on the second basement level.</p><p>He claimed the package contained more than S$11,000 worth of items, including electric drills, heavy-duty nail guns and circular saws.</p><p>The condominium's management denied that residents were permitted to store personal belongings there, except for items such as bicycles and children's scooters in designated areas.</p><p>Between March 2021 and December 2023, management sent Mao three letters asking him to remove belongings he had left in various common areas throughout the estate.</p><p>Mao denied seeing the letters but acknowledged that several people had visited his unit to inform him of the matter.</p><p>A management council member testified that the previous managing agent had not actively addressed the issue of belongings left on common property. Efforts to clear common areas intensified after she joined in December 2023.</p><p>In March 2024, management discarded personal belongings left by residents on the rooftop, including a foldable trolley belonging to Mao.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Coco Palm condominium, Singapore. Photo by construction contractor Woh Hup\" data-natural-h=\"854\" data-natural-width=\"1280\" src=\"https://vcdn1-english.vnecdn.net/2026/12/29/DSC9074-EDIT-1280x854-17985177-8503-6939-1798517814.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=-Ib-mltYLzmIUkUe0R6X_A\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/29/DSC9074-EDIT-1280x854-17985177-8503-6939-1798517814.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=-Ib-mltYLzmIUkUe0R6X_A\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/29/DSC9074-EDIT-1280x854-17985177-8503-6939-1798517814.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=-Ib-mltYLzmIUkUe0R6X_A\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/29/DSC9074-EDIT-1280x854-17985177-8503-6939-1798517814.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=-Ib-mltYLzmIUkUe0R6X_A\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Coco Palm condominium, Singapore. Photo by construction contractor Woh Hup</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>In April that year, management posted notices on Mao's brown package and an adjacent pillar, stating that residents were prohibited from storing belongings in common areas and requesting that the package be removed within 14 days.</p><p>No notices were sent to any specific unit because management did not know who owned the package.</p><p>Around April 22, management transferred the package to a holding area, where it remained for approximately three months before being discarded around July 28.</p><p>Mao did not discover that the package was missing until Aug. 29, according to <em>The Independent Singapore.</em> Although he initially claimed to have checked on the package on several occasions between April and May, he later acknowledged in court that he could not remember whether he had checked on it before August.</p><p>Mao subsequently sued the management corporation, seeking more than S$61,000 in compensation, including S$50,000 for the loss of use of his tools.</p><p>In dismissing the claim, District Judge Sim Mei Ling said that while management corporations have the authority to remove items obstructing common areas, they should provide reasonable notice before disposing of residents' belongings.</p><p>The judge found that Coco Palms' management had provided reasonable notice and had kept the package for more than three months after the deadline before discarding it.</p><p>She also dismissed Mao's negligence claim because he had failed to establish that he had suffered any personal loss.</p><p>\"The defendant cannot be required to store the package indefinitely,\" said the judge.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
+    "hasFullContent": true,
+    "category": "world",
+    "source": "VnExpress Business",
+    "sourceLang": "en",
+    "author": "VnExpress Business",
+    "publishedAt": "2027-01-01T23:00:00.000Z",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/29/dsc9074-editx854-1798517799-2829-1798517814.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=Wq29pUffaKa4mq6VLsdGPw",
+    "originalUrl": "https://e.vnexpress.net/news/business/companies/singapore-condo-resident-ordered-to-pay-over-25-000-after-suing-management-over-discarded-package-5161384.html",
+    "readingTime": 3,
+    "featured": false,
+    "location": {
+      "label": "Singapore",
+      "countryCode": "SG",
+      "lat": 1.35,
+      "lon": 103.82,
+      "precision": "city",
+      "method": "text-match",
+      "evidence": {
+        "text": "Singapore condo resident ordered to pay over $25,000 after suing management over discarded package",
+        "sourceUrl": "https://e.vnexpress.net/news/business/companies/singapore-condo-resident-ordered-to-pay-over-25-000-after-suing-management-over-discarded-package-5161384.html"
+      }
+    }
+  },
+  {
     "id": "israeli-attacks-kill-20-palestinians-in-gaza-medics-and-witnesses-say-b03f61",
     "slug": "israeli-attacks-kill-20-palestinians-in-gaza-medics-and-witnesses-say-b03f61",
     "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
@@ -97,7 +532,7 @@
     "source": "NYT World",
     "sourceLang": "en",
     "author": "Ian Austen",
-    "publishedAt": "2027-01-01T21:28:26.000Z",
+    "publishedAt": "2027-01-01T21:28:27.000Z",
     "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01int-canada-carney-tariffs-lvtk/01int-canada-carney-tariffs-lvtk-mediumSquareAt3X.jpg",
     "originalUrl": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
     "readingTime": 1,
@@ -112,35 +547,6 @@
       "evidence": {
         "text": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
         "sourceUrl": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
-      }
-    }
-  },
-  {
-    "id": "staff-temporarily-pulled-out-of-uk-embassy-in-iran-says-foreign-office-c61786",
-    "slug": "staff-temporarily-pulled-out-of-uk-embassy-in-iran-says-foreign-office-c61786",
-    "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-    "excerpt": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-    "bodyHtml": "<p>US President Donald Trump has said there was &quot;nothing imminent&quot; planned against Iran following reports he was considering renewed strikes against the country.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "BBC News",
-    "sourceLang": "en",
-    "author": "BBC News",
-    "publishedAt": "2027-01-01T20:52:08.000Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Iran",
-      "countryCode": "IR",
-      "lat": 32.43,
-      "lon": 53.69,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
       }
     }
   },
@@ -232,35 +638,6 @@
     }
   },
   {
-    "id": "israeli-strikes-kill-18-people-in-gaza-health-officials-say-12d2b7",
-    "slug": "israeli-strikes-kill-18-people-in-gaza-health-officials-say-12d2b7",
-    "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
-    "excerpt": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.",
-    "bodyHtml": "<p>The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Adam Rasgon and Abu Bakr Bashir",
-    "publishedAt": "2027-01-01T20:00:17.000Z",
-    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Gaza",
-      "countryCode": "PS",
-      "lat": 31.5,
-      "lon": 34.47,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
-        "sourceUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
-      }
-    }
-  },
-  {
     "id": "jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists-43211e",
     "slug": "jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists-43211e",
     "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
@@ -300,7 +677,7 @@
     "source": "NYT World",
     "sourceLang": "en",
     "author": "Abdi Latif Dahir",
-    "publishedAt": "2027-01-01T18:40:55.000Z",
+    "publishedAt": "2027-01-01T18:40:56.000Z",
     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-Lebanon-protests-kbmc/01int-Lebanon-protests-kbmc-mediumSquareAt3X.jpg",
     "originalUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
     "readingTime": 1,
@@ -406,64 +783,6 @@
     }
   },
   {
-    "id": "iran-to-host-meeting-with-five-regional-countries-why-it-matters-f97526",
-    "slug": "iran-to-host-meeting-with-five-regional-countries-why-it-matters-f97526",
-    "title": "Iran to host meeting with five regional countries: Why it matters",
-    "excerpt": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
-    "bodyHtml": "<p>Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2027-01-01T13:20:02.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Iran",
-      "countryCode": "IR",
-      "lat": 32.43,
-      "lon": 53.69,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Iran to host meeting with five regional countries: Why it matters",
-        "sourceUrl": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza-749055",
-    "slug": "new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza-749055",
-    "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
-    "excerpt": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
-    "bodyHtml": "<p>Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2027-01-01T12:54:02.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Gaza",
-      "countryCode": "PS",
-      "lat": 31.5,
-      "lon": 34.47,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss"
-      }
-    }
-  },
-  {
     "id": "ethiopia-s-elusive-quest-for-regional-hegemony-1b57f4",
     "slug": "ethiopia-s-elusive-quest-for-regional-hegemony-1b57f4",
     "title": "Ethiopia’s elusive quest for regional hegemony",
@@ -551,35 +870,6 @@
     }
   },
   {
-    "id": "singapore-funeral-company-provides-free-services-for-malaysian-man-21-fo-e55d5b",
-    "slug": "singapore-funeral-company-provides-free-services-for-malaysian-man-21-fo-e55d5b",
-    "title": "Singapore funeral company provides free services for Malaysian man, 21, found dead at sea",
-    "excerpt": "A 21-year-old Malaysian man found dead in waters off Singapore’s Pulau Tekong has been cremated in the city-state after a local funeral company offered to cover his funeral expenses.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><div data-io-article-url=\"https://e.vnexpress.net/news/life/trend/singapore-funeral-company-provides-free-services-for-malaysian-man-21-found-dead-at-sea-5162650.html\">\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p><span>\n\t\t\t\tA 21-year-old Malaysian man found dead in waters off Singapore’s Pulau Tekong has been cremated in the city-state after a local funeral company offered to cover his funeral expenses.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>The deceased was identified as Wu Houyi (transliteration), a married man with a newborn child, according to <em>Lianhe Zaobao</em>. He is believed to be the Malaysian man reported missing at the Johor River Bridge on Christmas Day.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Aerial view over Johor River in the Johore state, southern Malaysia. Photo via Wikipedia/Bjoertvedt\" data-natural-h=\"1192\" data-natural-width=\"1920\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/1920px-Johor-River-Jambatan-Su-6430-2892-1798791149.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=dCxUnyidPRuZCy7a3Jo7nQ\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/1920px-Johor-River-Jambatan-Su-6430-2892-1798791149.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=dCxUnyidPRuZCy7a3Jo7nQ\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/1920px-Johor-River-Jambatan-Su-6430-2892-1798791149.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=dCxUnyidPRuZCy7a3Jo7nQ\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/1920px-Johor-River-Jambatan-Su-6430-2892-1798791149.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=dCxUnyidPRuZCy7a3Jo7nQ\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Aerial view over Johor River in the Johore state, southern Malaysia. Photo via Wikipedia/Bjoertvedt</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>At around 3 p.m. on Dec. 26, Singapore police discovered his body floating in waters near Pulau Tekong. He was pronounced dead at the scene.</p><p>Police said the man had departed Singapore on Dec. 23, with no record of him reentering the country since then.</p><p>Wu's mother, accompanied by relatives and friends, traveled to Singapore on Tuesday to identify and claim her son's body.</p><p>She wept uncontrollably upon seeing his body. Acting on a recommendation, she contacted Direct Funeral Services for help arranging her son's funeral rites, according to <em>Sin Chew Daily</em>.</p><p>After learning of the family's financial difficulties, the company's director offered to provide the services free of charge.</p><p>Wu was cremated at Mandai Crematorium that evening after his mother claimed his body. His ashes were subsequently taken back to Malaysia, and his mother expressed her gratitude to the funeral company for its assistance.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t<!--  -->\n\t\t\t\t\t\t\t\t\t    \n\t\t\t<!-- START COMMENT -->\n\n\n\n\n<!-- END COMMENT -->\n\t\t\t\t\t\t\t\t\t\n                            <!--<div class=\"width_common space_bottom_20\" style=\"text-align: center\">\n                                        <div id=\"\">\n                        \n                    </div>\n                </div>-->\n            \t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "culture",
-    "source": "VnExpress Life",
-    "sourceLang": "en",
-    "author": "VnExpress Life",
-    "publishedAt": "2027-01-01T11:03:40.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2027/01/01/1920px-johor-river-jambatan-su-6786-1418-1798791149.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=5UtCWNGZScknfZKUeX4SUA",
-    "originalUrl": "https://e.vnexpress.net/news/life/trend/singapore-funeral-company-provides-free-services-for-malaysian-man-21-found-dead-at-sea-5162650.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Singapore",
-      "countryCode": "SG",
-      "lat": 1.35,
-      "lon": 103.82,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Singapore funeral company provides free services for Malaysian man, 21, found dead at sea",
-        "sourceUrl": "https://e.vnexpress.net/news/life/trend/singapore-funeral-company-provides-free-services-for-malaysian-man-21-found-dead-at-sea-5162650.html"
-      }
-    }
-  },
-  {
     "id": "cambodia-says-it-arrested-a-north-korean-cyber-scammer-54ae0e",
     "slug": "cambodia-says-it-arrested-a-north-korean-cyber-scammer-54ae0e",
     "title": "Cambodia Says It Arrested a North Korean Cyber Scammer",
@@ -605,35 +895,6 @@
       "evidence": {
         "text": "Cambodia Says It Arrested a North Korean Cyber Scammer",
         "sourceUrl": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html"
-      }
-    }
-  },
-  {
-    "id": "german-embassy-in-singapore-thanks-filipino-helper-for-handing-in-lost-m-f86af1",
-    "slug": "german-embassy-in-singapore-thanks-filipino-helper-for-handing-in-lost-m-f86af1",
-    "title": "German Embassy in Singapore thanks Filipino helper for handing in lost Miu Miu bag",
-    "excerpt": "A Filipino domestic helper in Singapore earned praise from the German Embassy after making trips to two police stations to hand in a lost Miu Miu handbag containing a German identity card.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tA Filipino domestic helper in Singapore earned praise from the German Embassy after making trips to two police stations to hand in a lost Miu Miu handbag containing a German identity card.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Her act of kindness was documented on Sunday, Dec. 27, by Facebook user Dugong Pilipino SG, who shared photos of the lost handbag, her visits to the two police stations and the police report.</p><p>The helper, who declined to be named, told <em>Stomp</em> that she was traveling to Sembawang Park with a group of friends on Sunday when she spotted the handbag left behind in a taxi.</p><p>Believing it belonged to one of her friends, she took it with her and asked around, only to discover that it did not belong to any of them.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Facebook user Dugong Pilipino SG and the Miu Miu handbag she found. Photos via Facebook/Dugong Pilipino SG\" data-natural-h=\"720\" data-natural-width=\"1200\" src=\"https://vcdn1-english.vnecdn.net/2027/01/01/A-23422Untitled-1798796968-7841-1798797113.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=65OufATT0hoTEaDdwuTc4w\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2027/01/01/A-23422Untitled-1798796968-7841-1798797113.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=65OufATT0hoTEaDdwuTc4w\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2027/01/01/A-23422Untitled-1798796968-7841-1798797113.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=65OufATT0hoTEaDdwuTc4w\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2027/01/01/A-23422Untitled-1798796968-7841-1798797113.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=65OufATT0hoTEaDdwuTc4w\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Facebook user Dugong Pilipino SG and the Miu Miu handbag she found. Photos via Facebook/Dugong Pilipino SG</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>The group then opened the handbag and found a German identity card inside. The discovery prompted the helper to contact the German Embassy in Singapore, which advised her to hand the bag over to the police.</p><p>According to the Facebook post, the police report indicated that she had discovered the handbag at around 11:45 a.m., while screenshots showed that the embassy contacted her following a phone call at around 12:15 p.m.</p><p>As it was raining, she decided to attend her event first. After returning home that evening, she dropped off her belongings and headed to Telok Blangah Neighborhood Police Post, only to find that the handbag was too large to fit into its lost property drop box.</p><p>Determined to return the handbag, she made her way to Bukit Merah West Neighborhood Police Center, around 3 kilometers away, where she handed over the item and filed a police report, accoridng to <em>Lianhe Zaobao.</em></p><p>Messages she sent to the German Embassy indicated that the additional trip appeared to have taken her around 30 minutes.</p><p>At around 9:20 p.m., she informed the embassy that she had handed the lost item over to the police. She received a message of appreciation the following morning.</p><p>\"On behalf of the Embassy, I would like to express our sincere thanks for the great help you have provided to a German national. This is truly appreciated,\" the message read.</p><p>The helper reportedly said she had gone out of her way to return the handbag because she wanted to demonstrate that \"there were still people with good hearts.\"</p><p>She also expressed concern about the important documents inside the handbag, including the identity card.</p><p>\"I put myself in the situation of that person,\" she said, adding that she would have been considerably stressed had she lost her own identity card, particularly given the difficulties involved in replacing it.</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
-    "hasFullContent": true,
-    "category": "culture",
-    "source": "VnExpress Life",
-    "sourceLang": "en",
-    "author": "VnExpress Life",
-    "publishedAt": "2027-01-01T10:12:05.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2027/01/01/auntitled-1798797051-8496-1798797114.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=czAiFlE_CLKLbFXop2Q1LA",
-    "originalUrl": "https://e.vnexpress.net/news/life/trend/german-embassy-in-singapore-thanks-filipino-helper-for-handing-in-lost-miu-miu-bag-5162667.html",
-    "readingTime": 2,
-    "featured": false,
-    "location": {
-      "label": "Singapore",
-      "countryCode": "SG",
-      "lat": 1.35,
-      "lon": 103.82,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "German Embassy in Singapore thanks Filipino helper for handing in lost Miu Miu bag",
-        "sourceUrl": "https://e.vnexpress.net/news/life/trend/german-embassy-in-singapore-thanks-filipino-helper-for-handing-in-lost-miu-miu-bag-5162667.html"
       }
     }
   },
@@ -982,35 +1243,6 @@
       "evidence": {
         "text": "Could the war in Sudan spread beyond its borders?",
         "sourceUrl": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine-34c030",
-    "slug": "in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine-34c030",
-    "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
-    "excerpt": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
-    "bodyHtml": "<p>The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-31T19:18:22.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Ukraine",
-      "countryCode": "UA",
-      "lat": 48.38,
-      "lon": 31.17,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "In rare move, Trump administration continues TPS legal status for Ukraine",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss"
       }
     }
   },
@@ -1483,16 +1715,16 @@
     "slug": "taiwanese-actress-yuto-lin-found-dead-at-33-in-her-taipei-home-9dcbd4",
     "title": "Taiwanese actress Yuto Lin found dead at 33 in her Taipei home",
     "excerpt": "Taiwanese actress Yuto Lin was found dead by her housemate at her home in Taipei on Dec. 27 at the age of 33.",
-    "bodyHtml": "<p>Taiwanese actress Yuto Lin was found dead by her housemate at her home in Taipei on Dec. 27 at the age of 33.</p>",
-    "hasFullContent": false,
+    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><span>\n\t\t\t\tTaiwanese actress Yuto Lin was found dead by her housemate at her home in Taipei on Dec. 27 at the age of 33.\t\t\t</span></p><div>\n\t\t\t\t\t\t\t\t<p>Speculation about Lin’s death emerged on Dec. 28 after her Wikipedia page was updated to read \"Deceased: 2026/12/27.\" A black-and-white tribute apparently posted by a friend also surfaced on social media, The Straits Times reported.</p><p>Local police subsequently confirmed her death to Taiwanese media.</p><table data-widget=\"obj\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><img referrerpolicy=\"no-referrer\" decoding=\"async\" loading=\"lazy\" alt=\"Yuto Lin in Vienna, Austria, on Sept. 15, 2026. Photo from Instagram/@yutolin\" data-natural-h=\"1080\" data-natural-width=\"1080\" src=\"https://vcdn1-english.vnecdn.net/2026/12/31/SaveInta-com-811748761-1863985-6335-1856-1798692333.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=-gFt9CuMToeVuEOXYtusdg\" data-original-2x=\"https://vcdn1-english.vnecdn.net/2026/12/31/SaveInta-com-811748761-1863985-6335-1856-1798692333.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=-gFt9CuMToeVuEOXYtusdg\" data-original-video=\"\" data-vertical=\"https://vcdn1-english.vnecdn.net/2026/12/31/SaveInta-com-811748761-1863985-6335-1856-1798692333.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=-gFt9CuMToeVuEOXYtusdg\" data-horizontal=\"https://vcdn1-english.vnecdn.net/2026/12/31/SaveInta-com-811748761-1863985-6335-1856-1798692333.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=-gFt9CuMToeVuEOXYtusdg\"></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>Taiwanese actress Yuto Lin in Vienna, Austria, on Sept. 15, 2026. Photo from Instagram/@yutolin</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table><p>Authorities said Lin was pronounced dead at the scene. A forensic examination found no evidence of homicide, and her body was released to her family after they accepted the findings, according to <em>AsiaOne.</em></p><p>Her exact cause of death has not been disclosed.</p><p>Lin began her decade-long entertainment career as an online content creator before making her acting debut in 2017 in \"Intern Doctor.\" She subsequently appeared in several television dramas, including \"Great Times\" (2018), \"Gold Leaf\" (2021) and \"Define Your Own Success.\"</p><p>She gained wider recognition in 2022 after joining the fourth season of the reality sports show \"All Star Sports Day.\"</p><p>However, an injury forced her to leave the competition, prompting speculation that she had been bullied and ostracized by fellow contestants, some of whom later publicly addressed the rumors, <em>AsiaOne </em>reported.</p><p>In August 2026, Lin celebrated her 10th anniversary in the entertainment industry with a music showcase in Taipei.</p><p>Reflecting on her career and expressing gratitude to her fans, she wrote on the event’s ticketing page: \"Though we may have crossed paths at different times, music and the moments we've shared have made us an important part of each other's lives.</p><p>\"Over the years, you have been by my side, watching me grow and accompanying me through every stage of my journey.</p><p>\"Every performance, every encounter, every word of encouragement, even the quiet, steadfast support you've shown, is incredibly precious to me.\"</p>\t\t\t\t\t\t\t\t\n\t\t\t</div></DIV>",
+    "hasFullContent": true,
     "category": "culture",
     "source": "VnExpress Life",
     "sourceLang": "en",
     "author": "VnExpress Life",
     "publishedAt": "2026-12-31T05:07:13.000Z",
-    "image": "https://vcdn1-english.vnecdn.net/2026/12/31/saveinta-com-n-1798692300-8122-1798692333.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ECwAIh7dMDhmMGNj6GIEDQ",
+    "image": "https://vcdn1-english.vnecdn.net/2026/12/31/saveinta-com-n-1798692300-8122-1798692333.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=_CpkKhZh-kFxecG9hB-Rvg",
     "originalUrl": "https://e.vnexpress.net/news/life/celebrities/taiwanese-actress-yuto-lin-found-dead-at-33-in-her-taipei-home-5162245.html",
-    "readingTime": 1,
+    "readingTime": 2,
     "featured": false,
     "location": {
       "label": "Taipei",
@@ -1533,35 +1765,6 @@
       "evidence": {
         "text": "Thailand extends work permits for more than 2.37 million migrant workers",
         "sourceUrl": "https://e.vnexpress.net/news/news/thailand-extends-work-permits-for-more-than-2-37-million-migrant-workers-5162203.html"
-      }
-    }
-  },
-  {
-    "id": "guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends-e414d5",
-    "slug": "guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends-e414d5",
-    "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
-    "excerpt": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
-    "bodyHtml": "<p>Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-31T03:03:33.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Lebanon",
-      "countryCode": "LB",
-      "lat": 33.85,
-      "lon": 35.86,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss"
       }
     }
   },
@@ -1939,35 +2142,6 @@
       "evidence": {
         "text": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
         "sourceUrl": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "a-heater-hanging-in-your-window-plug-in-heat-pumps-hit-the-market-1f0785",
-    "slug": "a-heater-hanging-in-your-window-plug-in-heat-pumps-hit-the-market-1f0785",
-    "title": "A Heater Hanging in Your Window? Plug-in Heat Pumps Hit the Market",
-    "excerpt": "A highly efficient and climate friendly heater that works much like a window air-conditioner is taking off after a test run in New York City public housing apartments.",
-    "bodyHtml": "<p>A highly efficient and climate friendly heater that works much like a window air-conditioner is taking off after a test run in New York City public housing apartments.</p>",
-    "hasFullContent": false,
-    "category": "science",
-    "source": "NYT Science",
-    "sourceLang": "en",
-    "author": "Quinn Glabicki",
-    "publishedAt": "2026-12-30T20:33:21.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/15/climate/00CLI-WINDOW-HEAT-PUMPS/00CLI-WINDOW-HEAT-PUMPS-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "New York",
-      "countryCode": "US",
-      "lat": 40.71,
-      "lon": -74.01,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "A highly efficient and climate friendly heater that works much like a window air-conditioner is taking off after a test run in New York City public housing apartments.",
-        "sourceUrl": "https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html"
       }
     }
   },
@@ -3364,35 +3538,6 @@
     }
   },
   {
-    "id": "trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwa-9c96e1",
-    "slug": "trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwa-9c96e1",
-    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-    "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-    "bodyHtml": "<p>A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.&quot;</p>",
-    "hasFullContent": false,
-    "category": "technology",
-    "source": "TechCrunch",
-    "sourceLang": "en",
-    "author": "Anthony Ha",
-    "publishedAt": "2026-12-27T22:15:00.000Z",
-    "image": null,
-    "originalUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Taiwan",
-      "countryCode": "TW",
-      "lat": 23.7,
-      "lon": 120.96,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-        "sourceUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
-      }
-    }
-  },
-  {
     "id": "houthis-launch-14-ballistic-missiles-drones-towards-yemen-s-taiz-6c783c",
     "slug": "houthis-launch-14-ballistic-missiles-drones-towards-yemen-s-taiz-6c783c",
     "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
@@ -3886,35 +4031,6 @@
     }
   },
   {
-    "id": "unesco-adds-jerusalem-s-iconic-sesame-bread-ka-ak-al-quds-to-world-herit-8385e2",
-    "slug": "unesco-adds-jerusalem-s-iconic-sesame-bread-ka-ak-al-quds-to-world-herit-8385e2",
-    "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
-    "excerpt": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><b data-is-speakable=\"\">UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list</b>   <b data-is-speakable=\"\">UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.</b>\n</p><section id=\"wrapper\"><article><a id=\"mainContent\"></a><P>\n\n    <h3>\n        <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/sections/world/\">World</a>\n    </h3>\n</P>\n\n\n<!-- END CLASS=\"STORYTITLE\" -->\n<div id=\"story-meta\">\n                  <p><time datetime=\"2026-12-26T07:38:11-05:00\">\n            <span>December 26, 2026</span><span>7:38 AM ET</span>\n    </time>\n</p>         \n         \n<!-- END CLASS=\"PROGRAM-BLOCK\" -->\n      </div>\n\n<!-- END ID=\"STORY-META\" CLASS=\"STORY-META HAS-BYLINE\" -->\n<div id=\"headlineaudio\">\n      <article id=\"resnx-s1-10058945\" aria-label=\"audio-module\"><div>\n      <h4>UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list</h4>\n   \n\n   \n    <div>\n            <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/transcripts/nx-s1-6078171\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_click_transcript&quot;,&quot;storyId&quot;:&quot;nx-s1-6078171&quot;,&quot;mediaId&quot;:&quot;nx-s1-10058945&quot;,&quot;title&quot;:&quot;UNESCO adds Jerusalem&#39;s iconic sesame bread, ka&#39;ak al-Quds, to world heritage list&quot;,&quot;type&quot;:&quot;ondemand&quot;}\">\n                <svg><use href=\"#icon-transcript\" /></svg>\n                <b>Transcript</b>\n            </a>\n        <ul>\n                <li><a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://ondemand.npr.org/anon.npr-mp3/npr/wesat/2026/12/20261226_wesat_unesco_adds_jerusalem_s_iconic_sesame_bread_ka_ak_al-quds_to_world_heritage_list.mp3?t=progseg&e=nx-s1-6042566&p=7&seg=13&d=230&size=3688952&sc=siteplayer&aw_0_1st.playerid=siteplayer\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_download&quot;,&quot;storyId&quot;:&quot;nx-s1-6078171&quot;,&quot;mediaId&quot;:&quot;nx-s1-10058945&quot;,&quot;title&quot;:&quot;UNESCO adds Jerusalem&#39;s iconic sesame bread, ka&#39;ak al-Quds, to world heritage list&quot;,&quot;type&quot;:&quot;ondemand&quot;}\"><svg><use href=\"#icon-download\" /></svg><b>Download</b></a>\n                </li>\n\n                <li>\n                    \n\n                    <p>\n                        <label>\n                            <svg><use href=\"#icon-embed\" /></svg>\n                            <b>Embed</b>\n                            \n                        </label>\n\n                        <b>\n                            <code><b>&lt;</b>iframe src=\"https://www.npr.org/player/embed/nx-s1-6078171/nx-s1-10058945\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\"&gt;</code>\n                        </b>\n\n                    </p>\n                </li>\n\n                <li>\n                  <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/transcripts/nx-s1-6078171\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_click_transcript&quot;,&quot;storyId&quot;:&quot;nx-s1-6078171&quot;,&quot;mediaId&quot;:&quot;nx-s1-10058945&quot;,&quot;title&quot;:&quot;UNESCO adds Jerusalem&#39;s iconic sesame bread, ka&#39;ak al-Quds, to world heritage list&quot;,&quot;type&quot;:&quot;ondemand&quot;}\">\n                    <svg><use href=\"#icon-transcript\" /></svg>\n                    <b>Transcript</b>\n                  </a>\n                </li>\n        </ul>\n    </div>\n</div>\n</article>\n</div>\n<div id=\"storytext\">\n      <p>UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.</p>   \n</div>\n<div aria-label=\"Transcript\">\n    <p><b>\n        <span>\n          \n          <span>Transcript</span>\n        </span>\n    </b></p><p>SCOTT SIMON, HOST: </p><p> In Jerusalem, Palestinian vendors sell a long golden bread covered in sesame seeds. UNESCO has now added the bread to its list of intangible cultural heritage - same recognition the French baguette received in 2022. Nuha Musleh reports from Jerusalem on why that city's bread is so beloved.</p><p>(SOUNDBITE OF ARCHIVED RECORDING)</p><p>UNIDENTIFIED REPORTER: (Speaking Arabic).</p><p>NUHA MUSLEH, BYLINE: It's a sunny, cold day in Jerusalem, and Osama Razem's bread stand at the entrance to the Old City is busy. He's playing the news on the radio and selling ka'ak.</p><p>OSAMA RAZEM: (Speaking Arabic).</p><p>MUSLEH: \"Everybody loves ka'ak, so it's good to be recognized by the UNESCO. But it doesn't need that recognition, because it is famous anyway in many ways. It's the food of the poor. It's the food of the rich.\"</p><p>The bread looks a little like a bagel stretched into an oval.</p><p>TALA NASHASHIBI: It tastes like home. It tastes like heaven. Have you ever tasted heaven?</p><p>MUSLEH: Tala Nashashibi is a Palestinian from Jerusalem.</p><p>NASHASHIBI: It's the dish that represents us as a Palestinian people in Jerusalem, actually. And it's really important for us because it's, like, through our identity, through our history. You can taste the history when you taste ka'ak.</p><p>MUSLEH: It's a very popular kind of food that Palestinians from Jerusalem have chosen to have for breakfast, for snacks, since a very long time. I personally went to this school. Right here, Schmidt's Girls College. And for 13 years, my breakfast was ka'ak. Let's go now to show you how ka'ak is made in the old bakeries of Jerusalem.</p><p>(SOUNDBITE OF DOOR SQUEAKING OPEN)</p><p>MUSLEH: (Speaking Arabic).</p><p>We are in a very old bakery in the Old City of Jerusalem. I see big pieces of olive wood. I see lots of sacks of flour. The atmosphere here is warm because they're baking all the time.</p><p>Atef Abu Sneineh, the baker, inherited this bakery from his father and grandfather. He gets up around 5 in the morning and comes to the old stone bakery with domed ceilings.</p><p>ATEF ABU SNEINEH: (Speaking Arabic).</p><p>MUSLEH: \"We start with the flour. We add to it some sugar, some yeast, and then we mix it. We bring it here, and we splash some sesame on it. Then we let it sit for, like, six hours until it rises. And then we start the baking.\"</p><p>He uses a stone oven with an olive-wood fire that gives the bread its aroma. The oven is 120 years old.</p><p>SNEINEH: (Speaking Arabic).</p><p>MUSLEH: \"The bread of Jerusalem is improving every day, but it started long time ago, and it's connected to Jerusalem.\"</p><p>Time to try it.</p><p>Ah. This is so good. Ka'ak al-Quds. It reminds me of my childhood. It reminds me of my love, great love, for the city of Jerusalem. Now I'm crying.</p><p>For NPR News, I'm Nuha Musleh in Jerusalem.</p><p>(SOUNDBITE OF MUSIC)</p>\n\n    <p>Copyright © 2026 NPR.  All rights reserved.  Visit our website <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/about-npr/179876898/terms-of-use\">terms of use</a> and <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/about-npr/179881519/rights-and-permissions-information\">permissions</a> pages at <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/\">www.npr.org</a> for further information.</p>\n\n    <p>\n      Accuracy and availability of transcripts for NPR programming may vary. Transcript text may also be revised to correct errors or match updates to audio. Audio may be edited after its original broadcast or publication. The authoritative record of NPR’s programming is the audio record.\n      <span></span>\n      Please note that NPR platforms and products also include some programming produced by third parties; NPR cannot guarantee transcripts for that content and some transcripts may be produced using automated or other tools.&#160;\n    </p>\n</div>\n<div>\n   <svg xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"trueish\" width=\"85\" height=\"5\" viewBox=\"0 0 85 5\" fill=\"none\">\n                  <rect width=\"28\" height=\"5\" fill=\"#D62021\" />\n                  <rect x=\"28\" width=\"29\" height=\"5\" fill=\"#031F45\" />\n                  <rect x=\"57\" width=\"28\" height=\"5\" fill=\"#0A61DB\" />\n                </svg>\n                <p><strong>NPR does not offer or accept money for coverage or interviews.</strong><br>\n                Anyone who makes such an offer or request is not an NPR employee and does not represent NPR.\n                </p>\n</div>\n\n\n<!-- END CLASS=\"SHARE-TOOLS SHARE-TOOLS--SECONDARY\" ARIA-LABEL=\"SHARE TOOLS\" -->\n\n\n<!-- END ID=\"NEWSLETTER-ACQUISITION-CALLOUT-DATA\" DATA-NEWSLETTER=\"{&QUOT;NEWSLETTERID&QUOT;:&QUOT;NEWS&QUOT;,&QUOT;TITLE&QUOT;:&QUOT;UP FIRST&QUOT;,&QUOT;MARKETINGHEADER&QUOT;:&QUOT;SIGN UP FOR NPR&#039;S UP FIRST NEWSLETTER&QUOT;,&QUOT;FREQUENCY&QUOT;:&QUOT;EVERY DAY&QUOT;,&QUOT;SHORTDESCRIPTION&QUOT;:&QUOT;THE STORIES YOU NEED TO START YOUR DAY, HAND-PICKED FOR YOU EVERY WEEKDAY. PLUS, THE BEST OF NPR EVERY SUNDAY.&QUOT;,&QUOT;STICKYDESCRIPTION&QUOT;:&QUOT;SIGN UP FOR THE NPR&#039;S UP FIRST NEWSLETTER FOR THE LATEST HEADLINES AND UNIQUE STORIES FROM THE NPR NETWORK.&QUOT;,&QUOT;CONTENTIMAGE&QUOT;:&QUOT;HTTPS:\\/\\/NPR.BRIGHTSPOTCDN.COM\\/E1\\/16\\/E7434747460F8691603795B6FF1C\\/SCREEN-SHOT-2025-08-20-AT-1-47-26-PM.PNG&QUOT;,&QUOT;STATICMARKUPDIR&QUOT;:&QUOT;\\/BUCKETS\\/TOPICS\\/HEADER1001.HTML&QUOT;,&QUOT;BRANDINGDIR&QUOT;:&QUOT;\\/BRANDING\\/SECTIONS\\/NEWS\\/&QUOT;,&QUOT;BRANDINGLINK&QUOT;:&QUOT;HTTPS:\\/\\/WWW.NPR.ORG\\/SECTIONS\\/NEWS\\/&QUOT;,&QUOT;RECAPTCHASITEKEY&QUOT;:&QUOT;6LDK8DOUAAAAAL0QWQCY71MSBY-MSTYSKU838OPK&QUOT;}\" -->\n\n\n<!-- END ID=\"CALLOUT-END-OF-STORY-MOUNT\" -->\n\n\n<!-- END ID=\"CALLOUT-END-OF-STORY-MOUNT-PIANO-WRAP\" CLASS=\"CALLOUT-END-OF-STORY-MOUNT-PIANO-WRAP\" -->\n\n<!-- END ID=\"END-OF-STORY-RECOMMENDATIONS-MOUNT-PIANO\" CLASS=\"RECOMMENDED-STORIES RECOMMENDED-STORIES--PIANO\" ARIA-LABEL=\"RECOMMENDED STORIES\" -->\n\n<!-- END ID=\"END-OF-STORY-RECOMMENDATIONS-MOUNT\" CLASS=\"RECOMMENDED-STORIES\" ARIA-LABEL=\"RECOMMENDED STORIES\" -->\n</article>\n\n</section></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "NPR World",
-    "sourceLang": "en",
-    "author": "Nuha Musleh",
-    "publishedAt": "2026-12-26T12:38:11.000Z",
-    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-    "originalUrl": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
-    "readingTime": 3,
-    "featured": false,
-    "location": {
-      "label": "Jerusalem",
-      "countryCode": "IL",
-      "lat": 31.77,
-      "lon": 35.21,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
-        "sourceUrl": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list"
-      }
-    }
-  },
-  {
     "id": "india-s-women-gen-z-protesters-fighting-for-change-32e7ec",
     "slug": "india-s-women-gen-z-protesters-fighting-for-change-32e7ec",
     "title": "India’s women Gen Z protesters fighting for change",
@@ -4114,35 +4230,6 @@
       "evidence": {
         "text": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
-      }
-    }
-  },
-  {
-    "id": "jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base-2e4018",
-    "slug": "jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base-2e4018",
-    "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-    "excerpt": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-    "bodyHtml": "<p>Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-25T18:45:31.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Jerusalem",
-      "countryCode": "IL",
-      "lat": 31.77,
-      "lon": 35.21,
-      "precision": "city",
-      "method": "text-match",
-      "evidence": {
-        "text": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-        "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss"
       }
     }
   },
@@ -4433,35 +4520,6 @@
       "evidence": {
         "text": "Boston Celtics beat Portland Trail Blazers in OT, as Neemias Queta stars; Atlanta Hawks and San Antonio Spurs also win.",
         "sourceUrl": "https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win?traffic_source=rss"
-      }
-    }
-  },
-  {
-    "id": "the-american-executive-behind-crave-canada-s-heated-rivalry-streamer-5bc0f3",
-    "slug": "the-american-executive-behind-crave-canada-s-heated-rivalry-streamer-5bc0f3",
-    "title": "The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer",
-    "excerpt": "Sean Cohan, a Brooklyn-born media executive, is betting that bold productions and Canadian pride can carry Crave through trade and streaming wars.",
-    "bodyHtml": "<p>Sean Cohan, a Brooklyn-born media executive, is betting that bold productions and Canadian pride can carry Crave through trade and streaming wars.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "NYT World",
-    "sourceLang": "en",
-    "author": "Matina Stevis-Gridneff",
-    "publishedAt": "2026-12-24T10:00:21.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-canada-crave-top-hjpl/22int-canada-crave-top-hjpl-mediumSquareAt3X.jpg",
-    "originalUrl": "https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Canada",
-      "countryCode": "CA",
-      "lat": 56.13,
-      "lon": -106.35,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer",
-        "sourceUrl": "https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html"
       }
     }
   },
@@ -5158,64 +5216,6 @@
       "evidence": {
         "text": "This week, Wait Wait is live in Chicago with host Peter Sagal, guest judge and scorekeeper Bill Kurtis, special guest Freida Pinto and panelists Shantira Jackson  , Tom Papa, and Sureni Weerasekera",
         "sourceUrl": "https://www.npr.org/2026/12/19/g-s1-160346/wait-wait-for-december-19-2026-with-not-my-job-guest-freida-pinto"
-      }
-    }
-  },
-  {
-    "id": "in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-cou-9358f3",
-    "slug": "in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-cou-9358f3",
-    "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
-    "excerpt": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
-    "bodyHtml": "<DIV class=\"page\" id=\"readability-page-1\"><p><b data-is-speakable=\"\">In Italy, a new generation of peace activists pushes back as European countries rearm</b>   <b data-is-speakable=\"\">As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.</b>\n</p><section id=\"wrapper\"><article><a id=\"mainContent\"></a><P>\n\n    <h3>\n        <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/sections/europe/\">Europe</a>\n    </h3>\n</P>\n\n\n<!-- END CLASS=\"STORYTITLE\" -->\n<div id=\"story-meta\">\n                  <p><time datetime=\"2026-12-18T18:51:57-05:00\">\n            <span>December 18, 2026</span><span>6:51 PM ET</span>\n    </time>\n</p>         \n         \n<!-- END CLASS=\"PROGRAM-BLOCK\" -->\n      </div>\n\n<!-- END ID=\"STORY-META\" CLASS=\"STORY-META HAS-BYLINE\" -->\n<div id=\"headlineaudio\">\n      <article id=\"resnx-s1-10050737\" aria-label=\"audio-module\"><div>\n      <h4>Italy conscientious objectors</h4>\n   \n\n   \n    <div>\n            <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/transcripts/nx-s1-6079681\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_click_transcript&quot;,&quot;storyId&quot;:&quot;nx-s1-6079681&quot;,&quot;mediaId&quot;:&quot;nx-s1-10050737&quot;,&quot;title&quot;:&quot;In Italy, a new generation of peace activists pushes back as European countries rearm&quot;,&quot;type&quot;:&quot;ondemand&quot;}\">\n                <svg><use href=\"#icon-transcript\" /></svg>\n                <b>Transcript</b>\n            </a>\n        <ul>\n                <li><a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://ondemand.npr.org/anon.npr-mp3/npr/atc/2026/12/20261218_atc_italy_conscientious_objectors.mp3?t=progseg&e=nx-s1-6058321&p=2&seg=13&d=229&size=3668053&sc=siteplayer&aw_0_1st.playerid=siteplayer\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_download&quot;,&quot;storyId&quot;:&quot;nx-s1-6079681&quot;,&quot;mediaId&quot;:&quot;nx-s1-10050737&quot;,&quot;title&quot;:&quot;In Italy, a new generation of peace activists pushes back as European countries rearm&quot;,&quot;type&quot;:&quot;ondemand&quot;}\"><svg><use href=\"#icon-download\" /></svg><b>Download</b></a>\n                </li>\n\n                <li>\n                    \n\n                    <p>\n                        <label>\n                            <svg><use href=\"#icon-embed\" /></svg>\n                            <b>Embed</b>\n                            \n                        </label>\n\n                        <b>\n                            <code><b>&lt;</b>iframe src=\"https://www.npr.org/player/embed/nx-s1-6079681/nx-s1-10050737\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\"&gt;</code>\n                        </b>\n\n                    </p>\n                </li>\n\n                <li>\n                  <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/transcripts/nx-s1-6079681\" data-metrics-ga4=\"{&quot;category&quot;:&quot;audio&quot;,&quot;action&quot;:&quot;audio_click_transcript&quot;,&quot;storyId&quot;:&quot;nx-s1-6079681&quot;,&quot;mediaId&quot;:&quot;nx-s1-10050737&quot;,&quot;title&quot;:&quot;In Italy, a new generation of peace activists pushes back as European countries rearm&quot;,&quot;type&quot;:&quot;ondemand&quot;}\">\n                    <svg><use href=\"#icon-transcript\" /></svg>\n                    <b>Transcript</b>\n                  </a>\n                </li>\n        </ul>\n    </div>\n</div>\n</article>\n</div>\n<div id=\"storytext\">\n      <p>As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.</p>   \n</div>\n<div aria-label=\"Transcript\">\n    <p><b>\n        <span>\n          \n          <span>Transcript</span>\n        </span>\n    </b></p><p>SCOTT DETROW, HOST: </p><p> Russia's war in Ukraine is prompting European countries to rearm at a pace not seen in decades. Some are expanding or reintroducing military service. In Italy, a new generation of peace activists is pushing back, declaring in advance that they will not take up arms. Megan Williams reports from Rome.</p><p>MEGAN WILLIAMS, BYLINE: On a weekend afternoon in a parish office near Rome's Colosseum, two dozen mostly young people move chairs into a circle and sit down to strategize how to stay out of a war that hasn't even begun.</p><p>LEONARDO MESSEDAGLIA: (Speaking Italian).</p><p>WILLIAMS: \"I don't want to do military service. I don't want to go to war,\" says 27-year-old political science student Leonardo Messedaglia. It's a prospect that, until recently, seemed remote to most young Western Europeans. But Russia's invasion of Ukraine, uncertainty over America's long-term commitment to European security and pressure from Washington for Europe to shoulder more of its own defense are reshaping the continent. Early this month, NATO Secretary General Mark Rutte warned that Europe itself is increasingly vulnerable.</p><p>(SOUNDBITE OF ARCHIVED RECORDING)</p><p>MARK RUTTE: We are strengthening our deterrence and defense posture, enhancing our shared security by increasing defense investments and production.</p><p>WILLIAMS: The best way to prevent war, Rutte argues, is to prepare for one. Germany is expanding military recruitment. And here in Italy, Defense Minister Guido Crosetto has proposed a new voluntary military service, though he insisted earlier this month a draft isn't the answer.</p><p>GUIDO CROSETTO: (Speaking Italian).</p><p>WILLIAMS: \"War these days requires professionals,\" he says. \"We need people specialized in technology and robotics who carry out war from remote positions.\" Italy suspended compulsory military service in 2005, but never actually abolished it. Every year, town halls still draw lists of male 17-year-olds, potential military recruits. A new national campaign called Sollèvati - Rise Up - is urging Italian men age 17 to 45 to write letters to their mayors declaring themselves conscientious objectors.</p><p>ANDREA MACCARI: (Speaking Italian).</p><p>WILLIAMS: The idea that preparing for war can prevent one doesn't wash with Andrea Maccari of the Catholic peace movement Pax Christi, a founder of Rise Up.</p><p>MACCARI: (Speaking Italian).</p><p>WILLIAMS: \"European countries thought much the same thing before the first world war,\" he says, \"but history taught us once weapons are produced, they're used.\"</p><p>LUCA COCCIA: (Speaking Italian).</p><p>WILLIAMS: Twenty-six-year-old law student Luca Coccia says his generation sees the horrors of war every day on social media, people killed by bombs and drones. But many young people, he says, feel powerless to do anything about it.</p><p>The letters offer no legal protection against conscription, but organizers say that more than 50 towns have begun collecting them, with support for 24 nonprofits and charities. They say they hope that putting objections into writing can turn a sense of powerlessness into political pressure and a message to Italy's government that a new generation does not want to go to war.</p><p>For NPR News, I'm Megan Williams in Rome.</p><p>(SOUNDBITE OF MUSIC)</p>\n\n    <p>Copyright © 2026 NPR.  All rights reserved.  Visit our website <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/about-npr/179876898/terms-of-use\">terms of use</a> and <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/about-npr/179881519/rights-and-permissions-information\">permissions</a> pages at <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.npr.org/\">www.npr.org</a> for further information.</p>\n\n    <p>\n      Accuracy and availability of transcripts for NPR programming may vary. Transcript text may also be revised to correct errors or match updates to audio. Audio may be edited after its original broadcast or publication. The authoritative record of NPR’s programming is the audio record.\n      <span></span>\n      Please note that NPR platforms and products also include some programming produced by third parties; NPR cannot guarantee transcripts for that content and some transcripts may be produced using automated or other tools.&#160;\n    </p>\n</div>\n<div>\n   <svg xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"trueish\" width=\"85\" height=\"5\" viewBox=\"0 0 85 5\" fill=\"none\">\n                  <rect width=\"28\" height=\"5\" fill=\"#D62021\" />\n                  <rect x=\"28\" width=\"29\" height=\"5\" fill=\"#031F45\" />\n                  <rect x=\"57\" width=\"28\" height=\"5\" fill=\"#0A61DB\" />\n                </svg>\n                <p><strong>NPR does not offer or accept money for coverage or interviews.</strong><br>\n                Anyone who makes such an offer or request is not an NPR employee and does not represent NPR.\n                </p>\n</div>\n\n\n<!-- END CLASS=\"SHARE-TOOLS SHARE-TOOLS--SECONDARY\" ARIA-LABEL=\"SHARE TOOLS\" -->\n\n\n<!-- END ID=\"NEWSLETTER-ACQUISITION-CALLOUT-DATA\" DATA-NEWSLETTER=\"{&QUOT;NEWSLETTERID&QUOT;:&QUOT;NEWS&QUOT;,&QUOT;TITLE&QUOT;:&QUOT;UP FIRST&QUOT;,&QUOT;MARKETINGHEADER&QUOT;:&QUOT;SIGN UP FOR NPR&#039;S UP FIRST NEWSLETTER&QUOT;,&QUOT;FREQUENCY&QUOT;:&QUOT;EVERY DAY&QUOT;,&QUOT;SHORTDESCRIPTION&QUOT;:&QUOT;THE STORIES YOU NEED TO START YOUR DAY, HAND-PICKED FOR YOU EVERY WEEKDAY. PLUS, THE BEST OF NPR EVERY SUNDAY.&QUOT;,&QUOT;STICKYDESCRIPTION&QUOT;:&QUOT;SIGN UP FOR THE NPR&#039;S UP FIRST NEWSLETTER FOR THE LATEST HEADLINES AND UNIQUE STORIES FROM THE NPR NETWORK.&QUOT;,&QUOT;CONTENTIMAGE&QUOT;:&QUOT;HTTPS:\\/\\/NPR.BRIGHTSPOTCDN.COM\\/E1\\/16\\/E7434747460F8691603795B6FF1C\\/SCREEN-SHOT-2025-08-20-AT-1-47-26-PM.PNG&QUOT;,&QUOT;STATICMARKUPDIR&QUOT;:&QUOT;\\/BUCKETS\\/TOPICS\\/HEADER1001.HTML&QUOT;,&QUOT;BRANDINGDIR&QUOT;:&QUOT;\\/BRANDING\\/SECTIONS\\/NEWS\\/&QUOT;,&QUOT;BRANDINGLINK&QUOT;:&QUOT;HTTPS:\\/\\/WWW.NPR.ORG\\/SECTIONS\\/NEWS\\/&QUOT;,&QUOT;RECAPTCHASITEKEY&QUOT;:&QUOT;6LDK8DOUAAAAAL0QWQCY71MSBY-MSTYSKU838OPK&QUOT;}\" -->\n\n\n<!-- END ID=\"CALLOUT-END-OF-STORY-MOUNT\" -->\n\n\n<!-- END ID=\"CALLOUT-END-OF-STORY-MOUNT-PIANO-WRAP\" CLASS=\"CALLOUT-END-OF-STORY-MOUNT-PIANO-WRAP\" -->\n\n<!-- END ID=\"END-OF-STORY-RECOMMENDATIONS-MOUNT-PIANO\" CLASS=\"RECOMMENDED-STORIES RECOMMENDED-STORIES--PIANO\" ARIA-LABEL=\"RECOMMENDED STORIES\" -->\n\n<!-- END ID=\"END-OF-STORY-RECOMMENDATIONS-MOUNT\" CLASS=\"RECOMMENDED-STORIES\" ARIA-LABEL=\"RECOMMENDED STORIES\" -->\n</article>\n\n</section></DIV>",
-    "hasFullContent": true,
-    "category": "world",
-    "source": "NPR World",
-    "sourceLang": "en",
-    "author": "Megan Williams",
-    "publishedAt": "2026-12-18T23:51:57.000Z",
-    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-    "originalUrl": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
-    "readingTime": 4,
-    "featured": false,
-    "location": {
-      "label": "Italy",
-      "countryCode": "IT",
-      "lat": 41.87,
-      "lon": 12.57,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "In Italy, a new generation of peace activists pushes back as European countries rearm",
-        "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm"
-      }
-    }
-  },
-  {
-    "id": "drones-hit-three-ships-off-romania-leaving-one-captain-missing-40461f",
-    "slug": "drones-hit-three-ships-off-romania-leaving-one-captain-missing-40461f",
-    "title": "Drones hit three ships off Romania, leaving one captain missing",
-    "excerpt": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
-    "bodyHtml": "<p>Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.</p>",
-    "hasFullContent": false,
-    "category": "world",
-    "source": "Al Jazeera",
-    "sourceLang": "en",
-    "author": "Al Jazeera",
-    "publishedAt": "2026-12-18T23:24:58.000Z",
-    "image": null,
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-    "readingTime": 1,
-    "featured": false,
-    "location": {
-      "label": "Romania",
-      "countryCode": "RO",
-      "lat": 45.9,
-      "lon": 24.9,
-      "precision": "country",
-      "method": "text-match",
-      "evidence": {
-        "text": "Drones hit three ships off Romania, leaving one captain missing",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
       }
     }
   }
