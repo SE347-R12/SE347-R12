@@ -23,7 +23,7 @@ SE347-R12/
 └── src/                     <-- Khu vực sản xuất chính của website
     ├── content.config.ts    <-- "Thủ kho" định nghĩa luật kiểm tra dữ liệu bài báo
     ├── data/
-    │   ├── articles.json    <-- Kệ chứa 48 bản tin Robot vừa cào về
+    │   ├── articles.json    <-- Kệ chứa khoảng 1.000 bản tin Robot cào về
     │   └── editorial/       <-- Tủ bài chuyên sâu tự biên tập (.mdx)
     ├── layouts/             <-- Khung sườn chung (Header + Footer + fallback ảnh dùng lại cho mọi trang)
     ├── lib/                 <-- Tiện ích dùng chung (lọc tin, tọa độ có chứng cứ, fallback ảnh, preferences)
@@ -35,6 +35,7 @@ SE347-R12/
 ### Quy tắc vàng cực kỳ dễ thương của Astro: File-based Routing
 Trong `src/pages/`, **tên file chính là địa chỉ URL**:
 - `src/pages/index.astro` → Trang chủ `/`
+- `src/pages/today.astro` → `/today` (tin trong 24 giờ tính tới lúc build, mở đầu bằng tin được nhiều tòa soạn cùng đưa, rồi lấy luân phiên giữa các chuyên mục; xem `src/lib/todayStories.ts`)
 - `src/pages/news/index.astro` → `/news`
 - `src/pages/search.astro` → `/search`
 - `src/pages/architecture.astro` → `/architecture`

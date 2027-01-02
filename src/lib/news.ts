@@ -178,6 +178,16 @@ export async function getAllUnifiedArticles(): Promise<UnifiedArticle[]> {
   });
 }
 
+let visibleCategories: Promise<CategoryMeta[]> | undefined;
+
+/** Desks that have stories. An empty desk keeps its page but is left out of the menus. Cached because every page asks. */
+export function getVisibleCategories(): Promise<CategoryMeta[]> {
+  return visibleCategories ??= getAllUnifiedArticles().then(articles => {
+    const filled = new Set(articles.map(article => article.category));
+    return CATEGORIES.filter(category => filled.has(category.slug));
+  });
+}
+
 export function formatDateVi(date: Date): string {
   return new Intl.DateTimeFormat('en-US', {
     month: 'short',

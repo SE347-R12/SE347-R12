@@ -9,7 +9,7 @@ const city = (label: string) => {
   if (label.startsWith('Washington, D.C.')) return 'Washington DC';
   return label.split(',')[0];
 };
-const initial = Math.max(0, locations.findIndex(group => city(group.location.label) === 'Tokyo'));
+const initial = Math.max(0, locations.findIndex(group => city(group.location.label) === 'Ho Chi Minh City'));
 const cityCount = locations.filter(group => group.location.precision !== 'country').length;
 const countryCount = locations.length - cityCount;
 const date = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });

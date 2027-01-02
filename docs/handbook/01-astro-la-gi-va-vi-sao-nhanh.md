@@ -30,9 +30,11 @@ Trong buổi bảo vệ, bạn có thể chứng minh triết lý này trong 10 
 
 | Trang bạn mở | Có gì bên trên? | Trình duyệt tải về gì? |
 |---|---|---|
-| **`/` (Trang bìa 3D)** | Cảnh 3D Three.js xoay theo cuộn chuột | Tải riêng gói đồ họa 3D + GSAP (~663 KB) **chỉ cho trang này** |
-| **`/category/technology`** | Danh sách toàn bộ bài báo Công nghệ | **Gần như 0 KB JS ứng dụng** — không hề chứa bất kỳ 1 byte Three.js, React hay Svelte nào! |
-| **`/article/...`** | Bài đọc dài kèm thanh công cụ Svelte | Nội dung chữ là HTML thuần tải tức thì; chỉ thanh công cụ Svelte (~4 KB) mới tải khi bạn cuộn tới |
+| **`/` (Trang bìa 3D)** | Quả địa cầu Three.js gắn tin theo thành phố | Khoảng 567 KB JS, gần như toàn bộ là Three.js, **chỉ tải ở trang này** |
+| **`/category/technology`** | Danh sách toàn bộ bài báo Công nghệ | Khoảng 17 KB JS để chuyển trang mượt (`<ClientRouter />`). **Không có** Three.js, React hay Svelte. |
+| **`/article/...`** | Bài đọc dài kèm thanh công cụ Svelte | Nội dung chữ là HTML thuần tải tức thì; cả trang tải khoảng 74 KB JS, phần lớn là Svelte, và chỉ nạp khi thanh công cụ hiện trên màn hình |
+
+Các con số trên là dung lượng chưa nén, đo trên bản build ngày 01/01/2027. Bật `Perf HUD` để đo lại trước khi trình bày.
 
 Điểm ăn tiền ở đây là: **Một website duy nhất vẫn có thể vừa "màu mè nghệ thuật" ở Trang bìa `/`, vừa "siêu nhẹ tức thì" ở hàng trăm trang đọc báo `/article/...`!**
 
@@ -42,7 +44,7 @@ Trong buổi bảo vệ, bạn có thể chứng minh triết lý này trong 10 
 
 Nếu đọc tài liệu cũ trên mạng bạn hay thấy nhắc tới Astro 4 hoặc Astro 5, thì dự án của nhóm đang chạy trên **Astro 7** mới nhất:
 
-1. **Trình biên dịch tốc độ cao viết bằng Rust & Vite/Rolldown**: Build hơn 60 trang báo + tổng hợp dữ liệu chỉ trong khoảng **1–2 giây**.
+1. **Trình biên dịch tốc độ cao viết bằng Rust & Vite/Rolldown**: Dự án có hơn 1.000 trang HTML và vẫn build được trên một laptop bình thường.
 2. **Content Layer API (`src/content.config.ts`)**: Cho phép gộp cả bài viết tự biên tập (`.mdx`) lẫn dữ liệu cào tự động (`articles.json`) vào một kho thống nhất, kiểm tra lỗi chặt chẽ bằng **Zod**.
 3. **Built-in Fonts API**: Tự động tải sẵn 3 bộ font (`Newsreader`, `Be Vietnam Pro`, `JetBrains Mono`) về máy chủ của chính mình lúc build — vừa không giật khung chữ (CLS = 0), vừa không lệ thuộc máy chủ Google Fonts bên ngoài lúc người dùng đọc báo.
 4. **Server Islands (`server:defer`) ổn định**: Cho phép nhúng một mẩu dữ liệu "nóng" theo thời gian thực ngay giữa một trang báo tĩnh.

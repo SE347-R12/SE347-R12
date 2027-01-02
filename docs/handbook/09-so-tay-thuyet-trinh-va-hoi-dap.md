@@ -15,10 +15,10 @@ audience: "Người mới hoàn toàn (0 nền tảng code)"
 
 Dùng khi giảng viên muốn xem nhanh toàn bộ trải nghiệm người dùng trên một mạch liền:
 
-1. **00–15s · Trang chủ (`/`):** Ngay khung hình đầu **World Edition** đã hiện bản tin thực tại **Tokyo** bên cạnh Trái Đất điện ảnh (dữ liệu từ các địa điểm có bằng chứng trong kho tin), kèm đường dẫn mảnh nối từ pin sang ảnh bài báo và bố cục báo chí *Elsewhere in the edition* (1 bài dẫn + 2 bài phụ + 4 tin vắn không trùng bài trên globe).
-2. **15–30s · Chọn địa điểm & chuyển cảnh:** Bấm vào **Stockholm** (hoặc **Ho Chi Minh City** có 2 bài gom chung 1 pin) → cột tin đổi tức thì, Trái Đất xoay mượt tới đúng vị trí và URL cập nhật `?dispatch=...`.
+1. **00–15s · Trang chủ (`/`):** Ngay khung hình đầu **World Edition** đã hiện bản tin mới nhất tại **Ho Chi Minh City** bên cạnh Trái Đất điện ảnh (dữ liệu từ các địa điểm có bằng chứng trong kho tin), kèm đường dẫn mảnh nối từ pin sang ảnh bài báo và bố cục báo chí *Elsewhere in the edition* (1 bài dẫn + 2 bài phụ + 4 tin vắn không trùng bài trên globe).
+2. **15–30s · Chọn địa điểm & chuyển cảnh:** Bấm vào **Tokyo** hoặc **Singapore** (một ghim có thể gom nhiều bài, xem các nút `Dispatch 1`, `Dispatch 2`…) → cột tin đổi tức thì, Trái Đất xoay mượt tới đúng vị trí và URL cập nhật `?dispatch=...`.
 3. **30–50s · Đọc bài:** Bấm **`Read dispatch ↗`**. Bài có địa điểm đã xác nhận mở bằng liên kết `World Edition` về đúng ghim; tiếp theo là tiêu đề, sapo, dòng tác giả/nguồn/ngày và ảnh bìa. Mở **`Aa`** cạnh **`Search`** để thử **Dark** và **A+**. Nút **Save** nằm cạnh thông tin bài.
-4. **50–70s · Newsroom & phân trang:** Mở **`Newsroom`** để xem bài dẫn cạnh một tin ảnh và bốn tin chữ từ các chuyên mục. Chọn **`Filter dispatches ↓`** để tới kho tin, bật `Saved` để tìm bài vừa lưu. Tắt `Saved`, thử chọn **Vietnam** trong **Country / Territory**, rồi tải lại để kiểm tra trạng thái bộ lọc trong URL.
+4. **50–70s · Newsroom & phân trang:** Mở **`Newsroom`** để xem bài dẫn cạnh một tin ảnh và bốn tin chữ từ các chuyên mục. Chọn **`Filter dispatches ↓`** để tới kho tin, bật `Saved` để tìm bài vừa lưu. Tắt `Saved`, thử chọn **Vietnam** trong **Country / Territory**, rồi tải lại để kiểm tra trạng thái bộ lọc trong URL. Số trong ngoặc ở mỗi lựa chọn là số bài sẽ ra nếu chọn nó và giữ nguyên các bộ lọc khác; lựa chọn không có bài thì tự ẩn khỏi danh sách.
 5. **70–90s · Category tĩnh & Tìm kiếm:** Mở **`/category/world`** để xem bài dẫn cạnh một tin ảnh và bốn tin chữ. Chọn `All World stories` để tới kho và sang **`/category/world/2`**. Sau đó thử tìm theo từ khóa ở **`/search`**.
 
 ---
@@ -27,7 +27,7 @@ Dùng khi giảng viên muốn xem nhanh toàn bộ trải nghiệm người dù
 
 ### Phần 1 (00:00 – 04:30) · Giới thiệu Astro & Vấn đề JS Bloat
 - **Nói**: *"Hầu hết web tin tức hiện nay dùng SPA (React/Vue), bắt điện thoại tải hàng trăm KB JavaScript chỉ để đọc chữ tĩnh. Astro sinh ra theo triết lý Content-Driven & Zero-JS by Default."*
-- **Demo**: Mở `/category/technology` → bật **`Perf HUD`** (hoặc DevTools `Network → JS`) cho thấy **không tải Three.js / React / Svelte**, phân trang tĩnh hoạt động không cần JS, trang hiện chữ tức thì.
+- **Demo**: Mở `/category/technology` → bật **`Perf HUD`** (hoặc DevTools `Network → JS`) cho thấy **không tải Three.js / React / Svelte**, chỉ có khoảng 17 KB của `<ClientRouter />`; phân trang tĩnh hoạt động không cần JS, trang hiện chữ tức thì.
 
 ### Phần 2 (04:30 – 10:30) · Kiến trúc Islands & Framework-Agnostic
 - **Nói**: *"Trên cùng một trang web, Astro giữ 90% giao diện đứng yên thành HTML tĩnh, chỉ chỗ nào cần tương tác mới tạo thành một Hòn đảo độc lập — thậm chí dùng chung React, Svelte và Three.js."*
@@ -47,7 +47,7 @@ Dùng khi giảng viên muốn xem nhanh toàn bộ trải nghiệm người dù
 ### Phần 4 (16:30 – 22:00) · Quả địa cầu 3D, Tìm kiếm Pagefind & So sánh Công nghệ
 - **Nói**: Mở `/architecture` chỉ bảng so sánh **Astro 7 vs Next.js vs React SPA**.
 - **Demo**:
-  1. Quay lại `/`: xoay quả địa cầu **Cinematic Earth**, chọn các điểm tin có bằng chứng (ví dụ Stockholm / Ho Chi Minh City), rồi bấm chuyển qua bài viết và quay lại để chứng minh `<ClientRouter />` dọn sạch GPU (`dispose()` + `forceContextLoss()`).
+  1. Quay lại `/`: xoay quả địa cầu **Cinematic Earth**, chọn các điểm tin có bằng chứng (ví dụ Tokyo / Ho Chi Minh City), rồi bấm chuyển qua bài viết và quay lại để chứng minh `<ClientRouter />` dọn sạch GPU (`dispose()` + `forceContextLoss()`).
   2. Mở `/search`: gõ `"Astro"` chứng minh tìm kiếm toàn văn không cần backend nhờ **Pagefind** (quét cả bài báo lẫn 10 chương cẩm nang `/docs`!).
 
 ---
@@ -83,11 +83,11 @@ Dùng khi giảng viên muốn xem nhanh toàn bộ trải nghiệm người dù
 14. **Lỡ người đọc bấm nút "Listen" trên trang bài viết rồi chuyển trang khác thì tiếng có còn nói tiếp không?**  
     → *"Không ạ, cả phần dọn dẹp của Svelte `$effect` lẫn sự kiện `astro:before-swap` đều gọi `window.speechSynthesis.cancel()` để ngắt giọng đọc ngay lập tức."*
 15. **Trong `scripts/crawl.mjs` làm sao tránh tin cào về chứa mã độc XSS?**  
-    → *"Mọi HTML thô từ nguồn ngoài đều đi qua hàm `sanitizeHtml` tước sạch thẻ `<script>`, `<iframe>`, thuộc tính `on*=` và đường dẫn `javascript:`, sau đó mới qua bước kiểm định kiểu Zod (có unit test Vitest kiểm chứng)."*
+    → *"Mọi HTML thô từ nguồn ngoài đều đi qua hàm `sanitizeHtml` tước sạch thẻ `<script>`, thuộc tính `on*=` và đường dẫn `javascript:`; khung `<iframe>` chỉ được giữ nếu là video YouTube hoặc Vimeo và được dựng lại từ mã video, sau đó mới qua bước kiểm định kiểu Zod (có unit test Vitest kiểm chứng)."*
 16. **Astro 7 trong đồ án có điểm gì mới đáng chú ý?**  
     → *"Content Layer API thống nhất ở `src/content.config.ts` (dùng `astro/zod`), Built-in Fonts API tự tải font về self-host chống giật layout (CLS), phân trang tĩnh `paginate()`, và Server Islands ổn định."*
 17. **Đồ án có dùng công cụ kiểm thử tự động nào không?**  
-    → *"Có ạ: **Vitest** kiểm thử logic crawler, metadata địa điểm, reading preferences, URL pagination, globe adapter, front page và làm sạch nội dung trang đọc (`pnpm test` — 36 tests), `astro check` kiểm tra kiểu dữ liệu toàn bộ `.astro`/`.tsx`/`.svelte`, và **GitHub Actions CI** tự chạy kèm build kiểm chứng."*
+    → *"Có ạ: **Vitest** kiểm thử logic crawler, metadata địa điểm, reading preferences, URL pagination, globe adapter, front page và làm sạch nội dung trang đọc (`pnpm test` — 84 tests), `astro check` kiểm tra kiểu dữ liệu toàn bộ `.astro`/`.tsx`/`.svelte`, và **GitHub Actions CI** tự chạy kèm build kiểm chứng."*
 18. **Tại sao deploy lên Netlify mà không dùng GitHub Pages?**  
     → *"GitHub Pages chỉ phục vụ file tĩnh thuần nên không chạy được **Server Island (`server:defer`)**. Netlify vừa phát static siêu nhanh qua CDN, vừa cấp sẵn Netlify Functions cho phần Server Island mà vẫn miễn phí."*
 19. **Nếu ảnh gốc từ báo ngoài bị lỗi hoặc hết hạn link thì sao?**  

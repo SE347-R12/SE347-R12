@@ -59,7 +59,7 @@ Nếu khách hàng là tòa soạn hoặc chủ doanh nghiệp không biết Git
 
 ## 5. Chạy bằng Node.js và Docker
 
-`astro.config.mjs` chọn adapter lúc build: mặc định là Netlify; `DEPLOY_TARGET=node` chọn `@astrojs/node` chế độ standalone. Cả hai giữ `output: 'static'`: trang được tạo trước, còn Live Wire chạy trên server khi được yêu cầu. Với Node, server là tiến trình trong container, không phải Netlify Function.
+`astro.config.mjs` chọn adapter lúc build: mặc định là Netlify; `DEPLOY_TARGET=node` chọn `@astrojs/node` chế độ standalone. Cả hai giữ `output: 'static'`: trang được tạo trước, còn Tech Wire chạy trên server khi được yêu cầu. Với Node, server là tiến trình trong container, không phải Netlify Function.
 
 ```bash
 docker build -t astrapress .

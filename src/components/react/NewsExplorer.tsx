@@ -2,9 +2,12 @@ import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import {
   DEFAULT_EXPLORER_STATE,
   DEFAULT_PAGE_SIZE,
+  filterExplorerArticles,
   paginateArticles,
   parseExplorerState,
   serializeExplorerState,
+  sortExplorerArticles,
+  type ExplorerOption,
   type ExplorerState,
 } from '../../lib/newsExplorerState';
 
@@ -23,6 +26,8 @@ export interface ExplorerArticle {
   sourceLang: 'vi' | 'en';
   author: string;
   publishedLabel: string;
+  publishedAt: number;
+  hasVideo: boolean;
   image: string | null;
   readingTime: number;
 }
@@ -33,8 +38,17 @@ interface BookmarkEntry {
   source: string;
 }
 
+export interface ExplorerCountry {
+  code: string;
+  name: string;
+}
+
 interface Props {
   articles: ExplorerArticle[];
+  /** Named at build time: Node and browsers spell some regions differently, which breaks hydration. */
+  countries: ExplorerCountry[];
+  /** First render uses the build time so that server and browser agree; the real clock takes over after that. */
+  builtAt: number;
 }
 
 const BOOKMARK_STORAGE_KEY = 'astrapress_bookmarks';
@@ -47,6 +61,13 @@ const CATEGORY_TABS = [
   { value: 'science', label: 'Science' },
   { value: 'vietnam', label: 'Vietnam' },
   { value: 'culture', label: 'Culture' },
+];
+
+const OPTION_FILTERS: { key: ExplorerOption; label: string; options: [value: string, label: string][] }[] = [
+  { key: 'when', label: 'Published', options: [['any', 'Any time'], ['today', 'Last 24 hours'], ['3d', 'Last 3 days'], ['7d', 'Last 7 days']] },
+  { key: 'length', label: 'Reading Time', options: [['any', 'Any length'], ['short', 'Up to 3 min'], ['medium', '4–7 min'], ['long', '8 min or more']] },
+  { key: 'media', label: 'Media', options: [['any', 'Any story'], ['photo', 'With a photo'], ['video', 'With video']] },
+  { key: 'sort', label: 'Sort By', options: [['newest', 'Newest first'], ['oldest', 'Oldest first'], ['quick', 'Shortest read']] },
 ];
 
 function buildPageWindow(current: number, total: number): Array<number | 'ellipsis'> {
@@ -72,7 +93,8 @@ function buildUrlWithParams(params: URLSearchParams): string {
   return qs ? `${window.location.pathname}?${qs}${hash}` : `${window.location.pathname}${hash}`;
 }
 
-export default function NewsExplorer({ articles }: Props) {
+export default function NewsExplorer({ articles, countries, builtAt }: Props) {
+  const [now, setNow] = useState(builtAt);
   const [explorerState, setExplorerState] = useState<ExplorerState>(DEFAULT_EXPLORER_STATE);
   const [bookmarks, setBookmarks] = useState<BookmarkEntry[]>([]);
   const hydratedRef = useRef(false);
@@ -83,34 +105,15 @@ export default function NewsExplorer({ articles }: Props) {
   const countrySelectId = useId();
   const queryInputId = useId();
 
-  const categoryCounts = useMemo(() => {
-    const counts: Record<string, number> = {
-      all: articles.length,
-      editorial: 0,
-      technology: 0,
-      world: 0,
-      science: 0,
-      vietnam: 0,
-      culture: 0,
-    };
-    for (const a of articles) {
-      if (a.kind === 'editorial') counts.editorial++;
-      if (counts[a.category] !== undefined) counts[a.category]++;
-    }
-    return counts;
-  }, [articles]);
+  const stockedCategories = useMemo(
+    () => new Set(['all', 'editorial', ...articles.map((a) => a.category)]),
+    [articles]
+  );
 
   const sourceOptions = useMemo(() => {
     return Array.from(new Set(articles.map((a) => a.source))).sort((a, b) =>
       a.localeCompare(b, 'en')
     );
-  }, [articles]);
-
-  const countryOptions = useMemo(() => {
-    const regionNames = new Intl.DisplayNames(['en'], { type: 'region' });
-    return [...new Set(articles.flatMap(article => article.countryCode ? [article.countryCode] : []))]
-      .map(code => ({ code, name: regionNames.of(code) || code }))
-      .sort((a, b) => a.name.localeCompare(b.name, 'en'));
   }, [articles]);
 
   useEffect(() => {
@@ -138,12 +141,13 @@ export default function NewsExplorer({ articles }: Props) {
       const parsed = parseExplorerState(
         new URLSearchParams(window.location.search),
         sourceOptions,
-        countryOptions.map(option => option.code)
+        countries.map(option => option.code)
       );
       setExplorerState(parsed);
     };
 
     syncFromLocation();
+    setNow(Date.now());
     hydratedRef.current = true;
 
     window.addEventListener('popstate', syncFromLocation);
@@ -151,7 +155,7 @@ export default function NewsExplorer({ articles }: Props) {
       window.removeEventListener('popstate', syncFromLocation);
       window.clearTimeout(searchTimerRef.current);
     };
-  }, [sourceOptions, countryOptions]);
+  }, [sourceOptions, countries]);
 
   const bookmarkedSlugs = useMemo(
     () => new Set(bookmarks.map((b) => b.slug)),
@@ -212,34 +216,24 @@ export default function NewsExplorer({ articles }: Props) {
     }, 250);
   };
 
-  const filteredArticles = useMemo(() => {
-    const q = explorerState.query.trim().toLowerCase();
-    const browsingLatest = explorerState.category === 'all' && explorerState.source === 'all'
-      && explorerState.country === 'all' && !q && !explorerState.saved;
-    return articles.filter((item) => {
-      if (browsingLatest && item.inHighlights) return false;
-      if (explorerState.saved && !bookmarkedSlugs.has(item.slug)) return false;
-      if (explorerState.category === 'editorial' && item.kind !== 'editorial') return false;
-      if (
-        explorerState.category !== 'all' &&
-        explorerState.category !== 'editorial' &&
-        item.category !== explorerState.category
-      ) {
-        return false;
-      }
-      if (explorerState.source !== 'all' && item.source !== explorerState.source) return false;
-      if (explorerState.country !== 'all' && item.countryCode !== explorerState.country) return false;
-      if (
-        q &&
-        !item.title.toLowerCase().includes(q) &&
-        !item.excerpt.toLowerCase().includes(q) &&
-        !item.source.toLowerCase().includes(q)
-      ) {
-        return false;
-      }
-      return true;
-    });
-  }, [articles, explorerState, bookmarkedSlugs]);
+  const { matching, counts } = useMemo(
+    () => filterExplorerArticles(articles, explorerState, bookmarkedSlugs, now),
+    [articles, explorerState, bookmarkedSlugs, now]
+  );
+
+  const hasActiveFilters =
+    explorerState.category !== 'all' ||
+    explorerState.source !== 'all' ||
+    explorerState.country !== 'all' ||
+    explorerState.query.trim().length > 0 ||
+    explorerState.saved ||
+    OPTION_FILTERS.some(({ key }) => explorerState[key] !== DEFAULT_EXPLORER_STATE[key]);
+
+  // The unfiltered list skips the stories already shown at the top of the page.
+  const filteredArticles = useMemo(
+    () => sortExplorerArticles(hasActiveFilters ? matching : matching.filter((a) => !a.inHighlights), explorerState.sort),
+    [matching, hasActiveFilters, explorerState.sort]
+  );
 
   const paginated = useMemo(
     () => paginateArticles(filteredArticles, explorerState.page, DEFAULT_PAGE_SIZE),
@@ -278,13 +272,6 @@ export default function NewsExplorer({ articles }: Props) {
     commitUrl(DEFAULT_EXPLORER_STATE, 'push');
   };
 
-  const hasActiveFilters =
-    explorerState.category !== 'all' ||
-    explorerState.source !== 'all' ||
-    explorerState.country !== 'all' ||
-    explorerState.query.trim().length > 0 ||
-    explorerState.saved;
-
   const pageWindow = buildPageWindow(paginated.page, paginated.pageCount);
 
   return (
@@ -305,8 +292,8 @@ export default function NewsExplorer({ articles }: Props) {
               tabIndex={-1}
               className="mt-1 font-editorial text-2xl font-semibold text-ink outline-none sm:text-3xl"
             >
-              {explorerState.saved ? 'Saved Reading List' : 'Latest Dispatches'} (
-              {paginated.total} {paginated.total === 1 ? 'story' : 'stories'})
+              {explorerState.saved ? 'Saved Reading List' : explorerState.when === 'today' ? 'Today’s Dispatches' : 'Latest Dispatches'} (
+              {matching.length} {matching.length === 1 ? 'story' : 'stories'})
             </h2>
           </div>
 
@@ -320,6 +307,18 @@ export default function NewsExplorer({ articles }: Props) {
                 Clear Saved
               </button>
             )}
+            <button
+              type="button"
+              aria-pressed={explorerState.when === 'today'}
+              onClick={() => updateFilterState({ when: explorerState.when === 'today' ? 'any' : 'today' })}
+              className={`inline-flex min-h-11 cursor-pointer items-center rounded-none border px-3.5 py-1.5 font-mono-code text-xs font-semibold uppercase tracking-wider transition-colors ${
+                explorerState.when === 'today'
+                  ? 'border-ink bg-ink text-paper'
+                  : 'border-ink/25 bg-paper text-ink hover:border-print-accent hover:text-print-accent'
+              }`}
+            >
+              Today
+            </button>
             <button
               type="button"
               aria-pressed={explorerState.saved}
@@ -343,23 +342,46 @@ export default function NewsExplorer({ articles }: Props) {
           >
             {CATEGORY_TABS.map((tab) => {
               const isSelected = explorerState.category === tab.value;
+              const count = counts.category[tab.value] ?? 0;
+              if (!isSelected && !stockedCategories.has(tab.value)) return null;
               return (
                 <button
                   key={tab.value}
                   type="button"
                   role="tab"
                   aria-selected={isSelected}
+                  disabled={count === 0 && !isSelected}
                   onClick={() => updateFilterState({ category: tab.value })}
-                  className={`inline-flex min-h-11 shrink-0 cursor-pointer items-center rounded-none border px-3 py-1.5 font-mono-code text-xs font-semibold uppercase tracking-wider transition-colors ${
+                  className={`inline-flex min-h-11 shrink-0 cursor-pointer items-center rounded-none border px-3 py-1.5 font-mono-code text-xs font-semibold uppercase tracking-wider transition-colors disabled:pointer-events-none disabled:opacity-40 ${
                     isSelected
                       ? 'border-ink bg-ink text-paper'
                       : 'border-ink/20 bg-paper text-print-muted hover:border-ink hover:text-ink'
                   }`}
                 >
-                  {tab.label} ({categoryCounts[tab.value] ?? 0})
+                  {tab.label} ({count})
                 </button>
               );
             })}
+          </div>
+
+          <div className="grid grid-cols-2 gap-2.5 lg:grid-cols-4">
+            {OPTION_FILTERS.map(({ key, label, options }) => (
+              <label key={key} className="flex min-w-0 flex-col gap-1 font-mono-code text-[11px] font-semibold uppercase tracking-wider text-print-muted">
+                {label}
+                <select
+                  value={explorerState[key]}
+                  onChange={(e) => updateFilterState({ [key]: e.target.value })}
+                  className="min-h-11 w-full rounded-none border border-ink/25 bg-paper px-3 py-2 font-mono-code text-xs font-medium normal-case tracking-normal text-ink focus-visible:outline-2 focus-visible:outline-print-accent"
+                >
+                  {options.map(([value, text], index) => {
+                    // Sorting never changes how many stories there are.
+                    if (key === 'sort' || index === 0) return <option key={value} value={value}>{text}</option>;
+                    const count = counts[key][value] ?? 0;
+                    return (count > 0 || explorerState[key] === value) && <option key={value} value={value}>{`${text} (${count})`}</option>;
+                  })}
+                </select>
+              </label>
+            ))}
           </div>
 
           <div className="grid gap-2.5 sm:grid-cols-2 lg:flex lg:items-end lg:justify-between">
@@ -376,16 +398,14 @@ export default function NewsExplorer({ articles }: Props) {
                 onChange={(e) => updateFilterState({ source: e.target.value })}
                 className="min-h-11 w-full rounded-none border border-ink/25 bg-paper px-3.5 py-2 font-mono-code text-xs font-medium text-ink focus-visible:outline-2 focus-visible:outline-print-accent"
               >
-                <option value="all">All Sources ({sourceOptions.length})</option>
-                {sourceOptions.map((src) => (
-                  <option key={src} value={src}>
-                    {src}
-                  </option>
+                <option value="all">All sources</option>
+                {sourceOptions.map((src) => (counts.source[src] || explorerState.source === src) && (
+                  <option key={src} value={src}>{`${src} (${counts.source[src] ?? 0})`}</option>
                 ))}
               </select>
             </div>
 
-            {countryOptions.length > 0 && (
+            {countries.length > 0 && (
               <div className="flex min-w-0 flex-col gap-1 lg:w-48">
                 <label htmlFor={countrySelectId} className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-print-muted">
                   Country / Territory
@@ -397,7 +417,9 @@ export default function NewsExplorer({ articles }: Props) {
                   className="min-h-11 w-full rounded-none border border-ink/25 bg-paper px-3.5 py-2 font-mono-code text-xs font-medium text-ink focus-visible:outline-2 focus-visible:outline-print-accent"
                 >
                   <option value="all">Any location</option>
-                  {countryOptions.map(({ code, name }) => <option key={code} value={code}>{name}</option>)}
+                  {countries.map(({ code, name }) => (counts.country[code] || explorerState.country === code) && (
+                    <option key={code} value={code}>{`${name} (${counts.country[code] ?? 0})`}</option>
+                  ))}
                 </select>
               </div>
             )}

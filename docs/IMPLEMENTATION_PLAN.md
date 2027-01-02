@@ -3,7 +3,7 @@
 - **Repository**: `https://github.com/SE347-R12/SE347-R12`
 - **Live Production (Netlify)**: `https://astrapressse347.netlify.app`
 - **Netlify Project Dashboard**: `https://app.netlify.com/projects/astrapress-se347`
-- **Core Stack**: Astro 7 (`output: 'static'` + adapter Netlify mặc định hoặc Node.js cho container), Tailwind CSS v4, Three.js + GSAP + Lenis, React 19, Svelte 5, Pagefind, GitHub Actions
+- **Core Stack**: Astro 7 (`output: 'static'` + adapter Netlify mặc định hoặc Node.js cho container), Tailwind CSS v4, Three.js, React 19, Svelte 5, Pagefind, GitHub Actions
 
 ---
 
@@ -11,7 +11,7 @@
 
 **AstraPress** là tòa soạn tin tức kết hợp **3D Scrollytelling Front Cover** nhằm chứng minh trực quan kiến trúc cốt lõi của **Astro 7**:
 
-1. **Trang bìa 3D (`/`)**: Chạy cảnh WebGL Three.js + GSAP ScrollTrigger + Lenis cô lập hoàn toàn trong một Island riêng, có nút `Skip to Newsroom →` và tự dọn sạch GPU/WebGL context khi chuyển trang qua `<ClientRouter />`.
+1. **Trang bìa 3D (`/`)**: Chạy quả địa cầu WebGL Three.js chỉ tải ở trang này, gắn ghim theo địa điểm của bài báo và tự dọn sạch GPU/WebGL context khi chuyển trang qua `<ClientRouter />`.
 2. **Tòa soạn Tĩnh (`/news`, `/category/[slug]`, `/article/[slug]`, `/search`)**: Render tĩnh từ **Content Layer API** (`src/content.config.ts`) hợp nhất bài Longform `.mdx` và dữ liệu cào tự động `src/data/articles.json`.
 3. **Đa UI Framework & Server Island trên cùng 1 trang**:
    - **React 19 (`client:idle`)**: Bộ lọc tin tức + danh sách bài đã lưu (`localStorage`).
@@ -46,9 +46,9 @@
 
 | Phần | Chủ đề Seminar | Điểm trình diễn trực tiếp trên AstraPress |
 |---|---|---|
-| **1** | Giới thiệu Astro & Zero-JS | Mở DevTools (`Network → JS`) trên `/category/technology` (0 framework JS) đối chiếu với `/` (Three.js + GSAP). |
+| **1** | Giới thiệu Astro & Zero-JS | Mở DevTools (`Network → JS`) trên `/category/technology` (0 framework JS) đối chiếu với `/` (Three.js). |
 | **2** | Astro Islands & Framework-agnostic | Bấm **X-Ray Islands** trên Header → chỉ rõ React (`client:idle`) tại `/news`, Svelte 5 (`client:visible`) tại `/article/[slug]`, WebGL tại `/` và Server Island (`server:defer`). |
-| **3** | Cú pháp `.astro`, Content Layer, SSG vs SSR & Deploy | Mở `src/content.config.ts` & `LiveBreakingWidget.astro`; reload `/news` để thấy đồng hồ Server Island nhảy giây trong khi Static Build ở Footer giữ nguyên; chạy tay workflow `crawl-news.yml` trên GitHub Actions. |
+| **3** | Cú pháp `.astro`, Content Layer, SSG vs SSR & Deploy | Mở `src/content.config.ts` & `LiveBreakingWidget.astro`; reload `/news` để thấy giờ UTC ở khối Tech Wire đổi trong khi dòng Last updated ở Footer giữ nguyên; chạy tay workflow `crawl-news.yml` trên GitHub Actions. |
 | **4** | So sánh công nghệ & Hiệu năng (Astro 7) | Đối chiếu bảng so sánh tại `/architecture`, demo tìm kiếm không backend tại `/search` (Pagefind) và test chuyển trang qua lại `/` ↔ `/article/[slug]` với `<ClientRouter />`. |
 
 ---

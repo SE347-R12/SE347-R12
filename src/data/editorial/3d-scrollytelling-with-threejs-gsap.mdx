@@ -1,6 +1,6 @@
 ---
-title: "Interactive 3D Editorial Stage on the Modern Web: Dissecting AstraPress's Three.js + GSAP Globe"
-excerpt: "How to preserve silky 60fps Three.js storytelling, natural zoom physics, and instant View Transitions without leaking GPU memory or WebGL contexts."
+title: "Interactive 3D Editorial Stage on the Modern Web: Dissecting AstraPress's Three.js Globe"
+excerpt: "How AstraPress pins real reporting to a Three.js Earth, draws day and night in a shader, and leaves the page without leaking GPU memory."
 category: "culture"
 source: "AstraPress Editorial"
 sourceLang: "en"
@@ -11,29 +11,33 @@ readingTime: 5
 featured: true
 ---
 
-Award-winning digital publications like *The New York Times Interactive* captivate readers in the first seconds by pairing crisp typography with real-time spatial graphics.
+Digital publications like *The New York Times Interactive* draw readers in by pairing crisp typography with real-time graphics. The front page of AstraPress does the same with a globe: every pin is a place that a story actually reports from.
 
-## The Core Creative-Coding Stack
+## How the Globe Is Built
 
-Rather than shipping a massive runtime framework for every interactive visual, the front-page globe on `/` coordinates three lightweight layers:
+1. **Three.js (WebGL)** draws one sphere and wraps it in a daytime photograph, a night photograph with city lights, a cloud layer, and a thin atmosphere.
+2. **GLSL shaders** decide the light for each pixel. Where the surface faces the sun it shows the day image, where it faces away it shows the night image, and the two blend along the boundary.
+3. **Reported places** come from the story text. The crawler matches city names against a list of known coordinates and keeps the sentence that proves it. A story without a clear place gets no pin.
 
-1. **Three.js (WebGL)**: Renders an editorial globe mapped from live *Natural Earth* coastlines using procedural canvas textures (albedo, stoneware roughness, topographic bump relief), warm obsidian-bronze lighting, and **100 shared-material 3D architectural landmarks**.
-2. **Container-Bound Camera & Zoom Physics**: Smooth wheel zoom, pinch-to-zoom, zoom-adaptive drag panning, and `GSAP` shortest-angle target rotations never lock normal page scrolling.
-3. **Zero-Leak View Transition Lifecycle**: Clean GPU buffer and material disposal ensures instant navigation between the 3D stage and static newsroom routes.
+## Moving Between Cities
 
-## Eliminating WebGL Memory Leaks with ClientRouter
+Choosing a pin starts a short flight. The globe turns along the shortest path with quaternion interpolation (`slerp`), the previous story fades out, and the new one appears on arrival. The address bar updates too, so a city can be shared as a link.
 
-When Astro's `<ClientRouter />` swaps pages without full browser reloads, a careless WebGL canvas leaks textures and GPU buffers across back-and-forth navigations.
+The scene renders on demand: when nothing moves, it draws no new frames.
 
-Inside `Landing3DCanvas.ts`:
+## Leaving the Page Cleanly
+
+Astro's `<ClientRouter />` swaps pages without a full reload, so a careless WebGL canvas would leak textures and GPU buffers on every visit. The globe starts on `astro:page-load` and is torn down on `astro:before-swap`:
 
 ```ts
-// Dispose every GPU texture, buffer, and shared cache before swapping routes
-document.addEventListener('astro:before-swap', () => {
-  cancelAnimationFrame(rafId);
-  resizeObserver.disconnect();
-  disposeSceneResources(scene, renderer, pmremGenerator, envRT, roomEnv, textures, disposeGlobe);
-});
+// Inside the cleanup function returned by CinematicGlobe.ts
+listeners.abort();
+cancelAnimationFrame(raf);
+geometries.forEach(item => item.dispose());
+materials.forEach(item => item.dispose());
+textures.forEach(item => item.dispose());
+renderer.dispose();
+renderer.forceContextLoss();
 ```
 
-By isolating initialization inside `astro:page-load` and teardown inside `astro:before-swap`, readers can glide effortlessly between the 3D globe and full-text dispatches with flat memory usage.
+Readers can move between the globe and the stories without piling up GPU memory.

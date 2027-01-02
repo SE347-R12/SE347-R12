@@ -12,7 +12,7 @@ const seminarSections = [
     theory:
       'Giải quyết vấn đề JS bloat của SPA truyền thống: Astro tối ưu cho trang nhiều nội dung bằng việc xuất HTML tĩnh mặc định, chỉ tải JavaScript ở đúng nơi cần tương tác.',
     demoAction:
-      'Mở DevTools → Network (JS) trên trang chuyên mục /category/technology (0 framework JS) rồi đối chiếu với trang chủ / (tải Three.js + GSAP biệt lập).',
+      'Mở DevTools → Network (JS) trên trang chuyên mục /category/technology (0 framework JS) rồi đối chiếu với trang chủ / (chỉ trang này tải Three.js).',
     demoHref: '/category/technology',
     demoLabel: 'Mở trang Tĩnh /category/technology →',
     badge: 'Content-Driven · Zero JS',
@@ -34,7 +34,7 @@ const seminarSections = [
     theory:
       'Frontmatter (---) chạy lúc build/server; Content Layer hợp nhất MDX + JSON (crawl-news.yml) qua Zod; mặc định SSG nhưng vẫn chạy được on-demand SSR từng phần nhờ @astrojs/netlify.',
     demoAction:
-      'Refresh trang /news để xem đồng hồ Live Server Island nhảy giây trong khi Static Build ở Footer giữ nguyên; xem workflow GitHub Actions tự cào tin.',
+      'Refresh trang /news rồi xem khối Tech Wire gần cuối trang: giờ UTC đổi theo từng lần mở, còn dòng Last updated ở Footer giữ nguyên; xem workflow GitHub Actions tự cào tin.',
     demoHref: '/article/static-newsroom-github-actions-netlify',
     demoLabel: 'Đọc bài kiến trúc Pipeline & Handoff →',
     badge: 'SSG + On-Demand SSR',
@@ -159,7 +159,7 @@ const seminarSections = [
             <td class="py-3">Toàn bộ app bundle (&gt;150 KB)</td>
           </tr>
           <tr>
-            <td class="py-3 pr-4 font-semibold">Cô lập 3D Three.js + GSAP</td>
+            <td class="py-3 pr-4 font-semibold">Cô lập 3D Three.js</td>
             <td class="py-3 pr-4">Chỉ nạp tại <code>/</code>, 0 KB ở trang tin</td>
             <td class="py-3 pr-4">Cần dynamic import + client boundary</td>
             <td class="py-3">Phải code-split thủ công theo route</td>

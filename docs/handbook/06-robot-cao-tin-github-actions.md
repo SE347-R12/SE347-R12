@@ -7,7 +7,7 @@ readTime: 6
 audience: "Người mới hoàn toàn (0 nền tảng code)"
 ---
 
-Đây là phần giải thích phép màu: **Không có Backend, không có Database, vậy 48 bài báo lấy ở đâu ra và tìm kiếm kiểu gì?**
+Đây là phần giải thích phép màu: **Không có Backend, không có Database, vậy khoảng 1.000 bài báo lấy ở đâu ra và tìm kiếm kiểu gì?**
 
 ---
 
@@ -32,12 +32,15 @@ Mỗi **6 giờ một lần** (hoặc bất cứ lúc nào bạn bấm nút ch�
    > **Thẻ nhúng của DEV:** thẻ bài viết, hồ sơ, kho GitHub và bình luận của DEV cần CSS riêng của họ, nếu giữ nguyên sẽ vỡ thành từng dòng. `src/lib/storyEmbeds.mjs` đổi mỗi thẻ thành một khung gọn lúc build. Nhật ký phiên làm việc với AI (có bài dài 700.000 ký tự) được thay bằng link về bài gốc.
    >
    > **Dọn phần thừa của trang báo:** `removePublisherWidgets` (`src/lib/articleAvailability.mjs`) bỏ menu, tin gợi ý, hashtag và chỗ trống quảng cáo của từng báo. Sau đó `tidyMarkup` (`src/lib/storyCleanup.mjs`) áp dụng cho mọi nguồn: bỏ class và style của báo, bỏ phần tử rỗng, đổi link chết thành chữ. Khi thêm nguồn mới, hãy mở vài bài để xem còn khối thừa nào cần khai báo không.
-2. **Dọn sạch mã độc (Sanitize HTML)**: Tự động tước bỏ các thẻ nguy hiểm (`<script>`, `<iframe>`, thuộc tính click lén) trước khi lưu.
+2. **Dọn sạch mã độc (Sanitize HTML)**: Tự động tước bỏ các thẻ nguy hiểm (`<script>`, thuộc tính click lén, khung `<iframe>` lạ) trước khi lưu. Chỉ khung video YouTube và Vimeo được giữ lại.
 3. **Kiểm tra chất lượng bằng Zod**: Bài nào thiếu tiêu đề, sai định dạng ngày hoặc link hỏng đều bị loại bỏ ngay.
 4. **Tách bạch Desk biên tập & Địa điểm sự kiện (`scripts/editorial-metadata.mjs`)**:
    - Không gán mặc định toàn bộ tin từ nguồn `VnExpress International` vào chuyên mục `vietnam` chỉ vì tên tòa soạn. Các feed tiếng Anh của VnExpress được phân loại mặc định theo tính chất nội dung (`News` & `Business` → `world`, `Travel` & `Life` → `culture`) rồi mới dùng `src/data/article-metadata.json` để ghim các bài thực sự viết về Việt Nam vào desk `vietnam` sau khi rà nội dung.
    - Tọa độ địa lý (`StoryLocation`) chỉ xuất hiện khi có bằng chứng trích dẫn trực tiếp và `sourceUrl` hợp lệ (`getVerifiedStoryLocation`), không suy diễn tọa độ từ chuyên mục hay quốc gia của tòa soạn. Bộ lọc **Country / Territory** ở Newsroom dùng mã quốc gia của địa điểm này. Những bài chưa có địa điểm vẫn xuất hiện trong kho tin mặc định.
 5. **Cơ chế thông minh "Bảo toàn dữ liệu cũ"**: Nếu một nguồn tạm thời lỗi kết nối khi GitHub Actions chạy, `mergeAndBalanceArticles` giữ lại bài hợp lệ từ lần cào trước trước khi cân bằng hạn ngạch giữa 5 chuyên mục. Với nguồn cào thành công, bài đã rời khỏi feed vẫn được giữ trong **14 ngày** kể từ ngày đăng (`RETENTION_DAYS` trong `scripts/crawl-utils.mjs`). Kho chứa tối đa 1.200 bài (`MAX_ARTICLES`) để dữ liệu không phình quá lớn.
+   Chuyên mục chưa có bài nào (hiện là Vietnam) không hiện trên menu, Footer và bộ lọc Newsroom; `getVisibleCategories()` trong `src/lib/news.ts` tự thêm lại khi có bài.
+
+   Trang `/today` và nút **Today** trong Newsroom đều lấy tin 24 giờ gần nhất. Trang `/today` tính từ lúc build, còn nút **Today** tính theo giờ máy người đọc, nên hai con số có thể lệch nhau.
 6. **Tự động lưu & đóng gói**: Ghi đè ra `src/data/articles.json` + `src/data/crawl-meta.json` và tự động tạo một `commit` đẩy lên nhánh `main`.
 
 ---
@@ -56,7 +59,7 @@ Mỗi **6 giờ một lần** (hoặc bất cứ lúc nào bạn bấm nút ch�
 Bình thường để gõ chữ `"Astro"` hay `"AI"` mà tìm ra bài viết nằm ở trang nào, bạn phải thuê database hoặc máy chủ tìm kiếm (Elasticsearch, Algolia).
 
 **Pagefind** giải quyết hoàn toàn khác:
-1. Ngay sau khi Astro in xong hơn 60 trang HTML vào thư mục `dist/`, lệnh `pagefind --site dist` đi quét toàn bộ nội dung có gắn nhãn `data-pagefind-body` (cả 52 bài báo lẫn 10 chương tài liệu `docs/` này!).
+1. Ngay sau khi Astro in xong hơn 1.000 trang HTML vào thư mục `dist/`, lệnh `pagefind --site dist` đi quét toàn bộ nội dung có gắn nhãn `data-pagefind-body` (cả bài báo lẫn 10 chương tài liệu `docs/` này!).
 2. Pagefind nén toàn bộ từ khóa thành các gói nhỏ tĩnh đặt trong `dist/pagefind/`.
 3. Khi người dùng vào `/search` và gõ từ khóa, trình duyệt tự tải đúng gói nhỏ chứa chữ cái đó để trả kết quả trong vài mili-giây — **chi phí server = 0 đồng**.
 

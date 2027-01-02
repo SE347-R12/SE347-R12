@@ -25,16 +25,16 @@ Measured on real-world Core Web Vitals:
 
 - **LCP (Largest Contentful Paint)** drops sharply because headlines and photography paint immediately without waiting for hydration bundles.
 - **TBT (Total Blocking Time)** stays virtually `0 ms` across static article routes.
-- **Strict Route Isolation**: AstraPress loads Three.js + GSAP exclusively on `/`—none of those 3D scripts ever ship to `/news` or `/article/[slug]`.
+- **Strict Route Isolation**: AstraPress loads Three.js exclusively on `/`—the 3D code never ships to `/news` or `/article/[slug]`.
 
 ## 2. Islands Architecture: Combining React, Svelte & Vanilla WebGL
 
 Not every region on a newspaper stands still. AstraPress pairs static HTML with focused interactive islands:
 
-1. **Distraction-Free Reading Toolbar** (font scaling, Light/Sepia/Dark paper modes, speech synthesis, reading progress) → powered by **Svelte 5** (`client:visible`).
+1. **Reading Toolbar** (listen with a choice of voice and speed, copy link, save for later) → powered by **Svelte 5** (`client:visible`).
 2. **News Explorer & Bookmark Drawer** on `/news` → powered by **React 19** (`client:idle`).
-3. **Interactive 3D Atlas Globe** on `/` → native **Three.js + GSAP** loaded purely on the landing stage.
-4. **Live Global Wire Ticker** → rendered on demand as an Astro **Server Island (`server:defer`)** via Netlify Functions.
+3. **Interactive 3D Globe** on `/` → plain **Three.js**, imported by a small page script only on the front page.
+4. **Tech Wire** on `/news` → rendered on demand as an Astro **Server Island (`server:defer`)** via Netlify Functions.
 
 ## 3. Astro 7 & Content Layer API
 

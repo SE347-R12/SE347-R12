@@ -54,7 +54,7 @@ Trong React hay Next.js, mọi thứ tải và chạy dồn dập ngay lúc mở
 Trong tài liệu phân công ghi chữ **"agnostic với các framework khác nhau"** — nghe hàn lâm nhưng thực ra rất đơn giản: **Astro không bắt bạn trung thành với riêng một phe nào.**
 
 Vì mỗi hòn đảo bị cô lập hoàn toàn trong một hộp riêng, bạn hoàn toàn có thể đặt:
-- **Hòn đảo Tím (WebGL 3D)**: `Three.js + GSAP + Lenis` chạy ở Trang bìa `/`.
+- **Hòn đảo Tím (WebGL 3D)**: `Three.js` và shader GLSL chạy ở Trang bìa `/`. Quả địa cầu được nạp bằng thẻ `<script>` trong file `.astro`, không dùng chỉ thị `client:*`.
 - **Hòn đảo Xanh dương (React 19)**: Bộ lọc & Danh sách bài đã lưu (`NewsExplorer.tsx`) ở `/news`.
 - **Hiển thị và thao tác bài đọc**: Nút **Aa** cạnh **Search** dùng Astro và JavaScript nhẹ để chỉnh cỡ chữ và chọn **Light / Sepia / Dark / System** trên các trang báo. Tùy chọn lưu trong `localStorage`. Island Svelte ở `/article/…` xử lý nghe bài, lưu bài, sao chép liên kết và cập nhật tiến độ đọc.
 
@@ -70,7 +70,7 @@ Khi bật **Demo Overlay** từ `/demo` (hoặc truy cập trực tiếp với `
 
 1. **Nút `X-Ray Islands`**: Toàn bộ trang web lập tức hiện ra **viền nét đứt phân màu** kèm nhãn chú thích ở góc mỗi khối:
    - **Viền xám**: Vùng HTML tĩnh 0 KB JS (`Static Astro`).
-   - **Viền tím**: Hòn đảo 3D WebGL (`Three.js + GLSL + GSAP`).
+   - **Viền tím**: Hòn đảo 3D WebGL (`Three.js + GLSL`).
    - **Viền xanh dương**: Hòn đảo React 19 (`client:idle`).
    - **Viền cam**: Hòn đảo Svelte 5 (`client:visible`).
    - **Viền xanh lá**: Hòn đảo Server (`server:defer`).

@@ -1,6 +1,6 @@
 # AstraPress (`SE347-R12`)
 
-**Tạp chí Số & Tòa soạn Tin tức Thế hệ mới** xây dựng trên **Astro 7**, kết hợp **3D Scrollytelling Cover** (Three.js + GSAP ScrollTrigger + Lenis), **Islands đa Framework** (React 19 + Svelte 5), **Server Islands (`server:defer`)**, **Tìm kiếm tĩnh Pagefind** và **GitHub Actions News Crawler** triển khai trên **Netlify**.
+**Tạp chí Số & Tòa soạn Tin tức Thế hệ mới** xây dựng trên **Astro 7**, kết hợp **trang bìa quả địa cầu 3D** (Three.js + GLSL), **Islands đa Framework** (React 19 + Svelte 5), **Server Islands (`server:defer`)**, **Tìm kiếm tĩnh Pagefind** và **GitHub Actions News Crawler** triển khai trên **Netlify**.
 
 - **Live URL**: https://astrapressse347.netlify.app
 - **Cẩm nang 10 chương từ con số 0 (trên web)**: https://astrapressse347.netlify.app/docs
@@ -9,10 +9,10 @@
 
 ## Kiến trúc nổi bật
 
-- **Trang chủ `/` (3D Scrollytelling Island)**: Nền WebGL Three.js + **GLSL Shaders** (sóng địa hình & hào quang Fresnel) + GSAP ScrollTrigger + Lenis cô lập hoàn toàn tại `/`, có thanh 4 chấm điều hướng chương, tự động `dispose()` WebGL context qua vòng đời `<ClientRouter />` (`astro:page-load` / `astro:before-swap`).
-- **Tòa soạn Tĩnh (`/news`, `/category/[slug]`, `/article/[slug]`, `/docs`)**: Dùng Astro 7 Content Layer API (`src/content.config.ts`) hợp nhất bài Longform `.mdx`, 10 chương cẩm nang từ con số 0 (`docs/handbook/*.md`) và dữ liệu cào tự động (`src/data/articles.json`) kiểm định bằng Zod.
+- **Trang chủ `/` (quả địa cầu 3D)**: Trái Đất Three.js + **GLSL Shaders** (ngày/đêm, mây, khí quyển) chỉ tải tại `/`, gắn ghim theo địa điểm có bằng chứng trong bài báo, tự động `dispose()` WebGL context qua vòng đời `<ClientRouter />` (`astro:page-load` / `astro:before-swap`).
+- **Tòa soạn Tĩnh (`/today`, `/news`, `/category/[slug]`, `/article/[slug]`, `/docs`)**: Dùng Astro 7 Content Layer API (`src/content.config.ts`) hợp nhất bài Longform `.mdx`, 10 chương cẩm nang từ con số 0 (`docs/handbook/*.md`) và dữ liệu cào tự động (`src/data/articles.json`) kiểm định bằng Zod.
 - **Multi-Framework Islands**:
-  - `NewsExplorer.tsx` (**React 19**, `client:idle`): Lọc đa chiều (chuyên mục, nguồn, ngôn ngữ, tìm kiếm), phân trang và lưu bài đọc sau (`localStorage`).
+  - `NewsExplorer.tsx` (**React 19**, `client:idle`): Lọc theo chuyên mục, nguồn, quốc gia, ngày đăng, thời lượng đọc, ảnh/video và từ khóa; sắp xếp, phân trang và lưu bài đọc sau (`localStorage`).
   - `ReadingToolbar.svelte` (**Svelte 5**, `client:visible`): Thanh tiến độ đọc, cỡ chữ, đổi nền Sáng / Giấy / Tối, chép link và **Nghe báo có tạm dừng và tua (Web Speech API)**.
   - `LiveBreakingWidget.astro` (**Server Island**, `server:defer`): Render động trên Netlify Functions hoặc server Node.js.
 - **Công cụ Thuyết trình trên Header**: Nút **X-Ray Islands** (tô viền ranh giới từng đảo) và **Perf HUD** (đo số file JS & dung lượng KB thực tế của trang hiện tại).

@@ -37,7 +37,7 @@ Kiểm tra mã 200, nội dung và `Content-Type` thực tế; host phục vụ 
 - [Chương 04 · Astro là web tĩnh (SSG) hay server chạy (SSR) & Server Islands](./handbook/04-ssg-ssr-va-server-islands.md)
 
 ### Nhóm 3 · Đồ họa 3D & Tự động hóa Không Backend
-- [Chương 05 · Giải mã Trang bìa 3D Scrollytelling (Three.js + GLSL + GSAP + Lenis)](./handbook/05-giai-ma-trang-bia-3d-scrollytelling.md)
+- [Chương 05 · Giải mã Trang bìa 3D Scrollytelling (Three.js + GLSL)](./handbook/05-giai-ma-trang-bia-3d-scrollytelling.md)
 - [Chương 06 · Robot cào tin tự động bằng GitHub Actions & Tìm kiếm Pagefind](./handbook/06-robot-cao-tin-github-actions.md)
 
 ### Nhóm 4 · Deploy, Vận hành & Bảo vệ Seminar
